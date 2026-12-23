@@ -1,0 +1,62 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "video-split",
+  "title": "Video split",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "media-left",
+      "class": "media-left"
+    },
+    {
+      "name": "contained",
+      "class": "contained"
+    },
+    {
+      "name": "link-more",
+      "class": "link-more"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".video-split-title",
+      "description": "authored h2 (module heading)"
+    },
+    {
+      "part": "body",
+      "selector": ".video-split-body",
+      "description": "authored light paragraphs"
+    },
+    {
+      "part": "figure",
+      "selector": ".video-split-figure",
+      "description": "r8 image (mobile full-bleed); second image = mobile"
+    },
+    {
+      "part": "play",
+      "selector": ".video-split-play a",
+      "description": "authored video link rendered as a 45px play glyph"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "text",
+      "type": "text"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "video",
+      "type": "link"
+    }
+  ]
+}

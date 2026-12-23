@@ -1,0 +1,322 @@
+{
+  "slug": "index",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "joinus-cta-band",
+    "faq-accordion",
+    "card-carousel",
+    "intro-hero"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "image-band",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "48701e88aa1f",
+    "footer": "b70e2ad40d38",
+    "css": "50772d793bd1"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Home | Emirates Group Careers",
+    "description": "The Emirates Group offers an extensive range of diverse careers. Browse our current jobs at Emirates Careers and find out which vacancy is suitable for you.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Home | Emirates Group Careers",
+    "description": "The Emirates Group offers an extensive range of diverse careers. Browse our current jobs at Emirates Careers and find out which vacancy is suitable for you.",
+    "url": "https://www.emiratesgroupcareers.com/"
+  },
+  "migratedAt": "2026-12-22T16:32:26Z",
+  "designSha": "7ce8ef8061a5",
+  "migrationJsonSha": "842b935bf475",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "0820b4e23e24",
+  "sourceProposedSha": "9e173ee1a947",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "archetype source-fidelity gate content-diff 0 red / 0 yellow at 1440 and 360 (stardust/replica/gates/index-*)",
+    "pixel-gate-1440": "aligned 0.49% (unaligned 0.49%), offsets 2px, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-1440/summary.md) [prototype regime]",
+    "pixel-gate-360": "aligned 0.56% (unaligned 1.63%), offsets 5px, height delta 1px, clipped 0, content n/a (stardust/replica/gates/prototypes-360/summary.md) [prototype regime]",
+    "content-count": "content-diff: 115 (0 structural 🔴) — looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 115 (index-1440-iter4.log)",
+    "media-reconcile": "n/a: no delivered content file yet (content/index.html) — media-reconcile runs in the delivery chain (row C)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 49,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/commercial/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/corporate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer-services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/engineering/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/information-technology/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pilots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/#all",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.emiratesgroupcareers.com/pilots/#upcoming_events_comp",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Airline -- Airport Operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Corporate",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Information Technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Cabin Crew",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Customer Services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Pilots",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Commercial",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=UAE Nationals",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=United Arab Emirates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=United States of America",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=India",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=United Kingdom of Great Britain and Northern Ireland",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Australia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=China",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Iraq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Kenya",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Finland",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Greece",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Hong Kong",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Japan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=New Zealand",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Singapore",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=United Arab Emirates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=United States of America",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=India",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=United Kingdom of Great Britain and Northern Ireland",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Australia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=China",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Iraq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Kenya",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Finland",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Greece",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Hong Kong",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Japan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=New Zealand",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?location=Singapore",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/commercial/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/corporate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer-services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/engineering/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/information-technology/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pilots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/#all",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/help-and-support/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms-and-conditions/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/cookie-policy/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/recruitment-fraud/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "index.html",
+  "outputPathDefault": null,
+  "sidecar": "_meta.json",
+  "driverVersion": "1"
+}

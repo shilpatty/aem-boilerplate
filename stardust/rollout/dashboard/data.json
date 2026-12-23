@@ -1,0 +1,148 @@
+{
+  "generatedAt": "2026-12-22T21:08:54.515Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.emiratesgroupcareers.com/",
+    "liveHost": "main--e64d9d43--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 5,
+    "prototyped": 5,
+    "deployed": 5,
+    "optimised": 5
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 5
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "stage": "optimised",
+      "templateId": "index",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "airline-airport-operations",
+      "path": "/airline-airport-operations",
+      "stage": "optimised",
+      "templateId": "airline-airport-operations",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "cabin-crew",
+      "path": "/cabin-crew",
+      "stage": "optimised",
+      "templateId": "cabin-crew",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "living-in-dubai",
+      "path": "/living-in-dubai",
+      "stage": "optimised",
+      "templateId": "living-in-dubai",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "working-with-us",
+      "path": "/working-with-us",
+      "stage": "optimised",
+      "templateId": "working-with-us",
+      "isTemplate": true,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "airline-airport-operations",
+      "archetype": "airline-airport-operations",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "cabin-crew",
+      "archetype": "cabin-crew",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "index",
+      "archetype": "index",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "living-in-dubai",
+      "archetype": "living-in-dubai",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "working-with-us",
+      "archetype": "working-with-us",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 8,
+    "converted": 0
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": null,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": null
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      50,
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {},
+    "byAutofix": {}
+  }
+}

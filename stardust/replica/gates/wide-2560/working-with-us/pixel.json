@@ -1,0 +1,363 @@
+{
+  "a": "stardust/replica/gates/wide-2560/working-with-us/origin.png",
+  "b": "stardust/replica/gates/wide-2560/working-with-us/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6970,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 5684,
+  "pct": 0.03,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/working-with-us/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.1
+    },
+    {
+      "y0": 6500,
+      "y1": 6970,
+      "pct": 0.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.03,
+    "differingPixels": 5684,
+    "compared": {
+      "width": 2560,
+      "height": 6970,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 6500,
+        "y1": 6970,
+        "pct": 0.2,
+        "unaligned": 0.2
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 0.04,
+      "steps": 1,
+      "totalShift": 1
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e64d9d43--aemcoder.aem.live/working-with-us",
+    "key": {
+      "v": 3,
+      "build": "https://main--e64d9d43--aemcoder.aem.live/working-with-us",
+      "source": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "c5524068a9bfb790",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "fc09e6f960a7763d",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "30dce7fbebe57a2f",
+      "instruments": "5014c7b0f991df80",
+      "page content": "f6c8051351cfa342",
+      "shared code": "e8bc92e73c956b2c",
+      "block benefit-tabs": "1440de9e9a8525a0",
+      "block card-carousel": "60010bee11be0c3d",
+      "block faq-accordion": "7f55eb6e9942db54",
+      "block gallery-carousel": "865a110718f253ef",
+      "block icon-tiles": "cbb734b2ab1dea15",
+      "block joinus-cta-band": "627dd11845fcbe91",
+      "block photo-masthead": "7e1e192954ed407a",
+      "block quote-split": "658a89b6f61ab6fe",
+      "block video-feature": "f7337b2bfc8319ee"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 12,
+          "offPage": 9,
+          "textNodes": 106,
+          "controls": 56,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "p",
+            "path": "figure > figcaption > div.card-carousel-text > p",
+            "text": "emirates is one of the world’s fastest growing airlines. bas",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.card-carousel-viewport",
+            "path": "ul.card-carousel-track > li.card-carousel-item > figure > a.card-carousel-link",
+            "text": "emirates flight training academy",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 3,
+            "clipper": "p",
+            "path": "figure > figcaption > div.card-carousel-text > p",
+            "text": "the new world class facility providing ab initio flight trai",
+            "cutMin": 0,
+            "cutMax": 27
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.benefit-tabs-strip",
+            "path": "div.benefit-tabs.block > div.benefit-tabs-strip > p.benefit-tabs-item > a.benefit-tabs-tab",
+            "text": "end of service benefits",
+            "cutMin": 77,
+            "cutMax": 77
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.benefit-tabs-strip",
+            "path": "div.benefit-tabs.block > div.benefit-tabs-strip > p.benefit-tabs-item > a.benefit-tabs-tab",
+            "text": "end of service benefits",
+            "cutMin": 61,
+            "cutMax": 61
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.gallery-carousel-viewport",
+            "path": "div > div.gallery-carousel-cap > div.gallery-carousel-desc > p",
+            "text": "emirates group is made up of 50 specialist brands, making us",
+            "cutMin": 52,
+            "cutMax": 52
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "figcaption",
+            "path": "figure > figcaption > div.card-carousel-title > h3#emirates-flight-training-academy",
+            "text": "emirates flight training academy",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "figcaption",
+            "path": "figure > figcaption > div.card-carousel-title > h3#dnata-travel",
+            "text": "dnata travel",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "figcaption",
+            "path": "figure > figcaption > div.card-carousel-title > h3#emirates-aviation-university",
+            "text": "emirates aviation university",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 25,
+          "within": 64,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T20:29:25.741Z"
+  }
+}

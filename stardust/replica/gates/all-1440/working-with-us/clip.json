@@ -1,0 +1,117 @@
+{
+ "url": "https://main--e64d9d43--aemcoder.aem.live/working-with-us/",
+ "at": "2026-12-22T21:01:13.082Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 3,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 8,
+  "offPage": 18,
+  "textNodes": 106,
+  "controls": 56,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 3,
+   "clipper": "p",
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "emirates is one of the world’s fastest growing airlines. bas",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.gallery-carousel-viewport",
+   "path": "div > div.gallery-carousel-cap > div.gallery-carousel-pre > p",
+   "text": "you’ll see more of the world with us",
+   "cutMin": 143,
+   "cutMax": 147
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.benefit-tabs-strip",
+   "path": "div.benefit-tabs.block > div.benefit-tabs-strip > p.benefit-tabs-item > a.benefit-tabs-tab",
+   "text": "end of service benefits",
+   "cutMin": 77,
+   "cutMax": 77
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.benefit-tabs-strip",
+   "path": "div.benefit-tabs.block > div.benefit-tabs-strip > p.benefit-tabs-item > a.benefit-tabs-tab",
+   "text": "end of service benefits",
+   "cutMin": 61,
+   "cutMax": 61
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.gallery-carousel-viewport",
+   "path": "div > div.gallery-carousel-cap > div.gallery-carousel-title > h3#connecting-people-and-places",
+   "text": "connecting people and places",
+   "cutMin": 55,
+   "cutMax": 55
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "ul.card-carousel-track > li.card-carousel-item > figure > a.card-carousel-link",
+   "text": "emirates flight training academy",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "figcaption",
+   "path": "figure > figcaption > div.card-carousel-title > h3#emirates-flight-training-academy",
+   "text": "emirates flight training academy",
+   "cutMin": 60,
+   "cutMax": 60
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "the new world class facility providing ab initio flight trai",
+   "cutMin": 39,
+   "cutMax": 39
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 3,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 7,
+   "offPage": 15,
+   "textNodes": 106,
+   "controls": 54,
+   "total": 0
+  }
+ }
+}

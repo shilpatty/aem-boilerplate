@@ -1,0 +1,117 @@
+{
+ "url": "https://main--e64d9d43--aemcoder.aem.live/",
+ "at": "2026-12-22T21:03:30.881Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 1,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 11,
+  "offPage": 132,
+  "textNodes": 177,
+  "controls": 76,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.link-tiles-viewport",
+   "path": "div.link-tiles-viewport > ul > li > a",
+   "text": "cabin crew",
+   "cutMin": 264,
+   "cutMax": 264
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.link-tiles-viewport",
+   "path": "div.link-tiles-viewport > ul > li > a",
+   "text": "cabin crew",
+   "cutMin": 21,
+   "cutMax": 106
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "find out what it means to fly with emirates, get to know our",
+   "cutMin": 176,
+   "cutMax": 176
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figcaption > div.card-carousel-actions > p > a",
+   "text": "view events",
+   "cutMin": 202,
+   "cutMax": 202
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.marquee-strip-track",
+   "path": "figcaption > div.marquee-strip-title > p > a",
+   "text": "united states of america",
+   "cutMin": 151,
+   "cutMax": 151
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.marquee-strip-track",
+   "path": "figcaption > div.marquee-strip-title > p > a",
+   "text": "united states of america",
+   "cutMin": 151,
+   "cutMax": 151
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+   "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+   "text": "welcome onboard, @allblacks 🖤✈️ from the scrum to the skies",
+   "cutMin": 207,
+   "cutMax": 207
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 6,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 1,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 11,
+   "offPage": 108,
+   "textNodes": 180,
+   "controls": 66,
+   "total": 6
+  }
+ }
+}

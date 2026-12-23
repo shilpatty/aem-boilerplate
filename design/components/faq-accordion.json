@@ -1,0 +1,93 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "faq-accordion",
+  "title": "Faq accordion",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "benefits",
+      "class": "benefits"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".faq-accordion-heading",
+      "description": "authored h2 (32px FAQ / module heading for benefits)"
+    },
+    {
+      "part": "tabs",
+      "selector": ".faq-accordion-tabs",
+      "description": "optional tab bar, blue active underline, full-width rule"
+    },
+    {
+      "part": "item",
+      "selector": ".faq-accordion-item",
+      "description": "FAQ: hairline-separated row; benefits: white r8 row with icon"
+    },
+    {
+      "part": "title",
+      "selector": ".faq-accordion-title",
+      "description": "authored title paragraph carrying the row padding"
+    },
+    {
+      "part": "toggle",
+      "selector": ".faq-accordion-toggle",
+      "description": "red chevron, flips when open"
+    },
+    {
+      "part": "panel",
+      "selector": ".faq-accordion-panel",
+      "description": "max-height .2s; benefits: image beside text (992px and up)"
+    },
+    {
+      "part": "pair",
+      "selector": ".faq-accordion-pair",
+      "description": "label / bold value pair, 1/3 + 2/3 (992px and up)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "intro",
+      "type": "text"
+    },
+    {
+      "name": "tabs",
+      "type": "list",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "items",
+      "type": "list",
+      "of": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "icon",
+          "type": "text"
+        },
+        {
+          "name": "answer",
+          "type": "richtext"
+        },
+        {
+          "name": "image",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

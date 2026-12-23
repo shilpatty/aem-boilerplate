@@ -1,0 +1,74 @@
+/* Career pages — shared layer (airline-airport-operations, cabin-crew): secondary in-page nav + career header.
+   Values lifted from the source main.css (.secondary__nav_comp_HxkZF, .nav_dropdown_HxkZF, .btn__rounded--secondary,
+   .cc-header, .btn.btn-primary.btn__primary) and measured with source-spec.mjs. Load after canon.css. */
+
+/* the live page drops the sticky header's shadow when a secondary nav is present (.shadow-none header) */
+.shadow-none .site-header { box-shadow: none; }
+
+/* ---------- secondary nav (secondary__nav_comp_HxkZF): sticky at top 0 ---------- */
+.subnav { position: sticky; top: 0; z-index: 6; height: 82px; padding: 0; background-color: rgba(250, 250, 250, .8);
+  box-shadow: 0 10px 10px rgba(200, 200, 200, .2); backdrop-filter: blur(34px); -webkit-backdrop-filter: blur(34px);
+  transition: transform .1s ease-in-out; font-family: var(--open-sans); font-weight: 300; }
+.subnav.scrollup { transform: translateY(108px); transition: .2s ease-in-out; }
+.subnav__bar { display: flex; justify-content: space-between; align-items: center; height: 82px; }
+.subnav__title { font-family: var(--open-sans); font-weight: 400; }
+.subnav__bar::before, .subnav__bar::after, .career-head__body::before, .career-head__body::after { display: none; }
+.subnav__label { display: none; }
+.subnav__toggle { display: flex; align-items: center; padding: 0; border: none; background: transparent; font-size: 14px; line-height: 26px;
+  font-weight: 400; color: var(--primary-666); }
+.subnav__toggle .icon { margin-left: 16px; height: 14px; font-size: 14px; color: var(--primary-red); transition: .2s ease-in; }
+.subnav__toggle.active .icon { transform: scaleY(-1); }
+.subnav__actions { display: flex; align-items: center; }
+.subnav__links { display: none; padding: 0 15px; list-style: none; }
+.subnav__links a { color: var(--primary-666); }
+.subnav__links a:hover, .subnav__links a:focus { color: var(--primary-666); }
+.subnav__apply { display: inline-flex; align-items: center; justify-content: center; min-width: 75px; height: 36px; margin: 0; padding: 0 10px;
+  border: .5px solid var(--primary-444); border-radius: 8px; background-color: #fff; color: var(--primary-444);
+  font-family: var(--open-sans); font-weight: 400; font-size: 16px; line-height: 1.25; letter-spacing: .5px; transition: background-color .3s ease; }
+.subnav.is-stuck .subnav__apply { background-color: var(--primary-red); border-color: var(--primary-red); color: #fff; }
+@media (min-width: 992px) {
+  .subnav { height: 58px; }
+  .subnav__bar { height: 58px; }
+  .subnav__label { display: block; font-size: 16px; line-height: 28px; color: var(--primary-444); }
+  .subnav__toggle { display: none; }
+  .subnav__links { display: flex; }
+  .subnav__links > li { margin-right: 40px; }
+  .subnav__links > li:last-child { margin-right: 32px; }
+  .subnav__links > li > a { display: block; padding: 14.7px 0; font-size: 14px; line-height: 28px; }
+  .subnav__links > li > a.active { color: var(--primary-blue); border-bottom: 1px solid var(--primary-blue); }
+}
+@media (max-width: 991px) {
+  .subnav.scrollup { transform: translateY(71px); }
+  .subnav__links.open { display: flex; flex-direction: column; position: absolute; left: 0; top: 100%; width: 100%; height: calc(100vh - 82px);
+    overflow: hidden auto; background-color: #fbfbfb; }
+  .subnav__links > li { width: 750px; margin: 0 auto; padding: 30px 15px; }
+  .subnav__links > li + li { border-top: .5px solid rgba(235, 235, 235, .5); }
+  .subnav__links > li > a { display: block; margin-left: -15px; padding: 2px 16px; font-size: 14px; line-height: 26px; }
+  .subnav__links > li > a.active { color: var(--primary-blue); border-left: 1px solid var(--primary-blue); }
+}
+@media (max-width: 767px) { .subnav__links > li { width: 100%; padding-left: 0; padding-right: 0; } }
+
+/* ---------- career header (cc-header) ---------- */
+.career-head { letter-spacing: .5px; }
+.career-head__body { display: flex; align-items: center; }
+.career-head__media { width: 600px; min-width: 600px; }
+.career-head__media img { height: 375px; width: 100%; border-radius: 8px; }
+.career-head__content { padding-left: 50px; }
+.career-head__eyebrow { margin: 0 0 10px; font-size: 10px; font-weight: 700; letter-spacing: 4px; color: var(--primary-666); }
+.career-head__title { margin: 16px 0 10px; font-family: var(--open-sans); font-weight: 600; font-size: 40px; line-height: 1.2; letter-spacing: .5px; color: var(--primary-444); }
+.career-head__action { margin-top: 25px; }
+.career-head__btn { display: inline-block; min-width: 150px; height: 48px; line-height: 48px; margin: 22px 0 0; padding: 0 30px; border-radius: 8px;
+  background-color: var(--primary-red); color: #fff; font-family: var(--open-sans); font-weight: 400; font-size: 16px; text-align: center; white-space: nowrap; transition: all .2s ease-out; }
+.career-head__btn:hover { box-shadow: 0 4px 20px 2px rgba(0, 0, 0, .3); }
+@media (max-width: 991px) {
+  .career-head { padding-top: 0; }
+  .career-head__body { display: block; width: 100%; }
+  .career-head__media { min-width: 100%; width: 100vw; margin: 0 -15px; }
+  .career-head__media img { max-width: 100%; height: auto; border-radius: 0; }
+  .career-head__content { margin-top: 32px; padding-left: 0; }
+  .career-head__title { margin-top: 14px; font-size: 34px; }
+  .career-head__action { margin-top: 15px; }
+  .career-head__btn { width: 100%; }
+}
+@media (max-width: 767px) { .career-head__btn { height: 44px; line-height: 44px; } }
+@media (min-width: 768px) and (max-width: 991px) { .career-head__content { max-width: 750px; margin-left: auto; margin-right: auto; padding-left: 15px; } }

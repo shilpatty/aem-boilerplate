@@ -1,0 +1,306 @@
+{
+  "live": "stardust/replica/motion/airline-airport-operations-live.json",
+  "build": "stardust/replica/motion/airline-airport-operations-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 21,
+  "counts": {
+    "behaviors": 41,
+    "parity": 13,
+    "missing": 21,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 4,
+    "advisory": 3
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "parity",
+      "note": "Δheight 0px, restore at y≤200, 200ms",
+      "line": "motion header scroll-morph: parity (Δheight 0px, restore at y≤200, 200ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".chapter-button-controls .arrow_right → .ao-chips-controls .arrow-right",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .chapter-button-controls .arrow_right → .ao-chips-controls .arrow-right: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "#slick-slide00 → .ao-chip",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget #slick-slide00 → .ao-chip: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".roles-text → .ao-chip",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .roles-text → .ao-chip: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".btn_play__HxkZF → .btn-play-video",
+      "state": "parity",
+      "note": "self.boxShadow; 150ms; paired by order",
+      "line": "motion hover .btn_play__HxkZF → .btn-play-video: parity (self.boxShadow; 150ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".subnav__apply,.secondary__nav_comp_HxkZF .btn__rounded--secondary",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .subnav__apply,.secondary__nav_comp_HxkZF .btn__rounded--secondary: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "entrance",
+      "name": "fadeOut",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance fadeOut: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "3 event(s) on live, 5 on build, 300ms",
+      "line": "motion transition background-color: parity (3 event(s) on live, 5 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "box-shadow",
+      "state": "parity",
+      "note": "2 event(s) on live, 1 on build, 150ms",
+      "line": "motion transition box-shadow: parity (2 event(s) on live, 1 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "height",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 500ms",
+      "line": "motion transition height: parity (1 event(s) on live, 1 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 1000ms",
+      "line": "motion transition opacity: parity (2 event(s) on live, 2 on build, 1000ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "17 event(s) on live, 16 on build, 500ms",
+      "line": "motion transition transform: parity (17 event(s) on live, 16 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "visibility",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 1000ms",
+      "line": "motion transition visibility: parity (1 event(s) on live, 1 on build, 1000ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "z-index",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 1000ms",
+      "line": "motion transition z-index: parity (1 event(s) on live, 1 on build, 1000ms)"
+    },
+    {
+      "cls": "class",
+      "name": "_active",
+      "state": "missing",
+      "note": "trigger class added 15× on live, never on build",
+      "line": "motion class _active: MISSING on build (trigger class added 15× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "active",
+      "state": "parity",
+      "note": "added 1× on live, 17× on build",
+      "line": "motion class active: parity (added 1× on live, 17× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "draggable",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class draggable: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hide-controls",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hide-controls: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hide-pill",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hide-pill: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hide-role",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hide-role: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloaded",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class lazyloaded: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloading",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class lazyloading: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "less-cards",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class less-cards: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ls-is-cached",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class ls-is-cached: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "noAni",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class noAni: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "out",
+      "state": "parity",
+      "note": "added 4× on live, 4× on build",
+      "line": "motion class out: parity (added 4× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "role-height",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class role-height: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "scroll-remove",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class scroll-remove: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "scrollup",
+      "state": "parity",
+      "note": "added 6× on live, 3× on build",
+      "line": "motion class scrollup: parity (added 6× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-active",
+      "state": "missing",
+      "note": "trigger class added 10× on live, never on build",
+      "line": "motion class slick-active: MISSING on build (trigger class added 10× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-current",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class slick-current: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-dotted",
+      "state": "missing",
+      "note": "trigger class added 3× on live, never on build",
+      "line": "motion class slick-dotted: MISSING on build (trigger class added 3× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-initialized",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class slick-initialized: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-number-slide",
+      "state": "missing",
+      "note": "trigger class added 6× on live, never on build",
+      "line": "motion class slick-number-slide: MISSING on build (trigger class added 6× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-slide",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class slick-slide: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-slider",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class slick-slider: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slideUp",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class slideUp: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "sticky",
+      "state": "parity",
+      "note": "added 4× on live, 6× on build",
+      "line": "motion class sticky: parity (added 4× on live, 6× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-hidden-pill",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-hidden-pill: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-open",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-open: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-stuck",
+      "state": "advisory",
+      "note": "added 3× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-stuck: extra on build — advisory (added 3× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-22T21:06:21.177Z"
+  },
+  "pages": [
+    {
+      "path": "/airline-airport-operations/",
+      "slug": "airline-airport-operations",
+      "file": "content/airline-airport-operations/index.html",
+      "blocks": [
+        {
+          "name": "secondary-nav",
+          "variants": []
+        },
+        {
+          "name": "career-header",
+          "variants": []
+        },
+        {
+          "name": "role-explorer",
+          "variants": []
+        },
+        {
+          "name": "video-feature",
+          "variants": []
+        },
+        {
+          "name": "video-split",
+          "variants": []
+        },
+        {
+          "name": "joinus-cta-band",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/cabin-crew/",
+      "slug": "cabin-crew",
+      "file": "content/cabin-crew/index.html",
+      "blocks": [
+        {
+          "name": "secondary-nav",
+          "variants": []
+        },
+        {
+          "name": "career-header",
+          "variants": []
+        },
+        {
+          "name": "criteria-split",
+          "variants": []
+        },
+        {
+          "name": "recruitment-events",
+          "variants": []
+        },
+        {
+          "name": "video-split",
+          "variants": [
+            "contained"
+          ]
+        },
+        {
+          "name": "dress-code",
+          "variants": []
+        },
+        {
+          "name": "card-carousel",
+          "variants": []
+        },
+        {
+          "name": "faq-accordion",
+          "variants": [
+            "benefits"
+          ]
+        },
+        {
+          "name": "card-carousel",
+          "variants": [
+            "portrait"
+          ]
+        },
+        {
+          "name": "video-feature",
+          "variants": []
+        },
+        {
+          "name": "faq-accordion",
+          "variants": []
+        },
+        {
+          "name": "joinus-cta-band",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/",
+      "slug": "index",
+      "file": "content/index.html",
+      "blocks": [
+        {
+          "name": "intro-hero",
+          "variants": []
+        },
+        {
+          "name": "card-carousel",
+          "variants": [
+            "events"
+          ]
+        },
+        {
+          "name": "video-split",
+          "variants": [
+            "link-more"
+          ]
+        },
+        {
+          "name": "stats-counter",
+          "variants": []
+        },
+        {
+          "name": "image-band",
+          "variants": []
+        },
+        {
+          "name": "link-tiles",
+          "variants": []
+        },
+        {
+          "name": "marquee-strip",
+          "variants": []
+        },
+        {
+          "name": "social-feed",
+          "variants": []
+        },
+        {
+          "name": "joinus-cta-band",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/living-in-dubai/",
+      "slug": "living-in-dubai",
+      "file": "content/living-in-dubai/index.html",
+      "blocks": [
+        {
+          "name": "intro-hero",
+          "variants": [
+            "collage"
+          ]
+        },
+        {
+          "name": "story-tabs",
+          "variants": []
+        },
+        {
+          "name": "card-carousel",
+          "variants": [
+            "spotlight"
+          ]
+        },
+        {
+          "name": "gallery-carousel",
+          "variants": []
+        },
+        {
+          "name": "card-carousel",
+          "variants": [
+            "compact"
+          ]
+        },
+        {
+          "name": "joinus-cta-band",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/working-with-us/",
+      "slug": "working-with-us",
+      "file": "content/working-with-us/index.html",
+      "blocks": [
+        {
+          "name": "photo-masthead",
+          "variants": []
+        },
+        {
+          "name": "quote-split",
+          "variants": []
+        },
+        {
+          "name": "icon-tiles",
+          "variants": []
+        },
+        {
+          "name": "benefit-tabs",
+          "variants": []
+        },
+        {
+          "name": "video-feature",
+          "variants": [
+            "ring"
+          ]
+        },
+        {
+          "name": "gallery-carousel",
+          "variants": [
+            "even"
+          ]
+        },
+        {
+          "name": "card-carousel",
+          "variants": [
+            "duo"
+          ]
+        },
+        {
+          "name": "card-carousel",
+          "variants": [
+            "brands"
+          ]
+        },
+        {
+          "name": "joinus-cta-band",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "other": [
+    {
+      "path": "/footer",
+      "slug": null,
+      "file": "content/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/nav",
+      "slug": null,
+      "file": "content/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    }
+  ],
+  "blocks": {
+    "benefit-tabs": {
+      "pages": [
+        "/working-with-us/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "card-carousel": {
+      "pages": [
+        "/cabin-crew/",
+        "/",
+        "/living-in-dubai/",
+        "/working-with-us/"
+      ],
+      "variants": {
+        "portrait": 1,
+        "events": 1,
+        "spotlight": 1,
+        "compact": 1,
+        "duo": 1,
+        "brands": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "cards": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "career-header": {
+      "pages": [
+        "/airline-airport-operations/",
+        "/cabin-crew/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "columns": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "criteria-split": {
+      "pages": [
+        "/cabin-crew/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "dress-code": {
+      "pages": [
+        "/cabin-crew/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "faq-accordion": {
+      "pages": [
+        "/cabin-crew/"
+      ],
+      "variants": {
+        "benefits": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "gallery-carousel": {
+      "pages": [
+        "/living-in-dubai/",
+        "/working-with-us/"
+      ],
+      "variants": {
+        "even": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    },
+    "icon-tiles": {
+      "pages": [
+        "/working-with-us/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "image-band": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "intro-hero": {
+      "pages": [
+        "/",
+        "/living-in-dubai/"
+      ],
+      "variants": {
+        "collage": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "joinus-cta-band": {
+      "pages": [
+        "/airline-airport-operations/",
+        "/cabin-crew/",
+        "/",
+        "/living-in-dubai/",
+        "/working-with-us/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "link-tiles": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "marquee-strip": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "photo-masthead": {
+      "pages": [
+        "/working-with-us/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "quote-split": {
+      "pages": [
+        "/working-with-us/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "recruitment-events": {
+      "pages": [
+        "/cabin-crew/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "role-explorer": {
+      "pages": [
+        "/airline-airport-operations/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "secondary-nav": {
+      "pages": [
+        "/airline-airport-operations/",
+        "/cabin-crew/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "social-feed": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "stats-counter": {
+      "pages": [
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "story-tabs": {
+      "pages": [
+        "/living-in-dubai/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "video-feature": {
+      "pages": [
+        "/airline-airport-operations/",
+        "/cabin-crew/",
+        "/working-with-us/"
+      ],
+      "variants": {
+        "ring": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "video-split": {
+      "pages": [
+        "/airline-airport-operations/",
+        "/cabin-crew/",
+        "/"
+      ],
+      "variants": {
+        "contained": 1,
+        "link-more": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": false,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      },
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      }
+    ],
+    "workflows": []
+  }
+}

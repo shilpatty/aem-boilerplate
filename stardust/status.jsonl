@@ -1,0 +1,45 @@
+{"ts":"2026-12-22T13:47:30Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"extract --prep --dynamics on 5 planned pages"}
+{"ts":"2026-12-22T14:01:57Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"5/5 pages live; 5 types (landing, static, destination, program, recruitment); 8 module candidates; contentMaxWidth 1130"}
+{"ts":"2026-12-22T14:02:08Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"promote current/design verbatim, register, dynamics triage + martech"}
+{"ts":"2026-12-22T14:04:49Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"promoted verbatim; register 1 (R-01 fonts, deferred); dynamics 15 rows dispositioned; martech contract all-off"}
+{"ts":"2026-12-22T14:04:58Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"5 archetypes: index first, then working-with-us, living-in-dubai, airline-airport-operations, cabin-crew"}
+{"ts":"2026-12-22T14:41:52Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"index: 1440 pixel 0.49% |Δh| 0, 360 pixel 0.56% |Δh| 1; content 0 red/0 yellow; clipped 0; cap-probe PASS; residual: header chrome-parity snapshot (scrolled-away live header)"}
+{"ts":"2026-12-22T15:09:34Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"living-in-dubai: 1440 pixel 0.13% |Δh| 0, 360 pixel 0.02% |Δh| 0; content 0/0; clipped 0; cap-probe PASS; residual: header chrome-parity snapshot (at rest clean)"}
+{"ts":"2026-12-22T15:14:43Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"working-with-us: 1440 pixel 0.03% |Δh| 0, 360 pixel 0.02% |Δh| 0; content 0/0; clipped 0; cap-probe PASS; 2 rounds/width"}
+{"ts":"2026-12-22T15:38:14Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"airline-airport-operations: 1440 pixel 0.20% |Δh| 0, 360 pixel 0.45% |Δh| 0; content 0/0; clipped 0; cap-probe PASS; 3 rounds accept-residual (header snapshot)"}
+{"ts":"2026-12-22T16:28:28Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"cabin-crew: 1440 pixel 0.02% |Δh| 0, 360 pixel 0.01% |Δh| 0; content 0/0; clipped 0; cap-probe PASS; 3 rounds/width accept-residual (header snapshot asymmetry only)"}
+{"ts":"2026-12-22T16:31:22Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"5/5 archetypes gated and approved; prototype table 5 PASS at 1440 and 360; cabin-crew 1440 0.02% / 360 0.01% |Δh| 0"}
+{"ts":"2026-12-22T16:31:40Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"migrate → deploy → rollout for 5 archetypes; publish decided; martech carried all-off"}
+{"ts":"2026-12-22T16:32:10Z","skill":"stardust:migrate","phase":"plan","event":"start","detail":"5 approved archetypes, Path A"}
+{"ts":"2026-12-22T16:32:15Z","skill":"stardust:migrate","phase":"plan","event":"end","detail":"5 pages Path A, 0 siblings, 0 collisions"}
+{"ts":"2026-12-22T16:32:25Z","skill":"stardust:migrate","phase":"render","event":"start","detail":"render 5 archetypes (Path A)"}
+{"ts":"2026-12-22T16:33:03Z","skill":"stardust:migrate","phase":"render","event":"end","detail":"rendered 5, unchanged 0, refused 0, passthrough 0"}
+{"ts":"2026-12-22T16:33:16Z","skill":"stardust:migrate","phase":"assets","event":"start","detail":"sitewide assets + portability audits"}
+{"ts":"2026-12-22T16:33:48Z","skill":"stardust:migrate","phase":"assets","event":"end","detail":"logo, favicon, robots, sitemap; audits clean except out-of-scope page links (E2)"}
+{"ts":"2026-12-22T16:34:00Z","skill":"stardust:migrate","phase":"state-and-report","event":"start","detail":"advance 5 pages to migrated"}
+{"ts":"2026-12-22T16:34:07Z","skill":"stardust:migrate","phase":"state-and-report","event":"end","detail":"5 migrated, 0 failed; 188 assets, 0 missing"}
+{"ts":"2026-12-22T16:34:18Z","skill":"stardust:rollout","phase":"A-inventory","event":"start","detail":"inventory 5 migrated pages"}
+{"ts":"2026-12-22T16:34:23Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"5 pages, 5 templates","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-12-22T16:34:33Z","skill":"stardust:rollout","phase":"B-block","event":"start","detail":"block dedup + plan"}
+{"ts":"2026-12-22T16:34:38Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"8 distinct blocks, 25 instances; plan 5 pages representative-first","artifact":"stardust/rollout/plan.json"}
+{"ts":"2026-12-22T16:34:48Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start","detail":"re-verify dynamic surface; martech plan + scaffold"}
+{"ts":"2026-12-22T16:35:18Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"15 curated rows hold; jobs API host-bound (interim); martech.js scaffolded, all parts off","artifact":"stardust/dynamic-features.md"}
+{"ts":"2026-12-22T16:35:33Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"units: foundation, 5 archetype, 5 cluster (no siblings), gate-all-1440/360/wide"}
+{"ts":"2026-12-22T20:29:38Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"foundation + 5 archetypes live, 0 siblings; gate-all live host 1440 5/5, 360 5/5 (cabin-crew units override); wide 2560 0/5 over; 1 foundation request deferred as debt"}
+{"ts":"2026-12-22T20:29:49Z","skill":"stardust:rollout","phase":"D-site","event":"start","detail":"sitemap/robots/manifest, redirects sheet, root + chrome published"}
+{"ts":"2026-12-22T20:30:53Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"sitemap served 5 = assembled 5; redirects wired (4 rows, 301); / 200; nav/footer noindex"}
+{"ts":"2026-12-22T20:31:04Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start","detail":"dynamics parity replay on the live host"}
+{"ts":"2026-12-22T20:39:42Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"parity.json 9 features; replay 19/20 on aem.live, modal Escape fixed (aria-modal while open) and passing on aem.page, live CDN pending expiry; jobs search interim; martech all-off gate PASS"}
+{"ts":"2026-12-22T20:39:53Z","skill":"stardust:rollout","phase":"E-full-site","event":"start","detail":"verify.mjs on aem.live + coverage from gate tables"}
+{"ts":"2026-12-22T20:40:48Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"5 checked, 5 verified, 0 failed on aem.live; render check marquee/scroll-spy OK, 0 page errors"}
+{"ts":"2026-12-22T20:41:00Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start","detail":"nav/footer/page links: in-scope deployed, out-of-scope repointed to source"}
+{"ts":"2026-12-22T20:43:47Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"223 hrefs (194 unique) GET-checked on aem.live: 5/5 in-scope targets 200 root-relative; 54 links/13 out-of-plan source paths kept absolute (scope-extension decision in direction.md); 0 broken (tripadvisor 403 bot-block, same on source); no content change"}
+{"ts":"2026-12-22T20:43:56Z","skill":"stardust:rollout","phase":"F-optimize","event":"start","detail":"optimize sweep on aem.live; P1 gate"}
+{"ts":"2026-12-22T20:53:33Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"optimize run-2 on aem.live: health 100, open P1 0/P2 0/P3 0; 5 P2 jsonld fixed by restoring source JSON-LD via metadata on 5 pages (redeployed), re-gate 1440/360 5/5 delivered"}
+{"ts":"2026-12-22T20:53:46Z","skill":"stardust:rollout","phase":"G-aem","event":"start","detail":"autofix-aem dry-run"}
+{"ts":"2026-12-22T20:53:50Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"autofix-aem: 0 candidates, 0 applied, 0 manual"}
+{"ts":"2026-12-22T21:06:28Z","skill":"stardust:rollout","phase":"H-report","event":"start","detail":"summary + learnings; dynamics replay re-run"}
+{"ts":"2026-12-22T21:08:18Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"5/5 live+verified; gate 1440/360 5/5; optimize 0 open; library 23 blocks; dynamics 19/20 live (modal fix on preview, CDN expiry pending)"}
+{"ts":"2026-12-22T21:08:52Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start","detail":"rollout dashboard from coverage + gate tables"}
+{"ts":"2026-12-22T21:08:59Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","detail":"dashboard: 5 identified, 5 prototyped, 5 deployed, 5 optimised","artifact":"stardust/rollout/dashboard/index.html"}
+{"ts":"2026-12-22T21:09:16Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"5 pages delivered and live; published-origin gate 1440 5/5, 360 5/5; done-check complete","artifact":"stardust/rollout/"}

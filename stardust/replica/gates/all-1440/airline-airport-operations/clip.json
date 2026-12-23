@@ -1,0 +1,57 @@
+{
+ "url": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations/",
+ "at": "2026-12-22T20:59:03.071Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 6,
+  "textNodes": 51,
+  "controls": 53,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.role-explorer-chips",
+   "path": "div.role-explorer-listing > div.role-explorer-chips > div.role-explorer-chips-track > div.role-explorer-chip",
+   "text": "cargo & logistics",
+   "cutMin": 119,
+   "cutMax": 119
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.role-explorer-chips",
+   "path": "div.role-explorer-chips-track > div.role-explorer-chip > div.role-explorer-chip-label > p",
+   "text": "cargo & logistics",
+   "cutMin": 45,
+   "cutMax": 45
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 3,
+   "textNodes": 51,
+   "controls": 46,
+   "total": 0
+  }
+ }
+}

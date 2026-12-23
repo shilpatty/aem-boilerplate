@@ -1,0 +1,954 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-22T13:56:50.561Z",
+    "readArtifacts": [
+      "https://www.emiratesgroupcareers.com/",
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/working-with-us.json",
+      "stardust/current/pages/living-in-dubai.json",
+      "stardust/current/pages/airline-airport-operations.json",
+      "stardust/current/pages/cabin-crew.json",
+      "stardust/current/pages/index.html",
+      "stardust/current/pages/working-with-us.html",
+      "stardust/current/pages/living-in-dubai.html",
+      "stardust/current/pages/airline-airport-operations.html",
+      "stardust/current/pages/cabin-crew.html",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_crawl-log.json",
+      "https://www.emiratesgroupcareers.com/css/main.css?v=125 (saved: stardust/current/assets/css/main.css)"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "1.1.3",
+    "notes": [
+      "OneTrust cookie/consent banner ('We value your privacy', 'Accept', 'Cookie preferences') is consent chrome, excluded from voice, voiceTable, headingFrequency and systemComponents.",
+      "Palette capped at 8 by census weight (aggregate.colors[].weight). Dropped: #375aed (--primary-blue; FAQ/tab active state, weight 6), #f9ddde (secondary 'Apply' button tint, weight 4), #d0cece (carousel dots, weight 6), #888888 (h2 lead-in span, home only), and translucent alpha borders/tints (#15700e1a, #043bac1a, #ebebebbf, #60606040, #fafafacc).",
+      "#15700e (green) and #043bac (blue) rank high by weight but occur on 1 of 5 pages only (cabin-crew #upcoming_events_comp status labels). The cross-page brand accent is #d71921 (red; buttons on 3 pages, hover colour on every page's nav 'Login'); review chrome anchors --primary on #d71921 for that reason.",
+      "Brand red spellings differ: CSS token --primary-red #d71921 (pages/*.json#customProps), logo SVG fill #d71920 (ΔE<1, clustered), unused token --secondary-red #c60c30.",
+      "Heading family: census aggregate.type.headingFamily = Open Sans (61 heading measurements). Emirates-Bold (Emirates corporate face, c.ekstatic.net) renders 7 headings: working-with-us focus-area h3s and a living-in-dubai 8px card label; FontFace status is 'unloaded' on index and cabin-crew. Markup class names say helvetica-neue-*, but the computed family is Open Sans everywhere.",
+      "h1 weight diverges: 400 on index/living-in-dubai (40px/56px), 600 on airline-airport-operations/cabin-crew (40px/48px) and working-with-us (32px/40px). Level representative uses the census weighted score (aggregate.type.levels.h1 = 40px/600).",
+      "Radius: cross-page count mode is 8px (216) with 100px pill (206, small figcaption tag spans on home 'Life at Emirates' cards) close behind; home-only and cross-page modes agree on 8px.",
+      "containerMaxWidth left null: cap-probe (stardust/replica/sizing.json) is run separately. Observed at 1440: header nav and footer columns span x=170..1270 (1100px) — census pages[url][1440].surfaces.",
+      "No modal hero medium: no <video>/<iframe>/<canvas> captured on index (pages/index.json#media.videos/iframes empty).",
+      "Font files fetched from the @font-face rules in /css/main.css?v=125 into stardust/current/assets/fonts/."
+    ]
+  },
+  "site": {
+    "name": "Emirates Group Careers",
+    "tagline": "The Emirates Group offers an extensive range of diverse careers. Browse our current jobs at Emirates Careers and find out which vacancy is suitable for you.",
+    "originUrl": "https://www.emiratesgroupcareers.com",
+    "titlePattern": "<Page> | Emirates Group Careers"
+  },
+  "origins": [
+    {
+      "origin": "https://www.emiratesgroupcareers.com",
+      "role": "primary",
+      "pagesCaptured": 5,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "inline-svg",
+    "sourceSelector": "header nav.global-nav > div.logo > a > svg",
+    "censusSelector": "nav > div:nth-of-type(1) > a > svg",
+    "sourceUrl": "https://www.emiratesgroupcareers.com/",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "viewBox": "0 0 270 137",
+    "intrinsicWidth": 270,
+    "intrinsicHeight": 137,
+    "renderedWidth": 91,
+    "renderedHeight": 46,
+    "fills": [
+      "#ffffff",
+      "#d71920",
+      "#0090cb"
+    ],
+    "description": "Dual lock-up: Emirates mark on a red (#d71920) square beside the dnata mark on a blue (#0090cb) square, white keyline. Accessible name from sibling span.visually-hidden 'Emirates Group Careers'.",
+    "citation": "stardust/current/_computed-styles.json#aggregate.logo",
+    "synthesized": false,
+    "synthesizedBasis": null
+  },
+  "favicon": {
+    "url": "https://www.emiratesgroupcareers.com/favicon/favicon-16x16.png",
+    "localPath": "stardust/current/assets/favicon.png",
+    "format": "png",
+    "intrinsicWidth": 16,
+    "intrinsicHeight": 16,
+    "otherDeclared": [
+      "https://www.emiratesgroupcareers.com/favicon/favicon.ico",
+      "https://www.emiratesgroupcareers.com/favicon/safari-pinned-tab.svg (mask-icon color #d71921)",
+      "https://www.emiratesgroupcareers.com/favicon/manifest.json"
+    ],
+    "citation": "stardust/current/_crawl-log.json#favicon; pages/index.html <link rel=icon>"
+  },
+  "palette": [
+    {
+      "role": "text-primary",
+      "value": "#444444",
+      "occurrences": 611,
+      "usedAs": [
+        "text",
+        "border"
+      ],
+      "sourceSelectors": [
+        "nav > div:nth-of-type(3) > ul > li:nth-of-type(1) > a",
+        "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > a"
+      ],
+      "sources": [
+        "cabin-crew",
+        "index",
+        "working-with-us"
+      ],
+      "censusValues": [
+        "rgb(68, 68, 68)"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.colors[hex=#444444]",
+      "token": "--primary-444"
+    },
+    {
+      "role": "accent-1",
+      "value": "#15700e",
+      "occurrences": 308,
+      "usedAs": [
+        "text",
+        "border"
+      ],
+      "sourceSelectors": [
+        "#upcoming_events_comp > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span",
+        "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div:nth-of-type(2)"
+      ],
+      "sources": [
+        "cabin-crew"
+      ],
+      "censusValues": [
+        "rgb(21, 112, 14)"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.colors[hex=#15700e]",
+      "note": "status label text/border, cabin-crew events only"
+    },
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 296,
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ],
+      "sourceSelectors": [
+        "body"
+      ],
+      "sources": [
+        "cabin-crew",
+        "index",
+        "working-with-us"
+      ],
+      "censusValues": [
+        "rgb(255, 255, 255)",
+        "rgb(243, 243, 243)",
+        "rgb(249, 249, 249)"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.colors[hex=#ffffff]",
+      "bgArea": 175456021
+    },
+    {
+      "role": "text-secondary",
+      "value": "#666666",
+      "occurrences": 202,
+      "usedAs": [
+        "text"
+      ],
+      "sourceSelectors": [
+        "#main > section:nth-of-type(1) > div > div > aside:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "#main > section:nth-of-type(3) > div:nth-of-type(2) > section > aside:nth-of-type(1) > div > p > span",
+        "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(13) > div > div:nth-of-type(2) > a"
+      ],
+      "sources": [
+        "cabin-crew",
+        "working-with-us",
+        "index"
+      ],
+      "censusValues": [
+        "rgb(102, 102, 102)"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.colors[hex=#666666]",
+      "token": "--primary-666"
+    },
+    {
+      "role": "accent-2",
+      "value": "#043bac",
+      "occurrences": 126,
+      "usedAs": [
+        "text",
+        "border"
+      ],
+      "sourceSelectors": [
+        "#upcoming_events_comp > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > span",
+        "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2)"
+      ],
+      "sources": [
+        "cabin-crew"
+      ],
+      "censusValues": [
+        "rgb(4, 59, 172)"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.colors[hex=#043bac]",
+      "note": "status label text/border, cabin-crew events only"
+    },
+    {
+      "role": "text-strong",
+      "value": "#333333",
+      "occurrences": 59,
+      "usedAs": [
+        "text"
+      ],
+      "sourceSelectors": [
+        "#faq_comp > div:nth-of-type(2) > div > button:nth-of-type(2)",
+        "#main > section:nth-of-type(2) > div:nth-of-type(2) > div > button:nth-of-type(2)",
+        "#Daily_life > div > div > div:nth-of-type(1) > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "cabin-crew",
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "censusValues": [
+        "rgb(51, 51, 51)"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.colors[hex=#333333]",
+      "token": "--primary-333"
+    },
+    {
+      "role": "surface",
+      "value": "#e7e7e7",
+      "occurrences": 51,
+      "usedAs": [
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "#main > section:nth-of-type(7) > div > ul > li:nth-of-type(1)",
+        "#training_journey_comp > div > div > div > div:nth-of-type(2) > ul > li:nth-of-type(1)",
+        "#our_vacancies_comp > section > div > div:nth-of-type(2) > ul > li:nth-of-type(1)"
+      ],
+      "sources": [
+        "index",
+        "cabin-crew",
+        "airline-airport-operations"
+      ],
+      "censusValues": [
+        "rgb(231, 231, 231)",
+        "rgb(237, 236, 236)",
+        "rgb(235, 235, 235)",
+        "rgb(242, 242, 242)"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.colors[hex=#e7e7e7]",
+      "bgArea": 4424663,
+      "note": "cluster incl. #f2f2f2 footer, #ebebeb"
+    },
+    {
+      "role": "primary",
+      "value": "#d71921",
+      "occurrences": 32,
+      "usedAs": [
+        "background",
+        "text"
+      ],
+      "sourceSelectors": [
+        "#main > section:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > a",
+        "div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > a"
+      ],
+      "sources": [
+        "cabin-crew",
+        "living-in-dubai",
+        "airline-airport-operations"
+      ],
+      "censusValues": [
+        "rgb(215, 25, 33)"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.colors[hex=#d71921]",
+      "token": "--primary-red",
+      "bgArea": 110767
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Open Sans",
+      "stack": "\"Open Sans\", Arial, sans-serif",
+      "capturedStack": "\"Open Sans\", Arial",
+      "weights": [
+        400,
+        600
+      ],
+      "sizes": [
+        "40px",
+        "32px",
+        "28px",
+        "24px",
+        "22px",
+        "20px",
+        "18px",
+        "16px"
+      ],
+      "lineHeights": [
+        "56px",
+        "48px",
+        "39px",
+        "40px"
+      ],
+      "letterSpacing": [
+        "0.5px",
+        "normal"
+      ],
+      "sourceSelectors": [
+        "#main > section:nth-of-type(1) > div:nth-of-type(1) > h1",
+        "#main > section:nth-of-type(5) > div > div > div > h2"
+      ],
+      "citation": "stardust/current/_computed-styles.json#aggregate.type.headingFamily",
+      "sizesByLevel": {
+        "h1": {
+          "fontSize": "40px",
+          "fontWeight": 600,
+          "lineHeight": "48px",
+          "letterSpacing": "0.5px",
+          "count": 2,
+          "score": 84.85
+        },
+        "h2": {
+          "fontSize": "24px",
+          "fontWeight": 400,
+          "lineHeight": "39px",
+          "letterSpacing": "0.5px",
+          "count": 14,
+          "score": 89.8
+        },
+        "h3": {
+          "fontSize": "16px",
+          "fontWeight": 600,
+          "lineHeight": "17.6px",
+          "letterSpacing": "normal",
+          "count": 6,
+          "score": 58.79,
+          "note": "winning group is Emirates-Bold focus-area h3s on working-with-us"
+        },
+        "h5": {
+          "fontSize": "18px",
+          "fontWeight": 400,
+          "lineHeight": "21.96px",
+          "letterSpacing": "0.5px",
+          "count": 2,
+          "score": 25.46
+        }
+      }
+    },
+    "bodyFamily": {
+      "name": "Open Sans Light",
+      "stack": "\"Open Sans Light\", \"Open Sans\", Arial, sans-serif",
+      "capturedStack": "\"Open Sans Light\", \"Open Sans\", Arial",
+      "weights": [
+        300
+      ],
+      "sizes": [
+        "16px",
+        "14px"
+      ],
+      "lineHeights": [
+        "28px",
+        "25.06px"
+      ],
+      "letterSpacing": [
+        "0.5px"
+      ],
+      "sourceSelectors": [
+        "#main > section:nth-of-type(1) > div:nth-of-type(1) > div > p",
+        "#main"
+      ],
+      "note": "Body text is Open Sans 300 — declared both as family 'Open Sans Light' (token --open-sans-light) and as Open Sans at weight 300.",
+      "citation": "stardust/current/_computed-styles.json#aggregate.type.bodyFamily"
+    },
+    "displayAccentFamily": {
+      "name": "Emirates-Bold",
+      "stack": "Emirates-Bold, \"Open Sans\", Arial, sans-serif",
+      "weights": [
+        600
+      ],
+      "usedOn": [
+        "working-with-us",
+        "living-in-dubai"
+      ],
+      "count": 7,
+      "citation": "stardust/current/_computed-styles.json#aggregate.type.families[family=Emirates-Bold]"
+    },
+    "monoFamily": null,
+    "levels": {
+      "h1": {
+        "fontSize": "40px",
+        "fontWeight": 600,
+        "lineHeight": "48px",
+        "letterSpacing": "0.5px"
+      },
+      "h2": {
+        "fontSize": "24px",
+        "fontWeight": 400,
+        "lineHeight": "39px",
+        "letterSpacing": "0.5px"
+      },
+      "h3": {
+        "fontSize": "16px",
+        "fontWeight": 600,
+        "lineHeight": "17.6px"
+      },
+      "h5": {
+        "fontSize": "18px",
+        "fontWeight": 400,
+        "lineHeight": "21.96px",
+        "letterSpacing": "0.5px"
+      }
+    },
+    "eyebrow": {
+      "text": "BUILD YOUR FUTURE WITH US",
+      "fontFamily": "Open Sans",
+      "fontSize": "14px",
+      "fontWeight": 500,
+      "lineHeight": "28px",
+      "letterSpacing": "8px",
+      "selector": "#main > section:nth-of-type(1) > div:nth-of-type(1) > p",
+      "page": "index"
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "observedSizesPx": [
+        40,
+        32,
+        28,
+        24,
+        22,
+        20,
+        18,
+        16,
+        14
+      ],
+      "ratios": [
+        1.25,
+        1.143,
+        1.167,
+        1.091,
+        1.1,
+        1.111,
+        1.125,
+        1.143
+      ],
+      "matchedScale": null
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://www.emiratesgroupcareers.com/fonts/opensans-regular.woff",
+        "family": "Open Sans",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/opensans-regular.woff",
+        "sourceCssRule": "@font-face{font-family:\"Open Sans\";src:url(\"/fonts/opensans-regular.woff\") format(\"woff\");font-weight:400;font-style:normal;font-display:swap}",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://www.emiratesgroupcareers.com/fonts/opensans-semibold.woff",
+        "family": "Open Sans",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/opensans-semibold.woff",
+        "sourceCssRule": "@font-face{font-family:\"Open Sans\";src:url(\"/fonts/opensans-semibold.woff\") format(\"woff\");font-weight:600;font-style:normal;font-display:swap}",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://www.emiratesgroupcareers.com/fonts/opensans-light.woff2",
+        "family": "Open Sans Light",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/opensans-light.woff2",
+        "sourceCssRule": "@font-face{font-family:\"Open Sans Light\";src:url(\"/fonts/opensans-light.woff2\") format(\"woff2\"),url(\"/fonts/opensans-light.woff\") format(\"woff\");font-weight:300;font-style:normal;font-display:swap}",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://c.ekstatic.net/shared/fonts/emirates/emirates-bold.woff2",
+        "family": "Emirates-Bold",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/emirates-bold.woff2",
+        "sourceCssRule": "@font-face{font-family:Emirates-Bold;font-style:normal;font-weight:600;font-display:swap;src:url(https://c.ekstatic.net/shared/fonts/emirates/emirates-bold.woff2) format(\"woff2\"),…}",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://c.ekstatic.net/shared/fonts/emirates/emirates-light.woff2",
+        "family": "Emirates-Light",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/emirates-light.woff2",
+        "sourceCssRule": "@font-face{font-family:Emirates-Light;font-style:normal;font-weight:200;font-display:swap;src:url(https://c.ekstatic.net/shared/fonts/emirates/emirates-light.woff2) format(\"woff2\"),…}",
+        "licensingFlag": "private",
+        "note": "declared, status 'unloaded' on every page (never rendered)"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": 8,
+    "scale": [
+      4,
+      8,
+      16,
+      24,
+      32,
+      50,
+      70
+    ],
+    "sectionPadding": "70px",
+    "containerMaxWidth": null,
+    "observedContentWidth1440": "1100px",
+    "gridGap": "24px",
+    "tokens": {
+      "--space-xxxs": "0.25rem",
+      "--space-xxs": "0.5rem",
+      "--space-xs": "0.75rem",
+      "--space-s": "1rem",
+      "--space-m": "1.6rem",
+      "--space-l": "2rem",
+      "--space-xl": "2.5rem",
+      "--space-xxl": "3rem"
+    },
+    "citation": "stardust/current/_computed-styles.json#aggregate.motifs.spacing (16px 374, 8px 338, 24px 281, 4px 218, 32px 76, 70px 61, 50px 35); section padding: pages[url][1440].surfaces main > * '70px 0px' ×13 of 20"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "8px",
+      "secondary": "25px",
+      "pill": "100px",
+      "primarySources": [
+        "index",
+        "airline-airport-operations"
+      ],
+      "occurrences": {
+        "8px": 216,
+        "100px": 206,
+        "50px": 9,
+        "25px": 8,
+        "8px 8px 0px 0px": 8,
+        "12px": 7,
+        "0px 50px 50px 0px": 6,
+        "50px 0px 0px 50px": 6,
+        "50%": 4
+      },
+      "citation": "stardust/current/_computed-styles.json#aggregate.motifs.radius",
+      "notes": "8px is buttons, inputs, nav Login, images; 100px pill is figcaption tag spans; 50px / 0 50px 50px 0 form the country-flag carousel strip; 25px is living-in-dubai feature images; 12px cabin-crew benefit images; 50% round carousel/arrow buttons."
+    },
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.05) 0px 2px 10px 0px",
+        "uses": "cards",
+        "count": 4,
+        "sources": [
+          "working-with-us div:nth-of-type(2) > div > div:nth-of-type(2) > section > div > div > aside:nth-of-type(1) > figure",
+          "working-with-us div:nth-of-type(2) > div > div:nth-of-type(2) > section > div > div > aside:nth-of-type(2) > figure"
+        ]
+      },
+      {
+        "value": "rgba(96, 96, 96, 0.2) 0px 4px 20px 0px",
+        "uses": "carousel-slides",
+        "count": 3,
+        "sources": [
+          "airline-airport-operations #slick-slide00",
+          "airline-airport-operations #slick-slide01"
+        ]
+      },
+      {
+        "value": "rgba(200, 200, 200, 0.2) 0px 10px 10px 0px",
+        "uses": "sticky-subnav",
+        "count": 2,
+        "sources": [
+          "airline-airport-operations #main > section:nth-of-type(1)",
+          "cabin-crew #main > section:nth-of-type(1)"
+        ]
+      }
+    ],
+    "hoverShadow": {
+      "value": "rgba(0, 0, 0, 0.3) 0px 4px 20px 2px",
+      "uses": "primary button hover",
+      "citation": "stardust/current/_computed-styles.json#aggregate.hover[0]"
+    },
+    "gradients": [
+      {
+        "value": "linear-gradient(450deg, rgba(138, 138, 138, 0) 0%, rgba(138, 138, 138, 0) 0%, rgb(249, 249, 249) 30%, rgb(249, 249, 249) 100%)",
+        "uses": "employee-benefits carousel fade mask (working-with-us)",
+        "sources": [
+          "working-with-us #employee_benefits_home > div > div:nth-of-type(3) > div:nth-of-type(2)"
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "name": "hero-with-image",
+        "evidence": "index: centred h1 + 8px-tracked eyebrow + search field over full-width group-photo banner (img 01-w2800x1400.jpg); interior pages: split h1 + image hero"
+      },
+      {
+        "name": "carousel",
+        "evidence": "slick carousels on all 5 pages (iconography chevron-left/right arrows, census aggregate.iconFont)"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "index 'Explore available roles' 3-col white tiles (radius 8px), working-with-us focus areas 6-up"
+      },
+      {
+        "name": "stat-row",
+        "evidence": "index #numbers: 120,000+ / 45+ / 170+"
+      },
+      {
+        "name": "sticky-subnav",
+        "evidence": "airline-airport-operations, cabin-crew: #main > section:nth-of-type(1) anchor bar (rgba(250,250,250,0.8) bg, shadow 0 10px 10px rgba(200,200,200,.2)) with pale-red 'Apply' button"
+      },
+      {
+        "name": "tabs",
+        "evidence": "living-in-dubai section 2, cabin-crew FAQ: underlined tab buttons, active #375aed"
+      },
+      {
+        "name": "faq-accordion",
+        "evidence": "cabin-crew #faq_comp"
+      },
+      {
+        "name": "cta-band",
+        "evidence": "closing red-button band on index ('Join our talent community'), living-in-dubai ('Join us in Dubai'), airline-airport-operations ('Ready to join our team?'), cabin-crew ('Ready to join our cabin crew?')"
+      },
+      {
+        "name": "two-tone-heading",
+        "evidence": "index h2s: grey #888888 lead-in span + #444444 remainder ('Take part in our' upcoming recruitment events)"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "3-column link footer on #f2f2f2 with social icons, all 5 pages"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#d71921",
+        "color": "#ffffff",
+        "borderRadius": "8px",
+        "padding": "0px 30px",
+        "fontWeight": 400,
+        "fontFamily": "Open Sans",
+        "fontSize": "16px",
+        "shadow": null,
+        "hoverDelta": "adds box-shadow rgba(0,0,0,0.3) 0 4px 20px 2px",
+        "sourceSelector": "airline-airport-operations #main > section:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > a",
+        "citation": "stardust/current/_computed-styles.json#pages[...][1440].buttons; aggregate.hover[0]"
+      },
+      "secondary": {
+        "background": "#f9ddde",
+        "color": "#444444",
+        "border": "1px solid #444444",
+        "borderRadius": "8px",
+        "padding": "0px 10px",
+        "fontWeight": 400,
+        "hoverDelta": "background → #ffffff",
+        "sourceSelector": "cabin-crew #main > section:nth-of-type(1) > div > div > aside:nth-of-type(2) > a"
+      },
+      "ghost": {
+        "background": "transparent",
+        "color": "#444444",
+        "border": "1px solid rgba(96,96,96,0.25)",
+        "borderRadius": "8px",
+        "padding": "0px 10px",
+        "fontWeight": 300,
+        "hoverDelta": "text + border → #d71921",
+        "sourceSelector": "nav > div:nth-of-type(3) > ul > li:nth-of-type(5) > a (Login)"
+      },
+      "textLink": {
+        "color": "#444444",
+        "hoverColor": "#d71921",
+        "label": "Find out more / View events",
+        "sourceSelector": "index #uae-nationals a"
+      }
+    },
+    "dualCTAPattern": null,
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "8px",
+      "padding": "24px",
+      "shadow": "rgba(0, 0, 0, 0.05) 0px 2px 10px 0px",
+      "border": null,
+      "imageRadius": "8px 8px 0px 0px",
+      "sourceSelector": "index carousel__item figure; working-with-us aside > figure"
+    },
+    "inputs": {
+      "borderRadius": "8px",
+      "padding": null,
+      "border": null,
+      "focusRing": null,
+      "sourceSelector": "#home-search input.search-jobs__control",
+      "note": "only one input captured (home job search)"
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 5,
+      "headingSequence": [],
+      "navItems": [
+        "Working with us",
+        "Living in Dubai",
+        "Careers",
+        "UAE Nationals",
+        "Login"
+      ],
+      "careersMenu": [
+        "Airline & Airport Operations",
+        "Cabin Crew",
+        "Commercial",
+        "Corporate",
+        "Customer Services",
+        "Engineering",
+        "Information Technology",
+        "Pilots",
+        "All open positions"
+      ],
+      "ctaLabels": [
+        "Login"
+      ],
+      "exampleSlug": "index",
+      "exampleSelector": "header > div.container nav.global-nav",
+      "examplePages": [
+        "index",
+        "working-with-us",
+        "living-in-dubai",
+        "airline-airport-operations",
+        "cabin-crew"
+      ],
+      "notes": "Transparent, absolute-positioned (rect y -39, h 108) over a light-grey page top; logo left, text nav right, Login as 8px-radius ghost button."
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 5,
+      "headingSequence": [],
+      "links": [
+        "Airline & Airport Operations",
+        "Cabin Crew",
+        "Commercial",
+        "Corporate",
+        "Customer Services",
+        "Engineering",
+        "Information Technology",
+        "Pilots",
+        "UAE Nationals",
+        "Working with us",
+        "Living in Dubai",
+        "All open positions",
+        "Emirates.com",
+        "dnata.com",
+        "Media Centre",
+        "FAQs",
+        "Terms and Conditions",
+        "Privacy Policy",
+        "Cookie Policy",
+        "Recruitment Fraud",
+        "Facebook",
+        "Twitter",
+        "Linkedin",
+        "Instagram"
+      ],
+      "ctaLabels": [],
+      "exampleSlug": "index",
+      "exampleSelector": "footer.helvetica-neue-light",
+      "examplePages": [
+        "index",
+        "working-with-us",
+        "living-in-dubai",
+        "airline-airport-operations",
+        "cabin-crew"
+      ],
+      "notes": "#f2f2f2 background, padding 50px 0, three link columns (job families / site / group + legal), social row, © 2026 The Emirates Group. All Rights Reserved"
+    }
+  ],
+  "iconFont": {
+    "family": "iconography",
+    "localPath": "stardust/current/assets/fonts/iconography.woff2",
+    "sourceUrl": "https://c.ekstatic.net/shared/fonts/iconography/iconography.woff2?262548659d469d4833c2e07aff1abe2b",
+    "sourceCss": "@font-face{font-family:\"iconography\";src:url(\"https://c.ekstatic.net/shared/fonts/iconography/iconography.woff2?…\") format(\"woff2\"),…;font-display:fallback}",
+    "glyphCount": 5,
+    "glyphs": {
+      "iconography-chevron-down": "U+F148",
+      "iconography-chevron-left": "U+F149",
+      "iconography-chevron-right": "U+F14A",
+      "iconography-external-link": "U+F183",
+      "iconography-delete-light": "U+F166"
+    },
+    "pseudo": "::before",
+    "citation": "stardust/current/_computed-styles.json#aggregate.iconFont"
+  },
+  "voice": {
+    "heroHeadline": "Discover a world of opportunities",
+    "heroEyebrow": "BUILD YOUR FUTURE WITH US",
+    "heroSubcopy": "Join the Emirates Group and experience a collaborative, multicultural environment that encourages your growth",
+    "heroImage": {
+      "url": "https://www.emiratesgroupcareers.com/media/gwbbu1ou/01-w2800x1400.jpg",
+      "alt": "Become A Part - TOP BANNER",
+      "source": "img",
+      "domPath": "#main > section.home_top_bjx > aside.h_gallery_c > picture > img",
+      "localPath": "stardust/current/assets/media/hero-home.jpg",
+      "intrinsic": {
+        "width": 2800,
+        "height": 1400
+      },
+      "rect": null,
+      "note": "rect not recorded by capture; first image in pages/index.json#media.imgs, in first viewport per screenshot (assets/screenshots/index.png)"
+    },
+    "heroMedium": null,
+    "primaryCTALabel": "View all vacancies",
+    "primaryCTANote": "home hero leads with a job-search field ('Find your next move'); the only red primary button on index is 'View all vacancies' (#join_us_home)",
+    "ctaSamples": [
+      "View all vacancies",
+      "View events",
+      "Find out more",
+      "See all vacancies",
+      "View recruitment events",
+      "Apply"
+    ],
+    "navItems": [
+      "Working with us",
+      "Living in Dubai",
+      "Careers",
+      "UAE Nationals",
+      "Login"
+    ],
+    "footerHeadings": [],
+    "footerNote": "footer columns carry no headings (pages/index.html <footer>)",
+    "firstParagraph": "Join the Emirates Group and experience a collaborative, multicultural environment that encourages your growth",
+    "tone": {
+      "guess": "aspirational",
+      "evidence": "second-person invitations ('Discover a world of opportunities', 'Take the first step toward an exciting and rewarding career with us'), scale claims ('The world's largest international airline', '120,000 strong'), warm inclusive framing (multicultural, belonging); sentence case headings, no slang"
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "UAE Nationals",
+        "total": 10,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "working-with-us",
+          "living-in-dubai",
+          "airline-airport-operations",
+          "cabin-crew"
+        ]
+      },
+      {
+        "label": "Working with us",
+        "total": 9,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "working-with-us",
+          "living-in-dubai",
+          "airline-airport-operations",
+          "cabin-crew"
+        ]
+      },
+      {
+        "label": "Living in Dubai",
+        "total": 9,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "working-with-us",
+          "living-in-dubai",
+          "airline-airport-operations",
+          "cabin-crew"
+        ]
+      },
+      {
+        "label": "Find out more",
+        "total": 6,
+        "pageCount": 3,
+        "pages": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "label": "Emirates Group Careers",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "working-with-us",
+          "living-in-dubai",
+          "airline-airport-operations",
+          "cabin-crew"
+        ]
+      },
+      {
+        "label": "Careers",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "working-with-us",
+          "living-in-dubai",
+          "airline-airport-operations",
+          "cabin-crew"
+        ]
+      },
+      {
+        "label": "Login",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "working-with-us",
+          "living-in-dubai",
+          "airline-airport-operations",
+          "cabin-crew"
+        ]
+      },
+      {
+        "label": "Airline & Airport Operations",
+        "total": 5,
+        "pageCount": 4,
+        "pages": [
+          "index",
+          "working-with-us",
+          "living-in-dubai",
+          "airline-airport-operations"
+        ]
+      }
+    ],
+    "headingFrequency": [],
+    "toneMetrics": {
+      "headingsTotal": 75,
+      "headingsUppercasePercent": 1,
+      "distinctHeadings": 75,
+      "distinctCtaLabels": 135
+    },
+    "notes": "ctas include header/footer nav links (pages/*.json#ctas); 135 distinct labels inflated by ~60 cabin-crew recruitment-event venue addresses. Consent-banner labels excluded."
+  },
+  "crossPromo": {
+    "detected": false,
+    "anchorHeading": null,
+    "cluster": null,
+    "pages": null,
+    "pageCount": null,
+    "totalPages": 5
+  },
+  "embedDominated": [],
+  "register": "brand",
+  "registerBasis": "Recruitment marketing site: hero with aspirational copy, imagery-led sections, stats, carousels; job search/application is delegated to a separate Login/search-and-apply surface."
+}

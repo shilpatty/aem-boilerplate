@@ -1,0 +1,97 @@
+{
+ "url": "https://main--e64d9d43--aemcoder.aem.live/cabin-crew/",
+ "at": "2026-12-22T20:59:52.973Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 9,
+  "offPage": 15,
+  "textNodes": 718,
+  "controls": 144,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-eyebrow > p",
+   "text": "step 4",
+   "cutMin": 48,
+   "cutMax": 268
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-meta > p",
+   "text": "2 days",
+   "cutMin": 0,
+   "cutMax": 268
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-title > h3#security-training",
+   "text": "security training",
+   "cutMin": 167,
+   "cutMax": 167
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figcaption > div.card-carousel-meta > p > em",
+   "text": "duration:",
+   "cutMin": 42,
+   "cutMax": 42
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-title > h3#cabin-supervisor",
+   "text": "cabin supervisor",
+   "cutMin": 16,
+   "cutMax": 16
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-title > h3#purser",
+   "text": "purser",
+   "cutMin": 65,
+   "cutMax": 65
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 9,
+   "offPage": 15,
+   "textNodes": 720,
+   "controls": 152,
+   "total": 0
+  }
+ }
+}

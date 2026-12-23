@@ -1,0 +1,150 @@
+origin: the live snapshot stardust/replica/gates/cabin-crew-360/live-snapshot.json (frozen 2026-12-22T16:06:42.785Z) — no live navigation
+unit-geometry @ 360px, tol 4px — https://www.emiratesgroupcareers.com/cabin-crew/ vs http://localhost:8793/cabin-crew-proposed.html
+unit 1 of cc-events (required) .upcoming_rec-container .cc_events_item=.cc-event: origin 15,2454 330×159 vs served 15,2454 330×159 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.bLorh__carousel_slide.bg-whi" | 0,0 330×159 | 0,0 330×159 | 0 | 0 | 0 | 0 | ✓ |
+| text "open day" | 241,19 65×20 | 241,19 65×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "skopje, macedonia" | 24,21 217×17 | 24,21 217×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "22 dec" | 37,51 60×24 | 37,51 60×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "9am" | 102,53 46×22 | 102,53 46×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "marriott skopje, macedonia square 7," | 24,94 282×44 | 24,94 282×44 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 24,100 12×15 | 24,100 12×15 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cc-events (required) .upcoming_rec-container .cc_events_item=.cc-event: origin 15,2629 330×159 vs served 15,2629 330×159 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.bLorh__carousel_slide.bg-whi" | 0,0 330×159 | 0,0 330×159 | 0 | 0 | 0 | 0 | ✓ |
+| text "open day" | 241,19 65×20 | 241,19 65×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "tbilisi, georgia" | 24,21 217×17 | 24,21 217×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "23 dec" | 37,51 60×24 | 37,51 60×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "9am" | 102,53 46×22 | 102,53 46×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "wyndham grand tbilisi - 3 lado gudia" | 24,94 282×44 | 24,94 282×44 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 24,100 12×15 | 24,100 12×15 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of cc-events (required) .upcoming_rec-container .cc_events_item=.cc-event: origin 15,2804 330×159 vs served 15,2804 330×159 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.bLorh__carousel_slide.bg-whi" | 0,0 330×159 | 0,0 330×159 | 0 | 0 | 0 | 0 | ✓ |
+| text "open day" | 241,19 65×20 | 241,19 65×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "paris, france" | 24,21 217×17 | 24,21 217×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "03 jan" | 37,51 54×24 | 37,51 54×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "9am" | 96,53 46×22 | 96,53 46×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "m social hotel paris / 12 boulevard " | 24,94 282×44 | 24,94 282×44 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 24,100 12×15 | 24,100 12×15 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of cc-events (required) .upcoming_rec-container .cc_events_item=.cc-event: origin 15,2980 330×159 vs served 15,2980 330×159 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.bLorh__carousel_slide.bg-whi" | 0,0 330×159 | 0,0 330×159 | 0 | 0 | 0 | 0 | ✓ |
+| text "open day" | 241,19 65×20 | 241,19 65×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "trieste, italy" | 24,21 217×17 | 24,21 217×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "03 jan" | 37,51 54×24 | 37,51 54×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "9am" | 96,53 46×22 | 96,53 46×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "doubletree by hilton trieste piazza " | 24,94 282×44 | 24,94 282×44 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 24,100 12×15 | 24,100 12×15 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of cc-events (required) .upcoming_rec-container .cc_events_item=.cc-event: origin 15,3155 330×181 vs served 15,3155 330×181 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.bLorh__carousel_slide.bg-whi" | 0,0 330×181 | 0,0 330×181 | 0 | 0 | 0 | 0 | ✓ |
+| text "open day" | 241,19 65×20 | 241,19 65×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "bratislava, slovakia" | 24,21 217×17 | 24,21 217×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "03 jan" | 37,51 54×24 | 37,51 54×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "9am" | 96,53 46×22 | 96,53 46×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "crowne plaza bratislava, an ihg hote" | 24,94 282×66 | 24,94 282×66 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 24,100 12×15 | 24,100 12×15 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of cc-events (required) .upcoming_rec-container .cc_events_item=.cc-event: origin 15,3352 330×159 vs served 15,3352 330×159 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.bLorh__carousel_slide.bg-whi" | 0,0 330×159 | 0,0 330×159 | 0 | 0 | 0 | 0 | ✓ |
+| text "open day" | 241,19 65×20 | 241,19 65×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "cairns, australia" | 24,21 217×17 | 24,21 217×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "05 jan" | 37,51 54×24 | 37,51 54×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "9am" | 96,53 46×22 | 96,53 46×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "pullman cairns international, 17 abb" | 24,94 282×44 | 24,94 282×44 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 24,100 12×15 | 24,100 12×15 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of cc-training (required) .carousel__item_HxkZF=.cc-train__item: origin 15,23259 271×512 vs served 15,23259 271×512 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 271×151 | 0,0 271×151 | 0 | 0 | 0 | 0 | ✓ |
+| image "cabin crew training process" | 0,0 271×151 | 0,0 271×151 | 0 | 0 | 0 | 0 | ✓ |
+| text "step 1" | 16,167 239×18 | 16,167 239×18 | 0 | 0 | 0 | 0 | ✓ |
+| heading "induction experience" | 16,205 239×20 | 16,205 239×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "3 days" | 16,235 239×21 | 16,235 239×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "duration:" | 16,237 55×17 | 16,237 55×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "as a new joiner we welcome you to yo" | 16,271 236×175 | 16,271 236×175 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cc-training (required) .carousel__item_HxkZF=.cc-train__item: origin 301,23259 271×512 vs served 301,23259 271×512 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 271×151 | 0,0 271×151 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "cabin crew training process" | 0,0 271×151 | 0,0 271×151 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "step 2" | 16,167 239×18 | 16,167 239×18 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| heading "safety and emergency (sep)" | 16,205 239×40 | 16,205 239×40 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "13 days" | 16,254 239×21 | 16,254 239×21 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "duration:" | 16,256 55×17 | 16,256 55×17 | 0 | 0 | 0 | 0 | ✓ |
+| text "safety is one of our top priorities," | 16,288 239×208 | 16,288 239×208 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+unit 1 of cc-grow (required) .grow_carrers_carousel_item_sh=.cc-grow__item: origin 15,24846 302×441 vs served 15,24846 302×441 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 4 within 4px, 1 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:figure._img#1" | 0,0 302×425 | 0,0 302×403 | 0 | 0 | 0 | -22 | ✗ |
+| image "image:picture#1" | 1,1 300×177 | 1,1 300×177 | 0 | 0 | 0 | 0 | ✓ |
+| image "grow your career at emirates" | 1,1 300×177 | 1,1 300×177 | 0 | 0 | 0 | 0 | ✓ |
+| heading "economy class" | 24,232 254×20 | 24,232 254×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "crew provide a personalised service " | 24,262 254×110 | 24,262 254×110 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cc-grow (required) .grow_carrers_carousel_item_sh=.cc-grow__item: origin 331,24846 302×441 vs served 331,24846 302×441 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:figure._img#1" | 0,0 302×425 | 0,0 302×425 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:picture#1" | 1,1 300×177 | 1,1 300×177 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "grow your career at emirates" | 1,1 300×177 | 1,1 300×177 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| heading "business class" | 24,232 254×20 | 24,232 254×20 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "crew create signature moments, and r" | 24,262 254×132 | 24,262 254×132 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+unit 1 of cc-pay (required) .pay_benefits_comp .accordion__item_gCLJ=.cc-pay__item: origin 15,24152 330×59 vs served 15,24152 330×59 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "starting salary & flying pay" | 0,0 330×59 | 0,0 330×59 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 16,22 16×16 | 16,22 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cc-pay (required) .pay_benefits_comp .accordion__item_gCLJ=.cc-pay__item: origin 15,24227 330×59 vs served 15,24227 330×59 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "concessional travel" | 0,0 330×59 | 0,0 330×59 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 16,22 16×16 | 16,22 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of cc-pay (required) .pay_benefits_comp .accordion__item_gCLJ=.cc-pay__item: origin 15,24302 330×59 vs served 15,24302 330×59 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "accommodation" | 0,0 330×59 | 0,0 330×59 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 16,22 16×16 | 16,22 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of cc-pay (required) .pay_benefits_comp .accordion__item_gCLJ=.cc-pay__item: origin 15,24377 330×59 vs served 15,24377 330×59 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "transport" | 0,0 330×59 | 0,0 330×59 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 16,22 16×16 | 16,22 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of cc-pay (required) .pay_benefits_comp .accordion__item_gCLJ=.cc-pay__item: origin 15,24452 330×59 vs served 15,24452 330×59 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "leave & leave travel" | 0,0 330×59 | 0,0 330×59 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 16,22 16×16 | 16,22 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of cc-pay (required) .pay_benefits_comp .accordion__item_gCLJ=.cc-pay__item: origin 15,24527 330×59 vs served 15,24527 330×59 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "medical and insurance" | 0,0 330×59 | 0,0 330×59 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 16,22 16×16 | 16,22 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of cc-faq (required) .other_faq__HxkZF .js_tabs_content_gCLJ:not(.hidden) .accordion__item_gCLJ=.cc-faq__pane:not([hidden]) .cc-faq__item: origin 15,26039 330×87 vs served 15,26039 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what id should i bring if i don’t ha" | 0,0 330×86 | 0,0 330×86 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of cc-faq (required) .other_faq__HxkZF .js_tabs_content_gCLJ:not(.hidden) .accordion__item_gCLJ=.cc-faq__pane:not([hidden]) .cc-faq__item: origin 15,26126 330×68 vs served 15,26126 330×68 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "can i attend my assessment day onlin" | 0,0 330×67 | 0,0 330×67 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of cc-faq (required) .other_faq__HxkZF .js_tabs_content_gCLJ:not(.hidden) .accordion__item_gCLJ=.cc-faq__pane:not([hidden]) .cc-faq__item: origin 15,26194 330×87 vs served 15,26194 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "what should i expect on the assessme" | 0,0 330×86 | 0,0 330×86 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of cc-faq (required) .other_faq__HxkZF .js_tabs_content_gCLJ:not(.hidden) .accordion__item_gCLJ=.cc-faq__pane:not([hidden]) .cc-faq__item: origin 15,26281 330×87 vs served 15,26281 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "can i reschedule if i can't attend a" | 0,0 330×86 | 0,0 330×86 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of cc-faq (required) .other_faq__HxkZF .js_tabs_content_gCLJ:not(.hidden) .accordion__item_gCLJ=.cc-faq__pane:not([hidden]) .cc-faq__item: origin 15,26368 330×106 vs served 15,26368 330×106 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "if i can’t attend an assessment day " | 0,0 330×105 | 0,0 330×105 | 0 | 0 | 0 | 0 | ✓ |
+Units: 21 compared; elements within 82, off 1, hidden 0, missing 0 → FAIL
+json → stardust/replica/gates/cabin-crew-360/units-iter1.json

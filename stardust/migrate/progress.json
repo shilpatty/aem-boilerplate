@@ -1,0 +1,52 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "static",
+        "destination",
+        "program",
+        "recruitment"
+      ],
+      "pages": 5,
+      "startedAt": "2026-12-22T16:32:10Z",
+      "endedAt": "2026-12-22T16:32:15Z",
+      "verdict": "5 pages Path A (approved archetypes), 0 siblings, 0 collisions"
+    },
+    "archetypes": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "landing",
+        "static",
+        "destination",
+        "program",
+        "recruitment"
+      ],
+      "pages": 5,
+      "startedAt": "2026-12-22T16:32:25Z",
+      "endedAt": "2026-12-22T16:33:03.482Z",
+      "verdict": "rendered 5, unchanged 0, refused 0, passthrough 0"
+    },
+    "assets": {
+      "status": "done",
+      "kind": "assets",
+      "templates": [],
+      "pages": 5,
+      "startedAt": "2026-12-22T16:33:16Z",
+      "endedAt": "2026-12-22T16:33:48.600Z",
+      "verdict": "logo+favicon bundled, robots/sitemap written; audits: 0 escapes, 0 absolute refs; 164 file:// findings = links to out-of-scope pages (E2 repoint) + woff2 preload blocked under file:// (file exists)"
+    },
+    "report": {
+      "status": "done",
+      "kind": "report",
+      "templates": [],
+      "pages": 5,
+      "startedAt": "2026-12-22T16:34:00Z",
+      "endedAt": "2026-12-22T16:34:07.883Z",
+      "verdict": "5 migrated (Path A archetype), 0 failed, 0 stale; 188 assets bundled, 0 missing"
+    }
+  }
+}

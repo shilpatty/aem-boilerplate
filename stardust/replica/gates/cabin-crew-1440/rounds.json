@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-22T16:03:13.173Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-22T16:12:49.890Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-22T16:22:42.973Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3: pixel 0.02% aligned (|dh| 0, offsets 2px), content-diff 0 red / 0 nothing-lost, visual-diff 0 flags, clipped 0, overflow ok, units PASS (26 units, units-iter3.json), header crop 0.00% / footer crop 0.39%, cap-probe PASS @2560; only chrome-parity vs the frozen live snapshot fails (header .out snapshot asymmetry) — at-rest parity clean: stardust/replica/gates/cabin-crew-chrome-rest/chrome-parity-1440.json",
+          "at": "2026-12-22T16:22:49.789Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-22T17-50-53-155Z",
+          "at": "2026-12-22T17:54:01.553Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-22T17-54-23-477Z",
+          "at": "2026-12-22T17:56:25.996Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T17-58-02-496Z",
+          "at": "2026-12-22T18:01:16.218Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T18-05-19-396Z",
+          "at": "2026-12-22T18:08:31.511Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T18-08-49-367Z",
+          "at": "2026-12-22T18:10:50.621Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T18-41-15-589Z",
+          "at": "2026-12-22T18:43:36.852Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T19-10-07-333Z",
+          "at": "2026-12-22T19:12:31.065Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T19-58-56-810Z",
+          "at": "2026-12-22T20:01:38.932Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T20-06-39-632Z",
+          "at": "2026-12-22T20:08:41.027Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T20-19-36-624Z",
+          "at": "2026-12-22T20:22:42.809Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T20-45-59-238Z",
+          "at": "2026-12-22T20:49:22.942Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T20-58-12-708Z",
+          "at": "2026-12-22T21:01:19.726Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

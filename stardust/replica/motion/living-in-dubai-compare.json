@@ -1,0 +1,246 @@
+{
+  "live": "stardust/replica/motion/living-in-dubai-live.json",
+  "build": "stardust/replica/motion/living-in-dubai-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 13,
+  "counts": {
+    "behaviors": 32,
+    "parity": 9,
+    "missing": 11,
+    "extra": 1,
+    "tolerance": 1,
+    "dead": 7,
+    "advisory": 3
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "tolerance",
+      "deltas": [
+        "magnitude delta 50px > 8px [restore threshold: live y≤200, build y≤150]"
+      ],
+      "note": "Δheight 0px, restore at y≤200, 200ms",
+      "line": "motion header scroll-morph: magnitude delta 50px > 8px [restore threshold: live y≤200, build y≤150] (Δheight 0px, restore at y≤200, 200ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".js_btn_tabs_gCLJ:nth-of-type(2) → .ld-tab:nth-of-type(2)",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .js_btn_tabs_gCLJ:nth-of-type(2) → .ld-tab:nth-of-type(2): dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".js_exp_img_carousel_arrow_right, .exp_carousel_cntl .arrow_right → .ld-exp-cntl .arrow-right",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .js_exp_img_carousel_arrow_right, .exp_carousel_cntl .arrow_right → .ld-exp-cntl .arrow-right: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".gallery_carousel_nav.arrow_right → .ld-gc-nav.arrow-right",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .gallery_carousel_nav.arrow_right → .ld-gc-nav.arrow-right: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".js_carousel_controls_HxkZF .arrow_right → .ld-plat-controls .arrow-right",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .js_carousel_controls_HxkZF .arrow_right → .ld-plat-controls .arrow-right: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".exp_img_item → .ld-exp-item",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .exp_img_item → .ld-exp-item: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".find-out-more",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .find-out-more: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".btn__primary → .btn-primary",
+      "state": "parity",
+      "note": "self.boxShadow; 200ms; paired by order",
+      "line": "motion hover .btn__primary → .btn-primary: parity (self.boxShadow; 200ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".btn__tabs_gCLJ → .ld-tab",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .btn__tabs_gCLJ → .ld-tab: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "entrance",
+      "name": "fadeEffect",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance fadeEffect: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "ld-fade",
+      "state": "extra",
+      "note": "fired on 1 element(s) on build, never on live",
+      "line": "motion entrance ld-fade: EXTRA on build (fired on 1 element(s) on build, never on live)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 300ms",
+      "line": "motion transition border-bottom-color: parity (2 event(s) on live, 2 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "box-shadow",
+      "state": "parity",
+      "note": "5 event(s) on live, 5 on build, 200ms",
+      "line": "motion transition box-shadow: parity (5 event(s) on live, 5 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 300ms",
+      "line": "motion transition color: parity (2 event(s) on live, 2 on build, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "6 event(s) on live, 6 on build, 1000ms",
+      "line": "motion transition opacity: parity (6 event(s) on live, 6 on build, 1000ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "outline-width",
+      "state": "missing",
+      "note": "2 event(s) on live, 200ms",
+      "line": "motion transition outline-width: MISSING on build (2 event(s) on live, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "10 event(s) on live, 10 on build, 500ms",
+      "line": "motion transition transform: parity (10 event(s) on live, 10 on build, 500ms)"
+    },
+    {
+      "cls": "class",
+      "name": "active",
+      "state": "parity",
+      "note": "added 1× on live, 3× on build",
+      "line": "motion class active: parity (added 1× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hidden",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hidden: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloaded",
+      "state": "missing",
+      "note": "trigger class added 19× on live, never on build",
+      "line": "motion class lazyloaded: MISSING on build (trigger class added 19× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloading",
+      "state": "missing",
+      "note": "trigger class added 11× on live, never on build",
+      "line": "motion class lazyloading: MISSING on build (trigger class added 11× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ls-is-cached",
+      "state": "missing",
+      "note": "trigger class added 9× on live, never on build",
+      "line": "motion class ls-is-cached: MISSING on build (trigger class added 9× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "out",
+      "state": "parity",
+      "note": "added 3× on live, 3× on build",
+      "line": "motion class out: parity (added 3× on live, 3× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-active",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class slick-active: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-current",
+      "state": "missing",
+      "note": "trigger class added 3× on live, never on build",
+      "line": "motion class slick-current: MISSING on build (trigger class added 3× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "sticky",
+      "state": "parity",
+      "note": "added 4× on live, 4× on build",
+      "line": "motion class sticky: parity (added 4× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-active",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class swiper-slide-active: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-next",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class swiper-slide-next: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-prev",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class swiper-slide-prev: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-after",
+      "state": "advisory",
+      "note": "added 4× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-after: extra on build — advisory (added 4× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-current",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-current: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-pinned",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-pinned: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-22T21:02:22.978Z",
+  "tol": 4,
+  "n": 2,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+  "at": "2026-12-22T15:25:16.567Z",
+  "docH": 3475
+ },
+ "eds": {
+  "url": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations/",
+  "at": "2026-12-22T21:02:22.865Z",
+  "docH": 3475
+ },
+ "results": [
+  {
+   "sel": "#job-chapters .roles-text, #job-chapters-mobile .roles-image=.ao-chip, .ao-card, .role-explorer-chip, .role-explorer-card",
+   "family": null,
+   "required": true,
+   "originMatches": 14,
+   "edsMatches": 14,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide10"
+     },
+     "eds": {
+      "path": "div.role-explorer-cards > div.role-explorer-cards-track > div.role-explorer-card"
+     },
+     "rows": [
+      {
+       "key": "image:explore opportunities",
+       "role": "image",
+       "text": "explore opportunities",
+       "edsText": "explore opportunities",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 217
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 217,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "text:group security",
+       "role": "text",
+       "text": "group security",
+       "edsText": "group security",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 97,
+        "w": 175,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 97,
+        "w": 175,
+        "h": 22,
+        "sel": "span.role-explorer-card-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 175,
+       "h": 217,
+       "absY": 1033,
+       "hidden": false,
+       "fs": 14,
+       "lh": 26,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1033,
+       "w": 175,
+       "h": 217
+      },
+      "eds": {
+       "x": 15,
+       "y": 1033,
+       "w": 175,
+       "h": 217
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide11"
+     },
+     "eds": {
+      "path": "div.role-explorer-cards > div.role-explorer-cards-track > div.role-explorer-card"
+     },
+     "rows": [
+      {
+       "key": "image:explore opportunities",
+       "role": "image",
+       "text": "explore opportunities",
+       "edsText": "explore opportunities",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 217
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 217,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "text:ground handling services",
+       "role": "text",
+       "text": "ground handling services",
+       "edsText": "ground handling services",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 75,
+        "w": 175,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 175,
+        "h": 66,
+        "sel": "span.role-explorer-card-label",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 175,
+       "h": 217,
+       "absY": 1033,
+       "hidden": false,
+       "fs": 14,
+       "lh": 26,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 206,
+       "y": 1033,
+       "w": 175,
+       "h": 217
+      },
+      "eds": {
+       "x": 206,
+       "y": 1033,
+       "w": 175,
+       "h": 217
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 4,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

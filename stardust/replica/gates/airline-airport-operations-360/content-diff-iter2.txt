@@ -1,0 +1,47 @@
+
+Content diff @ 360px (profile "generic", roots: #main, header, footer)
+source side: the live snapshot stardust/replica/gates/airline-airport-operations-360/live-snapshot.json (frozen 2026-12-22T15:25:16.567Z) — no live navigation
+root "#main"
+  source: 35 text nodes — 4 headings, 0 eyebrows, 5 CTAs, 26 body; 18 img
+  build: 36 text nodes — 5 headings, 0 eyebrows, 6 CTAs, 25 body; 12 img
+  editable texts (outermost h*/p/ul/ol): source 13 / build 13
+  attributes (placeholder/aria-label/title): source 12 / build 18; icons: source 1 / build 13
+  accepted (invisible, nothing lost): 1 ROLE UPGRADE body → heading — "Join our team of operations professional"
+root "header"
+  source: 15 text nodes — 0 headings, 0 eyebrows, 15 CTAs, 0 body; 0 img
+  build: 15 text nodes — 0 headings, 0 eyebrows, 15 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 1; icons: source 1 / build 2
+root "footer"
+  source: 22 text nodes — 0 headings, 0 eyebrows, 20 CTAs, 2 body; 0 img
+  build: 22 text nodes — 0 headings, 0 eyebrows, 20 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 7 / build 10; icons: source 8 / build 8
+
+Findings: 25 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 1 (owner 0, auto 1) · advisory 25
+  🟠 EXTRA [#main]: build cta "See all vacancies" has no source source — Unexpected node with no source.
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Close" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Close" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Play video: We're looking for professionals who " has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Play video: Our people" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [#main]: source icon-font glyph U+F154 (iconography, 0×0) at "ï¿½ explore opportunities no jobs curren" is at "close" in the build — same icon, paired by order within "explore opportunities". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 14×14) at "airline & airport operations" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F215 (iconography, 0×0) at "group security" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F215 (iconography, 0×0) at "ground handling services" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F215 (iconography, 0×0) at "health, safety & environment" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F215 (iconography, 0×0) at "cargo & logistics" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F215 (iconography, 0×0) at "culinary" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F215 (iconography, 0×0) at "in-flight services support" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F215 (iconography, 0×0) at "flight operations" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F149 (iconography, 0×0) at "previous" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "next" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image data:image/gif… (1×1) at "ï¿½ explore opportunities no jobs curren" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "see all vacancies" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F148 (iconography, 0×0) at "careers" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Careers" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="About" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Group" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

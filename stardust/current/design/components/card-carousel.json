@@ -1,0 +1,21 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "card-carousel",
+  "title": "Card carousel",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "round": "iter3",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/airline-airport-operations-360/diff-iter3.png",
+    "json": "stardust/replica/gates/airline-airport-operations-360/pixel-iter3.json",
+    "pct": 0.45,
+    "alignedPct": 0.45,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-22T15:25:20.974Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/airline-airport-operations-360/content-diff-iter3.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/airline-airport-operations-360/visual-diff-iter3.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/airline-airport-operations-360/chrome-parity-iter3.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/airline-airport-operations-360/clip-iter3.txt"
+    },
+    "unit-geometry": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/airline-airport-operations-360/units-iter3.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/airline-airport-operations-360/live-snapshot.json",
+    "capturedAt": "2026-12-22T15:25:16.567Z",
+    "contentHash": "sha256:ad5e1bbb245f4ff3c4f3a1300d14e395ed5e3ad9a3150d669476e89b8114404f"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-22T15:33:46.121Z"
+}

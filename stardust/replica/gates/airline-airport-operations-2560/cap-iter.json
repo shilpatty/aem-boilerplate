@@ -1,0 +1,700 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-22T15:29:42.784Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "http://localhost:8791/airline-airport-operations-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+    "http://localhost:8791/airline-airport-operations-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 24,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#main > section.helvetica-neue-light.secondary__nav_comp_HxkZF > div.container",
+        "tier": 2,
+        "share": 0.17,
+        "section": 0,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 343,
+        "via": "fixed",
+        "selector": "section.helvetica-neue-light.secondary__nav_comp_HxkZF > div.container > div.secondary__nav_HxkZF.flex > aside.items-center.flex",
+        "tier": 4,
+        "share": 0.13,
+        "section": 0,
+        "w1": 343,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 268,
+        "via": "fixed",
+        "selector": "div.container > div.secondary__nav_HxkZF.flex > aside.items-center.flex > ul.nav_dropdown_HxkZF.hidden-sm",
+        "tier": 5,
+        "share": 0.08,
+        "section": 0,
+        "w1": 268,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#main > section.content.cc-header > div.container",
+        "tier": 2,
+        "share": 0.13,
+        "section": 1,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 600,
+        "via": "fixed",
+        "selector": "section.content.cc-header > div.container > div.row.items-center > div.cc-header__media",
+        "tier": 4,
+        "share": 0,
+        "section": 1,
+        "w1": 600,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 500,
+        "via": "fixed",
+        "selector": "section.content.cc-header > div.container > div.row.items-center > div.cc-header__content",
+        "tier": 4,
+        "share": 0.13,
+        "section": 1,
+        "w1": 500,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 318,
+        "via": "fixed",
+        "selector": "div.cc-header__content > div.cc-header__content-body > h1.open-sans-medium.cc-header__title-main > span",
+        "tier": 7,
+        "share": 0.04,
+        "section": 1,
+        "w1": 318,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#our_vacancies_comp > div.container",
+        "tier": 2,
+        "share": 0.08,
+        "section": 2,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 518,
+        "via": "max-width",
+        "selector": "#DiscoverRolesHead > div.col-sm-12 > p",
+        "tier": 5,
+        "share": 0.04,
+        "section": 2,
+        "w1": 518,
+        "maxWidth": "518px"
+      },
+      {
+        "kind": "module",
+        "px": 252,
+        "via": "fixed",
+        "selector": "#slick-slide00",
+        "tier": 7,
+        "share": 0.04,
+        "section": 2,
+        "w1": 252,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 359,
+        "via": "fixed",
+        "selector": "#slick-slide01",
+        "tier": 7,
+        "share": 0.04,
+        "section": 2,
+        "w1": 359,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 394,
+        "via": "fixed",
+        "selector": "#slick-slide02",
+        "tier": 7,
+        "share": 0.04,
+        "section": 2,
+        "w1": 394,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 274,
+        "via": "fixed",
+        "selector": "#slick-slide03",
+        "tier": 7,
+        "share": 0.04,
+        "section": 2,
+        "w1": 274,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "#slick-slide05",
+        "tier": 7,
+        "share": 0.04,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 271,
+        "via": "fixed",
+        "selector": "#slick-slide06",
+        "tier": 7,
+        "share": 0.04,
+        "section": 2,
+        "w1": 271,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#main > section.video_comp__dlts.text-white > div.container.container__dlts",
+        "tier": 2,
+        "share": 0.08,
+        "section": 3,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 565,
+        "via": "max-width",
+        "selector": "#main > section.video_comp__dlts.text-white > div.container.container__dlts > div.content__dlts",
+        "tier": 3,
+        "share": 0.08,
+        "section": 3,
+        "w1": 565,
+        "maxWidth": "565px"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#our_people_comp > div.container",
+        "tier": 2,
+        "share": 0.08,
+        "section": 4,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 550,
+        "via": "fixed",
+        "selector": "#our_people_comp > div.container > div.row.ivc_row > div.col-md-6.ivc_col1",
+        "tier": 4,
+        "share": 0.08,
+        "section": 4,
+        "w1": 550,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 550,
+        "via": "fixed",
+        "selector": "#our_people_comp > div.container > div.row.ivc_row > div.col-md-6.ivc_col2",
+        "tier": 4,
+        "share": 0,
+        "section": 4,
+        "w1": 550,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 541,
+        "via": "fixed",
+        "selector": "div.container > div.row.ivc_row > div.col-md-6.ivc_col2 > figure",
+        "tier": 5,
+        "share": 0,
+        "section": 4,
+        "w1": 541,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#main > section.content.joinus__comp_HxkZF > div.container",
+        "tier": 2,
+        "share": 0.17,
+        "section": 5,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 285,
+        "via": "fixed",
+        "selector": "div.row > div.col-sm-12.text-center > h2.h1__gCLJ.helvetica-neue-light > strong",
+        "tier": 6,
+        "share": 0.04,
+        "section": 5,
+        "w1": 285,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 276,
+        "via": "fixed",
+        "selector": "div.container > div.row > div.col-sm-12.text-center > a.btn.btn-primary",
+        "tier": 5,
+        "share": 0.04,
+        "section": 5,
+        "w1": 276,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > section.helvetica-neue-light.secondary__nav_comp_HxkZF",
+        "px": 1130,
+        "capSelector": "#main > section.helvetica-neue-light.secondary__nav_comp_HxkZF > div.container"
+      },
+      {
+        "index": 1,
+        "selector": "#main > section.content.cc-header",
+        "px": 1130,
+        "capSelector": "#main > section.content.cc-header > div.container"
+      },
+      {
+        "index": 2,
+        "selector": "#our_vacancies_comp",
+        "px": 1130,
+        "capSelector": "#our_vacancies_comp > div.container"
+      },
+      {
+        "index": 3,
+        "selector": "#main > section.video_comp__dlts.text-white",
+        "px": 1130,
+        "capSelector": "#main > section.video_comp__dlts.text-white > div.container.container__dlts"
+      },
+      {
+        "index": 4,
+        "selector": "#our_people_comp",
+        "px": 1130,
+        "capSelector": "#our_people_comp > div.container"
+      },
+      {
+        "index": 5,
+        "selector": "#main > section.content.joinus__comp_HxkZF",
+        "px": 1130,
+        "capSelector": "#main > section.content.joinus__comp_HxkZF > div.container"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1130,
+    "contentFrom": "module",
+    "maxCap": 1130,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 108
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 24,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#subnav > div.container.subnav__bar",
+        "tier": 2,
+        "share": 0.17,
+        "section": 0,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 343,
+        "via": "fixed",
+        "selector": "#subnav > div.container.subnav__bar > div.subnav__actions",
+        "tier": 3,
+        "share": 0.13,
+        "section": 0,
+        "w1": 343,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 268,
+        "via": "fixed",
+        "selector": "#subnav-links",
+        "tier": 4,
+        "share": 0.08,
+        "section": 0,
+        "w1": 268,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#main > section.section.section--grey > div.container.career-head__body",
+        "tier": 2,
+        "share": 0.13,
+        "section": 1,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 600,
+        "via": "fixed",
+        "selector": "#main > section.section.section--grey > div.container.career-head__body > figure.career-head__media",
+        "tier": 3,
+        "share": 0,
+        "section": 1,
+        "w1": 600,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 500,
+        "via": "fixed",
+        "selector": "#main > section.section.section--grey > div.container.career-head__body > div.career-head__content",
+        "tier": 3,
+        "share": 0.13,
+        "section": 1,
+        "w1": 500,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#our_vacancies_comp > div.container.ao-roles__head",
+        "tier": 2,
+        "share": 0.08,
+        "section": 2,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 518,
+        "via": "max-width",
+        "selector": "#our_vacancies_comp > div.container.ao-roles__head > p.ao-roles__sub",
+        "tier": 3,
+        "share": 0.04,
+        "section": 2,
+        "w1": 518,
+        "maxWidth": "518px"
+      },
+      {
+        "kind": "module",
+        "px": 252,
+        "via": "fixed",
+        "selector": "div.ao-roles__listing > div.ao-chips > div.ao-chips__track > button.ao-chip",
+        "tier": 5,
+        "share": 0.04,
+        "section": 2,
+        "w1": 252,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 359,
+        "via": "fixed",
+        "selector": "div.ao-roles__listing > div.ao-chips > div.ao-chips__track > button.ao-chip",
+        "tier": 5,
+        "share": 0.04,
+        "section": 2,
+        "w1": 359,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 394,
+        "via": "fixed",
+        "selector": "div.ao-roles__listing > div.ao-chips > div.ao-chips__track > button.ao-chip",
+        "tier": 5,
+        "share": 0.04,
+        "section": 2,
+        "w1": 394,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 274,
+        "via": "fixed",
+        "selector": "div.ao-roles__listing > div.ao-chips > div.ao-chips__track > button.ao-chip",
+        "tier": 5,
+        "share": 0.04,
+        "section": 2,
+        "w1": 274,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 349,
+        "via": "fixed",
+        "selector": "div.ao-roles__listing > div.ao-chips > div.ao-chips__track > button.ao-chip",
+        "tier": 5,
+        "share": 0.04,
+        "section": 2,
+        "w1": 349,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 271,
+        "via": "fixed",
+        "selector": "div.ao-roles__listing > div.ao-chips > div.ao-chips__track > button.ao-chip",
+        "tier": 5,
+        "share": 0.04,
+        "section": 2,
+        "w1": 271,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#main > section.ao-video > div.container.ao-video__inner",
+        "tier": 2,
+        "share": 0.08,
+        "section": 3,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 565,
+        "via": "max-width",
+        "selector": "#main > section.ao-video > div.container.ao-video__inner > div.ao-video__content",
+        "tier": 3,
+        "share": 0.08,
+        "section": 3,
+        "w1": 565,
+        "maxWidth": "565px"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#our_people_comp > div.container.ao-people__row",
+        "tier": 2,
+        "share": 0.08,
+        "section": 4,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 550,
+        "via": "fixed",
+        "selector": "#our_people_comp > div.container.ao-people__row > div.ao-people__text",
+        "tier": 3,
+        "share": 0.08,
+        "section": 4,
+        "w1": 550,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 550,
+        "via": "fixed",
+        "selector": "#our_people_comp > div.container.ao-people__row > div.ao-people__media",
+        "tier": 3,
+        "share": 0,
+        "section": 4,
+        "w1": 550,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 541,
+        "via": "fixed",
+        "selector": "#our_people_comp > div.container.ao-people__row > div.ao-people__media > figure",
+        "tier": 4,
+        "share": 0,
+        "section": 4,
+        "w1": 541,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1130,
+        "via": "fixed",
+        "selector": "#main > section.section.joinus > div.container",
+        "tier": 2,
+        "share": 0.17,
+        "section": 5,
+        "w1": 1130,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 275,
+        "via": "fixed",
+        "selector": "section.section.joinus > div.container > h2 > strong",
+        "tier": 4,
+        "share": 0.04,
+        "section": 5,
+        "w1": 275,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 276,
+        "via": "fixed",
+        "selector": "#main > section.section.joinus > div.container > a.btn-primary",
+        "tier": 3,
+        "share": 0.04,
+        "section": 5,
+        "w1": 276,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#subnav",
+        "px": 1130,
+        "capSelector": "#subnav > div.container.subnav__bar"
+      },
+      {
+        "index": 1,
+        "selector": "#main > section.section.section--grey",
+        "px": 1130,
+        "capSelector": "#main > section.section.section--grey > div.container.career-head__body"
+      },
+      {
+        "index": 2,
+        "selector": "#our_vacancies_comp",
+        "px": 1130,
+        "capSelector": "#our_vacancies_comp > div.container.ao-roles__head"
+      },
+      {
+        "index": 3,
+        "selector": "#main > section.ao-video",
+        "px": 1130,
+        "capSelector": "#main > section.ao-video > div.container.ao-video__inner"
+      },
+      {
+        "index": 4,
+        "selector": "#our_people_comp",
+        "px": 1130,
+        "capSelector": "#our_people_comp > div.container.ao-people__row"
+      },
+      {
+        "index": 5,
+        "selector": "#main > section.section.joinus",
+        "px": 1130,
+        "capSelector": "#main > section.section.joinus > div.container"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1130,
+    "contentFrom": "module",
+    "maxCap": 1130,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 94
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1130px = build 1130px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/6",
+        "detail": "1130px = 1130px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/6",
+        "detail": "1130px = 1130px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/6",
+        "detail": "1130px = 1130px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/6",
+        "detail": "1130px = 1130px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/6",
+        "detail": "1130px = 1130px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 6/6",
+        "detail": "1130px = 1130px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/airline-airport-operations-2560/cap-iter.json"
+}

@@ -1,0 +1,40 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.emiratesgroupcareers.com/",
+  "width": 1440,
+  "vh": 900,
+  "height": 5968,
+  "chunks": 7,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 30,
+    "intervals": 10,
+    "chains": 20,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      3500,
+      5000,
+      30000,
+      180000,
+      1800000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/index-1440/ref-1.snapshot.json",
+    "capturedAt": "2026-12-22T14:20:41.868Z",
+    "contentHash": "sha256:bc2881e831b8bdc87f367210ab0fd3aabf1a3536c008f9e9f19d776ba5fee1a4"
+  },
+  "at": "2026-12-22T14:20:56.506Z"
+}

@@ -1,0 +1,276 @@
+{
+ "source": "http://127.0.0.1:8791/airline-airport-operations-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "subnav",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Airline & Airport Operations"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Our People"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Our Vacancies",
+     "href": "#our_vacancies_comp"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Our People",
+     "href": "#our_people_comp"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Apply",
+     "href": "/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "OPERATIONAL CAREERS"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Join our team of operations professionals"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "See all vacancies",
+     "href": "/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Explore opportunities"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Find your role in the world's largest international airline and busiest airport. Positions in our Airline and Airport Operations teams are some of the most demanding and most rewarding, so candidates must be up for the challenge. If an exciting career in a dynamic work environment with a multicultural team is what you're looking for, these roles may just be for you."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Group Security"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Ground Handling Services"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Health, Safety & Environment"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Cargo & Logistics"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Culinary"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "In-flight services support"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Flight operations"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Group Security"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Ground Handling Services"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Health, Safety & Environment"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Cargo & Logistics"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Culinary"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "In-flight services support"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Flight operations"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "ï¿½"
+    },
+    {
+     "role": "heading",
+     "order": 17,
+     "text": "Explore opportunities"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "No Jobs currently available"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "See all vacancies",
+     "href": "/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations"
+    }
+   ],
+   "imgCount": 9,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.container",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.ao-card",
+     "count": 7,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "ao-video",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "We're looking for professionals who are as passionate for service excellence as we are"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "dnata's Global Network"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Our people"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Get first-hand insights on working with us. Hear from our team and see where your expertise fits in our range of available opportunities."
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Ready to"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "join our team?"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Take the first step towards an exciting and rewarding career with us."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "See all vacancies",
+     "href": "/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

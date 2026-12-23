@@ -1,0 +1,1230 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-22T15:04:31.449Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+  "at": "2026-12-22T14:58:32.098Z",
+  "docH": 5265
+ },
+ "eds": {
+  "url": "http://localhost:8791/living-in-dubai-proposed.html",
+  "at": "2026-12-22T15:04:31.367Z",
+  "docH": 5265
+ },
+ "results": [
+  {
+   "sel": ".btn__tabs_gCLJ=.ld-tab",
+   "family": "ld-tabs",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ"
+     },
+     "eds": {
+      "path": "div.ld-tabs > div.container > button.ld-tab.active"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1047,
+       "w": 94,
+       "h": 52
+      },
+      "eds": {
+       "x": 15,
+       "y": 1047,
+       "w": 94,
+       "h": 52
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ"
+     },
+     "eds": {
+      "path": "div.ld-tabs > div.container > button.ld-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 126,
+       "y": 1047,
+       "w": 81,
+       "h": 52
+      },
+      "eds": {
+       "x": 126,
+       "y": 1047,
+       "w": 81,
+       "h": 52
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ"
+     },
+     "eds": {
+      "path": "div.ld-tabs > div.container > button.ld-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 223,
+       "y": 1047,
+       "w": 120,
+       "h": 52
+      },
+      "eds": {
+       "x": 223,
+       "y": 1047,
+       "w": 120,
+       "h": 52
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".exp_img_item=.ld-exp-item",
+   "family": "ld-exp-items",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.exp_img_item.relative"
+     },
+     "eds": {
+      "path": "div.ld-exp-carousel > div.ld-exp-track > article.ld-exp-item.is-current"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 207,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/400",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "image:things to do in your new home city",
+       "role": "image",
+       "text": "things to do in your new home city",
+       "edsText": "things to do in your new home city",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 207,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/400",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "heading:experience",
+       "role": "heading",
+       "text": "experience",
+       "edsText": "experience",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 139,
+        "w": 249,
+        "h": 9
+       },
+       "eds": {
+        "x": 15,
+        "y": 139,
+        "w": 249,
+        "h": 9,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "8/9/600",
+        "eds": "8/9/600"
+       }
+      },
+      {
+       "key": "text:do what you enjoy most",
+       "role": "text",
+       "text": "do what you enjoy most",
+       "edsText": "do what you enjoy most",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 158,
+        "w": 249,
+        "h": 24
+       },
+       "eds": {
+        "x": 15,
+        "y": 158,
+        "w": 249,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/24/400",
+        "eds": "18/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.ld-exp-link",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 313,
+       "h": 207,
+       "absY": 2090,
+       "hidden": false,
+       "fs": 14,
+       "lh": 22,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.ld-exp-link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2090,
+       "w": 313,
+       "h": 207
+      },
+      "eds": {
+       "x": 15,
+       "y": 2090,
+       "w": 313,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.exp_img_item.relative"
+     },
+     "eds": {
+      "path": "div.ld-exp-carousel > div.ld-exp-track > article.ld-exp-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 207,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/22/400",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "image:things to do in your new home city",
+       "role": "image",
+       "text": "things to do in your new home city",
+       "edsText": "things to do in your new home city",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 207
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 313,
+        "h": 207,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/22/400",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.ld-exp-link",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 313,
+       "h": 207,
+       "absY": 2090,
+       "hidden": true,
+       "fs": 14,
+       "lh": 22,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.ld-exp-link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 344,
+       "y": 2090,
+       "w": 313,
+       "h": 207
+      },
+      "eds": {
+       "x": 344,
+       "y": 2090,
+       "w": 313,
+       "h": 207
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".gallery_carousel__item=.ld-gc-item",
+   "family": "ld-gallery-items",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.swiper.js_gallery_carousel > div#swiper-wrapper-a8ec232f9ef603cc > div.swiper-slide.gallery_carousel__item"
+     },
+     "eds": {
+      "path": "div.ld-gc-viewport > div.ld-gc-track > div.ld-gc-item"
+     },
+     "rows": [
+      {
+       "key": "image:initiatives and achievements",
+       "role": "image",
+       "text": "initiatives and achievements",
+       "edsText": "initiatives and achievements",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 318,
+        "h": 318
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 318,
+        "h": 318,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 148,
+        "w": 318,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 148,
+        "w": 318,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "heading:2026 is the \"year of family\"",
+       "role": "heading",
+       "text": "2026 is the \"year of family\"",
+       "edsText": "2026 is the \"year of family\"",
+       "byPosition": false,
+       "origin": {
+        "x": 22,
+        "y": 346,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 22,
+        "y": 346,
+        "w": 274,
+        "h": 24,
+        "sel": "h3.regular",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      },
+      {
+       "key": "text:as hh sheikh mohamed bin zayed al nahyan",
+       "role": "text",
+       "text": "as hh sheikh mohamed bin zayed al nahyan once said, the futu",
+       "edsText": "as hh sheikh mohamed bin zayed al nahyan once said, the futu",
+       "byPosition": false,
+       "origin": {
+        "x": 23,
+        "y": 389,
+        "w": 271,
+        "h": 272
+       },
+       "eds": {
+        "x": 23,
+        "y": 389,
+        "w": 271,
+        "h": 272,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      },
+      {
+       "key": "link:find out more",
+       "role": "link",
+       "text": "find out more",
+       "edsText": "find out more",
+       "byPosition": false,
+       "origin": {
+        "x": 110,
+        "y": 684,
+        "w": 99,
+        "h": 19
+       },
+       "eds": {
+        "x": 110,
+        "y": 684,
+        "w": 99,
+        "h": 19,
+        "sel": "a.find-out-more",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 21,
+       "y": 2614,
+       "w": 318,
+       "h": 707
+      },
+      "eds": {
+       "x": 21,
+       "y": 2614,
+       "w": 318,
+       "h": 707
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.swiper.js_gallery_carousel > div#swiper-wrapper-a8ec232f9ef603cc > div.swiper-slide.gallery_carousel__item"
+     },
+     "eds": {
+      "path": "div.ld-gc-viewport > div.ld-gc-track > div.ld-gc-item"
+     },
+     "rows": [
+      {
+       "key": "image:initiatives and achievements",
+       "role": "image",
+       "text": "initiatives and achievements",
+       "edsText": "initiatives and achievements",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 318,
+        "h": 318
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 318,
+        "h": 318,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 148,
+        "w": 318,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 148,
+        "w": 318,
+        "h": 19,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "heading:h3.title.text-20#1",
+       "role": "heading",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 22,
+        "y": 346,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 22,
+        "y": 346,
+        "w": 274,
+        "h": 24,
+        "sel": "h3.regular",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      },
+      {
+       "key": "text:launched in 2023, the dubai economic age",
+       "role": "text",
+       "text": "launched in 2023, the dubai economic agenda (d33) sets a bol",
+       "edsText": "launched in 2023, the dubai economic agenda (d33) sets a bol",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 389,
+        "w": 270,
+        "h": 272
+       },
+       "eds": {
+        "x": 24,
+        "y": 389,
+        "w": 270,
+        "h": 272,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      },
+      {
+       "key": "link:a.find-out-more#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 110,
+        "y": 684,
+        "w": 99,
+        "h": 19
+       },
+       "eds": {
+        "x": 110,
+        "y": 684,
+        "w": 99,
+        "h": 19,
+        "sel": "a.find-out-more",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 2614,
+       "w": 318,
+       "h": 707
+      },
+      "eds": {
+       "x": 355,
+       "y": 2614,
+       "w": 318,
+       "h": 707
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".carousel__item_HxkZF=.ld-plat-card",
+   "family": "ld-platinum-cards",
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.relative"
+     },
+     "eds": {
+      "path": "div.ld-plat-carousel > div.ld-plat-track > article.ld-plat-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 185,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:emirates platinum programme",
+       "role": "image",
+       "text": "emirates platinum programme",
+       "edsText": "emirates platinum programme",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "heading:automotive",
+       "role": "heading",
+       "text": "automotive",
+       "edsText": "automotive",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 201,
+        "w": 239,
+        "h": 28
+       },
+       "eds": {
+        "x": 16,
+        "y": 201,
+        "w": 239,
+        "h": 28,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/28/400",
+        "eds": "18/28/400"
+       }
+      },
+      {
+       "key": "text:car servicing, tyres & batteries, new ca",
+       "role": "text",
+       "text": "car servicing, tyres & batteries, new car purchase or car re",
+       "edsText": "car servicing, tyres & batteries, new car purchase or car re",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 239,
+        "w": 239,
+        "h": 50
+       },
+       "eds": {
+        "x": 16,
+        "y": 239,
+        "w": 239,
+        "h": 50,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3648,
+       "w": 271,
+       "h": 330
+      },
+      "eds": {
+       "x": 15,
+       "y": 3648,
+       "w": 271,
+       "h": 330
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.relative"
+     },
+     "eds": {
+      "path": "div.ld-plat-carousel > div.ld-plat-track > article.ld-plat-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 185,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:emirates platinum programme",
+       "role": "image",
+       "text": "emirates platinum programme",
+       "edsText": "emirates platinum programme",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 185
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 271,
+        "h": 185,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "heading:education & learning",
+       "role": "heading",
+       "text": "education & learning",
+       "edsText": "education & learning",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 201,
+        "w": 239,
+        "h": 28
+       },
+       "eds": {
+        "x": 16,
+        "y": 201,
+        "w": 239,
+        "h": 28,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "18/28/400",
+        "eds": "18/28/400"
+       }
+      },
+      {
+       "key": "text:choose from nurseries, schools, universi",
+       "role": "text",
+       "text": "choose from nurseries, schools, universities or classes acro",
+       "edsText": "choose from nurseries, schools, universities or classes acro",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 239,
+        "w": 239,
+        "h": 75
+       },
+       "eds": {
+        "x": 16,
+        "y": 239,
+        "w": 239,
+        "h": 75,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 301,
+       "y": 3648,
+       "w": 271,
+       "h": 330
+      },
+      "eds": {
+       "x": 301,
+       "y": 3648,
+       "w": 271,
+       "h": 330
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 24,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

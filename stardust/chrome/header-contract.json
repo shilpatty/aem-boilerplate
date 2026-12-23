@@ -1,0 +1,346 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.emiratesgroupcareers.com/",
+ "at": "2026-12-22T13:53:55.359Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "390": {
+   "root": "#support-hero>header",
+   "controls": [
+    {
+     "name": "Emirates Group Careers",
+     "key": "emirates group careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#support-hero>header>div>div>div>nav>div:nth-of-type(1)>a",
+     "href": "https://www.emiratesgroupcareers.com/",
+     "expanded": null,
+     "rect": [
+      15,
+      16,
+      79,
+      40
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "absolute",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1072,
+     "height": 72,
+     "position": "absolute",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 72,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "absolute",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 31,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "#support-hero>header",
+   "controls": [
+    {
+     "name": "Emirates Group Careers",
+     "key": "emirates group careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#support-hero>header>div>div>div>nav>div:nth-of-type(1)>a",
+     "href": "https://www.emiratesgroupcareers.com/",
+     "expanded": null,
+     "rect": [
+      170,
+      31,
+      91,
+      46
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Working with us",
+     "key": "working with us",
+     "role": "link",
+     "kind": "link",
+     "sel": "#support-hero>header>div>div>div>nav>div:nth-of-type(3)>ul>li:nth-of-type(1)>a",
+     "href": "https://www.emiratesgroupcareers.com/working-with-us/",
+     "expanded": null,
+     "rect": [
+      558,
+      43,
+      127,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Living in Dubai",
+     "key": "living in dubai",
+     "role": "link",
+     "kind": "link",
+     "sel": "#support-hero>header>div>div>div>nav>div:nth-of-type(3)>ul>li:nth-of-type(2)>a",
+     "href": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+     "expanded": null,
+     "rect": [
+      713,
+      43,
+      117,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#support-hero>header>div>div>div>nav>div:nth-of-type(3)>ul>li:nth-of-type(3)>a",
+     "expanded": null,
+     "rect": [
+      859,
+      43,
+      79,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Airline & Airport Operations",
+          "href": "https://www.emiratesgroupcareers.com/airline-airport-operations/"
+         },
+         {
+          "text": "Cabin Crew",
+          "href": "https://www.emiratesgroupcareers.com/cabin-crew/"
+         },
+         {
+          "text": "Commercial",
+          "href": "https://www.emiratesgroupcareers.com/commercial/"
+         },
+         {
+          "text": "Corporate",
+          "href": "https://www.emiratesgroupcareers.com/corporate/"
+         },
+         {
+          "text": "Customer Services",
+          "href": "https://www.emiratesgroupcareers.com/customer-services/"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://www.emiratesgroupcareers.com/engineering/"
+         },
+         {
+          "text": "Information Technology",
+          "href": "https://www.emiratesgroupcareers.com/information-technology/"
+         },
+         {
+          "text": "Pilots",
+          "href": "https://www.emiratesgroupcareers.com/pilots/"
+         },
+         {
+          "text": "All open positions",
+          "href": "https://www.emiratesgroupcareers.com/search-and-apply/#all"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         859,
+         79,
+         340,
+         378
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-Careers-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Airline & Airport Operations",
+          "href": "https://www.emiratesgroupcareers.com/airline-airport-operations/"
+         },
+         {
+          "text": "Cabin Crew",
+          "href": "https://www.emiratesgroupcareers.com/cabin-crew/"
+         },
+         {
+          "text": "Commercial",
+          "href": "https://www.emiratesgroupcareers.com/commercial/"
+         },
+         {
+          "text": "Corporate",
+          "href": "https://www.emiratesgroupcareers.com/corporate/"
+         },
+         {
+          "text": "Customer Services",
+          "href": "https://www.emiratesgroupcareers.com/customer-services/"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://www.emiratesgroupcareers.com/engineering/"
+         },
+         {
+          "text": "Information Technology",
+          "href": "https://www.emiratesgroupcareers.com/information-technology/"
+         },
+         {
+          "text": "Pilots",
+          "href": "https://www.emiratesgroupcareers.com/pilots/"
+         },
+         {
+          "text": "All open positions",
+          "href": "https://www.emiratesgroupcareers.com/search-and-apply/#all"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         859,
+         79,
+         340,
+         378
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-Careers-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "UAE Nationals",
+     "key": "uae nationals",
+     "role": "link",
+     "kind": "link",
+     "sel": "#support-hero>header>div>div>div>nav>div:nth-of-type(3)>ul>li:nth-of-type(4)>a",
+     "href": "https://www.emiratesgroupcareers.com/uae-nationals/",
+     "expanded": null,
+     "rect": [
+      966,
+      43,
+      112,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Login",
+     "key": "login",
+     "role": "link",
+     "kind": "account",
+     "sel": "#support-hero>header>div>div>div>nav>div:nth-of-type(3)>ul>li:nth-of-type(5)>a",
+     "href": "https://emiratesjobs.avature.net/careersmarketplace/Login",
+     "expanded": null,
+     "rect": [
+      1120,
+      32,
+      150,
+      44
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 108,
+     "position": "absolute",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1108,
+     "height": 108,
+     "position": "absolute",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 108,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 108,
+     "position": "absolute",
+     "inView": true
+    }
+   ],
+   "states": 2,
+   "truncated": null,
+   "loads": 1,
+   "requests": 31,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

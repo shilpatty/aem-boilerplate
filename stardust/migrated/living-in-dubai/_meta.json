@@ -1,0 +1,164 @@
+{
+  "slug": "living-in-dubai",
+  "type": "destination",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "joinus-cta-band",
+    "video-feature",
+    "card-carousel",
+    "gallery-carousel",
+    "intro-hero"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "48701e88aa1f",
+    "footer": "b70e2ad40d38",
+    "css": "50772d793bd1"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Living In Dubai | Emirates Group Careers",
+    "description": "Discover the vibrant lifestyle of Dubai and learn more about the healthcare, culture, education and history of one of the most desirable places to live and work. Discover the vibrant lifestyle of Dubai and learn more about the healthcare, culture, education and history of one of the most desirable places to live and work.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Living In Dubai | Emirates Group Careers",
+    "description": "Discover the vibrant lifestyle of Dubai and learn more about the healthcare, culture, education and history of one of the most desirable places to live and work. Discover the vibrant lifestyle of Dubai and learn more about the healthcare, culture, education and history of one of the most desirable places to live and work.",
+    "url": "https://www.emiratesgroupcareers.com/living-in-dubai/"
+  },
+  "migratedAt": "2026-12-22T16:32:26Z",
+  "designSha": "7ce8ef8061a5",
+  "migrationJsonSha": "842b935bf475",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "b6035ae6e81c",
+  "sourceProposedSha": "2edd6d7ae789",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "archetype source-fidelity gate content-diff 0 red / 0 yellow at 1440 and 360 (stardust/replica/gates/living-in-dubai-*)",
+    "pixel-gate-1440": "aligned 0.11% (unaligned 0.12%), offsets 2px, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-1440/summary.md) [prototype regime]",
+    "pixel-gate-360": "0.02%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-360/summary.md) [prototype regime]",
+    "content-count": "content-diff: 19 (0 structural 🔴) — looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 1 (owner 0, auto 1) · advisory 19 (living-in-dubai-1440-iter3.log)",
+    "media-reconcile": "n/a: no delivered content file yet (content/living-in-dubai.html) — media-reconcile runs in the delivery chain (row C)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /living-in-dubai)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 40,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/commercial/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/corporate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer-services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/engineering/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/information-technology/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pilots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/#all",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.emiratesgroupcareers.com/search-and-apply/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/commercial/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/corporate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer-services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/engineering/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/information-technology/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pilots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/#all",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/help-and-support/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms-and-conditions/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/cookie-policy/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/recruitment-fraud/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "living-in-dubai/index.html",
+  "outputPathDefault": null,
+  "sidecar": "living-in-dubai/_meta.json",
+  "driverVersion": "1"
+}

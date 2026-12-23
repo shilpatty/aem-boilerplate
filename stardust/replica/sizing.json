@@ -1,0 +1,574 @@
+{
+  "containerMaxWidth": "1130px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1130,
+      "via": "fixed",
+      "selector": "#main > section.content.home_top_bjx > div.container.h-t-container",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1100,
+      "via": "fixed",
+      "selector": "div.accordion__container_gCLJ > div.accordion__item_gCLJ > div.accordion__content_gCLJ > div",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1066,
+      "via": "fixed",
+      "selector": "div.container > div.visible-md.visible-lg > p > span",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/working-with-us/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1012,
+      "via": "fixed",
+      "selector": "div.accordion__container_gCLJ > div.accordion__item_gCLJ > div.accordion__content_gCLJ.js_accordion_panel_gCLJ > div",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 983,
+      "via": "fixed",
+      "selector": "div.accordion__container_gCLJ > div.accordion__item_gCLJ > button.accordion__heading_gCLJ.flex > div",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 960,
+      "via": "max-width",
+      "selector": "#tabbedStories_Lifestyle > div.container.container-md",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/living-in-dubai/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 929,
+      "via": "fixed",
+      "selector": "div.container > div.upcoming_sec__chke.letter-spacing-05 > div.upcoming_event-heading.with-apply-cta > div",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 906,
+      "via": "fixed",
+      "selector": "div > div.e-msg > p > span",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 844,
+      "via": "fixed",
+      "selector": "section.content.overflow-hidden > section.countries_marquee_hm.invisible-scrollbar > div.countries_marquee_inner.whitespace-nowrap > aside.cgi_hm.relative",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 787,
+      "via": "fixed",
+      "selector": "div.container > div.row > div.col-sm-12.js_timer > div.open-sans-light.mt-0",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 754,
+      "via": "fixed",
+      "selector": "div.countries_marquee_inner.whitespace-nowrap > aside.cgi_hm.relative > figure.flex.items-center > figcaption.ml-1.relative",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 706,
+      "via": "fixed",
+      "selector": "div.col-sm-12 > div.carousel__HxkZF.js_carousel_HxkZF > div.slick-list.draggable > div.slick-track",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 677,
+      "via": "fixed",
+      "selector": "div.bLorh__carousel_slide.bg-white > div > div.bLorh__carousel_details.cc_events-address-details > a",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 649,
+      "via": "fixed",
+      "selector": "div.container > div.secondary__nav_HxkZF.flex > aside.items-center.flex > ul.nav_dropdown_HxkZF.hidden-sm",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 625,
+      "via": "fixed",
+      "selector": "div.bLorh__carousel_slide.bg-white > div > div.bLorh__carousel_details.cc_events-address-details > a",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 600,
+      "via": "fixed",
+      "selector": "section.content.cc-header > div.container > div.row.items-center > div.cc-header__media",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 575,
+      "via": "max-width",
+      "selector": "#main > section.content.h_insta > aside.container.container-sm",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 550,
+      "via": "fixed",
+      "selector": "#uae-nationals > div.container > div.row.ivc_row > div.col-md-6.ivc_col1",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 513,
+      "via": "max-width",
+      "selector": "#home-search",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 480,
+      "via": "max-width",
+      "selector": "#main > section.content.home_top_bjx > div.container.h-t-container > div.mx-auto.home_txt_ct_bjx",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 442,
+      "via": "fixed",
+      "selector": "div.container.h-t-container > div.mx-auto.home_txt_ct_bjx > p > span",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 416,
+      "via": "fixed",
+      "selector": "div.col-sm-12.js_timer > div.open-sans-light.mt-0 > p > span",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 390,
+      "via": "fixed",
+      "selector": "div.swiper-wrapper > div.swiper-slide.gallery_carousel__item > div > figcaption",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 364,
+      "via": "fixed",
+      "selector": "div.col-sm-12.js_timer > div.open-sans-light.mt-0 > p > span.open-sans-regular",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 338,
+      "via": "fixed",
+      "selector": "div.carousel__HxkZF.js_carousel_HxkZF > div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.relative",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 308,
+      "via": "fixed",
+      "selector": "div.row > div.col-sm-12.js_timer > section.hm_num.js_facts > aside.hm_num_item.cell-1",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 284,
+      "via": "fixed",
+      "selector": "section.content.overflow-hidden > section.countries_marquee_hm.invisible-scrollbar > div.countries_marquee_inner.whitespace-nowrap > aside.cgi_hm.relative",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 255,
+      "via": "fixed",
+      "selector": "section.content.overflow-hidden > section.countries_marquee_hm.invisible-scrollbar > div.countries_marquee_inner.whitespace-nowrap > aside.cgi_hm.relative",
+      "pages": [
+        "https://www.emiratesgroupcareers.com/",
+        "https://www.emiratesgroupcareers.com/working-with-us/",
+        "https://www.emiratesgroupcareers.com/living-in-dubai/",
+        "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+        "https://www.emiratesgroupcareers.com/cabin-crew/"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 0,
+      "selector": "#main > section.content.home_top_bjx",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 1,
+      "selector": "#our_project",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 2,
+      "selector": "#uae-nationals",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 3,
+      "selector": "#numbers",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 4,
+      "selector": "#main > div.overflow-hidden",
+      "px": null
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 5,
+      "selector": "#main > section.content.category_comp_sh",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 6,
+      "selector": "#main > section.content.overflow-hidden",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 7,
+      "selector": "#main > section.content.h_insta",
+      "px": 575
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/",
+      "section": 8,
+      "selector": "#join_us_home",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 0,
+      "selector": "#cabin_crew_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 1,
+      "selector": "#main > section.content.full-faq",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 2,
+      "selector": "#main > section.content.bg-white",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 3,
+      "selector": "#employee_benefits_home",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 4,
+      "selector": "#main > section.video_comp__dlts.text-white",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 5,
+      "selector": "#Daily_life",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 6,
+      "selector": "#Our_initiatives",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 7,
+      "selector": "#main > section.content.awards_hm_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "section": 8,
+      "selector": "#main > section.content.joinus__comp_HxkZF",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "section": 0,
+      "selector": "#main > section.content.home_top_bjx",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "section": 1,
+      "selector": "#main > section.content.bg-white",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "section": 2,
+      "selector": "#main > section.content.helvetica-neue-regular",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "section": 3,
+      "selector": "#main > section.gallery_carousel_comp.js_gallery_carousel_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "section": 4,
+      "selector": "#main > section.content.carousel__comp_rmh",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "section": 5,
+      "selector": "#main > section.content.joinus__comp_HxkZF",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "section": 0,
+      "selector": "#main > section.helvetica-neue-light.secondary__nav_comp_HxkZF",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "section": 1,
+      "selector": "#main > section.content.cc-header",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "section": 2,
+      "selector": "#our_vacancies_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "section": 3,
+      "selector": "#main > section.video_comp__dlts.text-white",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "section": 4,
+      "selector": "#our_people_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "section": 5,
+      "selector": "#main > section.content.joinus__comp_HxkZF",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 0,
+      "selector": "#main > section.helvetica-neue-light.secondary__nav_comp_HxkZF",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 1,
+      "selector": "#main > section.content.cc-header",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 2,
+      "selector": "#best_job_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 3,
+      "selector": "#upcoming_events_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 4,
+      "selector": "#USA_Online_Information_Session",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 5,
+      "selector": "#main > section.dress-code",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 6,
+      "selector": "#training_journey_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 7,
+      "selector": "#pay_benefits_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 8,
+      "selector": "#meet_the_team_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 9,
+      "selector": "#main > section.video_comp__dlts.text-white",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 10,
+      "selector": "#faq_comp",
+      "px": 1130
+    },
+    {
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "section": 11,
+      "selector": "#join_us",
+      "px": 1130
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-22T13:52:23.001Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.emiratesgroupcareers.com/",
+      "https://www.emiratesgroupcareers.com/working-with-us/",
+      "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "https://www.emiratesgroupcareers.com/cabin-crew/"
+    ]
+  }
+}

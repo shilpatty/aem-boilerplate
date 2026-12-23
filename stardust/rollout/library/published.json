@@ -1,0 +1,55 @@
+{
+  "org": "aemcoder",
+  "site": "e64d9d43",
+  "blocks": [
+    "benefit-tabs",
+    "card-carousel",
+    "career-header",
+    "criteria-split",
+    "dress-code",
+    "faq-accordion",
+    "gallery-carousel",
+    "icon-tiles",
+    "image-band",
+    "intro-hero",
+    "joinus-cta-band",
+    "link-tiles",
+    "marquee-strip",
+    "photo-masthead",
+    "quote-split",
+    "recruitment-events",
+    "role-explorer",
+    "secondary-nav",
+    "social-feed",
+    "stats-counter",
+    "story-tabs",
+    "video-feature",
+    "video-split"
+  ],
+  "variants": 35,
+  "templates": [
+    "Airline airport operations",
+    "Cabin crew",
+    "Index",
+    "Living in dubai",
+    "Working with us"
+  ],
+  "pages": [
+    "/airline-airport-operations",
+    "/cabin-crew",
+    "/",
+    "/living-in-dubai",
+    "/working-with-us"
+  ],
+  "rows": [
+    {
+      "title": "Blocks",
+      "path": "https://content.da.live/aemcoder/e64d9d43/library/blocks.json"
+    },
+    {
+      "title": "Templates",
+      "path": "https://content.da.live/aemcoder/e64d9d43/library/templates.json"
+    }
+  ],
+  "at": "2026-12-22T21:06:18.560Z"
+}

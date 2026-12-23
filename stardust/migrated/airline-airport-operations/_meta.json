@@ -1,0 +1,176 @@
+{
+  "slug": "airline-airport-operations",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "joinus-cta-band",
+    "video-feature",
+    "faq-accordion",
+    "career-header",
+    "secondary-nav"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "subnav",
+    "section",
+    "section",
+    "ao-video",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "48701e88aa1f",
+    "footer": "b70e2ad40d38",
+    "css": "50772d793bd1"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Airline &amp; Airport Operations | Emirates Group Careers",
+    "description": "If you'd like a rewarding career with one of the world's largest air services provider, then browse our jobs listings to find a role that's right for you.If you'd like a rewarding career with one of the world's largest air services provider, then browse our jobs listings to find a role that's right for you.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Airline &amp; Airport Operations | Emirates Group Careers",
+    "description": "If you'd like a rewarding career with one of the world's largest air services provider, then browse our jobs listings to find a role that's right for you.If you'd like a rewarding career with one of the world's largest air services provider, then browse our jobs listings to find a role that's right for you.",
+    "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/"
+  },
+  "migratedAt": "2026-12-22T16:32:26Z",
+  "designSha": "7ce8ef8061a5",
+  "migrationJsonSha": "842b935bf475",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "36842431effd",
+  "sourceProposedSha": "7636bb1aa257",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "archetype source-fidelity gate content-diff 0 red / 0 yellow at 1440 and 360 (stardust/replica/gates/airline-airport-operations-*)",
+    "pixel-gate-1440": "aligned 0.20% (unaligned 0.21%), offsets 2px, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-1440/summary.md) [prototype regime]",
+    "pixel-gate-360": "0.45%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-360/summary.md) [prototype regime]",
+    "content-count": "content-diff: 25 (0 structural 🔴) — looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 1 (owner 0, auto 1) · advisory 25 (aao-360-iter3.log)",
+    "media-reconcile": "n/a: no delivered content file yet (content/airline-airport-operations.html) — media-reconcile runs in the delivery chain (row C)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /airline-airport-operations)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 24,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/commercial/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/corporate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer-services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/engineering/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/information-technology/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pilots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/#all",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/commercial/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/corporate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer-services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/engineering/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/information-technology/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pilots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/#all",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/help-and-support/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms-and-conditions/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/cookie-policy/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/recruitment-fraud/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "airline-airport-operations/index.html",
+  "outputPathDefault": null,
+  "sidecar": "airline-airport-operations/_meta.json",
+  "driverVersion": "1"
+}

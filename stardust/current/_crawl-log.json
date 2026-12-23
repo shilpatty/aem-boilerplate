@@ -1,0 +1,441 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 5,
+    "selection": "pages",
+    "source": "pages",
+    "max": 0,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.emiratesgroupcareers.com/favicon/favicon-16x16.png",
+    "file": "assets/favicon.png"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "redirects": [],
+    "notFound": {
+      "url": "https://www.emiratesgroupcareers.com/stardust-404-85df4fc4",
+      "status": 404,
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 5,
+    "pagesWithSameSiteData": 1,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "pagead2.googlesyndication.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "dl",
+          "dma",
+          "dma_cps",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://pagead2.googlesyndication.com/ccm/collect",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/d630075f-06de-4392-8b27-b557e2a29842.json",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "geolocation.onetrust.com",
+        "path": "/cookieconsentpub/v1/geo/location",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_fv",
+          "_nsi",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dma_cps",
+          "dt",
+          "en",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "ir",
+          "ngs",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google-analytics.com/g/collect",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/0195ad0f-9777-7984-9722-e064f8f011e4/en.json",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202607.1.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otFlat.json",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "bf95260fvo.bf.dynatrace.com",
+        "path": "/bf",
+        "query": [
+          "app",
+          "bp",
+          "crc",
+          "en",
+          "end",
+          "flavor",
+          "modifiedSince",
+          "sn",
+          "svrid",
+          "type",
+          "vi"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://bf95260fvo.bf.dynatrace.com/bf",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.emiratesgroupcareers.com",
+        "path": "/api/v1/jobs",
+        "query": [
+          "brand",
+          "category",
+          "location",
+          "title"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.emiratesgroupcareers.com/api/v1/jobs",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.emiratesgroupcareers.com",
+        "path": "/api/v1/jobs-unique-props",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.emiratesgroupcareers.com/api/v1/jobs-unique-props",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "host": "dok.js-cdn.dynatrace.com",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "host": "ajax.googleapis.com",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      },
+      {
+        "host": "www.youtube.com",
+        "pages": 4,
+        "examples": [
+          "working-with-us",
+          "living-in-dubai",
+          "airline-airport-operations"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 5,
+        "examples": [
+          "index",
+          "working-with-us",
+          "living-in-dubai"
+        ]
+      }
+    ],
+    "formTargets": []
+  },
+  "runs": [
+    {
+      "at": "2026-12-22T13:48:13.563Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 5,
+        "selection": "pages",
+        "source": "pages",
+        "max": 0,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.emiratesgroupcareers.com/stardust-404-02d72870",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-22T13:49:37.706Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 5,
+        "selection": "pages",
+        "source": "pages",
+        "max": 0,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.emiratesgroupcareers.com/stardust-404-85df4fc4",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "content record matches screenshot; OneTrust consent banner (fixed, bottom of first viewport) overlays the shot — auto-dismiss missed it, manual click on #onetrust-accept-btn-handler verified to close it; gates pass --consent"
+    },
+    {
+      "slug": "working-with-us",
+      "verdict": "ok",
+      "notes": "content record matches screenshot; OneTrust consent banner (fixed, bottom of first viewport) overlays the shot — auto-dismiss missed it, manual click on #onetrust-accept-btn-handler verified to close it; gates pass --consent"
+    },
+    {
+      "slug": "living-in-dubai",
+      "verdict": "ok",
+      "notes": "content record matches screenshot; OneTrust consent banner (fixed, bottom of first viewport) overlays the shot — auto-dismiss missed it, manual click on #onetrust-accept-btn-handler verified to close it; gates pass --consent; blank band under the hero in the shot (likely scroll-revealed content; headings and body present in record) — confirmed at source-spec capture"
+    },
+    {
+      "slug": "airline-airport-operations",
+      "verdict": "ok",
+      "notes": "content record matches screenshot; OneTrust consent banner (fixed, bottom of first viewport) overlays the shot — auto-dismiss missed it, manual click on #onetrust-accept-btn-handler verified to close it; gates pass --consent"
+    },
+    {
+      "slug": "cabin-crew",
+      "verdict": "ok",
+      "notes": "content record matches screenshot; OneTrust consent banner (fixed, bottom of first viewport) overlays the shot — auto-dismiss missed it, manual click on #onetrust-accept-btn-handler verified to close it; gates pass --consent; long recruitment-events list (25.8k px page) matches record"
+    }
+  ]
+}

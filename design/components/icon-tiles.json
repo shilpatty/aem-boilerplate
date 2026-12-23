@@ -1,0 +1,80 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "icon-tiles",
+  "title": "Icon tiles",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".icon-tiles-head",
+      "description": "centred, max 545px (90% below 992px)"
+    },
+    {
+      "part": "heading",
+      "selector": ".icon-tiles-heading",
+      "description": "authored h2 light 32px (24px below 992px), strong = 400 weight"
+    },
+    {
+      "part": "intro",
+      "selector": ".icon-tiles-intro",
+      "description": "authored light paragraph(s)"
+    },
+    {
+      "part": "track",
+      "selector": ".icon-tiles-track",
+      "description": "3-column grid gap 40/140 from 992px; a two-up swipe row (.3s) below"
+    },
+    {
+      "part": "tile",
+      "selector": ".icon-tiles-item",
+      "description": "icon 40px in a 48px box (38px below 992px), title, text"
+    },
+    {
+      "part": "title",
+      "selector": ".icon-tiles-title",
+      "description": "authored h3 Emirates-Bold 16px/1.1"
+    },
+    {
+      "part": "text",
+      "selector": ".icon-tiles-text",
+      "description": "authored light paragraph #666, inline run"
+    },
+    {
+      "part": "controls",
+      "selector": ".icon-tiles-controls",
+      "description": "progress bar (one segment per position) below 992px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "intro",
+      "type": "text"
+    },
+    {
+      "name": "tiles",
+      "type": "list",
+      "of": [
+        {
+          "name": "icon",
+          "type": "image"
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "text",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

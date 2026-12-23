@@ -1,0 +1,287 @@
+/* social-feed — lifted from stardust/prototypes/index.css (.insta-head, .insta-slider, .insta-post,
+   .insta-controls) + canon.css (.carousel-controls, .carousel-progress); source h_insta.
+   Section style `full-bleed`: the head re-applies the module cap. Mobile-first. */
+.social-feed-head {
+  display: flow-root;
+  width: 100%;
+  max-width: 575px;
+  margin: 0 auto;
+  padding: 0 33px;
+  text-align: center;
+}
+
+.social-feed-heading :is(h1, h2, h3) {
+  margin: 0;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0;
+}
+
+.social-feed-heading :is(strong, b) {
+  font-family: var(--open-sans);
+  font-weight: 400;
+}
+
+.social-feed-intro {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+
+.social-feed-intro p {
+  margin: 0 0 10px;
+}
+
+.social-feed-viewport {
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.social-feed-track {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  touch-action: pan-y;
+  transition: transform 0.5s ease;
+}
+
+.social-feed-post {
+  position: relative;
+  flex: 0 0 auto;
+  width: 285.8px;
+  margin: 0 12.3px;
+  border: solid 0.9px var(--gray-ebebeb);
+  border-radius: var(--radius);
+  background: #fff;
+  letter-spacing: 0;
+}
+
+.social-feed-post figure {
+  margin: 0;
+}
+
+.social-feed-profile {
+  display: flex;
+  padding: 18px 14px 14px;
+}
+
+.social-feed-avatar :is(p, picture) {
+  margin: 0;
+}
+
+.social-feed-avatar img {
+  display: block;
+  width: 34px;
+  height: 34px;
+  border-radius: 100px;
+}
+
+.social-feed-who {
+  margin-left: 10px;
+}
+
+.social-feed-who p {
+  margin: 0;
+}
+
+.social-feed-name p {
+  font-family: var(--open-sans);
+  font-weight: 500;
+  font-size: 12.5px;
+  line-height: 1.38;
+  color: var(--primary-333);
+}
+
+.social-feed-followers p {
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 10.7px;
+  line-height: 1.38;
+}
+
+.social-feed-media {
+  position: relative;
+}
+
+.social-feed-media :is(p, picture) {
+  margin: 0;
+}
+
+.social-feed-media img {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.social-feed-play {
+  position: absolute;
+  top: calc(50% - 5px);
+  left: 50%;
+  width: 69px;
+  height: 69px;
+  padding: 0;
+  border: 0;
+  border-radius: 100px;
+  transform: translate(-50%, -50%);
+  background: url("play-circle.svg") center / contain no-repeat;
+  transition: 0.15s ease-in;
+}
+
+.social-feed-caption {
+  padding: 20px 14px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 14.2px;
+  line-height: 1.38;
+}
+
+.social-feed-caption p {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+/* the post link is the card's invisible overlay */
+.social-feed-link {
+  height: 0;
+}
+
+.social-feed-link p {
+  margin: 0;
+  line-height: 0;
+}
+
+.social-feed-link a:any-link {
+  font-size: 0;
+  color: transparent;
+}
+
+.social-feed-link a:any-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* controls */
+.social-feed-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0;
+  padding-top: 34px;
+}
+
+.social-feed-controls .arrow {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0.5px solid rgb(235 235 235 / 75%);
+  border-radius: 100px;
+  background: #fff;
+  font-size: 14px;
+  color: inherit;
+  cursor: pointer;
+}
+
+.social-feed-controls .arrow-right {
+  order: 1;
+}
+
+.social-feed-controls .arrow[disabled] {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.social-feed-controls .carousel-progress {
+  display: flex;
+  width: 100px;
+  min-width: 100px;
+  height: 2.3px;
+  margin: 0 22px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50px;
+  list-style: none;
+}
+
+.social-feed-controls .carousel-progress li {
+  flex: 1 1 0;
+  margin: 0 5px 0 0;
+  border-radius: 2px;
+  background: #dcdcdc;
+}
+
+.social-feed-controls .carousel-progress li:last-child {
+  margin-right: 0;
+}
+
+@media (width >= 768px) {
+  .social-feed-head {
+    width: 750px;
+    padding: 0 15px;
+  }
+
+  .social-feed-intro {
+    font-size: inherit;
+  }
+
+  .social-feed-post {
+    width: 341.8px;
+    margin: 0 14.4px;
+  }
+
+  .social-feed-controls .carousel-progress {
+    min-width: 170px;
+  }
+}
+
+@media (width >= 992px) {
+  .social-feed-head {
+    width: 970px;
+  }
+
+  .social-feed-heading :is(h1, h2, h3) {
+    font-size: 32px;
+  }
+
+  .social-feed-intro {
+    margin-top: 30px;
+  }
+
+  .social-feed-viewport {
+    margin-top: 50px;
+  }
+
+  .social-feed-controls {
+    margin-top: 60px;
+    padding-top: 8px;
+  }
+
+  .social-feed-controls .arrow {
+    display: flex;
+  }
+
+  .social-feed-controls .carousel-progress {
+    width: 170px;
+    height: 3px;
+  }
+}
+
+@media (width >= 1200px) {
+  .social-feed-head {
+    width: 1130px;
+  }
+}

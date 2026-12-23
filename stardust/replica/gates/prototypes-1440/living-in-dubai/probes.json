@@ -1,0 +1,92 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-22T16:26:26.993Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/living-in-dubai-1440/live-snapshot.json",
+  "capturedAt": "2026-12-22T14:55:03.566Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 15,
+   "textNodes": 80,
+   "controls": 52,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ld-exp-carousel",
+    "path": "div.ld-exp-carousel > div.ld-exp-track > article.ld-exp-item > a.ld-exp-link",
+    "text": "set off on a cultural adventure",
+    "cutMin": 319,
+    "cutMax": 319
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ld-gc-viewport",
+    "path": "div.ld-gc-item > div > div.ld-gc-cap > h3.regular",
+    "text": "the world’s business hub",
+    "cutMin": 9,
+    "cutMax": 9
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ld-gc-viewport",
+    "path": "div > div.ld-gc-cap > div.ld-gc-desc.light > span",
+    "text": "launched in 2023, the dubai economic agenda (d33) sets a bol",
+    "cutMin": 152,
+    "cutMax": 152
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ld-plat-carousel",
+    "path": "article.ld-plat-card > figure > figcaption > h3",
+    "text": "food & drink",
+    "cutMin": 100,
+    "cutMax": 100
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ld-plat-carousel",
+    "path": "figure > figcaption > div.ld-plat-text > p",
+    "text": "choose from hundreds of partners for breakfast, brunch, lunc",
+    "cutMin": 254,
+    "cutMax": 254
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 11,
+   "within": 30,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

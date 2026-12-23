@@ -1,0 +1,127 @@
+
+Content diff @ 1440px (profile "generic", roots: #main, header, footer)
+source side: the live snapshot stardust/replica/gates/index-1440/live-snapshot.json (frozen 2026-12-22T14:20:41.868Z) — no live navigation
+root "#main"
+  source: 202 text nodes — 8 headings, 0 eyebrows, 41 CTAs, 153 body; 63 img
+  build: 186 text nodes — 8 headings, 0 eyebrows, 41 CTAs, 137 body; 63 img
+  editable texts (outermost h*/p/ul/ol): source 19 / build 19
+  attributes (placeholder/aria-label/title): source 1 / build 22; icons: source 19 / build 28
+root "header"
+  source: 15 text nodes — 0 headings, 0 eyebrows, 15 CTAs, 0 body; 0 img
+  build: 15 text nodes — 0 headings, 0 eyebrows, 15 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 2; icons: source 2 / build 2
+root "footer"
+  source: 22 text nodes — 0 headings, 0 eyebrows, 20 CTAs, 2 body; 0 img
+  build: 22 text nodes — 0 headings, 0 eyebrows, 20 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 7 / build 11; icons: source 8 / build 8
+
+Findings: 106 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 106
+  🟡 MISSING BODY [#main]: source body "0"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "0"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "0"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "5"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "+"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "0"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "+"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "7"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "0"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "+"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "4"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "2"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "1"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "1"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main]: source body "9,187,691 followers"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#main]: build body "9,187,656 followers" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <div> aria-label="120,000+" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <div> aria-label="45+" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <div> aria-label="170+" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Instagram post" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [#main]: source inline svg 0 0 30 30 / 1 shape(s) (20×20) at "find your next move" is at "search" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [#main]: source inline svg #CloseIcon (0×0) at "find your next move" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main]: source inline svg no viewBox / 3 shape(s) (0×0) at "find your next move" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main]: source image 274302029_677310773422320_7417261505438316328_n.jpg (34×34) at "emirates 9,187,691 followers" is at "emirates 9,187,656 followers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "airline & airport operations" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "corporate" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "information technology" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "cabin crew" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "customer services" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "pilots" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "commercial" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "engineering" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 8×9) at "uae nationals" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image avatar.jpg (34×34) at "emirates 9,187,656 followers" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image avatar.jpg (34×34) at "emirates 9,187,656 followers" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image avatar.jpg (34×34) at "emirates 9,187,656 followers" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image avatar.jpg (34×34) at "emirates 9,187,656 followers" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build image avatar.jpg (34×34) at "emirates 9,187,656 followers" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F149 (iconography, 14×16) at "previous" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 14×16) at "next" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Careers" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="About" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Group" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <a> aria-label="Emirates Group Careers" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [footer]: source inline svg 0 0 270 137 / 4 shape(s) (112×57) at "/" is at "emirates group careers" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.

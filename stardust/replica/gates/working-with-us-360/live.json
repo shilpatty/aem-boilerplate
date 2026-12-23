@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+  "width": 360,
+  "at": "2026-12-22T15:02:57.224Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-22T15:02:57.224Z",
+    "height": 6164
+  }
+}

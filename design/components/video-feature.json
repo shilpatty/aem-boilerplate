@@ -1,0 +1,59 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "video-feature",
+  "title": "Video feature",
+  "properties": [
+    {
+      "name": "poster",
+      "type": "image"
+    },
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "video",
+      "type": "link"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".video-feature-media",
+      "description": "full-bleed cover image with 40% black scrim; second image = mobile"
+    },
+    {
+      "part": "quote",
+      "selector": ".video-feature-quote",
+      "description": "authored quote, 32/16px"
+    },
+    {
+      "part": "name",
+      "selector": ".video-feature-name",
+      "description": "authored caption, 10px letter-spacing 4px"
+    },
+    {
+      "part": "play",
+      "selector": ".video-feature-play a",
+      "description": "authored video link rendered as a 69px play glyph"
+    },
+    {
+      "part": "ring",
+      "selector": ".video-feature-thumb",
+      "description": "ring: hollow 45px circle (3px, 5px from 992px, translucent) before the quote; band inset 15px r8 below 768px"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "ring",
+      "class": "ring"
+    }
+  ]
+}

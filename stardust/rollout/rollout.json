@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-22T16:34:18.909Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.emiratesgroupcareers.com/",
+    "da": {
+      "org": "aemcoder",
+      "site": "e64d9d43",
+      "ref": "main"
+    },
+    "liveHost": "main--e64d9d43--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 5,
+    "discovered": 5,
+    "capped": false,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-12-22T21:04:32.128Z",
+    "pages": {
+      "total": 5,
+      "verified": 5,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 8,
+      "converted": 0,
+      "pending": 8
+    },
+    "verifyFailures": 0
+  }
+}

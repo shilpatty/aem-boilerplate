@@ -1,7 +1,50 @@
-/* Hanken Grotesk is loaded via Google Fonts in head.html */
+/* Brand faces, self-hosted as captured (register R-01). Loaded by loadFonts(). */
+@font-face {
+  font-family: "Open Sans";
+  src: url("../fonts/opensans-regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
-/* Weights: 400 (body), 500 (medium/nav), 600 (semi-bold/buttons), 700-800 (bold/headings) */
+@font-face {
+  font-family: "Open Sans";
+  src: url("../fonts/opensans-semibold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
 
-/* Nuffield Health's proprietary "Nuffield" typeface is not publicly hosted.
-   Hanken Grotesk is used as the closest free humanist sans-serif match for
-   both headings and body text. */
+@font-face {
+  font-family: "Open Sans Light";
+  src: url("../fonts/opensans-light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* proprietary (Emirates) — see fonts/LICENSING.md */
+@font-face {
+  font-family: Emirates-Light;
+  src: url("../fonts/emirates-light.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Emirates-Bold;
+  src: url("../fonts/emirates-bold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* icon font (glyph classes: i.icon in styles.css) */
+@font-face {
+  font-family: iconography;
+  src: url("../fonts/iconography.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}

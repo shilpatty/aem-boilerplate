@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+  "width": 360,
+  "at": "2026-12-22T16:07:17.376Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-22T16:07:17.376Z",
+    "height": 27776
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "a": "stardust/replica/gates/all-1440/index/origin.png",
+  "b": "stardust/replica/gates/all-1440/index/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5968,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 47683,
+  "pct": 0.56,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/index/diff.png",
+  "masks": [
+    {
+      "yA": 3932,
+      "h": 96,
+      "yB": 3932
+    }
+  ],
+  "maskedRows": 96,
+  "textPct": 2.95,
+  "textBoxes": 142,
+  "textPixels": 525687,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.7
+    },
+    {
+      "y0": 5500,
+      "y1": 5968,
+      "pct": 0.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.56,
+    "differingPixels": 47123,
+    "compared": {
+      "width": 1440,
+      "height": 5873,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 5411,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 5786,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 2,
+    "insertedRows": 1,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 5500,
+        "y1": 5968,
+        "pct": 0.2,
+        "unaligned": 0.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/index/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 60,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.11%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e64d9d43--aemcoder.aem.live/",
+    "key": {
+      "v": 3,
+      "build": "https://main--e64d9d43--aemcoder.aem.live/",
+      "source": "https://www.emiratesgroupcareers.com/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "bab09a6da8ebbe68",
+      "options": "f1a7d182a4692c38",
+      "reference": "821f0cb9eb2699bb",
+      "archetype": "db50cf5e20f8f589",
+      "captures": "a233e0a71b2b5582",
+      "instruments": "5014c7b0f991df80",
+      "page content": "4a23ddea4658a288",
+      "shared code": "04e3a7c03641f869",
+      "block card-carousel": "60010bee11be0c3d",
+      "block faq-accordion": "7f55eb6e9942db54",
+      "block image-band": "21f9c3cb287c1b7e",
+      "block intro-hero": "9aaad1f061813f2a",
+      "block joinus-cta-band": "627dd11845fcbe91",
+      "block link-tiles": "5ff4147bbfa6e2eb",
+      "block marquee-strip": "c6b69b99ced19ac1",
+      "block social-feed": "ffdd036757678de1",
+      "block stats-counter": "cf966f57c2db6730",
+      "block video-split": "a8f6b6e4721a0a83"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 6,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 114,
+          "textNodes": 182,
+          "controls": 82,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.marquee-strip-track",
+            "path": "figcaption > div.marquee-strip-title > p > a",
+            "text": "united states of america",
+            "cutMin": 96,
+            "cutMax": 96
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.marquee-strip-track",
+            "path": "figcaption > div.marquee-strip-title > p > a",
+            "text": "united states of america",
+            "cutMin": 96,
+            "cutMax": 96
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p",
+            "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+            "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p",
+            "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+            "text": "each flight is a team effort, and everyone plays their part.",
+            "cutMin": 8,
+            "cutMax": 8
+          }
+        ],
+        "origin": {
+          "textClipped": 6,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 88,
+          "textNodes": 185,
+          "controls": 66,
+          "total": 6
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 30,
+          "within": 47,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T21:00:33.180Z"
+  }
+}

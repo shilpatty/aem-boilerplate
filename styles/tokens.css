@@ -1,0 +1,54 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --primary-222: #222222;
+  --primary-333: #333333;
+  --primary-444: #444444;
+  --primary-666: #666666;
+  --primary-blue: #375aed;
+  --primary-red: #d71921;
+  --secondary-red: #c60c30;
+  --text-888: #888888;
+  --gray-f9f9f9: #f9f9f9;
+  --gray-ebebeb: #ebebeb;
+  --gray-footer: #f2f2f2;
+  --background-color: #ffffff;
+  --open-sans: "Open Sans", open-sans-fallback, arial, "Liberation Sans", sans-serif;
+  --open-sans-light: "Open Sans Light", "Open Sans", open-sans-light-fallback, arial, "Liberation Sans", sans-serif;
+  --box-shadow-regular: 0px 4px 30px rgb(96 96 96 / 0.1);
+  --radius: 8px;
+  --container: 970px;
+  --section-pad: 35px;
+  --nav-height: 72px;
+  --color-text: var(--primary-444);
+  --color-background: var(--background-color);
+  --color-primary: var(--primary-red);
+  --color-on-primary: var(--background-color);
+  --color-link: var(--primary-444);
+  --rounded-primary: var(--radius);
+  --spacing-2xs: 4px;
+  --spacing-xs: 8px;
+  --spacing-s: 10px;
+  --spacing-m: 15px;
+  --spacing-l: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 21px;
+  --spacing-3xl: 24px;
+  --components-button-primary-backgroundColor: var(--color-primary);
+  --components-button-primary-textColor: var(--color-on-primary);
+  --components-button-primary-rounded: var(--radius);
+  --components-button-primary-padding: 0px 30px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --section-pad: 70px;
+  }
+}
+
+@media (width >= 992px) {
+  :root {
+    --container: 1130px;
+    --nav-height: 108px;
+  }
+}

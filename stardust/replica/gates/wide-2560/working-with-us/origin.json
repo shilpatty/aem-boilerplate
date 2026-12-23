@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/working-with-us",
+    "capturedAt": "2026-12-22T20:17:34.951Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/wide-2560/working-with-us/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-22T20:26:15.933Z"
+}

@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.emiratesgroupcareers.com/working-with-us/ (live side from cache stardust/replica/gates/working-with-us-1440/chrome-live.json, probed 2026-12-22T14:43:43.380Z — delete the file to re-probe)
+  build: http://localhost:8791/working-with-us-proposed.html
+
+■ header: ✓ parity — 5 paired of 5/5 texts, 1/1 icons
+  region live:  section#support-hero.hero.smaller — auto-detected (no usable <header> landmark), box 0,0 1440×108; selector #support-hero
+  region build: section#support-hero.site-top — auto-detected (no usable <header> landmark), box 0,0 1440×108; selector #support-hero
+
+■ footer: ✓ parity — 22 paired of 22/22 texts, 5/5 icons
+  region live:  footer.helvetica-neue-light — outermost <footer>, box 0,6357 1440×614; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,6357 1440×614; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

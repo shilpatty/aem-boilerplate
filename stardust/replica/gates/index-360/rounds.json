@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-22T14:22:24.570Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-22T14:26:42.374Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-22T14:32:30.436Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-22T14:36:58.438Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "iter3 failed only on chrome-parity header (stardust/replica/gates/index-360/chrome-parity-iter3.txt): the frozen live snapshot holds the header in its post-scroll .out state (off-canvas) while the build header was at rest; at-rest parity is quiet (stardust/replica/gates/index-chrome-rest/chrome-parity-360.json). Header state machine now cloned from live scripts.js (150 ms interval + rAF); this round also serves as the required post-motion pixel re-run.",
+          "at": "2026-12-22T14:34:03.185Z",
+          "counted": 3
+        },
+        {
+          "decision": "accept-residual",
+          "reason": "iter4: every pass-bar item met (content 0 red/0 nothing-lost, visual 0 flags, pixel aligned PASS, |dh|<=1, clipped 0, units PASS, overflow ok, header/footer crops PASS, header contract PASS); gate exit 2 comes only from chrome-parity header vs the frozen live snapshot, which records the live header in its post-settle .out state (off-canvas) while the build probe measures at rest — instrument asymmetry; at-rest parity evidence stardust/replica/gates/index-chrome-rest/chrome-parity-360.json (1440 quiet; 360 one a11y aria-label on the menu button).",
+          "at": "2026-12-22T14:38:02.627Z",
+          "counted": 4
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-22T18-38-15-784Z",
+          "at": "2026-12-22T18:39:38.636Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-22T19-12-36-183Z",
+          "at": "2026-12-22T19:14:48.929Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T19-20-26-356Z",
+          "at": "2026-12-22T19:21:28.919Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T19-26-26-859Z",
+          "at": "2026-12-22T19:27:29.913Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T20-01-42-517Z",
+          "at": "2026-12-22T20:03:57.472Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T20-22-59-041Z",
+          "at": "2026-12-22T20:25:14.634Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T20-49-27-290Z",
+          "at": "2026-12-22T20:52:00.953Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T21-01-24-220Z",
+          "at": "2026-12-22T21:03:41.282Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

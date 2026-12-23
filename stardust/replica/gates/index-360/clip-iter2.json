@@ -1,0 +1,1048 @@
+{
+ "url": "http://localhost:8791/index-proposed.html",
+ "at": "2026-12-22T14:26:39.399Z",
+ "width": 360,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 5538,
+ "pageW": 360,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 1,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 11,
+  "offPage": 109,
+  "textNodes": 173,
+  "controls": 48,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 16,
+   "path": "article.event-card > figure > figcaption > h3",
+   "text": "pilots",
+   "clipper": "div.card-carousel",
+   "rect": {
+    "l": 312,
+    "t": 946,
+    "r": 361,
+    "b": 970,
+    "w": 49,
+    "h": 24
+   },
+   "clip": {
+    "l": 15,
+    "t": 762,
+    "r": 345,
+    "b": 1163,
+    "w": 330,
+    "h": 401
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 201,
+   "path": "article.event-card > figure > figcaption > p",
+   "text": "find out what it means to fly with emirates, get to know our",
+   "clipper": "div.card-carousel",
+   "rect": {
+    "l": 312,
+    "t": 985,
+    "r": 546,
+    "b": 1004,
+    "w": 234,
+    "h": 19
+   },
+   "clip": {
+    "l": 15,
+    "t": 762,
+    "r": 345,
+    "b": 1163,
+    "w": 330,
+    "h": 401
+   },
+   "lines": 4
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 217,
+   "path": "figure > figcaption > p > a.btn-find",
+   "text": "view events",
+   "clipper": "div.card-carousel",
+   "rect": {
+    "l": 296,
+    "t": 1093,
+    "r": 562,
+    "b": 1143,
+    "w": 266,
+    "h": 50
+   },
+   "clip": {
+    "l": 15,
+    "t": 762,
+    "r": 345,
+    "b": 1163,
+    "w": 330,
+    "h": 401
+   }
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 264,
+   "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+   "text": "cabin crew",
+   "clipper": "div.roles-viewport",
+   "rect": {
+    "l": 330,
+    "t": 3064,
+    "r": 624,
+    "b": 3127,
+    "w": 295,
+    "h": 63
+   },
+   "clip": {
+    "l": 0,
+    "t": 3039,
+    "r": 360,
+    "b": 3289,
+    "w": 360,
+    "h": 250
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 60,
+   "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+   "text": "cabin crew",
+   "clipper": "div.roles-viewport",
+   "rect": {
+    "l": 346,
+    "t": 3086,
+    "r": 420,
+    "b": 3105,
+    "w": 74,
+    "h": 19
+   },
+   "clip": {
+    "l": 0,
+    "t": 3039,
+    "r": 360,
+    "b": 3289,
+    "w": 360,
+    "h": 250
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 264,
+   "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+   "text": "customer services",
+   "clipper": "div.roles-viewport",
+   "rect": {
+    "l": 330,
+    "t": 3145,
+    "r": 624,
+    "b": 3208,
+    "w": 295,
+    "h": 63
+   },
+   "clip": {
+    "l": 0,
+    "t": 3039,
+    "r": 360,
+    "b": 3289,
+    "w": 360,
+    "h": 250
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 106,
+   "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+   "text": "customer services",
+   "clipper": "div.roles-viewport",
+   "rect": {
+    "l": 346,
+    "t": 3167,
+    "r": 466,
+    "b": 3186,
+    "w": 121,
+    "h": 19
+   },
+   "clip": {
+    "l": 0,
+    "t": 3039,
+    "r": 360,
+    "b": 3289,
+    "w": 360,
+    "h": 250
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 264,
+   "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+   "text": "pilots",
+   "clipper": "div.roles-viewport",
+   "rect": {
+    "l": 330,
+    "t": 3226,
+    "r": 624,
+    "b": 3289,
+    "w": 295,
+    "h": 63
+   },
+   "clip": {
+    "l": 0,
+    "t": 3039,
+    "r": 360,
+    "b": 3289,
+    "w": 360,
+    "h": 250
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 21,
+   "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+   "text": "pilots",
+   "clipper": "div.roles-viewport",
+   "rect": {
+    "l": 346,
+    "t": 3248,
+    "r": 381,
+    "b": 3267,
+    "w": 36,
+    "h": 19
+   },
+   "clip": {
+    "l": 0,
+    "t": 3039,
+    "r": 360,
+    "b": 3289,
+    "w": 360,
+    "h": 250
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 222,
+   "path": "div.country > figure > figcaption > span.title",
+   "text": "united kingdom of great britain and northern ireland",
+   "clipper": "div.marquee",
+   "rect": {
+    "l": 79,
+    "t": 3475,
+    "r": 582,
+    "b": 3502,
+    "w": 503,
+    "h": 27
+   },
+   "clip": {
+    "l": 0,
+    "t": 3458,
+    "r": 360,
+    "b": 3522,
+    "w": 360,
+    "h": 64
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 5,
+   "path": "article.insta-post > figure > figcaption.light > div.clamp",
+   "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+   "clipper": "div.clamp",
+   "rect": {
+    "l": 27,
+    "t": 4172,
+    "r": 277,
+    "b": 4191,
+    "w": 250,
+    "h": 19
+   },
+   "clip": {
+    "l": 27,
+    "t": 4172,
+    "r": 283,
+    "b": 4250,
+    "w": 256,
+    "h": 78
+   },
+   "lines": 9
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 207,
+   "path": "article.insta-post > figure > figcaption.light > div.clamp",
+   "text": "welcome onboard, @allblacks 🖤✈️ from the scrum to the skies",
+   "clipper": "div.clamp",
+   "rect": {
+    "l": 338,
+    "t": 4172,
+    "r": 567,
+    "b": 4191,
+    "w": 229,
+    "h": 19
+   },
+   "clip": {
+    "l": 338,
+    "t": 4172,
+    "r": 594,
+    "b": 4250,
+    "w": 256,
+    "h": 78
+   },
+   "lines": 4
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 68,
+   "y": 123,
+   "w": 224,
+   "h": 33
+  },
+  {
+   "x": 101,
+   "y": 157,
+   "w": 158,
+   "h": 33
+  },
+  {
+   "x": 58,
+   "y": 206,
+   "w": 244,
+   "h": 14
+  },
+  {
+   "x": 68,
+   "y": 244,
+   "w": 224,
+   "h": 22
+  },
+  {
+   "x": 74,
+   "y": 270,
+   "w": 213,
+   "h": 22
+  },
+  {
+   "x": 58,
+   "y": 296,
+   "w": 244,
+   "h": 22
+  },
+  {
+   "x": 84,
+   "y": 322,
+   "w": 193,
+   "h": 22
+  },
+  {
+   "x": 15,
+   "y": 668,
+   "w": 126,
+   "h": 22
+  },
+  {
+   "x": 141,
+   "y": 668,
+   "w": 182,
+   "h": 22
+  },
+  {
+   "x": 15,
+   "y": 694,
+   "w": 52,
+   "h": 22
+  },
+  {
+   "x": 31,
+   "y": 946,
+   "w": 98,
+   "h": 24
+  },
+  {
+   "x": 31,
+   "y": 985,
+   "w": 214,
+   "h": 19
+  },
+  {
+   "x": 31,
+   "y": 1010,
+   "w": 227,
+   "h": 19
+  },
+  {
+   "x": 31,
+   "y": 1035,
+   "w": 233,
+   "h": 19
+  },
+  {
+   "x": 31,
+   "y": 1060,
+   "w": 163,
+   "h": 19
+  },
+  {
+   "x": 107,
+   "y": 1107,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 312,
+   "y": 946,
+   "w": 49,
+   "h": 24
+  },
+  {
+   "x": 312,
+   "y": 985,
+   "w": 234,
+   "h": 19
+  },
+  {
+   "x": 312,
+   "y": 1010,
+   "w": 219,
+   "h": 19
+  },
+  {
+   "x": 312,
+   "y": 1035,
+   "w": 210,
+   "h": 19
+  },
+  {
+   "x": 312,
+   "y": 1060,
+   "w": 172,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1272,
+   "w": 239,
+   "h": 22
+  },
+  {
+   "x": 15,
+   "y": 1315,
+   "w": 289,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1341,
+   "w": 300,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1367,
+   "w": 301,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1393,
+   "w": 329,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1419,
+   "w": 306,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1445,
+   "w": 314,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1471,
+   "w": 298,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1497,
+   "w": 39,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 1547,
+   "w": 96,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 2003,
+   "w": 273,
+   "h": 24
+  },
+  {
+   "x": 293,
+   "y": 2003,
+   "w": 30,
+   "h": 24
+  },
+  {
+   "x": 15,
+   "y": 2029,
+   "w": 277,
+   "h": 24
+  },
+  {
+   "x": 52,
+   "y": 2084,
+   "w": 19,
+   "h": 43
+  },
+  {
+   "x": 71,
+   "y": 2084,
+   "w": 8,
+   "h": 43
+  },
+  {
+   "x": 79,
+   "y": 2084,
+   "w": 19,
+   "h": 43
+  },
+  {
+   "x": 98,
+   "y": 2084,
+   "w": 19,
+   "h": 43
+  },
+  {
+   "x": 117,
+   "y": 2084,
+   "w": 19,
+   "h": 43
+  },
+  {
+   "x": 136,
+   "y": 2084,
+   "w": 19,
+   "h": 43
+  },
+  {
+   "x": 15,
+   "y": 2162,
+   "w": 151,
+   "h": 14
+  },
+  {
+   "x": 15,
+   "y": 2199,
+   "w": 300,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 2221,
+   "w": 308,
+   "h": 19
+  },
+  {
+   "x": 52,
+   "y": 2284,
+   "w": 19,
+   "h": 43
+  },
+  {
+   "x": 15,
+   "y": 2362,
+   "w": 126,
+   "h": 14
+  },
+  {
+   "x": 15,
+   "y": 2399,
+   "w": 326,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 2421,
+   "w": 321,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 2443,
+   "w": 97,
+   "h": 19
+  },
+  {
+   "x": 52,
+   "y": 2506,
+   "w": 19,
+   "h": 43
+  },
+  {
+   "x": 71,
+   "y": 2506,
+   "w": 19,
+   "h": 43
+  },
+  {
+   "x": 15,
+   "y": 2584,
+   "w": 126,
+   "h": 14
+  },
+  {
+   "x": 15,
+   "y": 2621,
+   "w": 289,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 2643,
+   "w": 271,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 2665,
+   "w": 312,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 2687,
+   "w": 32,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 3015,
+   "w": 188,
+   "h": 24
+  },
+  {
+   "x": 33,
+   "y": 3086,
+   "w": 182,
+   "h": 19
+  },
+  {
+   "x": 33,
+   "y": 3167,
+   "w": 66,
+   "h": 19
+  },
+  {
+   "x": 33,
+   "y": 3248,
+   "w": 156,
+   "h": 19
+  },
+  {
+   "x": 346,
+   "y": 3086,
+   "w": 74,
+   "h": 19
+  },
+  {
+   "x": 346,
+   "y": 3167,
+   "w": 121,
+   "h": 19
+  },
+  {
+   "x": 346,
+   "y": 3248,
+   "w": 36,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 3407,
+   "w": 109,
+   "h": 24
+  },
+  {
+   "x": 124,
+   "y": 3407,
+   "w": 146,
+   "h": 24
+  },
+  {
+   "x": 79,
+   "y": 3475,
+   "w": 503,
+   "h": 27
+  },
+  {
+   "x": 116,
+   "y": 3592,
+   "w": 54,
+   "h": 24
+  },
+  {
+   "x": 170,
+   "y": 3592,
+   "w": 74,
+   "h": 24
+  },
+  {
+   "x": 52,
+   "y": 3635,
+   "w": 257,
+   "h": 19
+  },
+  {
+   "x": 37,
+   "y": 3659,
+   "w": 286,
+   "h": 19
+  },
+  {
+   "x": 93,
+   "y": 3683,
+   "w": 175,
+   "h": 19
+  },
+  {
+   "x": 71,
+   "y": 3754,
+   "w": 51,
+   "h": 17
+  },
+  {
+   "x": 71,
+   "y": 3771,
+   "w": 97,
+   "h": 14
+  },
+  {
+   "x": 27,
+   "y": 4172,
+   "w": 250,
+   "h": 19
+  },
+  {
+   "x": 27,
+   "y": 4192,
+   "w": 244,
+   "h": 19
+  },
+  {
+   "x": 27,
+   "y": 4211,
+   "w": 226,
+   "h": 19
+  },
+  {
+   "x": 27,
+   "y": 4231,
+   "w": 196,
+   "h": 19
+  },
+  {
+   "x": 338,
+   "y": 4172,
+   "w": 229,
+   "h": 19
+  },
+  {
+   "x": 338,
+   "y": 4192,
+   "w": 205,
+   "h": 19
+  },
+  {
+   "x": 338,
+   "y": 4211,
+   "w": 224,
+   "h": 19
+  },
+  {
+   "x": 338,
+   "y": 4231,
+   "w": 218,
+   "h": 19
+  },
+  {
+   "x": 65,
+   "y": 4378,
+   "w": 131,
+   "h": 24
+  },
+  {
+   "x": 196,
+   "y": 4378,
+   "w": 100,
+   "h": 24
+  },
+  {
+   "x": 35,
+   "y": 4412,
+   "w": 290,
+   "h": 19
+  },
+  {
+   "x": 91,
+   "y": 4436,
+   "w": 178,
+   "h": 19
+  },
+  {
+   "x": 110,
+   "y": 4499,
+   "w": 141,
+   "h": 22
+  },
+  {
+   "x": 15,
+   "y": 4603,
+   "w": 196,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4639,
+   "w": 79,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4675,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4711,
+   "w": 71,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4747,
+   "w": 129,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4783,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4819,
+   "w": 167,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4855,
+   "w": 39,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4891,
+   "w": 99,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4958,
+   "w": 112,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 4994,
+   "w": 103,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5030,
+   "w": 125,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5066,
+   "w": 99,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5102,
+   "w": 78,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5138,
+   "w": 98,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5174,
+   "w": 36,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5241,
+   "w": 153,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5277,
+   "w": 95,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5313,
+   "w": 92,
+   "h": 19
+  },
+  {
+   "x": 15,
+   "y": 5349,
+   "w": 130,
+   "h": 19
+  },
+  {
+   "x": 118,
+   "y": 5463,
+   "w": 172,
+   "h": 17
+  },
+  {
+   "x": 118,
+   "y": 5484,
+   "w": 115,
+   "h": 17
+  }
+ ],
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.roles-viewport",
+   "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+   "text": "cabin crew",
+   "cutMin": 264,
+   "cutMax": 264
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.roles-viewport",
+   "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+   "text": "cabin crew",
+   "cutMin": 21,
+   "cutMax": 106
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel",
+   "path": "article.event-card > figure > figcaption > h3",
+   "text": "pilots",
+   "cutMin": 16,
+   "cutMax": 16
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel",
+   "path": "article.event-card > figure > figcaption > p",
+   "text": "find out what it means to fly with emirates, get to know our",
+   "cutMin": 201,
+   "cutMax": 201
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel",
+   "path": "figure > figcaption > p > a.btn-find",
+   "text": "view events",
+   "cutMin": 217,
+   "cutMax": 217
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.marquee",
+   "path": "div.country > figure > figcaption > span.title",
+   "text": "united kingdom of great britain and northern ireland",
+   "cutMin": 222,
+   "cutMax": 222
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.clamp",
+   "path": "article.insta-post > figure > figcaption.light > div.clamp",
+   "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.clamp",
+   "path": "article.insta-post > figure > figcaption.light > div.clamp",
+   "text": "welcome onboard, @allblacks 🖤✈️ from the scrum to the skies",
+   "cutMin": 207,
+   "cutMax": 207
+  }
+ ],
+ "tier": "chrome"
+}

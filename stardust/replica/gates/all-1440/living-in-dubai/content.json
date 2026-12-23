@@ -1,0 +1,4624 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-22T21:00:49.231Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/living-in-dubai-1440/live-snapshot.json",
+   "capturedAt": "2026-12-22T14:55:03.566Z",
+   "contentHash": "sha256:03ff2ce93fad322a9fbf0f91300ced26b464b6124a8818664342f61247440ddb"
+  }
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+  "at": "2026-12-22T14:55:03.566Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 6299,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.global-nav > div.logo > a",
+    "x": 170,
+    "y": -77,
+    "w": 91,
+    "h": 46,
+    "n": 9,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.gtm_mainnav_links",
+    "x": 558,
+    "y": -65,
+    "w": 127,
+    "h": 24,
+    "n": 20,
+    "text": "working with us",
+    "href": "/working-with-us/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.active.gtm_mainnav_links",
+    "x": 713,
+    "y": -65,
+    "w": 117,
+    "h": 24,
+    "n": 22,
+    "text": "living in dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.gtm_mainnav_links",
+    "x": 859,
+    "y": -65,
+    "w": 79,
+    "h": 24,
+    "n": 24,
+    "text": "careers",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.gtm_mainnav_links",
+    "x": 966,
+    "y": -65,
+    "w": 112,
+    "h": 24,
+    "n": 49,
+    "text": "uae nationals",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.btn.btn-primary",
+    "x": 1120,
+    "y": -76,
+    "w": 150,
+    "h": 44,
+    "n": 51,
+    "text": "login",
+    "href": "/careersmarketplace/Login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.home_top_bjx > div.container.h-t-container > h1.open-sans-regular._head",
+    "x": 167,
+    "y": 194,
+    "w": 1105,
+    "h": 56,
+    "n": 58,
+    "level": 1,
+    "text": "welcome to your new home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.home_top_bjx > div.container.h-t-container > p.helvetica-neue-bold.md:medium",
+    "x": 170,
+    "y": 260,
+    "w": 1100,
+    "h": 28,
+    "n": 59,
+    "text": "LIVING IN DUBAI"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.h-t-container > div.mx-auto.home_txt_ct_bjx > p",
+    "x": 480,
+    "y": 304,
+    "w": 480,
+    "h": 56,
+    "n": 61,
+    "text": "Calling the dynamic city of Dubai your home is just one of the many benefits of "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media_container__dlts.zindex--1 > picture > img.responsive-img.h-full",
+    "x": -115,
+    "y": 320,
+    "w": 1670,
+    "h": 900,
+    "n": 71,
+    "text": "become a part - top banner",
+    "file": "img4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content__dlts.no_con > div.absolute.zindex-2 > button.btn_play__HxkZF.radius-100",
+    "x": 685,
+    "y": 803,
+    "w": 69,
+    "h": 69,
+    "n": 76,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-gallery-inner.relative > div.h-gallery-left.js_gallery_left_yc > img",
+    "x": -141,
+    "y": 482,
+    "w": 257,
+    "h": 366,
+    "n": 79,
+    "text": "become a part - top banner",
+    "file": "dune-dashing-520x740px"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-gallery-inner.relative > div.h-gallery-left.js_gallery_left_yc > img",
+    "x": 148,
+    "y": 420,
+    "w": 257,
+    "h": 257,
+    "n": 81,
+    "text": "become a part - top banner",
+    "file": "img2"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-gallery-inner.relative > div.h-gallery-left.js_gallery_left_yc > img",
+    "x": 148,
+    "y": 709,
+    "w": 257,
+    "h": 257,
+    "n": 82,
+    "text": "become a part - top banner",
+    "file": "img3"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-gallery-inner.relative > div.h-gallery-right.js_gallery_right_yc > img",
+    "x": 1035,
+    "y": 420,
+    "w": 257,
+    "h": 131,
+    "n": 85,
+    "text": "become a part - top banner",
+    "file": "img5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-gallery-inner.relative > div.h-gallery-right.js_gallery_right_yc > img",
+    "x": 1035,
+    "y": 583,
+    "w": 257,
+    "h": 320,
+    "n": 86,
+    "text": "become a part - top banner",
+    "file": "img6"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-gallery-inner.relative > div.h-gallery-right.js_gallery_right_yc > img",
+    "x": 1324,
+    "y": 482,
+    "w": 257,
+    "h": 366,
+    "n": 88,
+    "text": "become a part - top banner",
+    "file": "burj-al-arab-520x740px"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.bg-white > div.container > h2.text-center.open-sans-light",
+    "x": 170,
+    "y": 2190,
+    "w": 1100,
+    "h": 28,
+    "n": 92,
+    "level": 2,
+    "text": "what to expect in dubai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h2.text-center.open-sans-light > span > p",
+    "x": 170,
+    "y": 2190,
+    "w": 1100,
+    "h": 28,
+    "n": 94,
+    "text": "in Dubai"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ",
+    "x": 369,
+    "y": 2258,
+    "w": 94,
+    "h": 52,
+    "n": 98,
+    "text": "lifestyle"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ",
+    "x": 480,
+    "y": 2258,
+    "w": 81,
+    "h": 52,
+    "n": 99,
+    "text": "school"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ",
+    "x": 578,
+    "y": 2258,
+    "w": 120,
+    "h": 52,
+    "n": 100,
+    "text": "health care"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ",
+    "x": 715,
+    "y": 2258,
+    "w": 86,
+    "h": 52,
+    "n": 101,
+    "text": "history"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ",
+    "x": 817,
+    "y": 2258,
+    "w": 151,
+    "h": 52,
+    "n": 102,
+    "text": "exploring dubai"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tabs__container_gCLJ.text-center > div.container > button.btn__tabs_gCLJ.js_btn_tabs_gCLJ",
+    "x": 984,
+    "y": 2258,
+    "w": 87,
+    "h": 52,
+    "n": 103,
+    "text": "culture"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.relative.content-before > picture > img.responsive-img.lazyloading",
+    "x": 255,
+    "y": 2390,
+    "w": 392,
+    "h": 582,
+    "n": 113,
+    "text": "what to expect in dubai",
+    "file": "lifestyle"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container-md > div.tabbed-col > h3.h4_hm.helvetica-neue-regular",
+    "x": 731,
+    "y": 2557,
+    "w": 450,
+    "h": 26,
+    "n": 120,
+    "level": 3,
+    "text": "lifestyle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container-md > div.tabbed-col > div.mt-8",
+    "x": 731,
+    "y": 2599,
+    "w": 450,
+    "h": 196,
+    "n": 121,
+    "text": "Ranked as one of the safest and most desirable places to live, Dubai is also a g"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.helvetica-neue-regular > div.container > h2.h4_hm.open-sans-regular",
+    "x": 170,
+    "y": 3112,
+    "w": 1100,
+    "h": 39,
+    "n": 215,
+    "level": 2,
+    "text": "things to do in your new home city"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.helvetica-neue-regular > div.container > a.helvetica-neue-light.text-14",
+    "x": 170,
+    "y": 3164,
+    "w": 54,
+    "h": 19,
+    "n": 216,
+    "text": "see all",
+    "href": "/ae/english/dubai/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.relative.content-after > picture > img.responsive-img.ls-is-cached",
+    "x": 170,
+    "y": 3216,
+    "w": 519,
+    "h": 322,
+    "n": 228,
+    "text": "things to do in your new home city",
+    "file": "03-w520x323-1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.relative.content-after > figcaption.absolute.left-0 > h3.text-8.mb-0",
+    "x": 193,
+    "y": 3462,
+    "w": 279,
+    "h": 9,
+    "n": 230,
+    "level": 3,
+    "text": "experience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption.absolute.left-0 > div.text-18.mt-6 > p",
+    "x": 193,
+    "y": 3481,
+    "w": 279,
+    "h": 24,
+    "n": 233,
+    "text": "Do what you enjoy most"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.relative.content-after > picture > img.responsive-img.ls-is-cached",
+    "x": 705,
+    "y": 3216,
+    "w": 519,
+    "h": 322,
+    "n": 241,
+    "text": "things to do in your new home city",
+    "file": "02-w520x323-1"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.relative.content-after > picture > img.responsive-img.ls-is-cached",
+    "x": 1240,
+    "y": 3216,
+    "w": 519,
+    "h": 322,
+    "n": 255,
+    "text": "things to do in your new home city",
+    "file": "05-w520x323-1"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative > div.container.relative > button.iconography.iconography-chevron-right",
+    "x": 1210,
+    "y": 3348,
+    "w": 40,
+    "h": 40,
+    "n": 278,
+    "text": ""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.gallery_row > div.col-md-5.col-lg-6 > h2.open-sans-light.h1__gCLJ",
+    "x": 170,
+    "y": 4036,
+    "w": 450,
+    "h": 110,
+    "n": 295,
+    "level": 2,
+    "text": "initiatives and achievements"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-md-5.col-lg-6 > h2.open-sans-light.h1__gCLJ > span.open-sans-regular",
+    "x": 170,
+    "y": 4036,
+    "w": 267,
+    "h": 55,
+    "n": 296,
+    "text": "Initiatives and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.gallery_row > div.col-md-5.col-lg-6 > div.open-sans-light.lh-24",
+    "x": 170,
+    "y": 4166,
+    "w": 450,
+    "h": 24,
+    "n": 297,
+    "text": "Making life in Dubai even better"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-md-5.col-lg-6 > div.gc_control_container > button.iconography.iconography-chevron-left",
+    "x": 170,
+    "y": 4215,
+    "w": 34,
+    "h": 34,
+    "n": 299,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-md-5.col-lg-6 > div.gc_control_container > button.iconography.iconography-chevron-right",
+    "x": 216,
+    "y": 4215,
+    "w": 34,
+    "h": 34,
+    "n": 300,
+    "text": "next slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img._img",
+    "x": 720,
+    "y": 3747,
+    "w": 450,
+    "h": 450,
+    "n": 311,
+    "text": "initiatives and achievements",
+    "file": "trax-4436-5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > figcaption > h3.title.text-20",
+    "x": 720,
+    "y": 4225,
+    "w": 390,
+    "h": 24,
+    "n": 313,
+    "level": 3,
+    "text": "2026 is the \"year of family\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.description.open-sans-light > span",
+    "x": 720,
+    "y": 4268,
+    "w": 385,
+    "h": 196,
+    "n": 315,
+    "text": "As HH Sheikh Mohamed bin Zayed Al Nahyan once said, the future of the UAE begins"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.swiper-slide.gallery_carousel__item > div.content-action-link.mt-8 > a.find-out-more",
+    "x": 720,
+    "y": 4515,
+    "w": 99,
+    "h": 19,
+    "n": 318,
+    "text": "find out more",
+    "href": "/en/2026"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img._img",
+    "x": 1202,
+    "y": 3747,
+    "w": 450,
+    "h": 450,
+    "n": 325,
+    "text": "initiatives and achievements",
+    "file": "trax-4436-7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > figcaption > h3.title.text-20",
+    "x": 1202,
+    "y": 4225,
+    "w": 390,
+    "h": 24,
+    "n": 327,
+    "level": 3,
+    "text": "the world’s business hub"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.description.open-sans-light > span",
+    "x": 1202,
+    "y": 4268,
+    "w": 390,
+    "h": 196,
+    "n": 329,
+    "text": "Launched in 2023, the Dubai Economic Agenda (D33) sets a bold course for Dubai t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.swiper-slide.gallery_carousel__item > div.content-action-link.mt-8 > a.find-out-more",
+    "x": 1202,
+    "y": 4515,
+    "w": 99,
+    "h": 19,
+    "n": 332,
+    "text": "find out more",
+    "href": "/en/why-dubai/d33-agenda"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12 > h2.open-sans-regular.h2__HxkZF",
+    "x": 170,
+    "y": 4719,
+    "w": 1100,
+    "h": 39,
+    "n": 354,
+    "level": 2,
+    "text": "emirates platinum programme"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-md-9.p-0 > p.open-sans-light.text-16",
+    "x": 170,
+    "y": 4774,
+    "w": 825,
+    "h": 56,
+    "n": 357,
+    "text": "Emirates Platinum is the official privilege programme for Emirates Group employe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img.w-full.object-fit-cover",
+    "x": 170,
+    "y": 4884,
+    "w": 334,
+    "h": 185,
+    "n": 366,
+    "text": "emirates platinum programme",
+    "file": "automobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption > h3.helvetica-neue-regular.lh-157",
+    "x": 194,
+    "y": 5093,
+    "w": 286,
+    "h": 28,
+    "n": 368,
+    "level": 3,
+    "text": "automotive"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.multiline-ellipsis._2-lines > p",
+    "x": 194,
+    "y": 5131,
+    "w": 286,
+    "h": 50,
+    "n": 371,
+    "text": "Car servicing, tyres & batteries, new car purchase or car rental."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img.w-full.object-fit-cover",
+    "x": 524,
+    "y": 4884,
+    "w": 334,
+    "h": 185,
+    "n": 378,
+    "text": "emirates platinum programme",
+    "file": "education-and-learning"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption > h3.helvetica-neue-regular.lh-157",
+    "x": 548,
+    "y": 5093,
+    "w": 286,
+    "h": 28,
+    "n": 380,
+    "level": 3,
+    "text": "education & learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.multiline-ellipsis._2-lines > p",
+    "x": 548,
+    "y": 5131,
+    "w": 286,
+    "h": 50,
+    "n": 383,
+    "text": "Choose from nurseries, schools, universities or classes across the UAE."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img.w-full.object-fit-cover",
+    "x": 879,
+    "y": 4884,
+    "w": 334,
+    "h": 185,
+    "n": 390,
+    "text": "emirates platinum programme",
+    "file": "fashion"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption > h3.helvetica-neue-regular.lh-157",
+    "x": 903,
+    "y": 5093,
+    "w": 286,
+    "h": 28,
+    "n": 392,
+    "level": 3,
+    "text": "fashion"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.multiline-ellipsis._2-lines > p",
+    "x": 903,
+    "y": 5131,
+    "w": 286,
+    "h": 50,
+    "n": 395,
+    "text": "Get discounts on jewellery, clothing, footwear, handbags and many more."
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img.w-full.object-fit-cover",
+    "x": 1233,
+    "y": 4884,
+    "w": 334,
+    "h": 185,
+    "n": 402,
+    "text": "emirates platinum programme",
+    "file": "food-and-drink"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption > h3.helvetica-neue-regular.lh-157",
+    "x": 1257,
+    "y": 5093,
+    "w": 286,
+    "h": 28,
+    "n": 404,
+    "level": 3,
+    "text": "food & drink"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.multiline-ellipsis._2-lines > p",
+    "x": 1257,
+    "y": 5131,
+    "w": 286,
+    "h": 50,
+    "n": 407,
+    "text": "Choose from hundreds of partners for breakfast, brunch, lunch and dinner."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-sm-12 > div.bLorh__carousel_controls.carousel_controls__HxkZF > button.iconography.iconography-chevron-left",
+    "x": 581,
+    "y": 5265,
+    "w": 34,
+    "h": 34,
+    "n": 458,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-sm-12 > div.bLorh__carousel_controls.carousel_controls__HxkZF > button.iconography.iconography-chevron-right",
+    "x": 825,
+    "y": 5265,
+    "w": 34,
+    "h": 34,
+    "n": 459,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li.slick-active > button",
+    "x": 635,
+    "y": 5279,
+    "w": 28,
+    "h": 5,
+    "n": 462,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 663,
+    "y": 5279,
+    "w": 28,
+    "h": 5,
+    "n": 464,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 692,
+    "y": 5279,
+    "w": 28,
+    "h": 5,
+    "n": 466,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 720,
+    "y": 5279,
+    "w": 28,
+    "h": 5,
+    "n": 468,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 748,
+    "y": 5279,
+    "w": 28,
+    "h": 5,
+    "n": 470,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 777,
+    "y": 5279,
+    "w": 28,
+    "h": 5,
+    "n": 472,
+    "text": ""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > h2.h1__gCLJ._large",
+    "x": 170,
+    "y": 5455,
+    "w": 1100,
+    "h": 48,
+    "n": 477,
+    "level": 2,
+    "text": "join us in dubai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-sm-12.text-center > h2.h1__gCLJ._large > span",
+    "x": 569,
+    "y": 5451,
+    "w": 303,
+    "h": 55,
+    "n": 478,
+    "text": "Join us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > p",
+    "x": 435,
+    "y": 5519,
+    "w": 570,
+    "h": 24,
+    "n": 480,
+    "text": "Take the first step toward an exciting and rewarding career with us."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > a.btn.btn-primary",
+    "x": 582,
+    "y": 5575,
+    "w": 276,
+    "h": 40,
+    "n": 481,
+    "text": "see all vacancies",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5743,
+    "w": 196,
+    "h": 14,
+    "n": 489,
+    "text": "airline & airport operations",
+    "href": "/airline-airport-operations/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5781,
+    "w": 79,
+    "h": 14,
+    "n": 491,
+    "text": "cabin crew",
+    "href": "/cabin-crew/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5819,
+    "w": 83,
+    "h": 14,
+    "n": 493,
+    "text": "commercial",
+    "href": "/commercial/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5857,
+    "w": 71,
+    "h": 14,
+    "n": 495,
+    "text": "corporate",
+    "href": "/corporate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5895,
+    "w": 129,
+    "h": 14,
+    "n": 497,
+    "text": "customer services",
+    "href": "/customer-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5933,
+    "w": 83,
+    "h": 14,
+    "n": 499,
+    "text": "engineering",
+    "href": "/engineering/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5971,
+    "w": 167,
+    "h": 14,
+    "n": 501,
+    "text": "information technology",
+    "href": "/information-technology/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 6009,
+    "w": 39,
+    "h": 14,
+    "n": 503,
+    "text": "pilots",
+    "href": "/pilots/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 6047,
+    "w": 99,
+    "h": 14,
+    "n": 505,
+    "text": "uae nationals",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 537,
+    "y": 5743,
+    "w": 112,
+    "h": 14,
+    "n": 512,
+    "text": "working with us",
+    "href": "/working-with-us/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 537,
+    "y": 5781,
+    "w": 103,
+    "h": 14,
+    "n": 514,
+    "text": "living in dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 537,
+    "y": 5819,
+    "w": 125,
+    "h": 14,
+    "n": 516,
+    "text": "all open positions",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5739,
+    "w": 121,
+    "h": 18,
+    "n": 521,
+    "text": "emirates.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5777,
+    "w": 100,
+    "h": 18,
+    "n": 524,
+    "text": "dnata.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5815,
+    "w": 119,
+    "h": 18,
+    "n": 527,
+    "text": "media centre",
+    "href": "/media-centre/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5857,
+    "w": 36,
+    "h": 14,
+    "n": 530,
+    "text": "faqs",
+    "href": "/help-and-support/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5895,
+    "w": 153,
+    "h": 14,
+    "n": 534,
+    "text": "terms and conditions",
+    "href": "/terms-and-conditions/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5933,
+    "w": 95,
+    "h": 14,
+    "n": 536,
+    "text": "privacy policy",
+    "href": "/privacy-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5971,
+    "w": 92,
+    "h": 14,
+    "n": 538,
+    "text": "cookie policy",
+    "href": "/cookie-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 6009,
+    "w": 130,
+    "h": 14,
+    "n": 540,
+    "text": "recruitment fraud",
+    "href": "/recruitment-fraud/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 903,
+    "y": 6119,
+    "w": 38,
+    "h": 38,
+    "n": 543,
+    "text": "facebook",
+    "href": "/Emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 956,
+    "y": 6119,
+    "w": 38,
+    "h": 38,
+    "n": 547,
+    "text": "twitter",
+    "href": "/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 1009,
+    "y": 6119,
+    "w": 38,
+    "h": 38,
+    "n": 551,
+    "text": "linkedin",
+    "href": "/company/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 1062,
+    "y": 6119,
+    "w": 38,
+    "h": 38,
+    "n": 555,
+    "text": "instagram",
+    "href": "/emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-sm-6 > div.logo.footer__logo > a",
+    "x": 170,
+    "y": 6192,
+    "w": 112,
+    "h": 57,
+    "n": 561,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-sm-6 > div.logo.footer__logo > span.copyrights",
+    "x": 317,
+    "y": 6228,
+    "w": 291,
+    "h": 21,
+    "n": 563,
+    "text": "© 2026 The Emirates Group."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 4,
+    "offPage": 14,
+    "textNodes": 80,
+    "controls": 54,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.swiper.js_gallery_carousel",
+     "path": "div.swiper-slide.gallery_carousel__item > div > figcaption > h3.title.text-20",
+     "text": "the world’s business hub",
+     "cutMin": 9,
+     "cutMax": 9
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.swiper.js_gallery_carousel",
+     "path": "div > figcaption > div.description.open-sans-light > span",
+     "text": "launched in 2023, the dubai economic agenda (d33) sets a bol",
+     "cutMin": 152,
+     "cutMax": 152
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.slick-list.draggable",
+     "path": "aside.carousel__item_HxkZF.relative > figure > figcaption > h3.helvetica-neue-regular.lh-157",
+     "text": "food & drink",
+     "cutMin": 101,
+     "cutMax": 101
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.multiline-ellipsis._2-lines",
+     "path": "figure > figcaption > div.multiline-ellipsis._2-lines > p",
+     "text": "choose from hundreds of partners for breakfast, brunch, lunc",
+     "cutMin": 255,
+     "cutMax": 255
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--e64d9d43--aemcoder.aem.live/living-in-dubai/",
+  "at": "2026-12-22T21:00:49.145Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 15502,
+  "root": "main",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-text > div.intro-hero-title > h1#welcome-to-your-new-home",
+    "x": 166,
+    "y": 194,
+    "w": 1107,
+    "h": 56,
+    "level": 1,
+    "text": "welcome to your new home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-text > div.intro-hero-eyebrow > p",
+    "x": 170,
+    "y": 260,
+    "w": 1100,
+    "h": 28,
+    "text": "LIVING IN DUBAI"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-text > div.intro-hero-body > p",
+    "x": 480,
+    "y": 304,
+    "w": 480,
+    "h": 56,
+    "text": "Calling the dynamic city of Dubai your home is just one of the many benefits of "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-video-media > picture > img",
+    "x": -115,
+    "y": 320,
+    "w": 1670,
+    "h": 900,
+    "text": "become a part - top banner",
+    "file": "media_1bf71b2b985f3df0ee94b55b6079316e6d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-play > p > a",
+    "x": 686,
+    "y": 803,
+    "w": 69,
+    "h": 69,
+    "text": "https://www.youtube.com/watch?v=l-kqsjiqp5c",
+    "href": "/watch"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-col.intro-hero-col-left > picture > img",
+    "x": -150,
+    "y": 482,
+    "w": 257,
+    "h": 366,
+    "text": "become a part - top banner",
+    "file": "media_1ae32f5d0363d93d92e11269b79d8bd391"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 139,
+    "y": 420,
+    "w": 257,
+    "h": 257,
+    "text": "become a part - top banner",
+    "file": "media_1b3478765c0e7ed43bfe3e9156dd23defb"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 139,
+    "y": 709,
+    "w": 257,
+    "h": 257,
+    "text": "become a part - top banner",
+    "file": "media_1c16dccde88d527975e7616ae23c79caae"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 1044,
+    "y": 420,
+    "w": 257,
+    "h": 131,
+    "text": "become a part - top banner",
+    "file": "media_1c24cb5df709ec05eb056a4a9b27a498ba"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 1044,
+    "y": 583,
+    "w": 257,
+    "h": 320,
+    "text": "become a part - top banner",
+    "file": "media_129ce3e8c2db75c147bf2b1e9db4b559a7"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-col.intro-hero-col-right > picture > img",
+    "x": 1333,
+    "y": 482,
+    "w": 257,
+    "h": 366,
+    "text": "become a part - top banner",
+    "file": "media_187e2d0e40f2d73b1d5e5a732ea42a7f3e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h2#what-to-expect-in-dubai",
+    "x": 170,
+    "y": 2190,
+    "w": 1100,
+    "h": 28,
+    "level": 2,
+    "text": "what to expect in dubai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h2#what-to-expect-in-dubai > strong",
+    "x": 170,
+    "y": 2187,
+    "w": 169,
+    "h": 33,
+    "text": "What to expect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 2231,
+    "w": 62,
+    "h": 22,
+    "text": "lifestyle",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 2266,
+    "w": 453,
+    "h": 672,
+    "text": "what to expect in dubai",
+    "file": "media_1a499a0347999a135d549c9a164aa7e34f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#lifestyle",
+    "x": 170,
+    "y": 2938,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "lifestyle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 2976,
+    "w": 1100,
+    "h": 84,
+    "text": "Ranked as one of the safest and most desirable places to live, Dubai is also a g"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 3073,
+    "w": 52,
+    "h": 22,
+    "text": "school",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 3108,
+    "w": 453,
+    "h": 672,
+    "text": "what to expect in dubai",
+    "file": "media_16ebd8bb7d30dc2230b6f9a374c86002e8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#school",
+    "x": 170,
+    "y": 3780,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "school"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 3818,
+    "w": 1100,
+    "h": 112,
+    "text": "While you work, you won’t have to worry about your children’s education. There a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 3943,
+    "w": 90,
+    "h": 22,
+    "text": "health care",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 3978,
+    "w": 453,
+    "h": 672,
+    "text": "what to expect in dubai",
+    "file": "media_18efa1384e78277e308cd0a20b0bc888fd"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#health-care",
+    "x": 170,
+    "y": 4650,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "health care"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 4688,
+    "w": 1100,
+    "h": 56,
+    "text": "Dubai has some of the best medical professionals, hospitals and clinics, and Emi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 4757,
+    "w": 52,
+    "h": 22,
+    "text": "history",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 4792,
+    "w": 453,
+    "h": 672,
+    "text": "what to expect in dubai",
+    "file": "media_1ad5aa52d2c3ee884db517776dcc4e41fa"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#history",
+    "x": 170,
+    "y": 5464,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "history"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 5502,
+    "w": 1100,
+    "h": 84,
+    "text": "Dubai traces back its history to a small but thriving fishing village along the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 5599,
+    "w": 119,
+    "h": 22,
+    "text": "exploring dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 5634,
+    "w": 453,
+    "h": 672,
+    "text": "what to expect in dubai",
+    "file": "media_10a065ce7e12d9e2824c7b07705d737e51"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#exploring-dubai",
+    "x": 170,
+    "y": 6306,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "exploring dubai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 6344,
+    "w": 1100,
+    "h": 84,
+    "text": "Whether you’re into history, urban exploration, outdoor adventures or water spor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 6441,
+    "w": 54,
+    "h": 22,
+    "text": "culture",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 6476,
+    "w": 453,
+    "h": 672,
+    "text": "what to expect in dubai",
+    "file": "media_116549f899c158580c7905d88fa38391ee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#culture",
+    "x": 170,
+    "y": 7148,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "culture"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 7186,
+    "w": 1100,
+    "h": 112,
+    "text": "Immerse yourself in Dubai’s history, culture and traditions along the Dubai Cree"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h2#things-to-do-in-your-new-home-city",
+    "x": 170,
+    "y": 7448,
+    "w": 1100,
+    "h": 28,
+    "level": 2,
+    "text": "things to do in your new home city"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 7489,
+    "w": 52,
+    "h": 22,
+    "text": "see all",
+    "href": "/ae/english/dubai/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 7524,
+    "w": 520,
+    "h": 323,
+    "text": "things to do in your new home city",
+    "file": "media_1e047ca252296d5732c722ff76ecc10a8f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 7857,
+    "w": 313,
+    "h": 207,
+    "text": "things to do in your new home city",
+    "file": "media_10a94a18ad0f72ec28c8aa69cf7cc65970"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#experience",
+    "x": 170,
+    "y": 8074,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 8115,
+    "w": 180,
+    "h": 22,
+    "text": "do what you enjoy most",
+    "href": "/ae/english/dubai/explore/outdoor-and-adventure/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 8150,
+    "w": 520,
+    "h": 323,
+    "text": "things to do in your new home city",
+    "file": "media_18090a2da144004be08b5c84f894190b8a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 8483,
+    "w": 313,
+    "h": 207,
+    "text": "things to do in your new home city",
+    "file": "media_1ec53fb9e6ada5772f15c4be05851add1e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#discover",
+    "x": 170,
+    "y": 8700,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "discover"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 8741,
+    "w": 189,
+    "h": 22,
+    "text": "taste the world's flavours",
+    "href": "/ae/english/dubai/explore/food-and-drinks/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 8776,
+    "w": 520,
+    "h": 323,
+    "text": "things to do in your new home city",
+    "file": "media_136cd426c1e53e76de46eb8eac7ccdca2f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 9109,
+    "w": 313,
+    "h": 207,
+    "text": "things to do in your new home city",
+    "file": "media_16673877b2f55981a261848d431595a2af"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#learn",
+    "x": 170,
+    "y": 9326,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "learn"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 9367,
+    "w": 225,
+    "h": 22,
+    "text": "set off on a cultural adventure",
+    "href": "/ae/english/dubai/explore/culture/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 9402,
+    "w": 520,
+    "h": 323,
+    "text": "things to do in your new home city",
+    "file": "media_192e1d841b3fcfd1d90d44c278893fc886"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 9735,
+    "w": 313,
+    "h": 207,
+    "text": "things to do in your new home city",
+    "file": "media_1b9243a60446523af9bba2195f185bde16"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#explore",
+    "x": 170,
+    "y": 9952,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 9993,
+    "w": 164,
+    "h": 22,
+    "text": "find the extraordinary",
+    "href": "/ae/english/dubai/explore/entertainment/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h2#initiatives-and-achievements",
+    "x": 170,
+    "y": 10168,
+    "w": 1100,
+    "h": 28,
+    "level": 2,
+    "text": "initiatives and achievements"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h2#initiatives-and-achievements > strong",
+    "x": 170,
+    "y": 10165,
+    "w": 155,
+    "h": 33,
+    "text": "Initiatives and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 10206,
+    "w": 1100,
+    "h": 28,
+    "text": "Making life in Dubai even better"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 10244,
+    "w": 600,
+    "h": 600,
+    "text": "initiatives and achievements",
+    "file": "media_19f6a704d86eb6ff31ca6f208d6979d70c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#is-the-year-of-family",
+    "x": 170,
+    "y": 10844,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "2026 is the \"year of family\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 10882,
+    "w": 1100,
+    "h": 84,
+    "text": "As HH Sheikh Mohamed bin Zayed Al Nahyan once said, the future of the UAE begins"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 10979,
+    "w": 104,
+    "h": 22,
+    "text": "find out more",
+    "href": "/en/2026"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 11014,
+    "w": 600,
+    "h": 600,
+    "text": "initiatives and achievements",
+    "file": "media_15f838d0d656949b47238fcaa7e78cb64d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#the-worlds-business-hub",
+    "x": 170,
+    "y": 11614,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "the world’s business hub"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 11652,
+    "w": 1100,
+    "h": 84,
+    "text": "Launched in 2023, the Dubai Economic Agenda (D33) sets a bold course for Dubai t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 11749,
+    "w": 104,
+    "h": 22,
+    "text": "find out more",
+    "href": "/en/why-dubai/d33-agenda"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 11784,
+    "w": 600,
+    "h": 600,
+    "text": "initiatives and achievements",
+    "file": "media_15648f2436411a24626790710657ff5e1f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#dubai-tourism",
+    "x": 170,
+    "y": 12384,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "dubai tourism"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 12422,
+    "w": 1100,
+    "h": 84,
+    "text": "Eclectic entertainment options. The world’s best cuisines all in one place. And "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a",
+    "x": 170,
+    "y": 12519,
+    "w": 104,
+    "h": 22,
+    "text": "find out more",
+    "href": "/TravelersChoice"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h2#emirates-platinum-programme",
+    "x": 170,
+    "y": 12694,
+    "w": 1100,
+    "h": 28,
+    "level": 2,
+    "text": "emirates platinum programme"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 12732,
+    "w": 1100,
+    "h": 56,
+    "text": "Emirates Platinum is the official privilege programme for Emirates Group employe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 12798,
+    "w": 332,
+    "h": 211,
+    "text": "emirates platinum programme",
+    "file": "media_1b93e29142b8279e4960acf02c4769e4d5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#automotive",
+    "x": 170,
+    "y": 13009,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "automotive"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 13047,
+    "w": 1100,
+    "h": 28,
+    "text": "Car servicing, tyres & batteries, new car purchase or car rental."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 13085,
+    "w": 332,
+    "h": 221,
+    "text": "emirates platinum programme",
+    "file": "media_112552739736c84269245a520a627d948d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#education--learning",
+    "x": 170,
+    "y": 13306,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "education & learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 13344,
+    "w": 1100,
+    "h": 28,
+    "text": "Choose from nurseries, schools, universities or classes across the UAE."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 13382,
+    "w": 331,
+    "h": 220,
+    "text": "emirates platinum programme",
+    "file": "media_11f9d178282d38fd6a62221024cecf5e08"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#fashion",
+    "x": 170,
+    "y": 13602,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "fashion"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 13640,
+    "w": 1100,
+    "h": 28,
+    "text": "Get discounts on jewellery, clothing, footwear, handbags and many more."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 13678,
+    "w": 333,
+    "h": 246,
+    "text": "emirates platinum programme",
+    "file": "media_1b875f9ee2046ef16b5f8c91d710645921"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#food--drink",
+    "x": 170,
+    "y": 13924,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "food & drink"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 13962,
+    "w": 1100,
+    "h": 28,
+    "text": "Choose from hundreds of partners for breakfast, brunch, lunch and dinner."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 14000,
+    "w": 331,
+    "h": 223,
+    "text": "emirates platinum programme",
+    "file": "media_10d5086d49de40d85586f48d30bd45c73e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#leisure",
+    "x": 170,
+    "y": 14223,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "leisure"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 14261,
+    "w": 1100,
+    "h": 28,
+    "text": "Golf, parks, indoor activities and fun for the entire family across the UAE."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 14299,
+    "w": 332,
+    "h": 198,
+    "text": "emirates platinum programme",
+    "file": "media_17d86213bd001188b7f4176ad1c0c59b08"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#mind--body",
+    "x": 170,
+    "y": 14497,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "mind & body"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 14535,
+    "w": 1100,
+    "h": 28,
+    "text": "Keeping healthy & fit with hundreds of partners across different specialities."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 14573,
+    "w": 333,
+    "h": 221,
+    "text": "emirates platinum programme",
+    "file": "media_17e20bc15239cfe3c3baf40eeb5180de5e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#services",
+    "x": 170,
+    "y": 14794,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 14832,
+    "w": 1100,
+    "h": 28,
+    "text": "Pets, housekeeping, laundry, moving services and many more."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": 170,
+    "y": 14870,
+    "w": 331,
+    "h": 220,
+    "text": "emirates platinum programme",
+    "file": "media_1cc8b03e4bf6855ef501f12d5d4038b340"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h3#shopping",
+    "x": 170,
+    "y": 15090,
+    "w": 1100,
+    "h": 28,
+    "level": 3,
+    "text": "shopping"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 15128,
+    "w": 1100,
+    "h": 28,
+    "text": "Specialty stores, flowers delivery, books, gadgets, furniture and more."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > h2#join-us-in-dubai",
+    "x": 170,
+    "y": 15306,
+    "w": 1100,
+    "h": 28,
+    "level": 2,
+    "text": "join us in dubai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h2#join-us-in-dubai > strong",
+    "x": 257,
+    "y": 15303,
+    "w": 93,
+    "h": 33,
+    "text": "in Dubai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 170,
+    "y": 15344,
+    "w": 1100,
+    "h": 28,
+    "text": "Take the first step toward an exciting and rewarding career with us."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p.button-wrapper > a.button.primary",
+    "x": 170,
+    "y": 15382,
+    "w": 276,
+    "h": 40,
+    "text": "see all vacancies",
+    "href": "/search-and-apply/"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 67,
+    "controls": 16,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "welcome to your new home",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 2,
+    "image": 5
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 2
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "what to expect in dubai",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 6,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MOVED BUTTON",
+    "MOVED BUTTON",
+    "MOVED BUTTON",
+    "MOVED BUTTON",
+    "MOVED BUTTON"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "lifestyle",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "things to do in your new home city",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "experience",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 6,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 6,
+   "heading": "initiatives and achievements",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 7,
+   "heading": "2026 is the \"year of family\"",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "the world’s business hub",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "emirates platinum programme",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 3
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "automotive",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "education & learning",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "fashion",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 8,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 13,
+   "heading": "join us in dubai",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"previous slide\" in band \"initiatives and achievements\" (origin y 4215) not on the served page",
+   "band": 6,
+   "n": 1,
+   "text": "previous slide"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"next slide\" in band \"initiatives and achievements\" (origin y 4215) not on the served page",
+   "band": 6,
+   "n": 1,
+   "text": "next slide"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"school\" (y 3780) has no origin heading",
+   "text": "school"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"health care\" (y 4650) has no origin heading",
+   "text": "health care"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"history\" (y 5464) has no origin heading",
+   "text": "history"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"exploring dubai\" (y 6306) has no origin heading",
+   "text": "exploring dubai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"culture\" (y 7148) has no origin heading",
+   "text": "culture"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"discover\" (y 8700) has no origin heading",
+   "text": "discover"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"learn\" (y 9326) has no origin heading",
+   "text": "learn"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"explore\" (y 9952) has no origin heading",
+   "text": "explore"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"dubai tourism\" (y 12384) has no origin heading",
+   "text": "dubai tourism"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"food & drink\" (y 13924) has no origin heading",
+   "text": "food & drink"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"leisure\" (y 14223) has no origin heading",
+   "text": "leisure"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"mind & body\" (y 14497) has no origin heading",
+   "text": "mind & body"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"services\" (y 14794) has no origin heading",
+   "text": "services"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"shopping\" (y 15090) has no origin heading",
+   "text": "shopping"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.youtube.com/watch?v=l-kqsjiqp5c\" served in band \"welcome to your new home\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "https://www.youtube.com/watch?v=l-kqsjiqp5c"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED BUTTON",
+   "msg": "\"school\" short in band \"what to expect in dubai\" but visible elsewhere on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "school"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED BUTTON",
+   "msg": "\"health care\" short in band \"what to expect in dubai\" but visible elsewhere on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "health care"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED BUTTON",
+   "msg": "\"history\" short in band \"what to expect in dubai\" but visible elsewhere on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "history"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED BUTTON",
+   "msg": "\"exploring dubai\" short in band \"what to expect in dubai\" but visible elsewhere on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "exploring dubai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED BUTTON",
+   "msg": "\"culture\" short in band \"what to expect in dubai\" but visible elsewhere on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "culture"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"lifestyle\": 1 origin → 6 served visible",
+   "band": 3,
+   "origin": 1,
+   "eds": 6,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"lifestyle\": 0 origin → 5 served visible",
+   "band": 3,
+   "origin": 0,
+   "eds": 5,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"do what you enjoy most\" served in band \"experience\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "do what you enjoy most"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"taste the world's flavours\" served in band \"experience\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "taste the world's flavours"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"set off on a cultural adventure\" served in band \"experience\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "set off on a cultural adventure"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"find the extraordinary\" served in band \"experience\", no origin link or button",
+   "band": 5,
+   "n": 1,
+   "text": "find the extraordinary"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"experience\": 2 origin → 6 served visible",
+   "band": 5,
+   "origin": 2,
+   "eds": 6,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"fashion\": 0 origin → 5 served visible",
+   "band": 12,
+   "origin": 0,
+   "eds": 5,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 14,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 5,
+  "missingButtons": 2,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 4,
+  "findings": 30,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 558,
+    "y": -64,
+    "w": 127,
+    "h": 22
+   },
+   {
+    "x": 713,
+    "y": -64,
+    "w": 117,
+    "h": 22
+   },
+   {
+    "x": 859,
+    "y": -64,
+    "w": 61,
+    "h": 22
+   },
+   {
+    "x": 966,
+    "y": -64,
+    "w": 112,
+    "h": 22
+   },
+   {
+    "x": 1173,
+    "y": -64,
+    "w": 43,
+    "h": 22
+   },
+   {
+    "x": 451,
+    "y": 194,
+    "w": 538,
+    "h": 55
+   },
+   {
+    "x": 606,
+    "y": 264,
+    "w": 228,
+    "h": 19
+   },
+   {
+    "x": 492,
+    "y": 307,
+    "w": 457,
+    "h": 22
+   },
+   {
+    "x": 527,
+    "y": 335,
+    "w": 387,
+    "h": 22
+   },
+   {
+    "x": 494,
+    "y": 2176,
+    "w": 288,
+    "h": 55
+   },
+   {
+    "x": 782,
+    "y": 2176,
+    "w": 164,
+    "h": 55
+   },
+   {
+    "x": 385,
+    "y": 2274,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 496,
+    "y": 2274,
+    "w": 49,
+    "h": 19
+   },
+   {
+    "x": 594,
+    "y": 2274,
+    "w": 88,
+    "h": 19
+   },
+   {
+    "x": 731,
+    "y": 2274,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 833,
+    "y": 2274,
+    "w": 119,
+    "h": 19
+   },
+   {
+    "x": 1000,
+    "y": 2274,
+    "w": 55,
+    "h": 19
+   },
+   {
+    "x": 731,
+    "y": 2553,
+    "w": 96,
+    "h": 33
+   },
+   {
+    "x": 731,
+    "y": 2602,
+    "w": 437,
+    "h": 22
+   },
+   {
+    "x": 731,
+    "y": 2630,
+    "w": 434,
+    "h": 22
+   },
+   {
+    "x": 731,
+    "y": 2658,
+    "w": 407,
+    "h": 22
+   },
+   {
+    "x": 731,
+    "y": 2686,
+    "w": 435,
+    "h": 22
+   },
+   {
+    "x": 731,
+    "y": 2714,
+    "w": 416,
+    "h": 22
+   },
+   {
+    "x": 731,
+    "y": 2742,
+    "w": 421,
+    "h": 22
+   },
+   {
+    "x": 731,
+    "y": 2770,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3115,
+    "w": 391,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 3164,
+    "w": 46,
+    "h": 19
+   },
+   {
+    "x": 193,
+    "y": 3461,
+    "w": 45,
+    "h": 9
+   },
+   {
+    "x": 193,
+    "y": 3481,
+    "w": 203,
+    "h": 24
+   },
+   {
+    "x": 170,
+    "y": 4036,
+    "w": 267,
+    "h": 55
+   },
+   {
+    "x": 170,
+    "y": 4091,
+    "w": 254,
+    "h": 55
+   },
+   {
+    "x": 170,
+    "y": 4167,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 720,
+    "y": 4223,
+    "w": 268,
+    "h": 27
+   },
+   {
+    "x": 720,
+    "y": 4268,
+    "w": 376,
+    "h": 19
+   },
+   {
+    "x": 720,
+    "y": 4293,
+    "w": 385,
+    "h": 19
+   },
+   {
+    "x": 720,
+    "y": 4319,
+    "w": 340,
+    "h": 19
+   },
+   {
+    "x": 720,
+    "y": 4344,
+    "w": 335,
+    "h": 19
+   },
+   {
+    "x": 720,
+    "y": 4369,
+    "w": 357,
+    "h": 19
+   },
+   {
+    "x": 720,
+    "y": 4395,
+    "w": 362,
+    "h": 19
+   },
+   {
+    "x": 720,
+    "y": 4420,
+    "w": 367,
+    "h": 19
+   },
+   {
+    "x": 720,
+    "y": 4445,
+    "w": 170,
+    "h": 19
+   },
+   {
+    "x": 720,
+    "y": 4515,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4223,
+    "w": 247,
+    "h": 27
+   },
+   {
+    "x": 1202,
+    "y": 4268,
+    "w": 390,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4293,
+    "w": 387,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4319,
+    "w": 368,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4344,
+    "w": 385,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4369,
+    "w": 383,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4395,
+    "w": 376,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4420,
+    "w": 362,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4445,
+    "w": 47,
+    "h": 19
+   },
+   {
+    "x": 1202,
+    "y": 4515,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 4722,
+    "w": 358,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 4777,
+    "w": 785,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 4805,
+    "w": 747,
+    "h": 22
+   },
+   {
+    "x": 194,
+    "y": 5095,
+    "w": 102,
+    "h": 24
+   },
+   {
+    "x": 194,
+    "y": 5134,
+    "w": 277,
+    "h": 19
+   },
+   {
+    "x": 194,
+    "y": 5159,
+    "w": 159,
+    "h": 19
+   },
+   {
+    "x": 548,
+    "y": 5095,
+    "w": 189,
+    "h": 24
+   },
+   {
+    "x": 548,
+    "y": 5134,
+    "w": 224,
+    "h": 19
+   },
+   {
+    "x": 548,
+    "y": 5159,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5095,
+    "w": 69,
+    "h": 24
+   },
+   {
+    "x": 903,
+    "y": 5134,
+    "w": 253,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5159,
+    "w": 258,
+    "h": 19
+   },
+   {
+    "x": 1257,
+    "y": 5095,
+    "w": 114,
+    "h": 24
+   },
+   {
+    "x": 1257,
+    "y": 5134,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 1257,
+    "y": 5159,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 569,
+    "y": 5451,
+    "w": 138,
+    "h": 55
+   },
+   {
+    "x": 706,
+    "y": 5451,
+    "w": 165,
+    "h": 55
+   },
+   {
+    "x": 484,
+    "y": 5521,
+    "w": 473,
+    "h": 19
+   },
+   {
+    "x": 654,
+    "y": 5584,
+    "w": 132,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 5740,
+    "w": 196,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5778,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5816,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5854,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5892,
+    "w": 129,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5930,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5968,
+    "w": 167,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 6006,
+    "w": 39,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 6044,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5740,
+    "w": 112,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5778,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5816,
+    "w": 125,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5740,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5778,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5816,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5854,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5892,
+    "w": 153,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5930,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5968,
+    "w": 92,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 6006,
+    "w": 130,
+    "h": 19
+   },
+   {
+    "x": 317,
+    "y": 6230,
+    "w": 175,
+    "h": 17
+   },
+   {
+    "x": 492,
+    "y": 6230,
+    "w": 115,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 452,
+    "y": 194,
+    "w": 537,
+    "h": 55
+   },
+   {
+    "x": 602,
+    "y": 264,
+    "w": 236,
+    "h": 19
+   },
+   {
+    "x": 491,
+    "y": 307,
+    "w": 457,
+    "h": 22
+   },
+   {
+    "x": 528,
+    "y": 335,
+    "w": 385,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2187,
+    "w": 169,
+    "h": 33
+   },
+   {
+    "x": 339,
+    "y": 2187,
+    "w": 100,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 2231,
+    "w": 62,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2939,
+    "w": 72,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 2979,
+    "w": 1076,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3007,
+    "w": 1052,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3035,
+    "w": 654,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3073,
+    "w": 52,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3781,
+    "w": 60,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 3821,
+    "w": 1056,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3849,
+    "w": 1071,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3877,
+    "w": 1064,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3905,
+    "w": 82,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 3943,
+    "w": 90,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 4651,
+    "w": 105,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 4691,
+    "w": 1036,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 4719,
+    "w": 962,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 4757,
+    "w": 52,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 5465,
+    "w": 61,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 5505,
+    "w": 1094,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 5533,
+    "w": 1100,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 5561,
+    "w": 703,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 5599,
+    "w": 119,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 6307,
+    "w": 139,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 6347,
+    "w": 1042,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 6375,
+    "w": 1086,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 6403,
+    "w": 789,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 6441,
+    "w": 54,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 7149,
+    "w": 64,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 7189,
+    "w": 1093,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 7217,
+    "w": 1069,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 7245,
+    "w": 1081,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 7273,
+    "w": 35,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 7445,
+    "w": 391,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 7489,
+    "w": 52,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 8075,
+    "w": 127,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 8115,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 8701,
+    "w": 103,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 8741,
+    "w": 189,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 9327,
+    "w": 66,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 9367,
+    "w": 225,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 9953,
+    "w": 93,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 9993,
+    "w": 164,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 10165,
+    "w": 155,
+    "h": 33
+   },
+   {
+    "x": 325,
+    "y": 10165,
+    "w": 163,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 10209,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 10845,
+    "w": 241,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 10885,
+    "w": 1099,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 10913,
+    "w": 1075,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 10941,
+    "w": 807,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 10979,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 11615,
+    "w": 222,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 11655,
+    "w": 1067,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 11683,
+    "w": 1093,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 11711,
+    "w": 841,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 11749,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 12385,
+    "w": 126,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 12425,
+    "w": 1060,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 12453,
+    "w": 1068,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 12481,
+    "w": 624,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 12519,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 12691,
+    "w": 344,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 12735,
+    "w": 1061,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 12763,
+    "w": 440,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 13010,
+    "w": 99,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 13050,
+    "w": 471,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 13307,
+    "w": 189,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 13347,
+    "w": 538,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 13603,
+    "w": 70,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 13643,
+    "w": 546,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 13925,
+    "w": 112,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 13965,
+    "w": 554,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 14224,
+    "w": 65,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 14264,
+    "w": 543,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 14498,
+    "w": 110,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 14538,
+    "w": 561,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 14795,
+    "w": 76,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 14835,
+    "w": 468,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 15091,
+    "w": 83,
+    "h": 25
+   },
+   {
+    "x": 170,
+    "y": 15131,
+    "w": 519,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 15303,
+    "w": 87,
+    "h": 33
+   },
+   {
+    "x": 257,
+    "y": 15303,
+    "w": 93,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 15347,
+    "w": 499,
+    "h": 22
+   },
+   {
+    "x": 242,
+    "y": 15391,
+    "w": 131,
+    "h": 22
+   }
+  ]
+ }
+}

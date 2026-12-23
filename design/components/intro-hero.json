@@ -1,0 +1,79 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "intro-hero",
+  "title": "Intro hero",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "text"
+    },
+    {
+      "name": "search",
+      "type": "link"
+    },
+    {
+      "name": "images",
+      "type": "list",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "collage",
+      "class": "collage"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".intro-hero-title",
+      "description": "authored h1, 24px (40px from 992px), centred"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".intro-hero-eyebrow",
+      "description": "first paragraph after the title: tracked caps line (10px/4px, 14px/8px from 992px)"
+    },
+    {
+      "part": "body",
+      "selector": ".intro-hero-body",
+      "description": "480px centred paragraph"
+    },
+    {
+      "part": "search",
+      "selector": ".intro-hero-search",
+      "description": "GET form built from the search link (action = link URL, input name = its empty query parameter); 66px white r8 box with shadow, 513px from 992px"
+    },
+    {
+      "part": "media",
+      "selector": ".intro-hero-media",
+      "description": "banner image: desktop art direction from 768px, 1100x550 r8 cover from 992px, edge-to-edge below"
+    },
+    {
+      "part": "video",
+      "selector": ".intro-hero-video",
+      "description": "collage: poster image + play link (YouTube iframe on click), clip-path reveal on scroll >= 992px"
+    },
+    {
+      "part": "collage",
+      "selector": ".intro-hero-collage",
+      "description": "collage: five-column image grid (one column per authored cell, outer columns offset 62px), slides out on scroll"
+    }
+  ]
+}

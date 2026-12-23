@@ -1,0 +1,482 @@
+{
+ "source": "http://127.0.0.1:8792/living-in-dubai-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Welcome to your new home"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "LIVING IN DUBAI"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Calling the dynamic city of Dubai your home is just one of the many benefits of joining the Emirates Group."
+    }
+   ],
+   "imgCount": 7,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ld-gal-col",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "in Dubai"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "What to expect"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Lifestyle"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "School"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Health Care"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "History"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Exploring Dubai"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Culture"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Lifestyle"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Ranked as one of the safest and most desirable places to live, Dubai is also a global business and tourism hub that has something for everyone. World-class schools and healthcare. Hundreds of shopping and dining options for every budget. And an active sports and social calendar that includes events and festivals close to the hearts of the over 200 nationalities living here."
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "School"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "While you work, you won’t have to worry about your children’s education. There are schools for children of all ages and nationalities, local and expat, early years to internationally accredited universities for undergrads and postgrads. English is the main teaching language in most primary schools, and some have different curriculums from Indian to British, American, Canadian and Japanese. Bear in mind that most schools have a waiting list."
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "Health Care"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Dubai has some of the best medical professionals, hospitals and clinics, and Emirates provides great healthcare coverage for you and your dependents. You’ll also find lots of fitness and sports clubs, water and outdoor activities if you’d like to maintain an active lifestyle."
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "History"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Dubai traces back its history to a small but thriving fishing village along the Dubai Creek in the early eighteenth century. It soon established itself as a bustling free port and trading hub with a growing pearling industry. But the biggest change came when oil was discovered in Dubai’s Fateh oil field in 1966. Since then, it’s gone from an important trading port to world’s trade and business hub."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Exploring Dubai"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Whether you’re into history, urban exploration, outdoor adventures or water sports, there’s so much to do, see and enjoy in Dubai. You’ll find cutting-edge and historic architecture side by side, nature and theme parks, the beach and desert. And the best thing about it is you can easily get around. On foot, public transport, or your own vehicle, you can quickly get to your destination and explore."
+    },
+    {
+     "role": "heading",
+     "order": 18,
+     "text": "Culture"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Immerse yourself in Dubai’s history, culture and traditions along the Dubai Creek. Explore the historical neighbourhood and traditional style villages with wind towers and courtyards, take a closer look at pottery and weaving by local artisans, and learn about local life at the Sheikh Mohammed Centre for Cultural Understanding. You can also pop into several museums and galleries in the area, including the Dubai Museum in the Al Fahidi Fort."
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ld-tab-panel",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Things to do in your new home city"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "See all",
+     "href": "https://www.emirates.com/ae/english/dubai/"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "EXPERIENCE"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Do what you enjoy most"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "DISCOVER"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Taste the world's flavours"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "LEARN"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Set off on a cultural adventure"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "EXPLORE"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Find the extraordinary"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "See all",
+     "href": "https://www.emirates.com/ae/english/dubai/"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 9,
+   "repeats": [
+    {
+     "unitSelector": "DIV.container",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "ARTICLE.ld-exp-item",
+     "count": 4,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "achievements"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Initiatives and"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Making life in Dubai even better"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "2026 is the \"Year of Family\""
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "As HH Sheikh Mohamed bin Zayed Al Nahyan once said, the future of the UAE begins with the family – a reminder that like a family, the country will continue to grow through care, connection and the safeguarding of culture, values and identity. In the Year of Family, the Emirates Group aims to strengthen our community of talents and equip every individual with confidence and opportunities for growth."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Find out more",
+     "href": "https://uaeyearof.ae/en/2026"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "The world’s business hub"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Launched in 2023, the Dubai Economic Agenda (D33) sets a bold course for Dubai to become one of the world’s top three cities for investment, lifestyle, and business. D33 will cement Dubai's position as a global economic hub. In line with these ambitions, Emirates Group is accelerating our growth, uniting every team in a shared commitment to delivering extraordinary value for the business and Dubai.."
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Find out more",
+     "href": "https://www.investindubai.gov.ae/en/why-dubai/d33-agenda"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "Dubai Tourism"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Eclectic entertainment options. The world’s best cuisines all in one place. And a growing profile as a safe, open and accessible destination has made Dubai the"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "no. 3"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "global destination at the Tripadvisor Travellers’ Choice Awards 2026. Welcoming millions of international visitors annually, Dubai is well on its way to becoming the most visited and re-visited city in the world."
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Find out more",
+     "href": "https://www.tripadvisor.com/TravelersChoice"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ld-gc-item",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Emirates Platinum Programme"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Emirates Platinum is the official privilege programme for Emirates Group employees, offering access to discounts, special offers, vouchers, gift cards and leisure clubs – across both the UAE and abroad."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Automotive"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Car servicing, tyres & batteries, new car purchase or car rental."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Education & Learning"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Choose from nurseries, schools, universities or classes across the UAE."
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "Fashion"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Get discounts on jewellery, clothing, footwear, handbags and many more."
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Food & drink"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Choose from hundreds of partners for breakfast, brunch, lunch and dinner."
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Leisure"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Golf, parks, indoor activities and fun for the entire family across the UAE."
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "Mind & body"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Keeping healthy & fit with hundreds of partners across different specialities."
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "Services"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Pets, housekeeping, laundry, moving services and many more."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Shopping"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Specialty stores, flowers delivery, books, gadgets, furniture and more."
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 18,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.ld-plat-card",
+     "count": 8,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Join us"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "in Dubai"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Take the first step toward an exciting and rewarding career with us."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "See all vacancies",
+     "href": "https://www.emiratesgroupcareers.com/search-and-apply/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

@@ -1,0 +1,643 @@
+{
+ "source": "http://127.0.0.1:8793/working-with-us-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Working with us"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Discover what it's like to work with one of the fastest growing groups of companies in the world"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "See all vacancies",
+     "href": "/search-and-apply/"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.wwu-mast__col",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "FIGURE.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Message from our chairman"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "\"Today, with over 170 nationalities we are truly a global organisation with talented people employed from every continent. I am reminded constantly that no matter how many millions we invest in the latest equipment, it is our people that make the difference in terms of results. I look forward to having you in our team and sharing our future success with you as we grow and expand our business globally.”"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "H.H. Sheikh Ahmed Bin Saeed Al-Maktoum, Chairman of the Emirates Group"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Our key employee"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "focus areas."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Come and grow with us; be part of the Emirates Group, one of the most recognised and admired brands in the world"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Safety & wellbeing"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "We look out for each other’s health and wellbeing"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Diversity & belonging"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "We respect our differences and focus on what unites us"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Reward & recognition"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "We offer lifestyle benefits and celebrate our achievers"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "Community responsibility"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "We add value and strengthen communities we are part of"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Environment"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Our sustainable practices ensure a greener future"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "Development & career"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "We see your potential and give you ways to achieve it"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 14,
+   "repeats": [
+    {
+     "unitSelector": "DIV.container",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Employee benefits"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We offer a wide range of roles across industries, including aviation, travel and air services and catering. Whatever role you are interested in, you’ll find a competitive pay and benefits package as well as unique travel and lifestyle benefits."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Cash Benefits",
+     "href": "#cash_benefits_home"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Medical Insurance",
+     "href": "#med_insurance_home"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Concessional Travel",
+     "href": "#concessional_travel_home"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Emirates Platinum Card",
+     "href": "#platinum_card_home"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "dnata Travel Discounts",
+     "href": "#dnata_travel_home"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Annual Leave",
+     "href": "#annual_leave_home"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "End Of Service Benefits",
+     "href": "#eos_benefits_home"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "Employee benefits"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Cash Benefits"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Salaries in the UAE are tax free, and you’ll receive your pay monthly in United Arab Emirates dirhams (USD 1 = AED 3.67). For eligible employees, your salary will include a competitive accommodation and transportation allowance. While employees who live in company provided accommodation will receive assistance with their housing, utilities and living expenses."
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "Medical Insurance"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "We’ll provide you with medical insurance, and depending on your role and salary grade, you may include cover for your dependents at a premium that will be deducted from your monthly salary."
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "Concessional Travel"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "You and your dependents are entitled to an annual leave ticket. And from the day you join, you can book concessional tickets at significant discounts for travel across the Emirates network."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Emirates Platinum Card"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "The Emirates Platinum Card is an annual subscription service offered exclusively to Emirates Group employees and their dependents. For a minimal fee, you can use the card to enjoy discounts and special offers at over 600 retailers, hotels, restaurants and service providers."
+    },
+    {
+     "role": "heading",
+     "order": 18,
+     "text": "dnata Travel Discounts"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "You can enjoy further discounts and special offers on your travels with dnata Travel. The dnata team of travel experts can help you create your itinerary, find the best deals on hotels and activities and so much more, all at lower rates you won’t find anywhere else."
+    },
+    {
+     "role": "heading",
+     "order": 20,
+     "text": "Annual Leave"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "We value your physical health and mental wellbeing, and understand the importance of taking breaks from work. We encourage our teams to rest when they need to, and offer a minimum of 30 calendar days leave a year."
+    },
+    {
+     "role": "heading",
+     "order": 22,
+     "text": "End Of Service Benefits"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Once you complete one year of service, you’ll be eligible for end of service benefits. This is a guaranteed gratuity based off your basic salary and calculated for every year you’ve worked with us."
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "×"
+    }
+   ],
+   "imgCount": 7,
+   "editableTexts": 17,
+   "repeats": [
+    {
+     "unitSelector": "DIV.wwu-panel",
+     "count": 7,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Hear about some of our benefits from our employees"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 0,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "and diversity"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Our culture"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "The Emirates Group is just like our home city, Dubai. It’s where people from over 175 countries come together, learn from each other and grow together. The languages and cultures that make up our Group help us innovate and grow our business in exciting ways."
+    },
+    {
+     "role": "eyebrow",
+     "order": 3,
+     "text": "We speak your language"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "A warm welcome everywhere you go"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Our multicultural cabin crew come from over 140 countries around the world and speak over 70 languages"
+    },
+    {
+     "role": "eyebrow",
+     "order": 6,
+     "text": "You’ll see more of the world with us"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Connecting people and places"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Emirates is the world’s largest international airline, flying to over 150 destinations"
+    },
+    {
+     "role": "eyebrow",
+     "order": 9,
+     "text": "We’re all about travel"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Making diversity our strength"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Emirates Group is made up of 50 specialist brands, making us the region’s most comprehensive travel and tourism operator"
+    },
+    {
+     "role": "eyebrow",
+     "order": 12,
+     "text": "We’re a melting pot of skills"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "Working seamlessly together"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Our teams come from all over the world, bringing with them unique and diverse expertise to support our business’ growth"
+    },
+    {
+     "role": "eyebrow",
+     "order": 15,
+     "text": "We’re always looking for new talent"
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "120,000 strong and still growing"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Join our talented and dedicated team of professionals and see your career soar with us"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 6,
+   "repeats": [
+    {
+     "unitSelector": "DIV.wwu-slide",
+     "count": 5,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Our initiatives"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We believe in giving back, and we do so in many ways"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "The Emirates Airline Foundation"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "As an organisation dedicated to transforming lives, we support some of the most deserving social causes around the world"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Find out more",
+     "href": "https://www.emiratesairlinefoundation.org/"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "dnata4good"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Our employee giving and engagement initiative empowers our people to support causes they are passionate about"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Find out more",
+     "href": "https://www.dnata.com/en/about/corporate-responsibility"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 6,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.wwu-card",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Discover Emirates"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Group Brands"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Discover Emirates"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Group Brands"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Emirates is one of the world’s fastest growing airlines. Based in Dubai, Emirates connects people all over the world to a network of over 150 destinations."
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "dnata"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "dnata is one of the world’s largest air services providers, offering ground handling, cargo, catering and travel services across six continents."
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Emirates SkyCargo"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Operates a global logistics capability from the world's largest air logistics hub in Dubai."
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "marhaba"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Offers a range of Meet & Greet services and lounges at airports around the world."
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "Emirates Flight Training Academy"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "The new world class facility providing ab initio flight training."
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "dnata Travel"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Multi-channel travel agency in the UAE, KSA, Bahrain, Oman, Afghanistan, Iraq and India."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Emirates Aviation University"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "One of the region’s leading educational institutes for aviation studies."
+    },
+    {
+     "role": "heading",
+     "order": 18,
+     "text": "Arabian Adventures"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Award-winning operator of desert safaris in Dubai and home to popular tours and attractions."
+    }
+   ],
+   "imgCount": 10,
+   "editableTexts": 18,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.wwu-brand",
+     "count": 8,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "cta",
+     "order": 0,
+     "text": "See all our brands",
+     "href": "https://www.theemiratesgroup.com/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 0,
+   "repeats": []
+  }
+ ]
+}

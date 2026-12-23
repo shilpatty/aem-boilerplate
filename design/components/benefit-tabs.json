@@ -1,0 +1,84 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "benefit-tabs",
+  "title": "Benefit tabs",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".benefit-tabs-heading",
+      "description": "authored h2 24/39 #444 (16/26 #333 below 992px)"
+    },
+    {
+      "part": "intro",
+      "selector": ".benefit-tabs-intro",
+      "description": "authored light paragraph(s); hidden below 992px"
+    },
+    {
+      "part": "strip",
+      "selector": ".benefit-tabs-strip",
+      "description": "#f9f9f9 r8 scrolling row of authored #-link tabs (14px light, active regular) from 992px; a stacked list with red chevrons below"
+    },
+    {
+      "part": "pill",
+      "selector": ".benefit-tabs-pill",
+      "description": "white r8 highlight under the active tab, slides .75s"
+    },
+    {
+      "part": "nav",
+      "selector": ".benefit-tabs-nav",
+      "description": "gradient arrows over the strip ends, hidden at the scroll ends (decorative buttons)"
+    },
+    {
+      "part": "panel",
+      "selector": ".benefit-tabs-panel",
+      "description": "image 35% (max 359, r12) beside the text, fade .4s; below 992px a full-screen sheet with the heading copy and a close button"
+    },
+    {
+      "part": "title",
+      "selector": ".benefit-tabs-title",
+      "description": "authored h3 14px regular"
+    },
+    {
+      "part": "body",
+      "selector": ".benefit-tabs-body",
+      "description": "authored light paragraph(s) 14/28"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "intro",
+      "type": "text"
+    },
+    {
+      "name": "tabs",
+      "type": "list",
+      "of": [
+        {
+          "name": "label",
+          "type": "link"
+        },
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "text",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

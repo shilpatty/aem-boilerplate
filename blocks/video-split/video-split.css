@@ -1,0 +1,213 @@
+/* video-split — lifted from stardust/prototypes/airline-airport-operations.css (.ao-people*,
+   .btn-play-video) + canon.css (.h2-module, .light); source full-faq ivc row */
+
+.video-split-title :is(h1, h2, h3) {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--primary-333);
+}
+
+.video-split-body {
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+}
+
+.video-split-body p {
+  margin: 16px 0 10px;
+}
+
+.video-split-media {
+  margin: 32px -15px 0;
+}
+
+.video-split-figure {
+  position: relative;
+}
+
+.video-split-figure :is(p, picture) {
+  margin: 0;
+}
+
+.video-split-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+
+.video-split-figure .media-desktop {
+  display: none;
+}
+
+.video-split-play p {
+  margin: 0;
+}
+
+.video-split-play a:any-link {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: block;
+  width: 45px;
+  height: 45px;
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: 100px;
+  transform: translate(-50%, -50%);
+  background: transparent url("play-circle.svg") center / contain no-repeat;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  white-space: nowrap;
+  transition: 0.15s ease-in;
+}
+
+@media (width >= 768px) {
+  .video-split-body p {
+    margin-top: 24px;
+  }
+
+  .video-split-media {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .video-split-figure img {
+    width: auto;
+    border-radius: 8px;
+  }
+
+  .video-split-figure .media-desktop {
+    display: block;
+  }
+
+  .video-split-figure .media-mobile {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  .video-split-title :is(h1, h2, h3) {
+    font-size: 24px;
+    line-height: 39px;
+    color: var(--primary-444);
+  }
+
+  .video-split-row {
+    display: flex;
+    align-items: center;
+  }
+
+  .video-split-text {
+    width: 50%;
+    padding-right: 10%;
+  }
+
+  .video-split-media {
+    display: flex;
+    justify-content: flex-end;
+    width: 50%;
+    margin-top: 0;
+  }
+
+  .video-split.media-left .video-split-row {
+    flex-direction: row-reverse;
+  }
+
+  .video-split.media-left .video-split-text {
+    padding: 0 0 0 10%;
+  }
+
+  .video-split.media-left .video-split-media {
+    justify-content: flex-start;
+  }
+
+  .video-split-play a:any-link:hover {
+    box-shadow: 0 2px 32px 0 rgb(0 0 0 / 25%);
+  }
+}
+
+/* variant: contained — image stays inside the module with rounded corners below 768px, red CTA
+   (cabin-crew .cc-info online information session row; additive, no effect without the class) */
+.video-split.contained .video-split-media {
+  margin: 32px 0 0;
+}
+
+.video-split.contained .video-split-figure img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.video-split.contained .video-split-actions a:any-link {
+  min-width: 0;
+  height: 40px;
+  margin-top: 22px;
+  line-height: 38px;
+  letter-spacing: 0;
+}
+
+@media (width >= 768px) {
+  .video-split.contained .video-split-figure img {
+    width: 541px;
+  }
+}
+
+@media (width >= 992px) {
+  .video-split.contained .video-split-media {
+    margin-top: 0;
+  }
+}
+
+/* variant: link-more — text-link CTA with a chevron, image kept at its module size and inside the
+   module at every width (home #uae-nationals ivc row; canon .ivc-* / .link-more). Additive. */
+.video-split.link-more .video-split-body p {
+  margin: 16px 0 24px;
+}
+
+.video-split.link-more .video-split-actions p {
+  margin: 0;
+}
+
+.video-split.link-more .video-split-actions a:any-link {
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--primary-444);
+  transition: 0.4s ease-in-out;
+}
+
+.video-split.link-more .video-split-actions .icon {
+  margin-left: 4px;
+  font-size: 8px;
+}
+
+.video-split.link-more .video-split-media {
+  display: flex;
+  justify-content: flex-end;
+  margin: 32px 0 0;
+}
+
+.video-split.link-more .video-split-figure img {
+  width: 550px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+@media (width >= 768px) {
+  .video-split.link-more .video-split-body p {
+    margin: 24px 0 31px;
+  }
+}
+
+@media (width >= 992px) {
+  .video-split.link-more .video-split-media {
+    margin-top: 0;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .video-split.link-more .video-split-actions a:any-link:hover,
+  .video-split.link-more .video-split-actions a:any-link:focus {
+    color: var(--primary-red);
+  }
+}

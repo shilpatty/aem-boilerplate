@@ -1,0 +1,48 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "link-tiles",
+  "title": "Link tiles",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".link-tiles-heading",
+      "description": "authored h2 18px (24px from 992px)"
+    },
+    {
+      "part": "list",
+      "selector": ".link-tiles-viewport",
+      "description": "authored list as a column-major grid of 3 rows; swipeable pages below 992px"
+    },
+    {
+      "part": "tile",
+      "selector": ".link-tiles-viewport li > a",
+      "description": "white r8 63px tile with chevron; hover shadow"
+    },
+    {
+      "part": "controls",
+      "selector": ".link-tiles-controls",
+      "description": "segmented progress below 992px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+/* career-header — lifted from stardust/prototypes/career.css (.career-head*), source cc-header.
+   Mobile-first: base = below 768px, then 768 and 992 steps. */
+
+main > .section.career-header-container {
+  padding-top: 0;
+}
+
+.career-header {
+  letter-spacing: 0.5px;
+}
+
+.career-header-body {
+  display: block;
+  width: 100%;
+}
+
+.career-header-media {
+  width: 100vw;
+  min-width: 100%;
+  margin: 0 -15px;
+}
+
+.career-header-media :is(p, picture) {
+  margin: 0;
+}
+
+.career-header-media img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.career-header-media .media-desktop {
+  display: none;
+}
+
+.career-header-content {
+  margin-top: 32px;
+  padding-left: 0;
+}
+
+.career-header-eyebrow :is(p, h1, h2, h3, h4, h5, h6) {
+  margin: 0 0 10px;
+  font-family: var(--open-sans);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 4px;
+  color: var(--primary-666);
+}
+
+.career-header-title :is(h1, h2, h3) {
+  margin: 14px 0 10px;
+  font-family: var(--open-sans);
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  color: var(--primary-444);
+}
+
+.career-header-action {
+  margin-top: 15px;
+}
+
+.career-header-action p {
+  margin: 0;
+}
+
+.career-header-action a:any-link {
+  display: inline-block;
+  width: 100%;
+  min-width: 150px;
+  max-width: none;
+  height: 44px;
+  margin: 22px 0 0;
+  padding: 0 30px;
+  border: 0;
+  border-radius: 8px;
+  background-color: var(--primary-red);
+  color: #fff;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 44px;
+  text-align: center;
+  white-space: nowrap;
+  transition: all 0.2s ease-out;
+}
+
+.career-header-action a:any-link:hover {
+  box-shadow: 0 4px 20px 2px rgb(0 0 0 / 30%);
+}
+
+@media (width >= 768px) {
+  .career-header-media .media-desktop {
+    display: block;
+  }
+
+  .career-header-media .media-mobile {
+    display: none;
+  }
+
+  .career-header-content {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+  }
+
+  .career-header-action a:any-link {
+    height: 48px;
+    line-height: 48px;
+  }
+}
+
+@media (width >= 992px) {
+  main > .section.career-header-container {
+    padding-top: var(--section-pad);
+  }
+
+  .career-header-body {
+    display: flex;
+    align-items: center;
+  }
+
+  .career-header-media {
+    width: 600px;
+    min-width: 600px;
+    margin: 0;
+  }
+
+  .career-header-media img {
+    height: 375px;
+    border-radius: 8px;
+  }
+
+  .career-header-content {
+    max-width: none;
+    margin: 0;
+    padding-left: 50px;
+  }
+
+  .career-header-title :is(h1, h2, h3) {
+    margin-top: 16px;
+    font-size: 40px;
+  }
+
+  .career-header-action {
+    margin-top: 25px;
+  }
+
+  .career-header-action a:any-link {
+    width: auto;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+  "width": 360,
+  "at": "2026-12-22T15:25:20.974Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-22T15:25:20.974Z",
+    "height": 3475
+  }
+}

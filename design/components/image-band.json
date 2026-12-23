@@ -1,0 +1,29 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "image-band",
+  "title": "Image band",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "figure",
+      "selector": ".image-band-figure",
+      "description": "full-width band 189px (397px from 992px), image cover anchored top; desktop/mobile art direction at 992px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "images",
+      "type": "list",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

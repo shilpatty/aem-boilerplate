@@ -1,0 +1,77 @@
+{
+ "url": "https://main--e64d9d43--aemcoder.aem.live/",
+ "at": "2026-12-22T21:00:15.084Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 1,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 3,
+  "offPage": 114,
+  "textNodes": 182,
+  "controls": 82,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.marquee-strip-track",
+   "path": "figcaption > div.marquee-strip-title > p > a",
+   "text": "united states of america",
+   "cutMin": 96,
+   "cutMax": 96
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.marquee-strip-track",
+   "path": "figcaption > div.marquee-strip-title > p > a",
+   "text": "united states of america",
+   "cutMin": 96,
+   "cutMax": 96
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+   "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+   "text": "each flight is a team effort, and everyone plays their part.",
+   "cutMin": 8,
+   "cutMax": 8
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 6,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 1,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 88,
+   "textNodes": 185,
+   "controls": 66,
+   "total": 6
+  }
+ }
+}

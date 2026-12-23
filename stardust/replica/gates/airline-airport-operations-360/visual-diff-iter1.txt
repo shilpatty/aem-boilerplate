@@ -1,0 +1,546 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/airline-airport-operations-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/airline-airport-operations-360/live-snapshot.json (frozen 2026-12-22T15:25:16.567Z) — no live navigation; proto-full.png = stardust/replica/gates/airline-airport-operations-360/baseline.png
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 32 images, build renders 12. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+  • STRETCHED IMAGE: 221x332px_2_mobile_support-services.jpg natural 221x332 → rendered 175x217. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2430,
+  "textLen": 1028,
+  "images": [
+   {
+    "src": "airportops-w375x275.jpg",
+    "natural": "375x275",
+    "rendered": "360x264",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "It-image-world-mobile.png",
+    "natural": "428x322",
+    "rendered": "428x322",
+    "fit": "none",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "442-x-664.jpg",
+    "natural": "442x664",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "03-w442x664.jpg",
+    "natural": "442x659",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "02-w442x664.jpg",
+    "natural": "442x659",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "221x332px_6_mobile_support-services.jpg",
+    "natural": "221x332",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "442x664_ek-catering_mobile-4.jpg",
+    "natural": "442x664",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "221x332_22704_mobile-2.jpg",
+    "natural": "221x332",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "221x332px_2_mobile_support-services.jpg",
+    "natural": "0x0",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "442-x-664.jpg",
+    "natural": "442x664",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "03-w564x846.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "02-w442x664.jpg",
+    "natural": "442x659",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "282x423px_6_desktop_support-services.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "564x846_ek-catering_desktop-2.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "282x432_22704_desktop-2.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "282x423px_2_desktop_support-services.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "375x644px_2_mobile_global-network.jpg",
+    "natural": "375x644",
+    "rendered": "360x509",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "541x338px_2_desktop-mobile_our-people.jpg",
+    "natural": "541x338",
+    "rendered": "360x225",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-logo-badge.png",
+    "natural": "90x60",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=02ec29b5-511f-412d-b2ba-7b83df22c1fa&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=33&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=02ec29b5-511f-412d-b2ba-7b83df22c1fa&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=33&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=ce71f37e-67f0-4eba-9562-0d22ef96a425&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=37&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=ce71f37e-67f0-4eba-9562-0d22ef96a425&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=37&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=02326fc2-e408-44c5-bf99-fd608b3e8c9f&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=11&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=02326fc2-e408-44c5-bf99-fd608b3e8c9f&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=11&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=9748d175-5fb9-4d21-9fcb-9fe466d416a5&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=10006&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=9748d175-5fb9-4d21-9fcb-9fe466d416a5&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=10006&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=b1ddb663-bf8f-48fd-8a62-dc4f147a1e56&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=10010&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=b1ddb663-bf8f-48fd-8a62-dc4f147a1e56&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=10010&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=24aefff0-c20e-4f9c-836b-411413c63c29&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=10013&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=24aefff0-c20e-4f9c-836b-411413c63c29&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9cd70264-f3bc-4ff0-9b27-a6ae0a98302f&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&tw_engaged_ms=10013&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Join our team of operations prof",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "34px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore opportunities",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Explore opportunities",
+    "color": "rgb(102, 102, 102)",
+    "fontSize": "10px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our people",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to join our team?",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Always Active",
+    "color": "rgb(215, 25, 33)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cc-header__content-body",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "col-sm-12",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "row",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "quote__dlts",
+    "width": 309,
+    "left": 26
+   },
+   {
+    "sel": "name__dlts",
+    "width": 309,
+    "left": 26
+   },
+   {
+    "sel": "open-sans-light",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "col-sm-12",
+    "width": 330,
+    "left": 15
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2430,
+  "textLen": 1028,
+  "images": [
+   {
+    "src": "airportops-w375x275.jpg",
+    "natural": "375x275",
+    "rendered": "360x264",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "It-image-world-mobile.png",
+    "natural": "428x322",
+    "rendered": "428x322",
+    "fit": "none",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "442-x-664.jpg",
+    "natural": "442x664",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "03-w442x664.jpg",
+    "natural": "442x659",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "02-w442x664.jpg",
+    "natural": "442x659",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "221x332px_6_mobile_support-services.jpg",
+    "natural": "221x332",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "442x664_ek-catering_mobile-4.jpg",
+    "natural": "442x664",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "221x332_22704_mobile-2.jpg",
+    "natural": "221x332",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "221x332px_2_mobile_support-services.jpg",
+    "natural": "221x332",
+    "rendered": "175x217",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "375x644px_2_mobile_global-network.jpg",
+    "natural": "375x644",
+    "rendered": "360x509",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "541x338px_2_desktop-mobile_our-people.jpg",
+    "natural": "541x338",
+    "rendered": "360x225",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Join our team of operations prof",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "34px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore opportunities",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Explore opportunities",
+    "color": "rgb(102, 102, 102)",
+    "fontSize": "10px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our people",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to join our team?",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "career-head__content",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "ao-video__quote",
+    "width": 309,
+    "left": 26
+   },
+   {
+    "sel": "ao-video__name",
+    "width": 309,
+    "left": 26
+   },
+   {
+    "sel": "light",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ }
+}

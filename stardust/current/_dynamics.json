@@ -1,0 +1,2461 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-22T14:02:26.248Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.emiratesgroupcareers.com/",
+   "https://www.emiratesgroupcareers.com/working-with-us/",
+   "https://www.emiratesgroupcareers.com/living-in-dubai/",
+   "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+   "https://www.emiratesgroupcareers.com/cabin-crew/"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://www.emiratesgroupcareers.com/",
+   "status": 200,
+   "host": "www.emiratesgroupcareers.com",
+   "title": "Home | Emirates Group Careers",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Cookie preferences",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 18,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "We value your privacy",
+     "textLen": 342,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Customise your preferences",
+     "textLen": 2783,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 2,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=0;ord=6473703471845;npa=0;auiddc=208194079.1797948148;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=0;ord=6473703471845;npa=0;auiddc=208194079.1797948148;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190173521z8847897151za20gzb847897151zd847897151xeaxf1;gcs=G111;gcd=13r3v3r3r5l1;dma=0;dc_fmt=2;tag_exp=115616986~115938465~115938469~120213116~120385422~123322201~124896444~125040403~125040411;epver=2;dc_random=1797948148_nF6Wm0oxFFccR8Ex8nhXy87Xy_e3E5B4Fg;_dc_test=1;~oref=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://emiratesjobs.avature.net/careersmarketplace/Login",
+    "https://emiratesjobs.avature.net/careersmarketplace/Login"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [
+     "en",
+     "x-default"
+    ],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag",
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "text-14 stacked_cat_sh",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    },
+    {
+     "cls": "countries_marquee_inner whitespace-nowrap",
+     "cards": 14,
+     "sameSite": 14,
+     "hasDate": false
+    },
+    {
+     "cls": "countries_marquee_inner whitespace-nowrap",
+     "cards": 14,
+     "sameSite": 14,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 3,
+   "inlineFetch": false,
+   "mainText": 4985,
+   "domAddedAfterLoad": 89,
+   "hosts": {
+    "www.emiratesgroupcareers.com": 30,
+    "ajax.googleapis.com": 1,
+    "dok.js-cdn.dynatrace.com": 2,
+    "c.ekstatic.net": 3,
+    "www.googletagmanager.com": 5,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "www.google-analytics.com": 2,
+    "pagead2.googlesyndication.com": 2,
+    "googleads.g.doubleclick.net": 2,
+    "www.google.com": 5,
+    "static.ads-twitter.com": 1,
+    "snap.licdn.com": 1,
+    "connect.facebook.net": 2,
+    "www.redditstatic.com": 1,
+    "sc-static.net": 2,
+    "cdn.quantummetric.com": 1,
+    "analytics.tiktok.com": 5,
+    "ad.doubleclick.net": 2,
+    "t.co": 3,
+    "analytics.twitter.com": 3,
+    "pixel-config.reddit.com": 1,
+    "tr.snapchat.com": 6,
+    "px.ads.linkedin.com": 4,
+    "alb.reddit.com": 1,
+    "privacyportal-de.onetrust.com": 1,
+    "4339919.fls.doubleclick.net": 2,
+    "pixel.tapad.com": 2,
+    "adservice.google.com": 1,
+    "www.linkedin.com": 1,
+    "bf95260fvo.bf.dynatrace.com": 6,
+    "www.facebook.com": 1,
+    "tr6.snapchat.com": 2,
+    "px4.ads.linkedin.com": 1,
+    "analytics-ipv6.tiktokw.us": 1,
+    "capi-automation.s3.us-east-2.amazonaws.com": 1,
+    "ingesteu.quantummetric.com": 7,
+    "scontent-lhr11-1.xx.fbcdn.net": 1,
+    "scontent-lhr11-1.cdninstagram.com": 5,
+    "scontent-lhr6-2.cdninstagram.com": 1
+   },
+   "thirdPartyHosts": [
+    "ajax.googleapis.com",
+    "dok.js-cdn.dynatrace.com",
+    "c.ekstatic.net",
+    "www.googletagmanager.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "www.google-analytics.com",
+    "pagead2.googlesyndication.com",
+    "googleads.g.doubleclick.net",
+    "www.google.com",
+    "static.ads-twitter.com",
+    "snap.licdn.com",
+    "connect.facebook.net",
+    "www.redditstatic.com",
+    "sc-static.net",
+    "cdn.quantummetric.com",
+    "analytics.tiktok.com",
+    "ad.doubleclick.net",
+    "t.co",
+    "analytics.twitter.com",
+    "pixel-config.reddit.com",
+    "tr.snapchat.com",
+    "px.ads.linkedin.com",
+    "alb.reddit.com",
+    "privacyportal-de.onetrust.com",
+    "4339919.fls.doubleclick.net",
+    "pixel.tapad.com",
+    "adservice.google.com",
+    "www.linkedin.com",
+    "bf95260fvo.bf.dynatrace.com",
+    "www.facebook.com",
+    "tr6.snapchat.com",
+    "px4.ads.linkedin.com",
+    "analytics-ipv6.tiktokw.us",
+    "capi-automation.s3.us-east-2.amazonaws.com",
+    "ingesteu.quantummetric.com",
+    "scontent-lhr11-1.xx.fbcdn.net",
+    "scontent-lhr11-1.cdninstagram.com",
+    "scontent-lhr6-2.cdninstagram.com"
+   ],
+   "scripts": [
+    "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+    "https://www.emiratesgroupcareers.com/system/js/gtm.js",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_ICA15789NPQRTUVXfqrux_10349261020121938.js",
+    "https://www.emiratesgroupcareers.com/js/home-search.js?v=125",
+    "https://www.emiratesgroupcareers.com/js/scripts.js?v=125",
+    "https://www.emiratesgroupcareers.com/js/main.js?v=125",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NWV7B4T",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_D_10349261020121938.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=d630075f-06de-4392-8b27-b557e2a29842&data-document-language=true",
+    "https://www.googletagmanager.com/gtag/js?id=AW-17941471793&cx=c&gtm=4e6cg1",
+    "https://www.googletagmanager.com/gtag/js?id=G-YKTHJBYFKH&cx=c&gtm=4e6cg1",
+    "https://cdn.cookielaw.org/scripttemplates/202607.1.0/otBannerSdk.js",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17941471793/?random=1797948148483&cv=11&fst=1797948148483&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb",
+    "https://static.ads-twitter.com/uwt.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.redditstatic.com/ads/pixel.js",
+    "https://sc-static.net/scevent.min.js",
+    "https://www.googletagmanager.com/gtag/destination?id=AW-10900830613&cx=c&gtm=4e6cg1",
+    "https://www.googletagmanager.com/gtag/destination?id=DC-4339919&cx=c&gtm=4e6cg1",
+    "https://cdn.quantummetric.com/qscripts/quantum-emiratesgroupcareers.js",
+    "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=CA64PG3C77U3BC95GH4G",
+    "https://tr.snapchat.com/config/com/a4a90ca9-4150-46b5-878e-5ec0b61bb540.js?v=3.65.2-2612161919",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10900830613/?random=1797948148871&cv=11&fst=1797948148871&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb84789",
+    "https://connect.facebook.net/signals/config/1482659732093916?v=2.9.451&r=stable&domain=www.emiratesgroupcareers.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=_________",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1OQ.js",
+    "https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js",
+    "https://capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.emiratesgroupcareers.com",
+     "path": "/api/v1/jobs-unique-props",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.emiratesgroupcareers.com/api/v1/jobs-unique-props"
+    },
+    {
+     "method": "GET",
+     "host": "www.emiratesgroupcareers.com",
+     "path": "/api/v1/jobs",
+     "query": [
+      "brand",
+      "category",
+      "location",
+      "title"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.emiratesgroupcareers.com/api/v1/jobs"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/d630075f-06de-4392-8b27-b557e2a298",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/0195ad0f-9777-7984-9722-e064f8f011",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+    "GET cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+    "POST www.google-analytics.com/g/collect",
+    "POST pagead2.googlesyndication.com/ccm/collect",
+    "POST www.google.com/rmkt/collect/17941471793/",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "GET pixel-config.reddit.com/pixels/a2_ictj058irl70/config",
+    "POST alb.reddit.com/rp",
+    "POST www.google.com/rmkt/collect/10900830613/",
+    "POST privacyportal-de.onetrust.com/request/v1/consentreceipts/anonymous",
+    "POST bf95260fvo.bf.dynatrace.com/bf",
+    "POST ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=0;ord=6473703471845;npa=0;auidd",
+    "GET www.google.com/gmp/conversion/_dc_unique_id=17022907898517061405;_dc_ptd=ChEIgNyo2QYQ-auMhJCd5",
+    "HEAD ingesteu.quantummetric.com/horizon/d",
+    "POST px.ads.linkedin.com/wa/",
+    "POST ingesteu.quantummetric.com/horizon/emiratesgroupcareers"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YKTHJBYFKH&gtm=45je6cg1v9116110907za20ozb847897151zd847897151xf1&_p=1797948146995&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&gdid=dYWJhMj&_eu=",
+     "body": ""
+    },
+    {
+     "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=13&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&scrsrc=www.googletagmanager.com&rnd=693206144.1797948148&navt=n",
+     "body": ""
+    },
+    {
+     "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=10&frm=0&apvc=0&tid=AW-17941471793&en=page_view&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&scrsrc=www.googletagmanager.com&rnd=693206144.179",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/17941471793/?random=1797948148483&cv=11&fst=1797948148483&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb847897151zd847897151xecxf1&gc",
+     "body": ""
+    },
+    {
+     "url": "https://bf95260fvo.bf.dynatrace.com/bf?type=js3&sn=v_4_srv_3_sn_D842A30FA2EC33DCC847703C187A27DD_perc_100000_ol_0_mul_1_app-3Af736b37be928c5dd_1_rcs-3Acss_0&svrid=3&flavor=cors&vi=PLPPQMGVQKRIGPTCCOGK",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1797948146487%7C1797948147889%7Cdn%7C961%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C9%7C_event_%7C1797948146487%7C_vc_%7CV%7C1402%5Epu%7CVCD%7C826%7CVCDS%7C0%7CVCS%7C1314%7CVCO%7C2094%7CVCI%7C0%7CTS%7C1%7CVE%7C881%5Ep857%5Ep1280%5Eps%5Esspan%3Anth-of-type%283%29%3Ea%3Afirst-child%7CS%7C1283%2C2%7C10%7C_event_%7C1797948146487%7C_wv_%"
+    },
+    {
+     "url": "https://privacyportal-de.onetrust.com/request/v1/consentreceipts/anonymous",
+     "body": "{\"requestInformation\":\"eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6IjA2YjllNTI5LWUzNWUtNGZjYi1iMTFhLWVjMzk5MDM5OTNhNiIsInByb2Nlc3NWZXJzaW9uIjo1LCJpYXQiOiIyMDI1LTAzLTE5VDA3OjI4OjAzLjUwMyIsIm1vYyI6IkNPT0tJRSIsInBvbGljeV91cmkiOiJlbWlyYXRlc2dyb3VwY2FyZWVycy5jb20iLCJzdWIiOiJDb29raWUgVW5pcXVlIElkIiwiaXNzIjpudWxsLCJ0ZW5hbnRJZCI6IjFjMWE4N2VkLTU5YzgtNGE3MS04NWQ4LWE4NTI2YmJkMjY3ZiIsImRlc2Ny"
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=1&ae=g&auid=208194079.1797948148&dt=Home%20%7C%20Emirates%20Group%20Careers&en=consent_update&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&scrs",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=208194079.1797948148&gtm=45He6cg1v847897151za200zd847897151xeaxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://alb.reddit.com/rp?id=a2_ictj058irl70&event=PageVisit",
+     "body": "ts=1797948148764&id=a2_ictj058irl70&event=PageVisit&uuid=77d52057-f744-4250-95d3-4534c7256cb5&integration=gtm&opt_out=0&sh=1440&sw=900&v=rdt_ee540af4&esurl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&db=tsc-0.iframe-0.isc-0.pp-0.mo-1.srv_cfg-0.src_pid-0.pms-2&mthd=POST"
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/10900830613/?random=1797948148871&cv=11&fst=1797948148871&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb847897151zd847897151xeaxf1&gcd=13r",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&ae=g&auid=208194079.1797948148&dt=Home%20%7C%20Emirates%20Group%20Careers&tid=AW-10900830613&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&scrs",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=0;ord=6473703471845;npa=0;auiddc=208194079.1797948148;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 4823,
+   "mainEmptyAtLoad": false
+  },
+  "/working-with-us/": {
+   "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+   "status": 200,
+   "host": "www.emiratesgroupcareers.com",
+   "title": "Working With Us | Emirates Group Careers",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Cookie preferences",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 18,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "We value your privacy",
+     "textLen": 342,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Customise your preferences",
+     "textLen": 2783,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 2,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=1;ord=5031283941433;npa=0;auiddc=1977671725.1797948158;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linu",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=1;ord=5031283941433;npa=0;auiddc=1977671725.1797948158;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190173521z8847897151za20gzb847897151zd847897151xeaxf1;gcs=G111;gcd=13r3v3r3r5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~119793972~120213116~120385423~123322201~125040403~125040411;epver=2;dc_random=1797948158_spngXHnXzQkZldNsvJt8ZW30M_VoNtjqkw;_dc_test=1;~oref=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://emiratesjobs.avature.net/careersmarketplace/Login",
+    "https://emiratesjobs.avature.net/careersmarketplace/Login"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [
+     "en",
+     "x-default"
+    ],
+    "switcher": [
+     "https://www.dnata.com/en/about/corporate-responsibility",
+     "https://www.emirates.com/ae/english/",
+     "https://www.dnata.com/en/",
+     "https://www.marhabaservices.com/ae/english",
+     "https://www.emiratesflighttrainingacademy.com/en/"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag",
+    "YT",
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 3,
+   "inlineFetch": false,
+   "mainText": 4499,
+   "domAddedAfterLoad": 71,
+   "hosts": {
+    "www.emiratesgroupcareers.com": 34,
+    "ajax.googleapis.com": 1,
+    "dok.js-cdn.dynatrace.com": 2,
+    "c.ekstatic.net": 3,
+    "www.googletagmanager.com": 5,
+    "www.youtube.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "www.google-analytics.com": 2,
+    "pagead2.googlesyndication.com": 2,
+    "googleads.g.doubleclick.net": 2,
+    "www.google.com": 5,
+    "static.ads-twitter.com": 1,
+    "connect.facebook.net": 2,
+    "snap.licdn.com": 1,
+    "www.redditstatic.com": 1,
+    "cdn.quantummetric.com": 1,
+    "sc-static.net": 2,
+    "analytics.tiktok.com": 5,
+    "ad.doubleclick.net": 2,
+    "t.co": 3,
+    "analytics.twitter.com": 3,
+    "px.ads.linkedin.com": 4,
+    "pixel-config.reddit.com": 1,
+    "alb.reddit.com": 1,
+    "www.linkedin.com": 1,
+    "4339919.fls.doubleclick.net": 2,
+    "tr.snapchat.com": 6,
+    "privacyportal-de.onetrust.com": 1,
+    "ingesteu.quantummetric.com": 8,
+    "adservice.google.com": 1,
+    "bf95260fvo.bf.dynatrace.com": 6,
+    "www.facebook.com": 1,
+    "pixel.tapad.com": 2,
+    "px4.ads.linkedin.com": 1,
+    "capi-automation.s3.us-east-2.amazonaws.com": 1,
+    "tr6.snapchat.com": 1,
+    "analytics-ipv6.tiktokw.us": 1
+   },
+   "thirdPartyHosts": [
+    "ajax.googleapis.com",
+    "dok.js-cdn.dynatrace.com",
+    "c.ekstatic.net",
+    "www.googletagmanager.com",
+    "www.youtube.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "www.google-analytics.com",
+    "pagead2.googlesyndication.com",
+    "googleads.g.doubleclick.net",
+    "www.google.com",
+    "static.ads-twitter.com",
+    "connect.facebook.net",
+    "snap.licdn.com",
+    "www.redditstatic.com",
+    "cdn.quantummetric.com",
+    "sc-static.net",
+    "analytics.tiktok.com",
+    "ad.doubleclick.net",
+    "t.co",
+    "analytics.twitter.com",
+    "px.ads.linkedin.com",
+    "pixel-config.reddit.com",
+    "alb.reddit.com",
+    "www.linkedin.com",
+    "4339919.fls.doubleclick.net",
+    "tr.snapchat.com",
+    "privacyportal-de.onetrust.com",
+    "ingesteu.quantummetric.com",
+    "adservice.google.com",
+    "bf95260fvo.bf.dynatrace.com",
+    "www.facebook.com",
+    "pixel.tapad.com",
+    "px4.ads.linkedin.com",
+    "capi-automation.s3.us-east-2.amazonaws.com",
+    "tr6.snapchat.com",
+    "analytics-ipv6.tiktokw.us"
+   ],
+   "scripts": [
+    "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+    "https://www.emiratesgroupcareers.com/system/js/gtm.js",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_ICA15789NPQRTUVXfqrux_10349261020121938.js",
+    "https://www.emiratesgroupcareers.com/js/main.js?v=125",
+    "https://www.emiratesgroupcareers.com/js/scripts.js?v=125",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NWV7B4T",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_D_10349261020121938.js",
+    "https://www.youtube.com/iframe_api",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=d630075f-06de-4392-8b27-b557e2a29842&data-document-language=true",
+    "https://www.googletagmanager.com/gtag/js?id=AW-17941471793&cx=c&gtm=4e6cg1",
+    "https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-YKTHJBYFKH&cx=c&gtm=4e6cg1",
+    "https://cdn.cookielaw.org/scripttemplates/202607.1.0/otBannerSdk.js",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17941471793/?random=1797948158196&cv=11&fst=1797948158196&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb",
+    "https://static.ads-twitter.com/uwt.js",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://www.googletagmanager.com/gtag/destination?id=AW-10900830613&cx=c&gtm=4e6cg1",
+    "https://www.redditstatic.com/ads/pixel.js",
+    "https://www.googletagmanager.com/gtag/destination?id=DC-4339919&cx=c&gtm=4e6cg1",
+    "https://cdn.quantummetric.com/qscripts/quantum-emiratesgroupcareers.js",
+    "https://sc-static.net/scevent.min.js",
+    "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=CA64PG3C77U3BC95GH4G",
+    "https://connect.facebook.net/signals/config/1482659732093916?v=2.9.451&r=stable&domain=www.emiratesgroupcareers.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=_________",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10900830613/?random=1797948158483&cv=11&fst=1797948158483&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb84789",
+    "https://tr.snapchat.com/config/com/a4a90ca9-4150-46b5-878e-5ec0b61bb540.js?v=3.65.2-2612161919",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1OQ.js",
+    "https://capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js",
+    "https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js"
+   ],
+   "firstPartyApi": [],
+   "thirdPartyXhr": [
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/d630075f-06de-4392-8b27-b557e2a298",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/0195ad0f-9777-7984-9722-e064f8f011",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+    "GET cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+    "POST www.google-analytics.com/g/collect",
+    "POST pagead2.googlesyndication.com/ccm/collect",
+    "POST www.google.com/rmkt/collect/17941471793/",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "POST www.google.com/rmkt/collect/10900830613/",
+    "GET pixel-config.reddit.com/pixels/a2_ictj058irl70/config",
+    "POST alb.reddit.com/rp",
+    "POST privacyportal-de.onetrust.com/request/v1/consentreceipts/anonymous",
+    "HEAD ingesteu.quantummetric.com/horizon/d",
+    "POST bf95260fvo.bf.dynatrace.com/bf",
+    "POST ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=1;ord=5031283941433;npa=0;auidd",
+    "GET www.google.com/gmp/conversion/_dc_unique_id=15928330173801170318;_dc_ptd=ChEIgNyo2QYQ-auMhJCd5",
+    "POST px.ads.linkedin.com/wa/",
+    "POST ingesteu.quantummetric.com/horizon/emiratesgroupcareers"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YKTHJBYFKH&gtm=45je6cg1v9116110907za20ozb847897151zd847897151xf1&_p=1797948156938&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&gdid=dYWJhMj&_eu=",
+     "body": ""
+    },
+    {
+     "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=12&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&scrsrc=www.googletagmanager.com&rnd=679102561",
+     "body": ""
+    },
+    {
+     "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=19&frm=0&apvc=0&tid=AW-17941471793&en=page_view&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&scrsrc=www.googletagmanager.com",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/17941471793/?random=1797948158196&cv=11&fst=1797948158196&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb847897151zd847897151xecxf1&gc",
+     "body": ""
+    },
+    {
+     "url": "https://bf95260fvo.bf.dynatrace.com/bf?type=js3&sn=v_4_srv_12_sn_F85C549C3130171A8B28267C44CB5666_perc_100000_ol_0_mul_1_app-3Af736b37be928c5dd_1_rcs-3Acss_1&svrid=12&flavor=cors&vi=MFGCLMUKJGPUUQHFVS",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1797948156437%7C1797948157674%7Cdn%7C668%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C9%7C_event_%7C1797948156437%7C_vc_%7CV%7C1237%5Epu%7CVCD%7C722%7CVCDS%7C1%7CVCS%7C1154%7CVCO%7C1833%7CVCI%7C0%7CTS%7C1%7CVE%7C881%5Ep857%5Ep1280%5Eps%5Esspan%3Anth-of-type%283%29%3Ea%3Afirst-child%7CS%7C1104%2C2%7C10%7C_event_%7C1797948156437%7C_wv_%"
+    },
+    {
+     "url": "https://privacyportal-de.onetrust.com/request/v1/consentreceipts/anonymous",
+     "body": "{\"requestInformation\":\"eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6IjA2YjllNTI5LWUzNWUtNGZjYi1iMTFhLWVjMzk5MDM5OTNhNiIsInByb2Nlc3NWZXJzaW9uIjo1LCJpYXQiOiIyMDI1LTAzLTE5VDA3OjI4OjAzLjUwMyIsIm1vYyI6IkNPT0tJRSIsInBvbGljeV91cmkiOiJlbWlyYXRlc2dyb3VwY2FyZWVycy5jb20iLCJzdWIiOiJDb29raWUgVW5pcXVlIElkIiwiaXNzIjpudWxsLCJ0ZW5hbnRJZCI6IjFjMWE4N2VkLTU5YzgtNGE3MS04NWQ4LWE4NTI2YmJkMjY3ZiIsImRlc2Ny"
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&ae=g&auid=1977671725.1797948158&dt=Working%20With%20Us%20%7C%20Emirates%20Group%20Careers&en=consent_update&dl=https%3A%2F%2Fwww.emiratesgroupcar",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1977671725.1797948158&gtm=45He6cg1v847897151za200zd847897151xeaxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/10900830613/?random=1797948158483&cv=11&fst=1797948158483&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb847897151zd847897151xeaxf1&gcd=13r",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&ae=g&auid=1977671725.1797948158&dt=Working%20With%20Us%20%7C%20Emirates%20Group%20Careers&tid=AW-10900830613&dl=https%3A%2F%2Fwww.emiratesgroupca",
+     "body": ""
+    },
+    {
+     "url": "https://alb.reddit.com/rp?id=a2_ictj058irl70&event=PageVisit",
+     "body": "ts=1797948158525&id=a2_ictj058irl70&event=PageVisit&uuid=88828e39-97a2-494c-b434-89e574e55511&integration=gtm&opt_out=0&sh=1440&sw=900&v=rdt_ee540af4&esurl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&db=tsc-0.iframe-0.isc-0.pp-0.mo-1.srv_cfg-0.src_pid-0.pms-2&mthd=POST"
+    },
+    {
+     "url": "https://ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=1;ord=5031283941433;npa=0;auiddc=1977671725.1797948158;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;ua",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 4471,
+   "mainEmptyAtLoad": false
+  },
+  "/living-in-dubai/": {
+   "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+   "status": 200,
+   "host": "www.emiratesgroupcareers.com",
+   "title": "Living In Dubai | Emirates Group Careers",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Cookie preferences",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 18,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "We value your privacy",
+     "textLen": 342,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Customise your preferences",
+     "textLen": 2783,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 2,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=3;ord=8105459942130;npa=0;auiddc=1034198371.1797948168;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linu",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=3;ord=8105459942130;npa=0;auiddc=1034198371.1797948168;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190173521z8847897151za20gzb847897151zd847897151xeaxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~120213116~120385422~123322201~125027591~125040403~125040411;epver=2;dc_random=1797948167_zthEREX75LUxnZuIMjh0oGy94uO-jQN7ww;_dc_test=1;~oref=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://emiratesjobs.avature.net/careersmarketplace/Login",
+    "https://emiratesjobs.avature.net/careersmarketplace/Login"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [
+     "en",
+     "x-default"
+    ],
+    "switcher": [
+     "https://www.emirates.com/ae/english/dubai/",
+     "https://www.emirates.com/ae/english/dubai/explore/outdoor-and-adventure/",
+     "https://www.emirates.com/ae/english/dubai/explore/food-and-drinks/",
+     "https://www.emirates.com/ae/english/dubai/explore/culture/",
+     "https://www.emirates.com/ae/english/dubai/explore/entertainment/"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag",
+    "YT",
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 3,
+   "inlineFetch": false,
+   "mainText": 3156,
+   "domAddedAfterLoad": 61,
+   "hosts": {
+    "www.emiratesgroupcareers.com": 29,
+    "c.ekstatic.net": 3,
+    "ajax.googleapis.com": 1,
+    "dok.js-cdn.dynatrace.com": 2,
+    "www.googletagmanager.com": 5,
+    "www.youtube.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "googleads.g.doubleclick.net": 2,
+    "www.google.com": 8,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "static.ads-twitter.com": 1,
+    "snap.licdn.com": 1,
+    "connect.facebook.net": 2,
+    "www.redditstatic.com": 1,
+    "sc-static.net": 2,
+    "cdn.quantummetric.com": 1,
+    "analytics.tiktok.com": 5,
+    "ad.doubleclick.net": 2,
+    "t.co": 3,
+    "analytics.twitter.com": 3,
+    "px.ads.linkedin.com": 4,
+    "pixel-config.reddit.com": 1,
+    "4339919.fls.doubleclick.net": 2,
+    "alb.reddit.com": 1,
+    "adservice.google.com": 1,
+    "tr.snapchat.com": 6,
+    "www.linkedin.com": 1,
+    "privacyportal-de.onetrust.com": 1,
+    "www.facebook.com": 1,
+    "bf95260fvo.bf.dynatrace.com": 7,
+    "ingesteu.quantummetric.com": 8,
+    "pixel.tapad.com": 2,
+    "px4.ads.linkedin.com": 1,
+    "analytics-ipv6.tiktokw.us": 1,
+    "capi-automation.s3.us-east-2.amazonaws.com": 1,
+    "tr6.snapchat.com": 1
+   },
+   "thirdPartyHosts": [
+    "c.ekstatic.net",
+    "ajax.googleapis.com",
+    "dok.js-cdn.dynatrace.com",
+    "www.googletagmanager.com",
+    "www.youtube.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "googleads.g.doubleclick.net",
+    "www.google.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "static.ads-twitter.com",
+    "snap.licdn.com",
+    "connect.facebook.net",
+    "www.redditstatic.com",
+    "sc-static.net",
+    "cdn.quantummetric.com",
+    "analytics.tiktok.com",
+    "ad.doubleclick.net",
+    "t.co",
+    "analytics.twitter.com",
+    "px.ads.linkedin.com",
+    "pixel-config.reddit.com",
+    "4339919.fls.doubleclick.net",
+    "alb.reddit.com",
+    "adservice.google.com",
+    "tr.snapchat.com",
+    "www.linkedin.com",
+    "privacyportal-de.onetrust.com",
+    "www.facebook.com",
+    "bf95260fvo.bf.dynatrace.com",
+    "ingesteu.quantummetric.com",
+    "pixel.tapad.com",
+    "px4.ads.linkedin.com",
+    "analytics-ipv6.tiktokw.us",
+    "capi-automation.s3.us-east-2.amazonaws.com",
+    "tr6.snapchat.com"
+   ],
+   "scripts": [
+    "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_ICA15789NPQRTUVXfqrux_10349261020121938.js",
+    "https://www.emiratesgroupcareers.com/system/js/gtm.js",
+    "https://www.emiratesgroupcareers.com/js/scripts.js?v=125",
+    "https://www.emiratesgroupcareers.com/js/main.js?v=125",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_D_10349261020121938.js",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NWV7B4T",
+    "https://www.emiratesgroupcareers.com/js/top-banner.ab68.bundle.js",
+    "https://www.youtube.com/iframe_api",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=d630075f-06de-4392-8b27-b557e2a29842&data-document-language=true",
+    "https://www.googletagmanager.com/gtag/js?id=AW-17941471793&cx=c&gtm=4e6cg1",
+    "https://www.googletagmanager.com/gtag/js?id=G-YKTHJBYFKH&cx=c&gtm=4e6cg1",
+    "https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js",
+    "https://cdn.cookielaw.org/scripttemplates/202607.1.0/otBannerSdk.js",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17941471793/?random=1797948167098&cv=11&fst=1797948167098&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb",
+    "https://static.ads-twitter.com/uwt.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.redditstatic.com/ads/pixel.js",
+    "https://www.googletagmanager.com/gtag/destination?id=DC-4339919&cx=c&gtm=4e6cg1",
+    "https://www.googletagmanager.com/gtag/destination?id=AW-10900830613&cx=c&gtm=4e6cg1",
+    "https://sc-static.net/scevent.min.js",
+    "https://cdn.quantummetric.com/qscripts/quantum-emiratesgroupcareers.js",
+    "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=CA64PG3C77U3BC95GH4G",
+    "https://connect.facebook.net/signals/config/1482659732093916?v=2.9.451&r=stable&domain=www.emiratesgroupcareers.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=_________",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10900830613/?random=1797948168008&cv=11&fst=1797948168008&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb84789",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1OQ.js",
+    "https://tr.snapchat.com/config/com/a4a90ca9-4150-46b5-878e-5ec0b61bb540.js?v=3.65.2-2612161919",
+    "https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js",
+    "https://capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js"
+   ],
+   "firstPartyApi": [],
+   "thirdPartyXhr": [
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/d630075f-06de-4392-8b27-b557e2a298",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/0195ad0f-9777-7984-9722-e064f8f011",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+    "GET cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+    "POST www.google.com/rmkt/collect/17941471793/",
+    "POST analytics.google.com/g/collect",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "GET pixel-config.reddit.com/pixels/a2_ictj058irl70/config",
+    "POST alb.reddit.com/rp",
+    "POST www.google.com/rmkt/collect/10900830613/",
+    "POST privacyportal-de.onetrust.com/request/v1/consentreceipts/anonymous",
+    "POST bf95260fvo.bf.dynatrace.com/bf",
+    "POST ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=3;ord=8105459942130;npa=0;auidd",
+    "HEAD ingesteu.quantummetric.com/horizon/d",
+    "GET www.google.com/gmp/conversion/_dc_unique_id=11145072033494284023;_dc_ptd=ChEIgNyo2QYQ-auMhJCd5",
+    "POST px.ads.linkedin.com/wa/",
+    "POST ingesteu.quantummetric.com/horizon/emiratesgroupcareers"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/rmkt/collect/17941471793/?random=1797948167098&cv=11&fst=1797948167098&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb847897151zd847897151xecxf1&gc",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-YKTHJBYFKH&gtm=45je6cg1v9116110907za20ozb847897151zd847897151xf1&_p=1797948166521&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dYWJhMj&_eu=EAAAACA",
+     "body": ""
+    },
+    {
+     "url": "https://bf95260fvo.bf.dynatrace.com/bf?type=js3&sn=v_4_srv_11_sn_CC6A94E69686F611E6251A852BA1CE80_perc_100000_ol_0_mul_1_app-3Af736b37be928c5dd_1_rcs-3Acss_0&svrid=11&flavor=cors&vi=UFUPUGRUFCQOEWITCH",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1797948166155%7C1797948167402%7Cdn%7C641%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C9%7C_event_%7C1797948166155%7C_vc_%7CV%7C1247%5Epu%7CVCD%7C381%7CVCDS%7C1%7CVCS%7C1173%7CVCO%7C1489%7CVCI%7C0%7CTS%7C1%7CVE%7C881%5Ep857%5Ep1280%5Eps%5Esspan%3Anth-of-type%283%29%3Ea%3Afirst-child%7CS%7C904%2C2%7C10%7C_event_%7C1797948166155%7C_wv_%7"
+    },
+    {
+     "url": "https://privacyportal-de.onetrust.com/request/v1/consentreceipts/anonymous",
+     "body": "{\"requestInformation\":\"eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6IjA2YjllNTI5LWUzNWUtNGZjYi1iMTFhLWVjMzk5MDM5OTNhNiIsInByb2Nlc3NWZXJzaW9uIjo1LCJpYXQiOiIyMDI1LTAzLTE5VDA3OjI4OjAzLjUwMyIsIm1vYyI6IkNPT0tJRSIsInBvbGljeV91cmkiOiJlbWlyYXRlc2dyb3VwY2FyZWVycy5jb20iLCJzdWIiOiJDb29raWUgVW5pcXVlIElkIiwiaXNzIjpudWxsLCJ0ZW5hbnRJZCI6IjFjMWE4N2VkLTU5YzgtNGE3MS04NWQ4LWE4NTI2YmJkMjY3ZiIsImRlc2Ny"
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&ae=g&auid=1034198371.1797948168&dt=Living%20In%20Dubai%20%7C%20Emirates%20Group%20Careers&en=page_view&dl=https%3A%2F%2Fwww.emiratesgroupcareers.c",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1034198371.1797948168&gtm=45He6cg1v847897151za200zd847897151xeaxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=1034198371.1797948168&dt=Living%20In%20Dubai%20%7C%20Emirates%20Group%20Careers&tid=AW-17941471793&en=page_view&dl=https%3A%2F%2Fwww.emirates",
+     "body": ""
+    },
+    {
+     "url": "https://alb.reddit.com/rp?id=a2_ictj058irl70&event=PageVisit",
+     "body": "ts=1797948167882&id=a2_ictj058irl70&event=PageVisit&uuid=86b21973-26c5-4b41-8750-04b8536118a6&integration=gtm&opt_out=0&sh=1440&sw=900&v=rdt_ee540af4&esurl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&db=tsc-0.iframe-0.isc-0.pp-0.mo-1.srv_cfg-0.src_pid-0.pms-2&mthd=POST"
+    },
+    {
+     "url": "https://ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=3;ord=8105459942130;npa=0;auiddc=1034198371.1797948168;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;ua",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/10900830613/?random=1797948168008&cv=11&fst=1797948168008&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb847897151zd847897151xeaxf1&gcd=13r",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&ae=g&auid=1034198371.1797948168&dt=Living%20In%20Dubai%20%7C%20Emirates%20Group%20Careers&tid=AW-10900830613&dl=https%3A%2F%2Fwww.emiratesgroupcar",
+     "body": ""
+    },
+    {
+     "url": "https://bf95260fvo.bf.dynatrace.com/bf?sc=3&ty=js&pv=4&ai=f736b37be928c5dd&en=45bisjlr&cr=1797942195337&av=1.349.3&cy=event&bc=2662485672&co=snappy&si=v_4_srv_11_sn_CC6A94E69686F611E6251A852BA1CE80_pe",
+     "body": "��\u0005D{\"data_version\":2,\u0005\u0011�\":{\"updates\":{},\"events\":[{\"visibility.state\":\"foreground\",\"browser.tab.instance_id\":\"a333795d83f7879d\",\"characteristics.has_long_task\":true,\"start_time\":1797948166521,\"durati\u0001�@103,\"dt.rum.schem\u001d�(\"1.0.0\",\"lo\r[\f.nam\u0001�\fself2\u0018\u0000Tattribution.container_\u0005��(\u0000\rV�*\u0000\u0010src\":�)\u0000\btyp\u0001�\u0014windowbY\u0000\ry\u001cunknown\"5\n$instrument%'\u0000.\u0005�<f736b37be928c5dd=�\u0010frame\u00056\u0000a5�<66d75225ee911297\u0019^\u0014agent.U=\\\""
+    }
+   ],
+   "textAtLoad": 3017,
+   "mainEmptyAtLoad": false
+  },
+  "/airline-airport-operations/": {
+   "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+   "status": 200,
+   "host": "www.emiratesgroupcareers.com",
+   "title": "Airline & Airport Operations | Emirates Group Careers",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Cookie preferences",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 18,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "div",
+     "heading": "Explore opportunities",
+     "textLen": 53,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "Explore opportunities",
+     "textLen": 53,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "h3",
+     "heading": "",
+     "textLen": 21,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "We value your privacy",
+     "textLen": 342,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Customise your preferences",
+     "textLen": 2783,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 6,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=19;ord=9170566258383;npa=0;auiddc=960324432.1797948177;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linu",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=19;ord=9170566258383;npa=0;auiddc=960324432.1797948177;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190173521z8847897151za20gzb847897151zd847897151xeaxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~120213116~120385422~123322201~125040403~125040411;epver=2;dc_random=1797948177_R7EsyaySc7pF8GPbkOz7QVffyx-NTNG1Vg;_dc_test=1;~oref=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://emiratesjobs.avature.net/careersmarketplace/Login",
+    "https://emiratesjobs.avature.net/careersmarketplace/Login"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [
+     "en",
+     "x-default"
+    ],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag",
+    "YT",
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 4,
+   "inlineFetch": false,
+   "mainText": 1042,
+   "domAddedAfterLoad": 74,
+   "hosts": {
+    "www.emiratesgroupcareers.com": 14,
+    "ajax.googleapis.com": 1,
+    "dok.js-cdn.dynatrace.com": 2,
+    "c.ekstatic.net": 3,
+    "www.googletagmanager.com": 5,
+    "www.youtube.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "googleads.g.doubleclick.net": 2,
+    "www.google.com": 8,
+    "analytics.google.com": 1,
+    "stats.g.doubleclick.net": 1,
+    "connect.facebook.net": 2,
+    "static.ads-twitter.com": 1,
+    "www.redditstatic.com": 1,
+    "snap.licdn.com": 1,
+    "sc-static.net": 2,
+    "ad.doubleclick.net": 2,
+    "analytics.tiktok.com": 5,
+    "cdn.quantummetric.com": 1,
+    "t.co": 3,
+    "analytics.twitter.com": 3,
+    "pixel-config.reddit.com": 1,
+    "alb.reddit.com": 1,
+    "4339919.fls.doubleclick.net": 2,
+    "tr.snapchat.com": 6,
+    "px.ads.linkedin.com": 4,
+    "privacyportal-de.onetrust.com": 1,
+    "www.facebook.com": 1,
+    "bf95260fvo.bf.dynatrace.com": 7,
+    "adservice.google.com": 1,
+    "www.linkedin.com": 1,
+    "pixel.tapad.com": 2,
+    "ingesteu.quantummetric.com": 8,
+    "capi-automation.s3.us-east-2.amazonaws.com": 1,
+    "analytics-ipv6.tiktokw.us": 1,
+    "tr6.snapchat.com": 1,
+    "px4.ads.linkedin.com": 1
+   },
+   "thirdPartyHosts": [
+    "ajax.googleapis.com",
+    "dok.js-cdn.dynatrace.com",
+    "c.ekstatic.net",
+    "www.googletagmanager.com",
+    "www.youtube.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "googleads.g.doubleclick.net",
+    "www.google.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "connect.facebook.net",
+    "static.ads-twitter.com",
+    "www.redditstatic.com",
+    "snap.licdn.com",
+    "sc-static.net",
+    "ad.doubleclick.net",
+    "analytics.tiktok.com",
+    "cdn.quantummetric.com",
+    "t.co",
+    "analytics.twitter.com",
+    "pixel-config.reddit.com",
+    "alb.reddit.com",
+    "4339919.fls.doubleclick.net",
+    "tr.snapchat.com",
+    "px.ads.linkedin.com",
+    "privacyportal-de.onetrust.com",
+    "www.facebook.com",
+    "bf95260fvo.bf.dynatrace.com",
+    "adservice.google.com",
+    "www.linkedin.com",
+    "pixel.tapad.com",
+    "ingesteu.quantummetric.com",
+    "capi-automation.s3.us-east-2.amazonaws.com",
+    "analytics-ipv6.tiktokw.us",
+    "tr6.snapchat.com",
+    "px4.ads.linkedin.com"
+   ],
+   "scripts": [
+    "https://www.emiratesgroupcareers.com/js/scripts.js?v=125",
+    "https://www.emiratesgroupcareers.com/system/js/gtm.js",
+    "https://www.emiratesgroupcareers.com/js/main.js?v=125",
+    "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_ICA15789NPQRTUVXfqrux_10349261020121938.js",
+    "https://www.emiratesgroupcareers.com/js/discover-roles.js",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_D_10349261020121938.js",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NWV7B4T",
+    "https://www.youtube.com/iframe_api",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=d630075f-06de-4392-8b27-b557e2a29842&data-document-language=true",
+    "https://www.googletagmanager.com/gtag/js?id=AW-17941471793&cx=c&gtm=4e6cg1",
+    "https://www.googletagmanager.com/gtag/js?id=G-YKTHJBYFKH&cx=c&gtm=4e6cg1",
+    "https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js",
+    "https://cdn.cookielaw.org/scripttemplates/202607.1.0/otBannerSdk.js",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17941471793/?random=1797948176381&cv=11&fst=1797948176381&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://static.ads-twitter.com/uwt.js",
+    "https://www.googletagmanager.com/gtag/destination?id=AW-10900830613&cx=c&gtm=4e6cg1",
+    "https://www.redditstatic.com/ads/pixel.js",
+    "https://www.googletagmanager.com/gtag/destination?id=DC-4339919&cx=c&gtm=4e6cg1",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://sc-static.net/scevent.min.js",
+    "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=CA64PG3C77U3BC95GH4G",
+    "https://connect.facebook.net/signals/config/1482659732093916?v=2.9.451&r=stable&domain=www.emiratesgroupcareers.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=_________",
+    "https://cdn.quantummetric.com/qscripts/quantum-emiratesgroupcareers.js",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10900830613/?random=1797948177116&cv=11&fst=1797948177116&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb84789",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1OQ.js",
+    "https://tr.snapchat.com/config/com/a4a90ca9-4150-46b5-878e-5ec0b61bb540.js?v=3.65.2-2612161919",
+    "https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js",
+    "https://capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js"
+   ],
+   "firstPartyApi": [],
+   "thirdPartyXhr": [
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/d630075f-06de-4392-8b27-b557e2a298",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/0195ad0f-9777-7984-9722-e064f8f011",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+    "GET cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+    "POST www.google.com/rmkt/collect/17941471793/",
+    "POST analytics.google.com/g/collect",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "POST www.google.com/rmkt/collect/10900830613/",
+    "GET pixel-config.reddit.com/pixels/a2_ictj058irl70/config",
+    "POST alb.reddit.com/rp",
+    "POST privacyportal-de.onetrust.com/request/v1/consentreceipts/anonymous",
+    "POST bf95260fvo.bf.dynatrace.com/bf",
+    "POST ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=19;ord=9170566258383;npa=0;auid",
+    "GET www.google.com/gmp/conversion/_dc_unique_id=14928466412432631546;_dc_ptd=ChEIgNyo2QYQ-auMhJCd5",
+    "HEAD ingesteu.quantummetric.com/horizon/d",
+    "POST ingesteu.quantummetric.com/horizon/emiratesgroupcareers",
+    "POST px.ads.linkedin.com/wa/"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/rmkt/collect/17941471793/?random=1797948176381&cv=11&fst=1797948176381&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb847897151zd847897151xecxf1&gc",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-YKTHJBYFKH&gtm=45je6cg1v9116110907za20ozb847897151zd847897151xf1&_p=1797948175988&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dYWJhMj&_eu=EAAAACA",
+     "body": ""
+    },
+    {
+     "url": "https://bf95260fvo.bf.dynatrace.com/bf?type=js3&sn=v_4_srv_8_sn_60FA3D5F80FBC5A4C5A8E2D8D7C8350A_perc_100000_ol_0_mul_1_app-3Af736b37be928c5dd_1_rcs-3Acss_0&svrid=8&flavor=cors&vi=LLURWUDVKKAKMRBBBRID",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1797948175643%7C1797948176643%7Cdn%7C414%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C9%7C_event_%7C1797948175643%7C_vc_%7CV%7C1000%5Epu%7CVCD%7C308%7CVCDS%7C1%7CVCS%7C931%7CVCO%7C1206%7CVCI%7C0%7CTS%7C1%7CVE%7C881%5Ep857%5Ep1280%5Eps%5Esspan%3Anth-of-type%283%29%3Ea%3Afirst-child%7CS%7C894%2C2%7C10%7C_event_%7C1797948175643%7C_wv_%7C"
+    },
+    {
+     "url": "https://privacyportal-de.onetrust.com/request/v1/consentreceipts/anonymous",
+     "body": "{\"requestInformation\":\"eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6IjA2YjllNTI5LWUzNWUtNGZjYi1iMTFhLWVjMzk5MDM5OTNhNiIsInByb2Nlc3NWZXJzaW9uIjo1LCJpYXQiOiIyMDI1LTAzLTE5VDA3OjI4OjAzLjUwMyIsIm1vYyI6IkNPT0tJRSIsInBvbGljeV91cmkiOiJlbWlyYXRlc2dyb3VwY2FyZWVycy5jb20iLCJzdWIiOiJDb29raWUgVW5pcXVlIElkIiwiaXNzIjpudWxsLCJ0ZW5hbnRJZCI6IjFjMWE4N2VkLTU5YzgtNGE3MS04NWQ4LWE4NTI2YmJkMjY3ZiIsImRlc2Ny"
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&auid=960324432.1797948177&dt=Airline%20%26%20Airport%20Operations%20%7C%20Emirates%20Group%20Careers&en=page_view&dl=https%3A%2F%2Fwww.emirat",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=960324432.1797948177&gtm=45He6cg1v847897151za200zd847897151xeaxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&auid=960324432.1797948177&dt=Airline%20%26%20Airport%20Operations%20%7C%20Emirates%20Group%20Careers&tid=AW-17941471793&en=page_view&dl=https%3A%2",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/10900830613/?random=1797948177116&cv=11&fst=1797948177116&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb847897151zd847897151xeaxf1&gcd=13r",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&ae=g&auid=960324432.1797948177&dt=Airline%20%26%20Airport%20Operations%20%7C%20Emirates%20Group%20Careers&tid=AW-10900830613&dl=https%3A%2F%2Fwww.",
+     "body": ""
+    },
+    {
+     "url": "https://alb.reddit.com/rp?id=a2_ictj058irl70&event=PageVisit",
+     "body": "ts=1797948177169&id=a2_ictj058irl70&event=PageVisit&uuid=007e1cb8-afee-44d9-95da-63808edb8f30&integration=gtm&opt_out=0&sh=1440&sw=900&v=rdt_ee540af4&esurl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fairline-airport-operations%2F&db=tsc-0.iframe-0.isc-0.pp-0.mo-1.srv_cfg-0.src_pid-0.pms-2&mthd=POST"
+    },
+    {
+     "url": "https://ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=19;ord=9170566258383;npa=0;auiddc=960324432.1797948177;u15=other;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;ua",
+     "body": ""
+    },
+    {
+     "url": "https://bf95260fvo.bf.dynatrace.com/bf?type=js3&sn=v_4_srv_8_sn_60FA3D5F80FBC5A4C5A8E2D8D7C8350A_app-3Af736b37be928c5dd_1_ol_0_perc_100000_mul_1_rcs-3Acss_0&svrid=8&flavor=cors&vi=LLURWUDVKKAKMRBBBRID",
+     "body": "$a=1%7C8%7CAccept%7CC%7Cx%7C1797948176712%7C1797948177386%7Cdn%7C636%7Cxu%7Chttps%3A%2F%2Fprivacyportal-de.onetrust.com%2Frequest%2Fv1%2Fconsentreceipts%2Fanonymous%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%7Cxrt%7Cb1797948176911e0m422X200T-2z11I1%7Cxcs%7C673%7Cxce%7C674%7Crc%7C971%7Crm%7CXHR%20Canceled%2C2%7C15%7C_event_%7C1797948176712%7C_vc_%7CV%7C-1%5Epc%7CVCD%7C134"
+    }
+   ],
+   "textAtLoad": 901,
+   "mainEmptyAtLoad": false
+  },
+  "/cabin-crew/": {
+   "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "status": 200,
+   "host": "www.emiratesgroupcareers.com",
+   "title": "Cabin Crew | Emirates Group Careers",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Learn more about our Recruitment Day process",
+     "href": "https://www.emiratesgroupcareers.com/cabin-crew/#",
+     "marker": "js_trigger_modal_rmh",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "Recruitment Day Process",
+      "textLen": 578,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Cookie preferences",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 18,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "div",
+     "heading": "Recruitment Day Process",
+     "textLen": 578,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "Recruitment Day Process",
+     "textLen": 578,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "We value your privacy",
+     "textLen": 342,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Customise your preferences",
+     "textLen": 2783,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 4,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=17;ord=3083479481307;npa=0;auiddc=708418751.1797948188;u15=cabin_crew;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://4339919.fls.doubleclick.net/activityi;src=4339919;type=emira0;cat=emira0;rcb=17;ord=3083479481307;npa=0;auiddc=708418751.1797948188;u15=cabin_crew;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190173521z8847897151za20gzb847897151zd847897151xeaxf1;gcs=G111;gcd=13r3v3r3r5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938469~119404696~120213116~120385422~123322201~125040403~125040411;epver=2;dc_random=1797948188_-pbxfytlQ9xkASlZYfz1LhbSqr1iF92d5w;_dc_test=1;~oref=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://emiratesjobs.avature.net/careersmarketplace/Login",
+    "https://emiratesjobs.avature.net/careersmarketplace/Login"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [
+     "en",
+     "x-default"
+    ],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag",
+    "YT",
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "nav_dropdown_HxkZF hidden-sm",
+     "cards": 5,
+     "sameSite": 5,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 3,
+   "inlineFetch": false,
+   "mainText": 21734,
+   "domAddedAfterLoad": 88,
+   "hosts": {
+    "www.emiratesgroupcareers.com": 15,
+    "ajax.googleapis.com": 1,
+    "dok.js-cdn.dynatrace.com": 2,
+    "c.ekstatic.net": 3,
+    "www.googletagmanager.com": 14,
+    "www.youtube.com": 2,
+    "cdn.cookielaw.org": 10,
+    "geolocation.onetrust.com": 1,
+    "www.google-analytics.com": 2,
+    "pagead2.googlesyndication.com": 2,
+    "googleads.g.doubleclick.net": 2,
+    "www.google.com": 7,
+    "static.ads-twitter.com": 1,
+    "sc-static.net": 2,
+    "snap.licdn.com": 1,
+    "www.redditstatic.com": 1,
+    "connect.facebook.net": 2,
+    "analytics.tiktok.com": 6,
+    "ad.doubleclick.net": 2,
+    "cdn.quantummetric.com": 1,
+    "t.co": 3,
+    "analytics.twitter.com": 3,
+    "pixel-config.reddit.com": 1,
+    "tr.snapchat.com": 6,
+    "px.ads.linkedin.com": 4,
+    "alb.reddit.com": 1,
+    "pixel.tapad.com": 2,
+    "4339919.fls.doubleclick.net": 2,
+    "www.linkedin.com": 1,
+    "ingesteu.quantummetric.com": 8,
+    "adservice.google.com": 1,
+    "www.facebook.com": 1,
+    "px4.ads.linkedin.com": 1,
+    "tr6.snapchat.com": 1,
+    "analytics-ipv6.tiktokw.us": 1,
+    "capi-automation.s3.us-east-2.amazonaws.com": 1,
+    "bf95260fvo.bf.dynatrace.com": 6
+   },
+   "thirdPartyHosts": [
+    "ajax.googleapis.com",
+    "dok.js-cdn.dynatrace.com",
+    "c.ekstatic.net",
+    "www.googletagmanager.com",
+    "www.youtube.com",
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "www.google-analytics.com",
+    "pagead2.googlesyndication.com",
+    "googleads.g.doubleclick.net",
+    "www.google.com",
+    "static.ads-twitter.com",
+    "sc-static.net",
+    "snap.licdn.com",
+    "www.redditstatic.com",
+    "connect.facebook.net",
+    "analytics.tiktok.com",
+    "ad.doubleclick.net",
+    "cdn.quantummetric.com",
+    "t.co",
+    "analytics.twitter.com",
+    "pixel-config.reddit.com",
+    "tr.snapchat.com",
+    "px.ads.linkedin.com",
+    "alb.reddit.com",
+    "pixel.tapad.com",
+    "4339919.fls.doubleclick.net",
+    "www.linkedin.com",
+    "ingesteu.quantummetric.com",
+    "adservice.google.com",
+    "www.facebook.com",
+    "px4.ads.linkedin.com",
+    "tr6.snapchat.com",
+    "analytics-ipv6.tiktokw.us",
+    "capi-automation.s3.us-east-2.amazonaws.com",
+    "bf95260fvo.bf.dynatrace.com"
+   ],
+   "scripts": [
+    "https://www.emiratesgroupcareers.com/system/js/gtm.js",
+    "https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js",
+    "https://www.emiratesgroupcareers.com/js/main.js?v=125",
+    "https://www.emiratesgroupcareers.com/js/select2.min.js",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_ICA15789NPQRTUVXfqrux_10349261020121938.js",
+    "https://www.emiratesgroupcareers.com/js/scripts.js?v=125",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NWV7B4T",
+    "https://www.youtube.com/iframe_api",
+    "https://dok.js-cdn.dynatrace.com/jstag/187fffab468/ruxitagent_D_10349261020121938.js",
+    "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=d630075f-06de-4392-8b27-b557e2a29842&data-document-language=true",
+    "https://www.googletagmanager.com/gtag/js?id=AW-17941471793&cx=c&gtm=4e6cg1",
+    "https://www.googletagmanager.com/gtag/js?id=G-YKTHJBYFKH&cx=c&gtm=4e6cg1",
+    "https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js",
+    "https://cdn.cookielaw.org/scripttemplates/202607.1.0/otBannerSdk.js",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17941471793/?random=1797948187565&cv=11&fst=1797948187565&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb",
+    "https://static.ads-twitter.com/uwt.js",
+    "https://sc-static.net/scevent.min.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://www.redditstatic.com/ads/pixel.js",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://www.googletagmanager.com/gtag/destination?id=AW-10900830613&cx=c&gtm=4e6cg1",
+    "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=CA64PG3C77U3BC95GH4G",
+    "https://cdn.quantummetric.com/qscripts/quantum-emiratesgroupcareers.js",
+    "https://www.googletagmanager.com/gtag/destination?id=DC-4339919&cx=c&gtm=4e6cg1",
+    "https://connect.facebook.net/signals/config/1482659732093916?v=2.9.451&r=stable&domain=www.emiratesgroupcareers.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=_________",
+    "https://tr.snapchat.com/config/com/a4a90ca9-4150-46b5-878e-5ec0b61bb540.js?v=3.65.2-2612161919",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10900830613/?random=1797948187962&cv=11&fst=1797948187962&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb84789",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1OQ.js",
+    "https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js",
+    "https://capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js"
+   ],
+   "firstPartyApi": [],
+   "thirdPartyXhr": [
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/d630075f-06de-4392-8b27-b557e2a298",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/0195ad0f-9777-7984-9722-e064f8f011",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otFlat.json",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+    "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+    "GET cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+    "POST www.google-analytics.com/g/collect",
+    "POST pagead2.googlesyndication.com/ccm/collect",
+    "POST www.google.com/rmkt/collect/17941471793/",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "GET pixel-config.reddit.com/pixels/a2_ictj058irl70/config",
+    "POST alb.reddit.com/rp",
+    "POST www.google.com/rmkt/collect/10900830613/",
+    "HEAD ingesteu.quantummetric.com/horizon/d",
+    "POST ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=17;ord=3083479481307;npa=0;auid",
+    "GET www.google.com/gmp/conversion/_dc_unique_id=16994003289429335339;_dc_ptd=ChEIgNyo2QYQ-auMhJCd5",
+    "POST px.ads.linkedin.com/wa/",
+    "POST bf95260fvo.bf.dynatrace.com/bf",
+    "POST ingesteu.quantummetric.com/horizon/emiratesgroupcareers",
+    "POST tr.snapchat.com/p"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YKTHJBYFKH&gtm=45je6cg1v9116110907za20ozb847897151zd847897151xf1&_p=1797948186118&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&gdid=dYWJhMj&_eu=",
+     "body": ""
+    },
+    {
+     "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&scrsrc=www.googletagmanager.com&rnd=2014497099.179",
+     "body": ""
+    },
+    {
+     "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=2&frm=0&apvc=0&tid=AW-17941471793&en=page_view&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&scrsrc=www.googletagmanager.com&rnd=2",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/17941471793/?random=1797948187565&cv=11&fst=1797948187565&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9243207136za20ozb847897151zd847897151xecxf1&gc",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=1&ae=g&auid=708418751.1797948188&dt=Cabin%20Crew%20%7C%20Emirates%20Group%20Careers&en=consent_update&dl=https%3A%2F%2Fwww.emiratesgroupcareers.com",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=708418751.1797948188&gtm=45He6cg1v847897151za200zd847897151xeaxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://alb.reddit.com/rp?id=a2_ictj058irl70&event=PageVisit",
+     "body": "ts=1797948187841&id=a2_ictj058irl70&event=PageVisit&uuid=1a6e9d46-4ed8-4608-947c-c82c35ac2d3c&integration=gtm&opt_out=0&sh=1440&sw=900&v=rdt_ee540af4&esurl=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&db=tsc-0.iframe-0.isc-0.pp-0.mo-1.srv_cfg-0.src_pid-0.pms-2&mthd=POST"
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/10900830613/?random=1797948187962&cv=11&fst=1797948187962&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v885369680z8847897151za20gzb847897151zd847897151xeaxf1&gcd=13r",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&ae=g&auid=708418751.1797948188&dt=Cabin%20Crew%20%7C%20Emirates%20Group%20Careers&tid=AW-10900830613&dl=https%3A%2F%2Fwww.emiratesgroupcareers.co",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/activity;src=4339919;type=emira0;cat=emira0;rcb=17;ord=3083479481307;npa=0;auiddc=708418751.1797948188;u15=cabin_crew;gdid=dYWJhMj;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uap",
+     "body": ""
+    },
+    {
+     "url": "https://bf95260fvo.bf.dynatrace.com/bf?sc=3&ty=js&pv=4&ai=f736b37be928c5dd&en=45bisjlr&cr=1797942195337&av=1.349.3&cy=event&bc=1347087097&co=snappy&si=v_4_srv_2_sn_22A0B2B3DB8564C8FEE88FED33F13ACB_per",
+     "body": "��\u0004D{\"data_version\":2,\u0005\u0011�\":{\"updates\":{},\"events\":[{\"visibility.state\":\"foreground\",\"browser.tab.instance_id\":\"624374b2ba765219\",\"characteristics.has_long_task\":true,\"start_time\":1797948186174,\"durati\u0001�<67,\"dt.rum.schem\u001d�(\"1.0.0\",\"lo\rZ\f.nam\u0001�\fself2\u0018\u0000Tattribution.container_\u0005��(\u0000\rV�*\u0000\u0010src\":�)\u0000\btyp\u0001�\u0014windowbY\u0000\ry\u001cunknown\"5\n$instrument%&\u0000.\u0005�<f736b37be928c5dd=�\u0010frame\u00056\u0000a5�8238b51fb16e1f4c!H-h\u0014agent.U<\\\""
+    },
+    {
+     "url": "https://bf95260fvo.bf.dynatrace.com/bf?type=js3&sn=v_4_srv_2_sn_22A0B2B3DB8564C8FEE88FED33F13ACB_perc_100000_ol_0_mul_1_app-3Af736b37be928c5dd_1_rcs-3Acss_0&svrid=2&flavor=cors&vi=UFANLKKKRSGEKCCLIGFG",
+     "body": "$a=1%7C2%7C_event_%7C1797948186432%7C_nosr_%7Cr%7Cno%2C1%7C3%7C_event_%7C1797948186433%7C_sr_%7Ctype%7Cinit%7Cfh%7CICA15789NPQRTUVXfqrux%2C1%7C4%7C_event_%7C1797948186446%7C_nosr_%7Cr%7Cnodoc%2C1%7C6%7C_event_%7C1797948186872%7C_sr_%7Ctype%7Cboot%7Cwsrc%7Cinject%7Cwctx%7Cworker%7Csrad%7C1$rId=RID_557274790$rpId=-797421626$domR=1797948186888$tvn=%2Fcabin-crew%2F$tvt=1797948184626$tvm=i1%3Bk0%3Bh0$t"
+    }
+   ],
+   "textAtLoad": 21734,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-www-google-com",
+   "class": "A",
+   "feature": "unknown third-party host www.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.google.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-t-co",
+   "class": "A",
+   "feature": "unknown third-party host t.co",
+   "hint": "inspect",
+   "evidence": [
+    "t.co"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-pixel-config-reddit-com",
+   "class": "A",
+   "feature": "unknown third-party host pixel-config.reddit.com",
+   "hint": "inspect",
+   "evidence": [
+    "pixel-config.reddit.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-px-ads-linkedin-com",
+   "class": "A",
+   "feature": "unknown third-party host px.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px.ads.linkedin.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-alb-reddit-com",
+   "class": "A",
+   "feature": "unknown third-party host alb.reddit.com",
+   "hint": "inspect",
+   "evidence": [
+    "alb.reddit.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "a-first-party-api-get-api-v1-jobs-unique-props",
+   "class": "A",
+   "feature": "first-party API GET /api/v1/jobs-unique-props",
+   "api": {
+    "method": "GET",
+    "path": "/api/v1/jobs-unique-props"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /api/v1/jobs-unique-props → 200"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 5
+   }
+  },
+  {
+   "id": "a-first-party-api-get-api-v1-jobs",
+   "class": "A",
+   "feature": "first-party API GET /api/v1/jobs",
+   "api": {
+    "method": "GET",
+    "path": "/api/v1/jobs"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /api/v1/jobs?brand,category,location,title → 200"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 5
+   }
+  },
+  {
+   "id": "a-unknown-third-party-host-tr-snapchat-com",
+   "class": "A",
+   "feature": "unknown third-party host tr.snapchat.com",
+   "hint": "inspect",
+   "evidence": [
+    "tr.snapchat.com"
+   ],
+   "pages": [
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-en-x-default",
+   "class": "I18N",
+   "feature": "locale variants en,x-default",
+   "hint": "locale",
+   "evidence": [
+    "https://www.dnata.com/en/about/corporate-responsibility",
+    "https://www.emirates.com/ae/english/",
+    "https://www.dnata.com/en/",
+    "https://www.emirates.com/ae/english/dubai/",
+    "https://www.emirates.com/ae/english/dubai/explore/outdoor-and-adventure/",
+    "https://www.emirates.com/ae/english/dubai/explore/food-and-drinks/"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "l-listing-candidate-countries-marquee-inner-whitespace-nowra",
+   "class": "L",
+   "feature": "listing candidate countries_marquee_inner whitespace-nowrap (14 cards)",
+   "hint": "listings",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-button-content",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → button:content",
+   "hint": "chrome-interaction",
+   "evidence": [
+    "Cookie preferences",
+    "Filter Icon"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ],
+   "reach": {
+    "pages": 10,
+    "of": 5
+   }
+  },
+  {
+   "id": "m-modal-trigger-js-trigger-modal-rmh-div-content",
+   "class": "M",
+   "feature": "modal trigger js_trigger_modal_rmh → div:content",
+   "hint": "modal",
+   "evidence": [
+    "https://www.emiratesgroupcareers.com/cabin-crew/#"
+   ],
+   "pages": [
+    "/cabin-crew/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 5
+   }
+  },
+  {
+   "id": "t-unknown-third-party-host-ajax-googleapis-com",
+   "class": "T",
+   "feature": "unknown third-party host ajax.googleapis.com",
+   "hint": "inspect",
+   "evidence": [
+    "ajax.googleapis.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-rum-dynatrace",
+   "class": "T",
+   "feature": "RUM: Dynatrace",
+   "role": "RUM: Dynatrace",
+   "hint": "tags",
+   "evidence": [
+    "dok.js-cdn.dynatrace.com",
+    "bf95260fvo.bf.dynatrace.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-c-ekstatic-net",
+   "class": "T",
+   "feature": "unknown third-party host c.ekstatic.net",
+   "hint": "inspect",
+   "evidence": [
+    "c.ekstatic.net"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-consent-onetrust",
+   "class": "T",
+   "feature": "consent: OneTrust",
+   "role": "consent: OneTrust",
+   "hint": "tags",
+   "evidence": [
+    "cdn.cookielaw.org",
+    "geolocation.onetrust.com",
+    "privacyportal-de.onetrust.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "www.google-analytics.com",
+    "analytics.google.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "pagead2.googlesyndication.com",
+    "googleads.g.doubleclick.net",
+    "snap.licdn.com",
+    "connect.facebook.net",
+    "analytics.tiktok.com",
+    "ad.doubleclick.net",
+    "4339919.fls.doubleclick.net",
+    "stats.g.doubleclick.net"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-ads-twitter-com",
+   "class": "T",
+   "feature": "unknown third-party host static.ads-twitter.com",
+   "hint": "inspect",
+   "evidence": [
+    "static.ads-twitter.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-redditstatic-com",
+   "class": "T",
+   "feature": "unknown third-party host www.redditstatic.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.redditstatic.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-sc-static-net",
+   "class": "T",
+   "feature": "unknown third-party host sc-static.net",
+   "hint": "inspect",
+   "evidence": [
+    "sc-static.net"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-analytics-session-replay",
+   "class": "T",
+   "feature": "analytics: session replay",
+   "role": "analytics: session replay",
+   "hint": "tags",
+   "evidence": [
+    "cdn.quantummetric.com",
+    "ingesteu.quantummetric.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-analytics-twitter-com",
+   "class": "T",
+   "feature": "unknown third-party host analytics.twitter.com",
+   "hint": "inspect",
+   "evidence": [
+    "analytics.twitter.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-pixel-tapad-com",
+   "class": "T",
+   "feature": "unknown third-party host pixel.tapad.com",
+   "hint": "inspect",
+   "evidence": [
+    "pixel.tapad.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-adservice-google-com",
+   "class": "T",
+   "feature": "unknown third-party host adservice.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "adservice.google.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host www.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.linkedin.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-facebook-com",
+   "class": "T",
+   "feature": "unknown third-party host www.facebook.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.facebook.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-tr6-snapchat-com",
+   "class": "T",
+   "feature": "unknown third-party host tr6.snapchat.com",
+   "hint": "inspect",
+   "evidence": [
+    "tr6.snapchat.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-px4-ads-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host px4.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px4.ads.linkedin.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-analytics-ipv6-tiktokw-us",
+   "class": "T",
+   "feature": "unknown third-party host analytics-ipv6.tiktokw.us",
+   "hint": "inspect",
+   "evidence": [
+    "analytics-ipv6.tiktokw.us"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-capi-automation-s3-us-east-2-amaz",
+   "class": "T",
+   "feature": "unknown third-party host capi-automation.s3.us-east-2.amazonaws.com",
+   "hint": "inspect",
+   "evidence": [
+    "capi-automation.s3.us-east-2.amazonaws.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-tr-snapchat-com",
+   "class": "T",
+   "feature": "unknown third-party host tr.snapchat.com",
+   "hint": "inspect",
+   "evidence": [
+    "tr.snapchat.com"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-scontent-lhr11-1-xx-fbcdn-net",
+   "class": "T",
+   "feature": "unknown third-party host scontent-lhr11-1.xx.fbcdn.net",
+   "hint": "inspect",
+   "evidence": [
+    "scontent-lhr11-1.xx.fbcdn.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-scontent-lhr11-1-cdninstagram-com",
+   "class": "T",
+   "feature": "unknown third-party host scontent-lhr11-1.cdninstagram.com",
+   "hint": "inspect",
+   "evidence": [
+    "scontent-lhr11-1.cdninstagram.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-scontent-lhr6-2-cdninstagram-com",
+   "class": "T",
+   "feature": "unknown third-party host scontent-lhr6-2.cdninstagram.com",
+   "hint": "inspect",
+   "evidence": [
+    "scontent-lhr6-2.cdninstagram.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "onetrust-text-resize",
+    "0×0"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "v-video-youtube",
+   "class": "V",
+   "feature": "video: YouTube",
+   "role": "video: YouTube",
+   "hint": "media",
+   "evidence": [
+    "www.youtube.com"
+   ],
+   "pages": [
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://emiratesjobs.avature.net/careersmarketplace/Login"
+   ],
+   "pages": [
+    "/",
+    "/working-with-us/",
+    "/living-in-dubai/",
+    "/airline-airport-operations/",
+    "/cabin-crew/"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 5,
+  "of": 5,
+  "endpoints": {
+   "POST pagead2.googlesyndication.com/ccm/collect": 5,
+   "GET cdn.cookielaw.org/consent/{uuid}/{uuid}.json": 5,
+   "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location": 5,
+   "POST www.google-analytics.com/g/collect": 5,
+   "POST bf95260fvo.bf.dynatrace.com/bf": 5,
+   "GET cdn.cookielaw.org/consent/{uuid}/{uuid}/en.json": 5,
+   "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/v2/otPcCenter.json": 5,
+   "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otFlat.json": 5,
+   "GET cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otCommonStyles.css": 5,
+   "GET cdn.cookielaw.org/logos/static/ot_guard_logo.svg": 5,
+   "GET www.emiratesgroupcareers.com/api/v1/jobs": 1,
+   "GET www.emiratesgroupcareers.com/api/v1/jobs-unique-props": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 0,
+  "triggerPages": {
+   "aria-haspopup": 10,
+   "js_trigger_modal_rmh": 1
+  }
+ }
+}
