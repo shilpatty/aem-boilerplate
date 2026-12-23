@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+  "reference": {
+    "dir": "stardust/replica/gates/cabin-crew-360",
+    "capturedAt": "2026-12-22T16:07:17.376Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/cabin-crew-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-22T21:01:24.611Z"
+}

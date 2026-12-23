@@ -1,0 +1,1202 @@
+{
+ "url": "http://localhost:8791/working-with-us-proposed.html",
+ "at": "2026-12-22T15:09:04.422Z",
+ "width": 1440,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 6971,
+ "pageW": 1440,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 3,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 8,
+  "offPage": 18,
+  "textNodes": 106,
+  "controls": 56,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 77,
+   "path": "section#employee_benefits_home > div.container > div.wwu-tabs.light > a.wwu-tab",
+   "text": "end of service benefits",
+   "clipper": "div.wwu-tabs.light",
+   "rect": {
+    "l": 1158,
+    "t": 2692,
+    "r": 1347,
+    "b": 2732,
+    "w": 189,
+    "h": 40
+   },
+   "clip": {
+    "l": 170,
+    "t": 2676,
+    "r": 1270,
+    "b": 2748,
+    "w": 1100,
+    "h": 72
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 61,
+   "path": "section#employee_benefits_home > div.container > div.wwu-tabs.light > a.wwu-tab",
+   "text": "end of service benefits",
+   "clipper": "div.wwu-tabs.light",
+   "rect": {
+    "l": 1174,
+    "t": 2702,
+    "r": 1331,
+    "b": 2721,
+    "w": 157,
+    "h": 19
+   },
+   "clip": {
+    "l": 170,
+    "t": 2676,
+    "r": 1270,
+    "b": 2748,
+    "w": 1100,
+    "h": 72
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 147,
+   "path": "div.wwu-gallery__track > div.wwu-slide > figcaption > div.wwu-slide__pre",
+   "text": "you’ll see more of the world with us",
+   "clipper": "div.wwu-gallery__viewport",
+   "rect": {
+    "l": 1202,
+    "t": 4403,
+    "r": 1587,
+    "b": 4420,
+    "w": 385,
+    "h": 17
+   },
+   "clip": {
+    "l": 720,
+    "t": 3926,
+    "r": 1440,
+    "b": 4545,
+    "w": 720,
+    "h": 619
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 55,
+   "path": "div.wwu-gallery__track > div.wwu-slide > figcaption > h3",
+   "text": "connecting people and places",
+   "clipper": "div.wwu-gallery__viewport",
+   "rect": {
+    "l": 1202,
+    "t": 4427,
+    "r": 1495,
+    "b": 4454,
+    "w": 293,
+    "h": 27
+   },
+   "clip": {
+    "l": 720,
+    "t": 3926,
+    "r": 1440,
+    "b": 4545,
+    "w": 720,
+    "h": 619
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 143,
+   "path": "div.wwu-slide > figcaption > div.wwu-slide__desc.light > span",
+   "text": "emirates is the world’s largest international airline, flyin",
+   "clipper": "div.wwu-gallery__viewport",
+   "rect": {
+    "l": 1202,
+    "t": 4472,
+    "r": 1583,
+    "b": 4491,
+    "w": 381,
+    "h": 19
+   },
+   "clip": {
+    "l": 720,
+    "t": 3926,
+    "r": 1440,
+    "b": 4545,
+    "w": 720,
+    "h": 619
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 3,
+   "path": "article.wwu-brand > figure > figcaption > p",
+   "text": "emirates is one of the world’s fastest growing airlines. bas",
+   "clipper": "p",
+   "rect": {
+    "l": 203,
+    "t": 5871,
+    "r": 394,
+    "b": 5890,
+    "w": 191,
+    "h": 19
+   },
+   "clip": {
+    "l": 203,
+    "t": 5870,
+    "r": 413,
+    "b": 5936,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 6
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "article.wwu-brand > figure > figcaption > p",
+   "text": "dnata is one of the world’s largest air services providers, ",
+   "clipper": "p",
+   "rect": {
+    "l": 478,
+    "t": 5871,
+    "r": 649,
+    "b": 5890,
+    "w": 172,
+    "h": 19
+   },
+   "clip": {
+    "l": 478,
+    "t": 5870,
+    "r": 688,
+    "b": 5936,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 6
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.wwu-brand > figure > figcaption > p",
+   "text": "operates a global logistics capability from the world's larg",
+   "clipper": "p",
+   "rect": {
+    "l": 753,
+    "t": 5871,
+    "r": 923,
+    "b": 5890,
+    "w": 170,
+    "h": 19
+   },
+   "clip": {
+    "l": 753,
+    "t": 5870,
+    "r": 963,
+    "b": 5936,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 4
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.wwu-brands__track > article.wwu-brand > figure > a.wwu-brand__link",
+   "text": "emirates flight training academy",
+   "clipper": "div.wwu-brands__viewport",
+   "rect": {
+    "l": 1279,
+    "t": 5635,
+    "r": 1537,
+    "b": 5992,
+    "w": 258,
+    "h": 357
+   },
+   "clip": {
+    "l": 170,
+    "t": 5610,
+    "r": 1270,
+    "b": 6017,
+    "w": 1100,
+    "h": 407
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 60,
+   "path": "article.wwu-brand > figure > figcaption > h3",
+   "text": "emirates flight training academy",
+   "clipper": "figcaption",
+   "rect": {
+    "l": 1303,
+    "t": 5837,
+    "r": 1500,
+    "b": 5861,
+    "w": 197,
+    "h": 24
+   },
+   "clip": {
+    "l": 1279,
+    "t": 5809,
+    "r": 1537,
+    "b": 5984,
+    "w": 258,
+    "h": 175
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 39,
+   "path": "article.wwu-brand > figure > figcaption > p",
+   "text": "the new world class facility providing ab initio flight trai",
+   "clipper": "p",
+   "rect": {
+    "l": 1303,
+    "t": 5890,
+    "r": 1479,
+    "b": 5909,
+    "w": 176,
+    "h": 19
+   },
+   "clip": {
+    "l": 1303,
+    "t": 5889,
+    "r": 1513,
+    "b": 5955,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 3
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 558,
+   "y": 43,
+   "w": 127,
+   "h": 22
+  },
+  {
+   "x": 713,
+   "y": 43,
+   "w": 117,
+   "h": 22
+  },
+  {
+   "x": 859,
+   "y": 43,
+   "w": 61,
+   "h": 22
+  },
+  {
+   "x": 966,
+   "y": 43,
+   "w": 112,
+   "h": 22
+  },
+  {
+   "x": 1173,
+   "y": 44,
+   "w": 43,
+   "h": 22
+  },
+  {
+   "x": 592,
+   "y": 154,
+   "w": 257,
+   "h": 43
+  },
+  {
+   "x": 341,
+   "y": 209,
+   "w": 758,
+   "h": 22
+  },
+  {
+   "x": 654,
+   "y": 262,
+   "w": 132,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1094,
+   "w": 316,
+   "h": 33
+  },
+  {
+   "x": 775,
+   "y": 1157,
+   "w": 393,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1185,
+   "w": 397,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1213,
+   "w": 445,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1241,
+   "w": 444,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1269,
+   "w": 403,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1297,
+   "w": 425,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1325,
+   "w": 363,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1363,
+   "w": 308,
+   "h": 22
+  },
+  {
+   "x": 775,
+   "y": 1391,
+   "w": 233,
+   "h": 22
+  },
+  {
+   "x": 499,
+   "y": 1825,
+   "w": 269,
+   "h": 43
+  },
+  {
+   "x": 769,
+   "y": 1825,
+   "w": 172,
+   "h": 43
+  },
+  {
+   "x": 463,
+   "y": 1896,
+   "w": 514,
+   "h": 22
+  },
+  {
+   "x": 560,
+   "y": 1924,
+   "w": 319,
+   "h": 22
+  },
+  {
+   "x": 243,
+   "y": 2083,
+   "w": 127,
+   "h": 19
+  },
+  {
+   "x": 181,
+   "y": 2128,
+   "w": 251,
+   "h": 22
+  },
+  {
+   "x": 257,
+   "y": 2152,
+   "w": 99,
+   "h": 22
+  },
+  {
+   "x": 646,
+   "y": 2083,
+   "w": 147,
+   "h": 19
+  },
+  {
+   "x": 586,
+   "y": 2128,
+   "w": 269,
+   "h": 22
+  },
+  {
+   "x": 656,
+   "y": 2152,
+   "w": 127,
+   "h": 22
+  },
+  {
+   "x": 1060,
+   "y": 2083,
+   "w": 146,
+   "h": 19
+  },
+  {
+   "x": 1027,
+   "y": 2128,
+   "w": 212,
+   "h": 22
+  },
+  {
+   "x": 1049,
+   "y": 2152,
+   "w": 168,
+   "h": 22
+  },
+  {
+   "x": 219,
+   "y": 2294,
+   "w": 175,
+   "h": 19
+  },
+  {
+   "x": 201,
+   "y": 2338,
+   "w": 211,
+   "h": 22
+  },
+  {
+   "x": 208,
+   "y": 2362,
+   "w": 197,
+   "h": 22
+  },
+  {
+   "x": 677,
+   "y": 2294,
+   "w": 87,
+   "h": 19
+  },
+  {
+   "x": 595,
+   "y": 2338,
+   "w": 249,
+   "h": 22
+  },
+  {
+   "x": 668,
+   "y": 2362,
+   "w": 105,
+   "h": 22
+  },
+  {
+   "x": 1058,
+   "y": 2294,
+   "w": 151,
+   "h": 19
+  },
+  {
+   "x": 1008,
+   "y": 2338,
+   "w": 251,
+   "h": 22
+  },
+  {
+   "x": 1071,
+   "y": 2362,
+   "w": 125,
+   "h": 22
+  },
+  {
+   "x": 170,
+   "y": 2538,
+   "w": 215,
+   "h": 33
+  },
+  {
+   "x": 170,
+   "y": 2593,
+   "w": 1066,
+   "h": 22
+  },
+  {
+   "x": 170,
+   "y": 2621,
+   "w": 728,
+   "h": 22
+  },
+  {
+   "x": 198,
+   "y": 2702,
+   "w": 95,
+   "h": 19
+  },
+  {
+   "x": 330,
+   "y": 2702,
+   "w": 123,
+   "h": 19
+  },
+  {
+   "x": 490,
+   "y": 2702,
+   "w": 133,
+   "h": 19
+  },
+  {
+   "x": 660,
+   "y": 2702,
+   "w": 159,
+   "h": 19
+  },
+  {
+   "x": 856,
+   "y": 2702,
+   "w": 154,
+   "h": 19
+  },
+  {
+   "x": 1047,
+   "y": 2702,
+   "w": 90,
+   "h": 19
+  },
+  {
+   "x": 1174,
+   "y": 2702,
+   "w": 157,
+   "h": 19
+  },
+  {
+   "x": 572,
+   "y": 2784,
+   "w": 95,
+   "h": 19
+  },
+  {
+   "x": 572,
+   "y": 2815,
+   "w": 678,
+   "h": 19
+  },
+  {
+   "x": 572,
+   "y": 2843,
+   "w": 684,
+   "h": 19
+  },
+  {
+   "x": 572,
+   "y": 2871,
+   "w": 686,
+   "h": 19
+  },
+  {
+   "x": 572,
+   "y": 2899,
+   "w": 392,
+   "h": 19
+  },
+  {
+   "x": 195,
+   "y": 3379,
+   "w": 502,
+   "h": 43
+  },
+  {
+   "x": 195,
+   "y": 3427,
+   "w": 313,
+   "h": 43
+  },
+  {
+   "x": 170,
+   "y": 4081,
+   "w": 219,
+   "h": 55
+  },
+  {
+   "x": 389,
+   "y": 4081,
+   "w": 81,
+   "h": 55
+  },
+  {
+   "x": 170,
+   "y": 4136,
+   "w": 153,
+   "h": 55
+  },
+  {
+   "x": 170,
+   "y": 4212,
+   "w": 426,
+   "h": 22
+  },
+  {
+   "x": 170,
+   "y": 4236,
+   "w": 415,
+   "h": 22
+  },
+  {
+   "x": 170,
+   "y": 4260,
+   "w": 432,
+   "h": 22
+  },
+  {
+   "x": 170,
+   "y": 4284,
+   "w": 417,
+   "h": 22
+  },
+  {
+   "x": 170,
+   "y": 4308,
+   "w": 302,
+   "h": 22
+  },
+  {
+   "x": 720,
+   "y": 4403,
+   "w": 246,
+   "h": 17
+  },
+  {
+   "x": 720,
+   "y": 4427,
+   "w": 358,
+   "h": 27
+  },
+  {
+   "x": 720,
+   "y": 4472,
+   "w": 333,
+   "h": 19
+  },
+  {
+   "x": 720,
+   "y": 4497,
+   "w": 385,
+   "h": 19
+  },
+  {
+   "x": 1202,
+   "y": 4403,
+   "w": 385,
+   "h": 17
+  },
+  {
+   "x": 1202,
+   "y": 4427,
+   "w": 293,
+   "h": 27
+  },
+  {
+   "x": 1202,
+   "y": 4472,
+   "w": 381,
+   "h": 19
+  },
+  {
+   "x": 1202,
+   "y": 4497,
+   "w": 164,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 4702,
+   "w": 163,
+   "h": 33
+  },
+  {
+   "x": 170,
+   "y": 4763,
+   "w": 407,
+   "h": 22
+  },
+  {
+   "x": 396,
+   "y": 4892,
+   "w": 178,
+   "h": 24
+  },
+  {
+   "x": 396,
+   "y": 4914,
+   "w": 101,
+   "h": 24
+  },
+  {
+   "x": 396,
+   "y": 4949,
+   "w": 214,
+   "h": 19
+  },
+  {
+   "x": 396,
+   "y": 4971,
+   "w": 263,
+   "h": 19
+  },
+  {
+   "x": 396,
+   "y": 4993,
+   "w": 275,
+   "h": 19
+  },
+  {
+   "x": 396,
+   "y": 5015,
+   "w": 64,
+   "h": 19
+  },
+  {
+   "x": 396,
+   "y": 5061,
+   "w": 103,
+   "h": 19
+  },
+  {
+   "x": 951,
+   "y": 4903,
+   "w": 106,
+   "h": 24
+  },
+  {
+   "x": 951,
+   "y": 4938,
+   "w": 256,
+   "h": 19
+  },
+  {
+   "x": 951,
+   "y": 4960,
+   "w": 228,
+   "h": 19
+  },
+  {
+   "x": 951,
+   "y": 4982,
+   "w": 240,
+   "h": 19
+  },
+  {
+   "x": 951,
+   "y": 5004,
+   "w": 39,
+   "h": 19
+  },
+  {
+   "x": 951,
+   "y": 5050,
+   "w": 103,
+   "h": 19
+  },
+  {
+   "x": 423,
+   "y": 5520,
+   "w": 332,
+   "h": 55
+  },
+  {
+   "x": 755,
+   "y": 5520,
+   "w": 262,
+   "h": 55
+  },
+  {
+   "x": 203,
+   "y": 5837,
+   "w": 74,
+   "h": 24
+  },
+  {
+   "x": 203,
+   "y": 5871,
+   "w": 191,
+   "h": 19
+  },
+  {
+   "x": 203,
+   "y": 5893,
+   "w": 198,
+   "h": 19
+  },
+  {
+   "x": 203,
+   "y": 5915,
+   "w": 181,
+   "h": 19
+  },
+  {
+   "x": 478,
+   "y": 5837,
+   "w": 48,
+   "h": 24
+  },
+  {
+   "x": 478,
+   "y": 5871,
+   "w": 172,
+   "h": 19
+  },
+  {
+   "x": 478,
+   "y": 5893,
+   "w": 190,
+   "h": 19
+  },
+  {
+   "x": 478,
+   "y": 5915,
+   "w": 210,
+   "h": 19
+  },
+  {
+   "x": 478,
+   "y": 5915,
+   "w": 198,
+   "h": 19
+  },
+  {
+   "x": 753,
+   "y": 5837,
+   "w": 156,
+   "h": 24
+  },
+  {
+   "x": 753,
+   "y": 5871,
+   "w": 170,
+   "h": 19
+  },
+  {
+   "x": 753,
+   "y": 5893,
+   "w": 173,
+   "h": 19
+  },
+  {
+   "x": 753,
+   "y": 5915,
+   "w": 165,
+   "h": 19
+  },
+  {
+   "x": 1028,
+   "y": 5837,
+   "w": 76,
+   "h": 24
+  },
+  {
+   "x": 1028,
+   "y": 5871,
+   "w": 201,
+   "h": 19
+  },
+  {
+   "x": 1028,
+   "y": 5893,
+   "w": 207,
+   "h": 19
+  },
+  {
+   "x": 1028,
+   "y": 5915,
+   "w": 117,
+   "h": 19
+  },
+  {
+   "x": 1303,
+   "y": 5837,
+   "w": 197,
+   "h": 24
+  },
+  {
+   "x": 1303,
+   "y": 5857,
+   "w": 77,
+   "h": 24
+  },
+  {
+   "x": 1303,
+   "y": 5890,
+   "w": 176,
+   "h": 19
+  },
+  {
+   "x": 1303,
+   "y": 5912,
+   "w": 155,
+   "h": 19
+  },
+  {
+   "x": 1303,
+   "y": 5934,
+   "w": 54,
+   "h": 19
+  },
+  {
+   "x": 648,
+   "y": 6256,
+   "w": 144,
+   "h": 22
+  },
+  {
+   "x": 170,
+   "y": 6413,
+   "w": 196,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 6451,
+   "w": 79,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 6489,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 6527,
+   "w": 71,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 6565,
+   "w": 129,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 6603,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 6641,
+   "w": 167,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 6679,
+   "w": 39,
+   "h": 19
+  },
+  {
+   "x": 170,
+   "y": 6717,
+   "w": 99,
+   "h": 19
+  },
+  {
+   "x": 537,
+   "y": 6413,
+   "w": 112,
+   "h": 19
+  },
+  {
+   "x": 537,
+   "y": 6451,
+   "w": 103,
+   "h": 19
+  },
+  {
+   "x": 537,
+   "y": 6489,
+   "w": 125,
+   "h": 19
+  },
+  {
+   "x": 903,
+   "y": 6413,
+   "w": 99,
+   "h": 19
+  },
+  {
+   "x": 903,
+   "y": 6451,
+   "w": 78,
+   "h": 19
+  },
+  {
+   "x": 903,
+   "y": 6489,
+   "w": 98,
+   "h": 19
+  },
+  {
+   "x": 903,
+   "y": 6527,
+   "w": 36,
+   "h": 19
+  },
+  {
+   "x": 903,
+   "y": 6565,
+   "w": 153,
+   "h": 19
+  },
+  {
+   "x": 903,
+   "y": 6603,
+   "w": 95,
+   "h": 19
+  },
+  {
+   "x": 903,
+   "y": 6641,
+   "w": 92,
+   "h": 19
+  },
+  {
+   "x": 903,
+   "y": 6679,
+   "w": 130,
+   "h": 19
+  },
+  {
+   "x": 317,
+   "y": 6902,
+   "w": 175,
+   "h": 17
+  },
+  {
+   "x": 492,
+   "y": 6902,
+   "w": 115,
+   "h": 17
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 3,
+   "clipper": "p",
+   "path": "article.wwu-brand > figure > figcaption > p",
+   "text": "emirates is one of the world’s fastest growing airlines. bas",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.wwu-tabs.light",
+   "path": "section#employee_benefits_home > div.container > div.wwu-tabs.light > a.wwu-tab",
+   "text": "end of service benefits",
+   "cutMin": 77,
+   "cutMax": 77
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.wwu-tabs.light",
+   "path": "section#employee_benefits_home > div.container > div.wwu-tabs.light > a.wwu-tab",
+   "text": "end of service benefits",
+   "cutMin": 61,
+   "cutMax": 61
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.wwu-gallery__viewport",
+   "path": "div.wwu-gallery__track > div.wwu-slide > figcaption > div.wwu-slide__pre",
+   "text": "you’ll see more of the world with us",
+   "cutMin": 147,
+   "cutMax": 147
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.wwu-gallery__viewport",
+   "path": "div.wwu-gallery__track > div.wwu-slide > figcaption > h3",
+   "text": "connecting people and places",
+   "cutMin": 55,
+   "cutMax": 55
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.wwu-gallery__viewport",
+   "path": "div.wwu-slide > figcaption > div.wwu-slide__desc.light > span",
+   "text": "emirates is the world’s largest international airline, flyin",
+   "cutMin": 143,
+   "cutMax": 143
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.wwu-brands__viewport",
+   "path": "div.wwu-brands__track > article.wwu-brand > figure > a.wwu-brand__link",
+   "text": "emirates flight training academy",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "figcaption",
+   "path": "article.wwu-brand > figure > figcaption > h3",
+   "text": "emirates flight training academy",
+   "cutMin": 60,
+   "cutMax": 60
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "p",
+   "path": "article.wwu-brand > figure > figcaption > p",
+   "text": "the new world class facility providing ab initio flight trai",
+   "cutMin": 39,
+   "cutMax": 39
+  }
+ ],
+ "tier": "chrome"
+}

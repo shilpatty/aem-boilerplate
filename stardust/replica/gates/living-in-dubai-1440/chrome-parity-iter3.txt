@@ -1,0 +1,21 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.emiratesgroupcareers.com/living-in-dubai/ (live side from the live snapshot stardust/replica/gates/living-in-dubai-1440/live-snapshot.json, frozen 2026-12-22T14:55:03.566Z — no live navigation)
+  build: http://localhost:8791/living-in-dubai-proposed.html
+
+■ header: 7 delta(s) — 0 paired of 0/5 texts, 0/1 icons
+  region live:  section#support-hero.hero.smaller — auto-detected (no usable <header> landmark), box 0,0 1440×108; selector #support-hero
+  region build: section#support-hero.site-top — auto-detected (no usable <header> landmark), box 0,0 1440×108; selector #support-hero
+  EXTRA        "Working with us"  build <a> "Working with us" has no live source
+  EXTRA        "Living in Dubai"  build <a> "Living in Dubai" has no live source
+  EXTRA        "Careers"  build <a> "Careers" has no live source
+  EXTRA        "UAE Nationals"  build <a> "UAE Nationals" has no live source
+  EXTRA        "Login"  build <a> "Login" has no live source
+  EXTRA        "Emirates Group Careers"  build hidden text "Emirates Group Careers" on <span> has no live source in any channel
+  advisory     REST STATE: 6 live / 0 build text(s) inside panels not shown at rest left out (live: off-canvas 6; build: none) — --strict-names counts them
+  ICONS        0 live vs 1 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+
+■ footer: ✓ parity — 22 paired of 22/22 texts, 5/5 icons
+  region live:  footer.helvetica-neue-light — outermost <footer>, box 0,5685 1440×614; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,5685 1440×614; selector body > footer
+
+✗ 7 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

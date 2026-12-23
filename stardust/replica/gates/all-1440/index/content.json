@@ -1,0 +1,5486 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-22T21:00:15.084Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/index-1440/live-snapshot.json",
+   "capturedAt": "2026-12-22T14:20:41.868Z",
+   "contentHash": "sha256:bc2881e831b8bdc87f367210ab0fd3aabf1a3536c008f9e9f19d776ba5fee1a4"
+  }
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/",
+  "at": "2026-12-22T14:20:41.868Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 5968,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.global-nav > div.logo > a",
+    "x": 170,
+    "y": -77,
+    "w": 91,
+    "h": 46,
+    "n": 9,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.gtm_mainnav_links",
+    "x": 558,
+    "y": -65,
+    "w": 127,
+    "h": 24,
+    "n": 20,
+    "text": "working with us",
+    "href": "/working-with-us/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.gtm_mainnav_links",
+    "x": 713,
+    "y": -65,
+    "w": 117,
+    "h": 24,
+    "n": 22,
+    "text": "living in dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.gtm_mainnav_links",
+    "x": 859,
+    "y": -65,
+    "w": 79,
+    "h": 24,
+    "n": 24,
+    "text": "careers",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.gtm_mainnav_links",
+    "x": 966,
+    "y": -65,
+    "w": 112,
+    "h": 24,
+    "n": 49,
+    "text": "uae nationals",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.global-menu.helvetica-neue-light > li > a.btn.btn-primary",
+    "x": 1120,
+    "y": -76,
+    "w": 150,
+    "h": 44,
+    "n": 51,
+    "text": "login",
+    "href": "/careersmarketplace/Login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.home_top_bjx > div.container.h-t-container > h1.open-sans-regular._head",
+    "x": 170,
+    "y": 194,
+    "w": 1100,
+    "h": 56,
+    "n": 58,
+    "level": 1,
+    "text": "discover a world of opportunities"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.home_top_bjx > div.container.h-t-container > p.helvetica-neue-bold.md:medium",
+    "x": 170,
+    "y": 260,
+    "w": 1100,
+    "h": 28,
+    "n": 59,
+    "text": "BUILD YOUR FUTURE WITH US"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mx-auto.home_txt_ct_bjx > p > span",
+    "x": 499,
+    "y": 307,
+    "w": 442,
+    "h": 50,
+    "n": 62,
+    "text": "Join the Emirates Group and experience a collaborative, multicultural environmen"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.mt-30.lg:mt-50 > picture > img.banner_mobImg.center-block",
+    "x": 170,
+    "y": 516,
+    "w": 1100,
+    "h": 550,
+    "n": 85,
+    "text": "become a part - top banner",
+    "file": "01-w2800x1400"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12 > h2.helvetica-neue-regular.h2__HxkZF",
+    "x": 170,
+    "y": 1136,
+    "w": 1100,
+    "h": 39,
+    "n": 90,
+    "level": 2,
+    "text": "take part in our upcoming recruitment events"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-sm-12 > h2.helvetica-neue-regular.h2__HxkZF > span.text-888",
+    "x": 170,
+    "y": 1139,
+    "w": 186,
+    "h": 33,
+    "n": 91,
+    "text": "Take part in our"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img.responsive-img.radius-8",
+    "x": 170,
+    "y": 1219,
+    "w": 338,
+    "h": 211,
+    "n": 100,
+    "text": "take part in our upcoming recruitment events",
+    "file": "01-w768x480"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption > h3.helvetica-neue-regular.lh-157",
+    "x": 194,
+    "y": 1454,
+    "w": 290,
+    "h": 28,
+    "n": 102,
+    "level": 3,
+    "text": "cabin crew"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption > p",
+    "x": 194,
+    "y": 1493,
+    "w": 290,
+    "h": 100,
+    "n": 104,
+    "text": "We travel the world to find the best candidates. Get a chance to meet our recrui"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > p > a.border-top-05-gray.btn",
+    "x": 170,
+    "y": 1612,
+    "w": 338,
+    "h": 50,
+    "n": 107,
+    "text": "view events",
+    "href": "/cabin-crew/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img.responsive-img.radius-8",
+    "x": 528,
+    "y": 1219,
+    "w": 338,
+    "h": 211,
+    "n": 114,
+    "text": "take part in our upcoming recruitment events",
+    "file": "02-w768x480"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption > h3.helvetica-neue-regular.lh-157",
+    "x": 552,
+    "y": 1454,
+    "w": 290,
+    "h": 28,
+    "n": 116,
+    "level": 3,
+    "text": "pilots"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption > p",
+    "x": 552,
+    "y": 1493,
+    "w": 290,
+    "h": 100,
+    "n": 118,
+    "text": "Find out what it means to fly with Emirates, get to know our team and take the n"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > p > a.border-top-05-gray.btn",
+    "x": 528,
+    "y": 1612,
+    "w": 338,
+    "h": 50,
+    "n": 120,
+    "text": "view events",
+    "href": "/pilots/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.ivc_row > div.col-md-6.ivc_col1 > h2.open-sans-regular.h2__HxkZF",
+    "x": 170,
+    "y": 1969,
+    "w": 440,
+    "h": 39,
+    "n": 130,
+    "level": 2,
+    "text": "opportunities for uae nationals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-md-6.ivc_col1 > div.open-sans-light.content-block-text > p.ivc-p",
+    "x": 170,
+    "y": 2032,
+    "w": 440,
+    "h": 196,
+    "n": 132,
+    "text": "We’re committed to growing our UAE National community, offering talented individ"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-md-6.ivc_col1 > div.open-sans-light.content-block-text > a.text-14.text-444",
+    "x": 170,
+    "y": 2264,
+    "w": 104,
+    "h": 19,
+    "n": 133,
+    "text": "find out more",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.content-before > picture > img.responsive-img.radius-8",
+    "x": 720,
+    "y": 1854,
+    "w": 550,
+    "h": 550,
+    "n": 141,
+    "text": "opportunities for uae nationals",
+    "file": "uae-national-d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.open-sans-regular.text-444 > span",
+    "x": 170,
+    "y": 2541,
+    "w": 358,
+    "h": 33,
+    "n": 150,
+    "text": "The Emirates Group in numbers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.open-sans-light.mt-0 > p > span.text-888",
+    "x": 541,
+    "y": 2541,
+    "w": 416,
+    "h": 33,
+    "n": 151,
+    "text": "The world's largest international airline"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > div > div",
+    "x": 170,
+    "y": 2407,
+    "w": 28,
+    "h": 672,
+    "n": 157,
+    "text": ", . - + 0 1 2 3 4 5 6 7 8 9"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > div > div",
+    "x": 198,
+    "y": 2359,
+    "w": 28,
+    "h": 672,
+    "n": 160,
+    "text": ", . - + 0 1 2 3 4 5 6 7 8 9"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.hm_num_item.cell-1 > div.text-10.h_num_typ > span",
+    "x": 170,
+    "y": 2736,
+    "w": 151,
+    "h": 14,
+    "n": 178,
+    "text": "TOTAL EMPLOYEES"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.hm_num_item.cell-1 > div.text-14.h_num_cont > span",
+    "x": 170,
+    "y": 2774,
+    "w": 308,
+    "h": 41,
+    "n": 180,
+    "text": "Talented and dedicated workforce joining us from over 170 nations from around th"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > div > div",
+    "x": 566,
+    "y": 2263,
+    "w": 28,
+    "h": 672,
+    "n": 185,
+    "text": ", . - + 0 1 2 3 4 5 6 7 8 9"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > div > div",
+    "x": 594,
+    "y": 2215,
+    "w": 28,
+    "h": 672,
+    "n": 188,
+    "text": ", . - + 0 1 2 3 4 5 6 7 8 9"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.hm_num_item.cell-2 > div.text-10.h_num_typ > span",
+    "x": 566,
+    "y": 2736,
+    "w": 126,
+    "h": 14,
+    "n": 196,
+    "text": "GROUP BRANDS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.hm_num_item.cell-2 > div.text-14.h_num_cont > span",
+    "x": 566,
+    "y": 2774,
+    "w": 291,
+    "h": 63,
+    "n": 198,
+    "text": "With over 45 brands, the Group operates across key sectors including aviation, r"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > div > div",
+    "x": 962,
+    "y": 2407,
+    "w": 28,
+    "h": 672,
+    "n": 203,
+    "text": ", . - + 0 1 2 3 4 5 6 7 8 9"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > div > div",
+    "x": 990,
+    "y": 2119,
+    "w": 28,
+    "h": 672,
+    "n": 206,
+    "text": ", . - + 0 1 2 3 4 5 6 7 8 9"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.hm_num_item.cell-3 > div.text-10.h_num_typ > span",
+    "x": 962,
+    "y": 2736,
+    "w": 126,
+    "h": 14,
+    "n": 216,
+    "text": "NATIONALITIES"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.hm_num_item.cell-3 > div.text-14.h_num_cont > span",
+    "x": 962,
+    "y": 2774,
+    "w": 289,
+    "h": 85,
+    "n": 218,
+    "text": "Our team bring their expertise and diverse experiences together to deliver the b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > picture > img.responsive-img.object-fit-cover",
+    "x": 0,
+    "y": 2965,
+    "w": 1440,
+    "h": 397,
+    "n": 225,
+    "text": "home page image",
+    "file": "homepageimage-diversity-group_1400x395_i"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.category_comp_sh > aside.container > h2.h4_hm.open-sans-regular",
+    "x": 170,
+    "y": 3432,
+    "w": 1100,
+    "h": 24,
+    "n": 228,
+    "level": 2,
+    "text": "explore available roles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 170,
+    "y": 3481,
+    "w": 355,
+    "h": 63,
+    "n": 232,
+    "text": "airline & airport operations",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 170,
+    "y": 3562,
+    "w": 355,
+    "h": 63,
+    "n": 234,
+    "text": "corporate",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 170,
+    "y": 3643,
+    "w": 355,
+    "h": 63,
+    "n": 236,
+    "text": "information technology",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 543,
+    "y": 3481,
+    "w": 355,
+    "h": 63,
+    "n": 239,
+    "text": "cabin crew",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 543,
+    "y": 3562,
+    "w": 355,
+    "h": 63,
+    "n": 241,
+    "text": "customer services",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 543,
+    "y": 3643,
+    "w": 355,
+    "h": 63,
+    "n": 243,
+    "text": "pilots",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 915,
+    "y": 3481,
+    "w": 355,
+    "h": 63,
+    "n": 246,
+    "text": "commercial",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 915,
+    "y": 3562,
+    "w": 355,
+    "h": 63,
+    "n": 248,
+    "text": "engineering",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex",
+    "x": 915,
+    "y": 3643,
+    "w": 355,
+    "h": 63,
+    "n": 250,
+    "text": "uae nationals",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.overflow-hidden > div.container > h2.h4_hm.open-sans-light",
+    "x": 170,
+    "y": 3846,
+    "w": 1100,
+    "h": 39,
+    "n": 255,
+    "level": 2,
+    "text": "work with us around the world"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > h2.h4_hm.open-sans-light > span.open-sans-regular",
+    "x": 315,
+    "y": 3849,
+    "w": 195,
+    "h": 33,
+    "n": 256,
+    "text": "around the world"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.flex.items-center > div.relative.overflow-hidden > img.object-fit-cover.object-fit-center",
+    "x": 115,
+    "y": 3945,
+    "w": 80,
+    "h": 80,
+    "n": 273,
+    "text": "united states of america",
+    "file": "generic-w80x80"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.flex.items-center > figcaption.ml-1.relative > span.helvetica-neue-light.text-28",
+    "x": 205,
+    "y": 3963,
+    "w": 322,
+    "h": 38,
+    "n": 275,
+    "text": "United States of America"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.flex.items-center > div.relative.overflow-hidden > img.object-fit-cover.object-fit-center",
+    "x": 657,
+    "y": 3945,
+    "w": 80,
+    "h": 80,
+    "n": 282,
+    "text": "india",
+    "file": "india"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.flex.items-center > figcaption.ml-1.relative > span.helvetica-neue-light.text-28",
+    "x": 747,
+    "y": 3963,
+    "w": 65,
+    "h": 38,
+    "n": 284,
+    "text": "India"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.flex.items-center > div.relative.overflow-hidden > img.object-fit-cover.object-fit-center",
+    "x": 942,
+    "y": 3945,
+    "w": 80,
+    "h": 80,
+    "n": 291,
+    "text": "united kingdom of great britain and northern ireland",
+    "file": "uk-callout"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.flex.items-center > figcaption.ml-1.relative > span.helvetica-neue-light.text-28",
+    "x": 1032,
+    "y": 3963,
+    "w": 704,
+    "h": 38,
+    "n": 293,
+    "text": "United Kingdom of Great Britain and Northern Ireland"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.h_insta > aside.container.container-sm > h2.open-sans-light.text-center",
+    "x": 448,
+    "y": 4166,
+    "w": 545,
+    "h": 43,
+    "n": 514,
+    "level": 2,
+    "text": "life at emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.container.container-sm > h2.open-sans-light.text-center > p",
+    "x": 448,
+    "y": 4166,
+    "w": 545,
+    "h": 43,
+    "n": 515,
+    "text": "Life at"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside.container.container-sm > div.text-center.helvetica-neue-light > p",
+    "x": 448,
+    "y": 4238,
+    "w": 545,
+    "h": 48,
+    "n": 518,
+    "text": "Whether facing customers or delivering behind the scenes, our people contribute "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > picture > img.responsive-img.rounded-full",
+    "x": 29,
+    "y": 4365,
+    "w": 34,
+    "h": 34,
+    "n": 526,
+    "text": "emirates",
+    "file": "274302029_677310773422320_74172615054383"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > div.ml-1 > div.helvetica-neue-medium.text-12",
+    "x": 73,
+    "y": 4365,
+    "w": 97,
+    "h": 17,
+    "n": 528,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > div.ml-1 > div.helvetica-neue-light.text-10",
+    "x": 73,
+    "y": 4382,
+    "w": 97,
+    "h": 15,
+    "n": 529,
+    "text": "9,187,691 followers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative > picture > img.responsive-img.object-fit-cover",
+    "x": 15,
+    "y": 4413,
+    "w": 340,
+    "h": 350,
+    "n": 534,
+    "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+    "file": "958697796_18670191145020769_643863690324"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.c_Home_s_item_img > div.relative > button.btn_play__HxkZF.radius-100",
+    "x": 151,
+    "y": 4549,
+    "w": 69,
+    "h": 69,
+    "n": 535,
+    "text": ""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.c_Home_s_item_img > figcaption.text-14.open-sans-light > div.multiline-ellipsis._4-lines",
+    "x": 29,
+    "y": 4783,
+    "w": 312,
+    "h": 78,
+    "n": 537,
+    "text": "Three aircraft. One flypast. Split-second precision. ✈️⏱️ For the first time eve"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > picture > img.responsive-img.rounded-full",
+    "x": 400,
+    "y": 4365,
+    "w": 34,
+    "h": 34,
+    "n": 543,
+    "text": "emirates",
+    "file": "274302029_677310773422320_74172615054383"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > div.ml-1 > div.helvetica-neue-medium.text-12",
+    "x": 444,
+    "y": 4365,
+    "w": 97,
+    "h": 17,
+    "n": 545,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > div.ml-1 > div.helvetica-neue-light.text-10",
+    "x": 444,
+    "y": 4382,
+    "w": 97,
+    "h": 15,
+    "n": 546,
+    "text": "9,187,691 followers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative > picture > img.responsive-img.object-fit-cover",
+    "x": 386,
+    "y": 4413,
+    "w": 340,
+    "h": 350,
+    "n": 551,
+    "text": "welcome onboard, @allblacks 🖤✈️ from the scrum to the skies",
+    "file": "946735220_18665710135020769_182501768502"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.c_Home_s_item_img > figcaption.text-14.open-sans-light > div.multiline-ellipsis._4-lines",
+    "x": 400,
+    "y": 4783,
+    "w": 312,
+    "h": 59,
+    "n": 553,
+    "text": "Welcome onboard, @allblacks 🖤✈️ From the scrum to the skies, the journey begins"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > picture > img.responsive-img.rounded-full",
+    "x": 771,
+    "y": 4365,
+    "w": 34,
+    "h": 34,
+    "n": 559,
+    "text": "emirates",
+    "file": "274302029_677310773422320_74172615054383"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > div.ml-1 > div.helvetica-neue-medium.text-12",
+    "x": 815,
+    "y": 4365,
+    "w": 97,
+    "h": 17,
+    "n": 561,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > div.ml-1 > div.helvetica-neue-light.text-10",
+    "x": 815,
+    "y": 4382,
+    "w": 97,
+    "h": 15,
+    "n": 562,
+    "text": "9,187,691 followers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative > picture > img.responsive-img.object-fit-cover",
+    "x": 757,
+    "y": 4413,
+    "w": 340,
+    "h": 350,
+    "n": 567,
+    "text": "cabin crew, prepare for departure. #emirates #flybetter",
+    "file": "947928465_18665549053020769_367805666752"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.c_Home_s_item_img > div.relative > button.btn_play__HxkZF.radius-100",
+    "x": 893,
+    "y": 4549,
+    "w": 69,
+    "h": 69,
+    "n": 568,
+    "text": ""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.c_Home_s_item_img > figcaption.text-14.open-sans-light > div.multiline-ellipsis._4-lines",
+    "x": 771,
+    "y": 4783,
+    "w": 312,
+    "h": 39,
+    "n": 570,
+    "text": "Cabin Crew, prepare for departure. #Emirates #FlyBetter"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > picture > img.responsive-img.rounded-full",
+    "x": 1142,
+    "y": 4365,
+    "w": 34,
+    "h": 34,
+    "n": 576,
+    "text": "emirates",
+    "file": "274302029_677310773422320_74172615054383"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > div.ml-1 > div.helvetica-neue-medium.text-12",
+    "x": 1186,
+    "y": 4365,
+    "w": 97,
+    "h": 17,
+    "n": 578,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex._con > div.ml-1 > div.helvetica-neue-light.text-10",
+    "x": 1186,
+    "y": 4382,
+    "w": 97,
+    "h": 15,
+    "n": 579,
+    "text": "9,187,691 followers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative > picture > img.responsive-img.object-fit-cover",
+    "x": 1128,
+    "y": 4413,
+    "w": 340,
+    "h": 350,
+    "n": 584,
+    "text": "each flight is a team effort, and everyone plays their part.",
+    "file": "948102285_18665298460020769_103383499943"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.c_Home_s_item_img > figcaption.text-14.open-sans-light > div.multiline-ellipsis._4-lines",
+    "x": 1142,
+    "y": 4783,
+    "w": 312,
+    "h": 59,
+    "n": 586,
+    "text": "Each flight is a team effort, and everyone plays their part. Happy International"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.h_insta > div.bLorh__carousel_controls.h_insta_ctrl > button.iconography.iconography-chevron-left",
+    "x": 581,
+    "y": 4951,
+    "w": 34,
+    "h": 34,
+    "n": 770,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.content.h_insta > div.bLorh__carousel_controls.h_insta_ctrl > button.iconography.iconography-chevron-right",
+    "x": 825,
+    "y": 4951,
+    "w": 34,
+    "h": 34,
+    "n": 771,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li.slick-active > button",
+    "x": 635,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 774,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 648,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 776,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 661,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 778,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 674,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 780,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 687,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 782,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 700,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 784,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 713,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 786,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 727,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 788,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 740,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 790,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 753,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 792,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 766,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 794,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 779,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 796,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 792,
+    "y": 4965,
+    "w": 16,
+    "h": 5,
+    "n": 798,
+    "text": ""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > h2.h1__gCLJ._large",
+    "x": 170,
+    "y": 5125,
+    "w": 1100,
+    "h": 48,
+    "n": 803,
+    "level": 2,
+    "text": "join our talent community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-sm-12.text-center > h2.h1__gCLJ._large > strong",
+    "x": 749,
+    "y": 5121,
+    "w": 224,
+    "h": 55,
+    "n": 804,
+    "text": "community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > p",
+    "x": 435,
+    "y": 5189,
+    "w": 570,
+    "h": 24,
+    "n": 805,
+    "text": "Take the first step toward an exciting and rewarding career with us."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > a.btn.btn-primary",
+    "x": 582,
+    "y": 5244,
+    "w": 276,
+    "h": 40,
+    "n": 806,
+    "text": "view all vacancies",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5412,
+    "w": 196,
+    "h": 14,
+    "n": 814,
+    "text": "airline & airport operations",
+    "href": "/airline-airport-operations/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5450,
+    "w": 79,
+    "h": 14,
+    "n": 816,
+    "text": "cabin crew",
+    "href": "/cabin-crew/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5488,
+    "w": 83,
+    "h": 14,
+    "n": 818,
+    "text": "commercial",
+    "href": "/commercial/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5526,
+    "w": 71,
+    "h": 14,
+    "n": 820,
+    "text": "corporate",
+    "href": "/corporate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5564,
+    "w": 129,
+    "h": 14,
+    "n": 822,
+    "text": "customer services",
+    "href": "/customer-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5602,
+    "w": 83,
+    "h": 14,
+    "n": 824,
+    "text": "engineering",
+    "href": "/engineering/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5640,
+    "w": 167,
+    "h": 14,
+    "n": 826,
+    "text": "information technology",
+    "href": "/information-technology/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5678,
+    "w": 39,
+    "h": 14,
+    "n": 828,
+    "text": "pilots",
+    "href": "/pilots/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 170,
+    "y": 5716,
+    "w": 99,
+    "h": 14,
+    "n": 830,
+    "text": "uae nationals",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 537,
+    "y": 5412,
+    "w": 112,
+    "h": 14,
+    "n": 837,
+    "text": "working with us",
+    "href": "/working-with-us/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 537,
+    "y": 5450,
+    "w": 103,
+    "h": 14,
+    "n": 839,
+    "text": "living in dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 537,
+    "y": 5488,
+    "w": 125,
+    "h": 14,
+    "n": 841,
+    "text": "all open positions",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5408,
+    "w": 121,
+    "h": 18,
+    "n": 846,
+    "text": "emirates.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5446,
+    "w": 100,
+    "h": 18,
+    "n": 849,
+    "text": "dnata.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5484,
+    "w": 119,
+    "h": 18,
+    "n": 852,
+    "text": "media centre",
+    "href": "/media-centre/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5526,
+    "w": 36,
+    "h": 14,
+    "n": 855,
+    "text": "faqs",
+    "href": "/help-and-support/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5564,
+    "w": 153,
+    "h": 14,
+    "n": 859,
+    "text": "terms and conditions",
+    "href": "/terms-and-conditions/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5602,
+    "w": 95,
+    "h": 14,
+    "n": 861,
+    "text": "privacy policy",
+    "href": "/privacy-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5640,
+    "w": 92,
+    "h": 14,
+    "n": 863,
+    "text": "cookie policy",
+    "href": "/cookie-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 903,
+    "y": 5678,
+    "w": 130,
+    "h": 14,
+    "n": 865,
+    "text": "recruitment fraud",
+    "href": "/recruitment-fraud/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 903,
+    "y": 5788,
+    "w": 38,
+    "h": 38,
+    "n": 868,
+    "text": "facebook",
+    "href": "/Emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 956,
+    "y": 5788,
+    "w": 38,
+    "h": 38,
+    "n": 872,
+    "text": "twitter",
+    "href": "/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 1009,
+    "y": 5788,
+    "w": 38,
+    "h": 38,
+    "n": 876,
+    "text": "linkedin",
+    "href": "/company/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 1062,
+    "y": 5788,
+    "w": 38,
+    "h": 38,
+    "n": 880,
+    "text": "instagram",
+    "href": "/emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-sm-6 > div.logo.footer__logo > a",
+    "x": 170,
+    "y": 5861,
+    "w": 112,
+    "h": 57,
+    "n": 886,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-sm-6 > div.logo.footer__logo > span.copyrights",
+    "x": 317,
+    "y": 5897,
+    "w": 291,
+    "h": 21,
+    "n": 888,
+    "text": "© 2026 The Emirates Group."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 6,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 1,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 3,
+    "offPage": 88,
+    "textNodes": 185,
+    "controls": 66,
+    "total": 6
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 6,
+     "clipper": "div",
+     "path": "div#fact1 > span > div > div",
+     "text": ", . - + 0 1 2 3 4 5 6 7 8 9",
+     "cutMin": 57,
+     "cutMax": 57
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "section.countries_marquee_hm.invisible-scrollbar",
+     "path": "aside.cgi_hm.relative > figure.flex.items-center > figcaption.ml-1.relative > span.helvetica-neue-light.text-28",
+     "text": "united kingdom of great britain and northern ireland",
+     "cutMin": 296,
+     "cutMax": 296
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.multiline-ellipsis._4-lines",
+     "path": "aside.h_insta_post.relative > figure.c_Home_s_item_img > figcaption.text-14.open-sans-light > div.multiline-ellipsis._4-lines",
+     "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.multiline-ellipsis._4-lines",
+     "path": "aside.h_insta_post.relative > figure.c_Home_s_item_img > figcaption.text-14.open-sans-light > div.multiline-ellipsis._4-lines",
+     "text": "each flight is a team effort, and everyone plays their part.",
+     "cutMin": 9,
+     "cutMax": 9
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ul.slick-dots",
+     "path": "div.bLorh__carousel_controls.h_insta_ctrl > ul.slick-dots > li > button",
+     "text": "",
+     "cutMin": 3,
+     "cutMax": 3
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--e64d9d43--aemcoder.aem.live/",
+  "at": "2026-12-22T21:00:14.955Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5968,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.logo > p > a",
+    "x": 170,
+    "y": 31,
+    "w": 91,
+    "h": 46,
+    "text": "emirates group careers",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > a > img.logo-mark",
+    "x": 170,
+    "y": 31,
+    "w": 91,
+    "h": 46,
+    "text": "",
+    "file": "egc-logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 558,
+    "y": 42,
+    "w": 127,
+    "h": 24,
+    "text": "working with us",
+    "href": "/working-with-us/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 713,
+    "y": 42,
+    "w": 117,
+    "h": 24,
+    "text": "living in dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.has-sub > a.menu-trigger",
+    "x": 859,
+    "y": 42,
+    "w": 79,
+    "h": 24,
+    "text": "careers",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 966,
+    "y": 42,
+    "w": 112,
+    "h": 24,
+    "text": "uae nationals",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > p > a",
+    "x": 1120,
+    "y": 32,
+    "w": 150,
+    "h": 44,
+    "text": "login",
+    "href": "/careersmarketplace/Login"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-text > div.intro-hero-title > h1#discover-a-world-of-opportunities",
+    "x": 170,
+    "y": 194,
+    "w": 1100,
+    "h": 56,
+    "level": 1,
+    "text": "discover a world of opportunities"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-text > div.intro-hero-eyebrow > p",
+    "x": 170,
+    "y": 260,
+    "w": 1100,
+    "h": 28,
+    "text": "BUILD YOUR FUTURE WITH US"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-hero-text > div.intro-hero-body > p",
+    "x": 480,
+    "y": 304,
+    "w": 480,
+    "h": 56,
+    "text": "Join the Emirates Group and experience a collaborative, multicultural environmen"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.intro-hero-search > div.intro-hero-search-box > button",
+    "x": 935,
+    "y": 423,
+    "w": 20,
+    "h": 20,
+    "text": "search"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 170,
+    "y": 516,
+    "w": 1100,
+    "h": 550,
+    "text": "become a part - top banner",
+    "file": "media_10d59650609c734a225aba96d19b9b2ec3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-carousel-head > div.card-carousel-heading > h2#take-part-in-our-upcoming-recruitment-events",
+    "x": 170,
+    "y": 1136,
+    "w": 1100,
+    "h": 39,
+    "level": 2,
+    "text": "take part in our upcoming recruitment events"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-carousel-heading > h2#take-part-in-our-upcoming-recruitment-events > em",
+    "x": 170,
+    "y": 1139,
+    "w": 186,
+    "h": 33,
+    "text": "Take part in our"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-all > picture > img",
+    "x": 170,
+    "y": 1219,
+    "w": 338,
+    "h": 211,
+    "text": "take part in our upcoming recruitment events",
+    "file": "media_128721a92aa3fd2de762f27c07d060910c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.card-carousel-title > h3#cabin-crew",
+    "x": 194,
+    "y": 1454,
+    "w": 290,
+    "h": 28,
+    "level": 3,
+    "text": "cabin crew"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.card-carousel-text > p",
+    "x": 194,
+    "y": 1493,
+    "w": 290,
+    "h": 100,
+    "text": "We travel the world to find the best candidates. Get a chance to meet our recrui"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-carousel-actions > p > a",
+    "x": 170,
+    "y": 1612,
+    "w": 338,
+    "h": 50,
+    "text": "view events",
+    "href": "/cabin-crew/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media-all > picture > img",
+    "x": 528,
+    "y": 1219,
+    "w": 338,
+    "h": 211,
+    "text": "take part in our upcoming recruitment events",
+    "file": "media_12a9b24cd8999a0a908a6206cccdcb8687"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.card-carousel-title > h3#pilots",
+    "x": 552,
+    "y": 1454,
+    "w": 290,
+    "h": 28,
+    "level": 3,
+    "text": "pilots"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figcaption > div.card-carousel-text > p",
+    "x": 552,
+    "y": 1493,
+    "w": 290,
+    "h": 100,
+    "text": "Find out what it means to fly with Emirates, get to know our team and take the n"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-carousel-actions > p > a",
+    "x": 528,
+    "y": 1612,
+    "w": 338,
+    "h": 50,
+    "text": "view events",
+    "href": "/pilots/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-split-text > div.video-split-title > h2#opportunities-for-uae-nationals",
+    "x": 170,
+    "y": 1969,
+    "w": 440,
+    "h": 39,
+    "level": 2,
+    "text": "opportunities for uae nationals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-split-text > div.video-split-body > p",
+    "x": 170,
+    "y": 2032,
+    "w": 440,
+    "h": 196,
+    "text": "We’re committed to growing our UAE National community, offering talented individ"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-split-actions > p > a",
+    "x": 170,
+    "y": 2264,
+    "w": 104,
+    "h": 19,
+    "text": "find out more",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 720,
+    "y": 1854,
+    "w": 550,
+    "h": 550,
+    "text": "opportunities for uae nationals",
+    "file": "media_1d11b292ff0bc5cc5668535fe3412e7290"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stats-counter.block > div.stats-counter-lead > p",
+    "x": 170,
+    "y": 2544,
+    "w": 787,
+    "h": 28,
+    "text": "The Emirates Group in numbers."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stats-counter-item > div.stats-counter-label > p",
+    "x": 170,
+    "y": 2736,
+    "w": 151,
+    "h": 14,
+    "text": "TOTAL EMPLOYEES"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stats-counter-item > div.stats-counter-text > p",
+    "x": 170,
+    "y": 2774,
+    "w": 308,
+    "h": 41,
+    "text": "Talented and dedicated workforce joining us from over 170 nations from around th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stats-counter-item > div.stats-counter-label > p",
+    "x": 566,
+    "y": 2736,
+    "w": 126,
+    "h": 14,
+    "text": "GROUP BRANDS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stats-counter-item > div.stats-counter-text > p",
+    "x": 566,
+    "y": 2774,
+    "w": 291,
+    "h": 63,
+    "text": "With over 45 brands, the Group operates across key sectors including aviation, r"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stats-counter-item > div.stats-counter-label > p",
+    "x": 962,
+    "y": 2736,
+    "w": 126,
+    "h": 14,
+    "text": "NATIONALITIES"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.stats-counter-item > div.stats-counter-text > p",
+    "x": 962,
+    "y": 2774,
+    "w": 289,
+    "h": 85,
+    "text": "Our team bring their expertise and diverse experiences together to deliver the b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 2965,
+    "w": 1440,
+    "h": 397,
+    "text": "home page image",
+    "file": "media_175e52d73f17f1aac0653100b7c46bea60"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-tiles.block > div.link-tiles-heading > h2#explore-available-roles",
+    "x": 170,
+    "y": 3432,
+    "w": 1100,
+    "h": 24,
+    "level": 2,
+    "text": "explore available roles"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 3481,
+    "w": 355,
+    "h": 63,
+    "text": "airline & airport operations",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 3562,
+    "w": 355,
+    "h": 63,
+    "text": "corporate",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 3643,
+    "w": 355,
+    "h": 63,
+    "text": "information technology",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 543,
+    "y": 3481,
+    "w": 355,
+    "h": 63,
+    "text": "cabin crew",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 543,
+    "y": 3562,
+    "w": 355,
+    "h": 63,
+    "text": "customer services",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 543,
+    "y": 3643,
+    "w": 355,
+    "h": 63,
+    "text": "pilots",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 915,
+    "y": 3481,
+    "w": 355,
+    "h": 63,
+    "text": "commercial",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 915,
+    "y": 3562,
+    "w": 355,
+    "h": 63,
+    "text": "engineering",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 915,
+    "y": 3643,
+    "w": 355,
+    "h": 63,
+    "text": "uae nationals",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.marquee-strip-head > div.marquee-strip-heading > h2#work-with-us-around-the-world",
+    "x": 170,
+    "y": 3846,
+    "w": 1100,
+    "h": 39,
+    "level": 2,
+    "text": "work with us around the world"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.marquee-strip-heading > h2#work-with-us-around-the-world > strong",
+    "x": 315,
+    "y": 3849,
+    "w": 195,
+    "h": 33,
+    "text": "around the world"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.marquee-strip-title > p > a",
+    "x": -88,
+    "y": 3966,
+    "w": 322,
+    "h": 38,
+    "text": "united states of america",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.marquee-strip-thumb > picture > img",
+    "x": 364,
+    "y": 3945,
+    "w": 80,
+    "h": 80,
+    "text": "india",
+    "file": "media_1a75343f94279b6713867bf8efa782aa4a"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.marquee-strip-title > p > a",
+    "x": 454,
+    "y": 3966,
+    "w": 65,
+    "h": 38,
+    "text": "india",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.marquee-strip-thumb > picture > img",
+    "x": 649,
+    "y": 3945,
+    "w": 80,
+    "h": 80,
+    "text": "united kingdom of great britain and northern ireland",
+    "file": "media_1f45d131a95422e27a1173d499b65c1ab6"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.marquee-strip-title > p > a",
+    "x": 739,
+    "y": 3966,
+    "w": 704,
+    "h": 38,
+    "text": "united kingdom of great britain and northern ireland",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-head > div.social-feed-heading > h2#life-at-emirates",
+    "x": 448,
+    "y": 4166,
+    "w": 545,
+    "h": 43,
+    "level": 2,
+    "text": "life at emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-heading > h2#life-at-emirates > strong",
+    "x": 702,
+    "y": 4165,
+    "w": 131,
+    "h": 43,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-head > div.social-feed-intro > p",
+    "x": 448,
+    "y": 4238,
+    "w": 545,
+    "h": 48,
+    "text": "Whether facing customers or delivering behind the scenes, our people contribute "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-avatar > picture > img",
+    "x": 29,
+    "y": 4365,
+    "w": 34,
+    "h": 34,
+    "text": "emirates",
+    "file": "media_11b87b74b4a68491f741e176f3d25194ad"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-who > div.social-feed-name > p",
+    "x": 73,
+    "y": 4365,
+    "w": 97,
+    "h": 17,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-who > div.social-feed-followers > p",
+    "x": 73,
+    "y": 4382,
+    "w": 97,
+    "h": 15,
+    "text": "9,187,656 followers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-media > picture > img",
+    "x": 15,
+    "y": 4413,
+    "w": 340,
+    "h": 350,
+    "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+    "file": "media_13b6a38bd7b9fb77fca77bacd68281f5ec"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > div.social-feed-media > button.social-feed-play",
+    "x": 151,
+    "y": 4549,
+    "w": 69,
+    "h": 69,
+    "text": ""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption.social-feed-caption > p",
+    "x": 29,
+    "y": 4783,
+    "w": 312,
+    "h": 78,
+    "text": "Three aircraft. One flypast. Split-second precision. ✈️⏱️ For the first time eve"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-avatar > picture > img",
+    "x": 400,
+    "y": 4365,
+    "w": 34,
+    "h": 34,
+    "text": "emirates",
+    "file": "media_11b87b74b4a68491f741e176f3d25194ad"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-who > div.social-feed-name > p",
+    "x": 444,
+    "y": 4365,
+    "w": 97,
+    "h": 17,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-who > div.social-feed-followers > p",
+    "x": 444,
+    "y": 4382,
+    "w": 97,
+    "h": 15,
+    "text": "9,187,656 followers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-media > picture > img",
+    "x": 386,
+    "y": 4413,
+    "w": 340,
+    "h": 350,
+    "text": "welcome onboard, @allblacks 🖤✈️ from the scrum to the skies",
+    "file": "media_1b7d222ccc1f08fcd3749838f32ad8cdb5"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption.social-feed-caption > p",
+    "x": 400,
+    "y": 4783,
+    "w": 312,
+    "h": 59,
+    "text": "Welcome onboard, @allblacks 🖤✈️ From the scrum to the skies, the journey begins"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-avatar > picture > img",
+    "x": 771,
+    "y": 4365,
+    "w": 34,
+    "h": 34,
+    "text": "emirates",
+    "file": "media_11b87b74b4a68491f741e176f3d25194ad"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-who > div.social-feed-name > p",
+    "x": 815,
+    "y": 4365,
+    "w": 97,
+    "h": 17,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-who > div.social-feed-followers > p",
+    "x": 815,
+    "y": 4382,
+    "w": 97,
+    "h": 15,
+    "text": "9,187,656 followers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-media > picture > img",
+    "x": 757,
+    "y": 4413,
+    "w": 340,
+    "h": 350,
+    "text": "cabin crew, prepare for departure. #emirates #flybetter",
+    "file": "media_14358a2a9719cf4d25296e7fd621aa7d18"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > div.social-feed-media > button.social-feed-play",
+    "x": 892,
+    "y": 4549,
+    "w": 69,
+    "h": 69,
+    "text": ""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption.social-feed-caption > p",
+    "x": 771,
+    "y": 4783,
+    "w": 312,
+    "h": 39,
+    "text": "Cabin Crew, prepare for departure. #Emirates #FlyBetter"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-avatar > picture > img",
+    "x": 1141,
+    "y": 4365,
+    "w": 34,
+    "h": 34,
+    "text": "emirates",
+    "file": "media_11b87b74b4a68491f741e176f3d25194ad"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-who > div.social-feed-name > p",
+    "x": 1185,
+    "y": 4365,
+    "w": 97,
+    "h": 17,
+    "text": "Emirates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-who > div.social-feed-followers > p",
+    "x": 1185,
+    "y": 4382,
+    "w": 97,
+    "h": 15,
+    "text": "9,187,656 followers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed-media > picture > img",
+    "x": 1127,
+    "y": 4413,
+    "w": 340,
+    "h": 350,
+    "text": "each flight is a team effort, and everyone plays their part.",
+    "file": "media_1c50d1da5cdbf5470c77e70ce67c4201df"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > figcaption.social-feed-caption > p",
+    "x": 1141,
+    "y": 4783,
+    "w": 312,
+    "h": 59,
+    "text": "Each flight is a team effort, and everyone plays their part. Happy International"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed.block > div.carousel-controls.social-feed-controls > button.arrow.arrow-left",
+    "x": 579,
+    "y": 4950,
+    "w": 34,
+    "h": 34,
+    "text": "previous"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.social-feed.block > div.carousel-controls.social-feed-controls > button.arrow.arrow-right",
+    "x": 827,
+    "y": 4950,
+    "w": 34,
+    "h": 34,
+    "text": "next"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joinus-cta-band-inner > div.joinus-cta-band-title > h2#join-our-talent-community",
+    "x": 170,
+    "y": 5124,
+    "w": 1100,
+    "h": 48,
+    "level": 2,
+    "text": "join our talent community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joinus-cta-band-title > h2#join-our-talent-community > strong",
+    "x": 753,
+    "y": 5120,
+    "w": 216,
+    "h": 55,
+    "text": "community"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joinus-cta-band-inner > div.joinus-cta-band-text > p",
+    "x": 435,
+    "y": 5188,
+    "w": 570,
+    "h": 24,
+    "text": "Take the first step toward an exciting and rewarding career with us."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joinus-cta-band-actions > p.button-wrapper > a.button.primary",
+    "x": 582,
+    "y": 5244,
+    "w": 276,
+    "h": 40,
+    "text": "view all vacancies",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5413,
+    "w": 196,
+    "h": 14,
+    "text": "airline & airport operations",
+    "href": "/airline-airport-operations/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5451,
+    "w": 79,
+    "h": 14,
+    "text": "cabin crew",
+    "href": "/cabin-crew/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5489,
+    "w": 83,
+    "h": 14,
+    "text": "commercial",
+    "href": "/commercial/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5527,
+    "w": 71,
+    "h": 14,
+    "text": "corporate",
+    "href": "/corporate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5565,
+    "w": 129,
+    "h": 14,
+    "text": "customer services",
+    "href": "/customer-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5603,
+    "w": 83,
+    "h": 14,
+    "text": "engineering",
+    "href": "/engineering/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5641,
+    "w": 167,
+    "h": 14,
+    "text": "information technology",
+    "href": "/information-technology/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5679,
+    "w": 39,
+    "h": 14,
+    "text": "pilots",
+    "href": "/pilots/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 170,
+    "y": 5717,
+    "w": 99,
+    "h": 14,
+    "text": "uae nationals",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 537,
+    "y": 5413,
+    "w": 112,
+    "h": 14,
+    "text": "working with us",
+    "href": "/working-with-us/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 537,
+    "y": 5451,
+    "w": 103,
+    "h": 14,
+    "text": "living in dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 537,
+    "y": 5489,
+    "w": 125,
+    "h": 14,
+    "text": "all open positions",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.ext",
+    "x": 903,
+    "y": 5409,
+    "w": 121,
+    "h": 18,
+    "text": "emirates.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.ext",
+    "x": 903,
+    "y": 5447,
+    "w": 100,
+    "h": 18,
+    "text": "dnata.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.ext",
+    "x": 903,
+    "y": 5485,
+    "w": 119,
+    "h": 18,
+    "text": "media centre",
+    "href": "/media-centre/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 903,
+    "y": 5527,
+    "w": 36,
+    "h": 14,
+    "text": "faqs",
+    "href": "/help-and-support/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 903,
+    "y": 5565,
+    "w": 153,
+    "h": 14,
+    "text": "terms and conditions",
+    "href": "/terms-and-conditions/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 903,
+    "y": 5603,
+    "w": 95,
+    "h": 14,
+    "text": "privacy policy",
+    "href": "/privacy-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 903,
+    "y": 5641,
+    "w": 92,
+    "h": 14,
+    "text": "cookie policy",
+    "href": "/cookie-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 903,
+    "y": 5679,
+    "w": 130,
+    "h": 14,
+    "text": "recruitment fraud",
+    "href": "/recruitment-fraud/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 903,
+    "y": 5788,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/Emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 956,
+    "y": 5788,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1009,
+    "y": 5788,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/company/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1062,
+    "y": 5788,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-mark > p > a",
+    "x": 170,
+    "y": 5861,
+    "w": 112,
+    "h": 57,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-egc-logo > img",
+    "x": 170,
+    "y": 5861,
+    "w": 112,
+    "h": 57,
+    "text": "",
+    "file": "egc-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > div.copyrights > p",
+    "x": 317,
+    "y": 5897,
+    "w": 291,
+    "h": 21,
+    "text": "© 2026 The Emirates Group."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 1,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 3,
+    "offPage": 114,
+    "textNodes": 182,
+    "controls": 82,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.marquee-strip-track",
+     "path": "figcaption > div.marquee-strip-title > p > a",
+     "text": "united states of america",
+     "cutMin": 96,
+     "cutMax": 96
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.marquee-strip-track",
+     "path": "figcaption > div.marquee-strip-title > p > a",
+     "text": "united states of america",
+     "cutMin": 96,
+     "cutMax": 96
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "p",
+     "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+     "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "p",
+     "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+     "text": "each flight is a team effort, and everyone plays their part.",
+     "cutMin": 8,
+     "cutMax": 8
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 96,
+     "path": "figcaption > div.marquee-strip-title > p > a",
+     "text": "united states of america",
+     "clipper": "div.marquee-strip-track",
+     "rect": {
+      "l": -96,
+      "t": 3966,
+      "r": 227,
+      "b": 4004,
+      "w": 322,
+      "h": 38
+     },
+     "clip": {
+      "l": 0,
+      "t": 3945,
+      "r": 1440,
+      "b": 4025,
+      "w": 1440,
+      "h": 80
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 96,
+     "path": "figcaption > div.marquee-strip-title > p > a",
+     "text": "united states of america",
+     "clipper": "div.marquee-strip-track",
+     "rect": {
+      "l": -96,
+      "t": 3966,
+      "r": 227,
+      "b": 4004,
+      "w": 322,
+      "h": 38
+     },
+     "clip": {
+      "l": 0,
+      "t": 3945,
+      "r": 1440,
+      "b": 4025,
+      "w": 1440,
+      "h": 80
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+     "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+     "clipper": "p",
+     "rect": {
+      "l": 29,
+      "t": 4783,
+      "r": 279,
+      "b": 4802,
+      "w": 250,
+      "h": 19
+     },
+     "clip": {
+      "l": 29,
+      "t": 4783,
+      "r": 341,
+      "b": 4861,
+      "w": 312,
+      "h": 78
+     },
+     "lines": 7
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 8,
+     "path": "li.social-feed-post > figure > figcaption.social-feed-caption > p",
+     "text": "each flight is a team effort, and everyone plays their part.",
+     "clipper": "p",
+     "rect": {
+      "l": 1141,
+      "t": 4783,
+      "r": 1435,
+      "b": 4802,
+      "w": 294,
+      "h": 19
+     },
+     "clip": {
+      "l": 1141,
+      "t": 4783,
+      "r": 1453,
+      "b": 4842,
+      "w": 312,
+      "h": 59
+     },
+     "lines": 3
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "discover a world of opportunities",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "take part in our upcoming recruitment events",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "cabin crew",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "pilots",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "opportunities for uae nationals",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 9,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "explore available roles",
+   "variable": false,
+   "origin": {
+    "link": 9,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 9,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "work with us around the world",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 8,
+   "heading": "life at emirates",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 17,
+    "text": 15,
+    "image": 8
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 14,
+    "textHidden": 0,
+    "image": 8,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 9,
+   "heading": "join our talent community",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"search\" served in band \"discover a world of opportunities\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "search"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"united states of america\" served in band \"work with us around the world\", no origin link or button",
+   "band": 7,
+   "n": 1,
+   "text": "united states of america"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"india\" served in band \"work with us around the world\", no origin link or button",
+   "band": 7,
+   "n": 1,
+   "text": "india"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"united kingdom of great britain and northern ireland\" served in band \"work with us around the world\", no origin link or button",
+   "band": 7,
+   "n": 1,
+   "text": "united kingdom of great britain and northern ireland"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"previous\" served in band \"life at emirates\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "previous"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"next\" served in band \"life at emirates\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "next"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 6,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 558,
+    "y": -64,
+    "w": 127,
+    "h": 22
+   },
+   {
+    "x": 713,
+    "y": -64,
+    "w": 117,
+    "h": 22
+   },
+   {
+    "x": 859,
+    "y": -64,
+    "w": 61,
+    "h": 22
+   },
+   {
+    "x": 966,
+    "y": -64,
+    "w": 112,
+    "h": 22
+   },
+   {
+    "x": 1173,
+    "y": -64,
+    "w": 43,
+    "h": 22
+   },
+   {
+    "x": 401,
+    "y": 194,
+    "w": 637,
+    "h": 55
+   },
+   {
+    "x": 521,
+    "y": 264,
+    "w": 397,
+    "h": 19
+   },
+   {
+    "x": 499,
+    "y": 307,
+    "w": 441,
+    "h": 22
+   },
+   {
+    "x": 499,
+    "y": 335,
+    "w": 442,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 1139,
+    "w": 186,
+    "h": 33
+   },
+   {
+    "x": 356,
+    "y": 1139,
+    "w": 351,
+    "h": 33
+   },
+   {
+    "x": 194,
+    "y": 1456,
+    "w": 98,
+    "h": 24
+   },
+   {
+    "x": 194,
+    "y": 1496,
+    "w": 248,
+    "h": 19
+   },
+   {
+    "x": 194,
+    "y": 1521,
+    "w": 261,
+    "h": 19
+   },
+   {
+    "x": 194,
+    "y": 1546,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 194,
+    "y": 1571,
+    "w": 66,
+    "h": 19
+   },
+   {
+    "x": 298,
+    "y": 1626,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 552,
+    "y": 1456,
+    "w": 49,
+    "h": 24
+   },
+   {
+    "x": 552,
+    "y": 1496,
+    "w": 234,
+    "h": 19
+   },
+   {
+    "x": 552,
+    "y": 1521,
+    "w": 284,
+    "h": 19
+   },
+   {
+    "x": 552,
+    "y": 1546,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 552,
+    "y": 1571,
+    "w": 55,
+    "h": 19
+   },
+   {
+    "x": 656,
+    "y": 1626,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 1972,
+    "w": 359,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 2035,
+    "w": 418,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2063,
+    "w": 381,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2091,
+    "w": 406,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2119,
+    "w": 393,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2147,
+    "w": 351,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2175,
+    "w": 413,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2203,
+    "w": 128,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2264,
+    "w": 96,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 2541,
+    "w": 358,
+    "h": 33
+   },
+   {
+    "x": 528,
+    "y": 2541,
+    "w": 6,
+    "h": 33
+   },
+   {
+    "x": 541,
+    "y": 2541,
+    "w": 416,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 2590,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 170,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 170,
+    "y": 2686,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 198,
+    "y": 2590,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 198,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 198,
+    "y": 2686,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 226,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 254,
+    "y": 2638,
+    "w": 12,
+    "h": 65
+   },
+   {
+    "x": 266,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 294,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 322,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 350,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 170,
+    "y": 2736,
+    "w": 151,
+    "h": 14
+   },
+   {
+    "x": 170,
+    "y": 2774,
+    "w": 300,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 2796,
+    "w": 308,
+    "h": 19
+   },
+   {
+    "x": 566,
+    "y": 2590,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 566,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 566,
+    "y": 2686,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 594,
+    "y": 2590,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 594,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 594,
+    "y": 2686,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 622,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 566,
+    "y": 2736,
+    "w": 126,
+    "h": 14
+   },
+   {
+    "x": 566,
+    "y": 2774,
+    "w": 278,
+    "h": 19
+   },
+   {
+    "x": 566,
+    "y": 2796,
+    "w": 291,
+    "h": 19
+   },
+   {
+    "x": 566,
+    "y": 2818,
+    "w": 174,
+    "h": 19
+   },
+   {
+    "x": 962,
+    "y": 2590,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 962,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 962,
+    "y": 2686,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 990,
+    "y": 2590,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 990,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 990,
+    "y": 2686,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 1018,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 1046,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 962,
+    "y": 2736,
+    "w": 126,
+    "h": 14
+   },
+   {
+    "x": 962,
+    "y": 2774,
+    "w": 289,
+    "h": 19
+   },
+   {
+    "x": 962,
+    "y": 2796,
+    "w": 271,
+    "h": 19
+   },
+   {
+    "x": 962,
+    "y": 2818,
+    "w": 244,
+    "h": 19
+   },
+   {
+    "x": 962,
+    "y": 2840,
+    "w": 100,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 3427,
+    "w": 251,
+    "h": 33
+   },
+   {
+    "x": 186,
+    "y": 3502,
+    "w": 182,
+    "h": 19
+   },
+   {
+    "x": 186,
+    "y": 3583,
+    "w": 66,
+    "h": 19
+   },
+   {
+    "x": 186,
+    "y": 3664,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 559,
+    "y": 3502,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 559,
+    "y": 3583,
+    "w": 121,
+    "h": 19
+   },
+   {
+    "x": 559,
+    "y": 3664,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "x": 931,
+    "y": 3502,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 931,
+    "y": 3583,
+    "w": 77,
+    "h": 19
+   },
+   {
+    "x": 931,
+    "y": 3664,
+    "w": 92,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 3849,
+    "w": 145,
+    "h": 33
+   },
+   {
+    "x": 315,
+    "y": 3849,
+    "w": 195,
+    "h": 33
+   },
+   {
+    "x": 7,
+    "y": 3948,
+    "w": 18,
+    "h": 22
+   },
+   {
+    "x": 205,
+    "y": 3963,
+    "w": 322,
+    "h": 38
+   },
+   {
+    "x": 554,
+    "y": 3948,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 747,
+    "y": 3963,
+    "w": 65,
+    "h": 38
+   },
+   {
+    "x": 838,
+    "y": 3948,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 1032,
+    "y": 3963,
+    "w": 704,
+    "h": 38
+   },
+   {
+    "x": 607,
+    "y": 4165,
+    "w": 95,
+    "h": 43
+   },
+   {
+    "x": 702,
+    "y": 4165,
+    "w": 131,
+    "h": 43
+   },
+   {
+    "x": 459,
+    "y": 4239,
+    "w": 523,
+    "h": 22
+   },
+   {
+    "x": 570,
+    "y": 4263,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 73,
+    "y": 4365,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 73,
+    "y": 4382,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 29,
+    "y": 4783,
+    "w": 250,
+    "h": 19
+   },
+   {
+    "x": 29,
+    "y": 4803,
+    "w": 304,
+    "h": 19
+   },
+   {
+    "x": 29,
+    "y": 4822,
+    "w": 290,
+    "h": 19
+   },
+   {
+    "x": 29,
+    "y": 4842,
+    "w": 288,
+    "h": 19
+   },
+   {
+    "x": 444,
+    "y": 4365,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 444,
+    "y": 4382,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 400,
+    "y": 4783,
+    "w": 291,
+    "h": 19
+   },
+   {
+    "x": 400,
+    "y": 4803,
+    "w": 296,
+    "h": 19
+   },
+   {
+    "x": 400,
+    "y": 4822,
+    "w": 294,
+    "h": 19
+   },
+   {
+    "x": 815,
+    "y": 4365,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 815,
+    "y": 4382,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 771,
+    "y": 4783,
+    "w": 292,
+    "h": 19
+   },
+   {
+    "x": 771,
+    "y": 4803,
+    "w": 66,
+    "h": 19
+   },
+   {
+    "x": 1186,
+    "y": 4365,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 1186,
+    "y": 4382,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 1142,
+    "y": 4783,
+    "w": 294,
+    "h": 19
+   },
+   {
+    "x": 1142,
+    "y": 4803,
+    "w": 307,
+    "h": 19
+   },
+   {
+    "x": 1142,
+    "y": 4822,
+    "w": 177,
+    "h": 19
+   },
+   {
+    "x": 467,
+    "y": 5121,
+    "w": 281,
+    "h": 55
+   },
+   {
+    "x": 749,
+    "y": 5121,
+    "w": 224,
+    "h": 55
+   },
+   {
+    "x": 484,
+    "y": 5191,
+    "w": 473,
+    "h": 19
+   },
+   {
+    "x": 650,
+    "y": 5253,
+    "w": 141,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 5409,
+    "w": 196,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5447,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5485,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5523,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5561,
+    "w": 129,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5599,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5637,
+    "w": 167,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5675,
+    "w": 39,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5713,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5409,
+    "w": 112,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5447,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5485,
+    "w": 125,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5409,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5447,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5485,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5523,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5561,
+    "w": 153,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5599,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5637,
+    "w": 92,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5675,
+    "w": 130,
+    "h": 19
+   },
+   {
+    "x": 317,
+    "y": 5899,
+    "w": 175,
+    "h": 17
+   },
+   {
+    "x": 492,
+    "y": 5899,
+    "w": 115,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 558,
+    "y": 43,
+    "w": 127,
+    "h": 22
+   },
+   {
+    "x": 713,
+    "y": 43,
+    "w": 117,
+    "h": 22
+   },
+   {
+    "x": 859,
+    "y": 43,
+    "w": 61,
+    "h": 22
+   },
+   {
+    "x": 966,
+    "y": 43,
+    "w": 112,
+    "h": 22
+   },
+   {
+    "x": 1173,
+    "y": 44,
+    "w": 43,
+    "h": 22
+   },
+   {
+    "x": 401,
+    "y": 194,
+    "w": 637,
+    "h": 55
+   },
+   {
+    "x": 521,
+    "y": 264,
+    "w": 397,
+    "h": 19
+   },
+   {
+    "x": 499,
+    "y": 307,
+    "w": 441,
+    "h": 22
+   },
+   {
+    "x": 499,
+    "y": 335,
+    "w": 442,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 1139,
+    "w": 186,
+    "h": 33
+   },
+   {
+    "x": 356,
+    "y": 1139,
+    "w": 351,
+    "h": 33
+   },
+   {
+    "x": 194,
+    "y": 1456,
+    "w": 98,
+    "h": 24
+   },
+   {
+    "x": 194,
+    "y": 1496,
+    "w": 239,
+    "h": 19
+   },
+   {
+    "x": 194,
+    "y": 1521,
+    "w": 254,
+    "h": 19
+   },
+   {
+    "x": 194,
+    "y": 1546,
+    "w": 286,
+    "h": 19
+   },
+   {
+    "x": 194,
+    "y": 1571,
+    "w": 28,
+    "h": 19
+   },
+   {
+    "x": 298,
+    "y": 1626,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 552,
+    "y": 1456,
+    "w": 49,
+    "h": 24
+   },
+   {
+    "x": 552,
+    "y": 1496,
+    "w": 224,
+    "h": 19
+   },
+   {
+    "x": 552,
+    "y": 1521,
+    "w": 274,
+    "h": 19
+   },
+   {
+    "x": 552,
+    "y": 1546,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 552,
+    "y": 1571,
+    "w": 20,
+    "h": 19
+   },
+   {
+    "x": 656,
+    "y": 1626,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 1972,
+    "w": 359,
+    "h": 33
+   },
+   {
+    "x": 170,
+    "y": 2035,
+    "w": 418,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2063,
+    "w": 381,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2091,
+    "w": 406,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2119,
+    "w": 393,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2147,
+    "w": 351,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2175,
+    "w": 413,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2203,
+    "w": 128,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 2264,
+    "w": 92,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 2541,
+    "w": 371,
+    "h": 33
+   },
+   {
+    "x": 541,
+    "y": 2541,
+    "w": 416,
+    "h": 33
+   },
+   {
+    "x": 226,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 254,
+    "y": 2638,
+    "w": 12,
+    "h": 65
+   },
+   {
+    "x": 266,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 294,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 322,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 350,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 170,
+    "y": 2736,
+    "w": 151,
+    "h": 14
+   },
+   {
+    "x": 170,
+    "y": 2774,
+    "w": 300,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 2796,
+    "w": 308,
+    "h": 19
+   },
+   {
+    "x": 622,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 566,
+    "y": 2736,
+    "w": 126,
+    "h": 14
+   },
+   {
+    "x": 566,
+    "y": 2774,
+    "w": 278,
+    "h": 19
+   },
+   {
+    "x": 566,
+    "y": 2796,
+    "w": 291,
+    "h": 19
+   },
+   {
+    "x": 566,
+    "y": 2818,
+    "w": 174,
+    "h": 19
+   },
+   {
+    "x": 1018,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 1046,
+    "y": 2638,
+    "w": 28,
+    "h": 65
+   },
+   {
+    "x": 962,
+    "y": 2736,
+    "w": 126,
+    "h": 14
+   },
+   {
+    "x": 962,
+    "y": 2774,
+    "w": 289,
+    "h": 19
+   },
+   {
+    "x": 962,
+    "y": 2796,
+    "w": 271,
+    "h": 19
+   },
+   {
+    "x": 962,
+    "y": 2818,
+    "w": 244,
+    "h": 19
+   },
+   {
+    "x": 962,
+    "y": 2840,
+    "w": 100,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 3427,
+    "w": 251,
+    "h": 33
+   },
+   {
+    "x": 186,
+    "y": 3502,
+    "w": 182,
+    "h": 19
+   },
+   {
+    "x": 186,
+    "y": 3583,
+    "w": 66,
+    "h": 19
+   },
+   {
+    "x": 186,
+    "y": 3664,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 559,
+    "y": 3502,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 559,
+    "y": 3583,
+    "w": 121,
+    "h": 19
+   },
+   {
+    "x": 559,
+    "y": 3664,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "x": 931,
+    "y": 3502,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 931,
+    "y": 3583,
+    "w": 77,
+    "h": 19
+   },
+   {
+    "x": 931,
+    "y": 3664,
+    "w": 92,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 3849,
+    "w": 145,
+    "h": 33
+   },
+   {
+    "x": 315,
+    "y": 3849,
+    "w": 195,
+    "h": 33
+   },
+   {
+    "x": -96,
+    "y": 3966,
+    "w": 322,
+    "h": 38
+   },
+   {
+    "x": 253,
+    "y": 3951,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 447,
+    "y": 3966,
+    "w": 65,
+    "h": 38
+   },
+   {
+    "x": 538,
+    "y": 3951,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 731,
+    "y": 3966,
+    "w": 704,
+    "h": 38
+   },
+   {
+    "x": 607,
+    "y": 4165,
+    "w": 95,
+    "h": 43
+   },
+   {
+    "x": 702,
+    "y": 4165,
+    "w": 131,
+    "h": 43
+   },
+   {
+    "x": 459,
+    "y": 4239,
+    "w": 523,
+    "h": 22
+   },
+   {
+    "x": 570,
+    "y": 4263,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 73,
+    "y": 4365,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 73,
+    "y": 4382,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 29,
+    "y": 4783,
+    "w": 250,
+    "h": 19
+   },
+   {
+    "x": 29,
+    "y": 4803,
+    "w": 304,
+    "h": 19
+   },
+   {
+    "x": 29,
+    "y": 4822,
+    "w": 290,
+    "h": 19
+   },
+   {
+    "x": 29,
+    "y": 4842,
+    "w": 288,
+    "h": 19
+   },
+   {
+    "x": 444,
+    "y": 4365,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 444,
+    "y": 4382,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 400,
+    "y": 4783,
+    "w": 291,
+    "h": 19
+   },
+   {
+    "x": 400,
+    "y": 4803,
+    "w": 296,
+    "h": 19
+   },
+   {
+    "x": 400,
+    "y": 4822,
+    "w": 294,
+    "h": 19
+   },
+   {
+    "x": 815,
+    "y": 4365,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 815,
+    "y": 4382,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 771,
+    "y": 4783,
+    "w": 292,
+    "h": 19
+   },
+   {
+    "x": 771,
+    "y": 4803,
+    "w": 66,
+    "h": 19
+   },
+   {
+    "x": 1185,
+    "y": 4365,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 1185,
+    "y": 4382,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 1141,
+    "y": 4783,
+    "w": 294,
+    "h": 19
+   },
+   {
+    "x": 1141,
+    "y": 4803,
+    "w": 307,
+    "h": 19
+   },
+   {
+    "x": 1141,
+    "y": 4822,
+    "w": 177,
+    "h": 19
+   },
+   {
+    "x": 472,
+    "y": 5120,
+    "w": 281,
+    "h": 55
+   },
+   {
+    "x": 753,
+    "y": 5120,
+    "w": 216,
+    "h": 55
+   },
+   {
+    "x": 484,
+    "y": 5190,
+    "w": 473,
+    "h": 19
+   },
+   {
+    "x": 650,
+    "y": 5253,
+    "w": 141,
+    "h": 22
+   },
+   {
+    "x": 170,
+    "y": 5410,
+    "w": 196,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5448,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5486,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5524,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5562,
+    "w": 129,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5600,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5638,
+    "w": 167,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5676,
+    "w": 39,
+    "h": 19
+   },
+   {
+    "x": 170,
+    "y": 5714,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5410,
+    "w": 112,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5448,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 537,
+    "y": 5486,
+    "w": 125,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5410,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5448,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5486,
+    "w": 94,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5524,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5562,
+    "w": 153,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5600,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5638,
+    "w": 92,
+    "h": 19
+   },
+   {
+    "x": 903,
+    "y": 5676,
+    "w": 130,
+    "h": 19
+   },
+   {
+    "x": 317,
+    "y": 5899,
+    "w": 175,
+    "h": 17
+   },
+   {
+    "x": 492,
+    "y": 5899,
+    "w": 115,
+    "h": 17
+   }
+  ]
+ }
+}

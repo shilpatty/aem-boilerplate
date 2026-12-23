@@ -1,0 +1,74 @@
+{
+  "version": "2025.10",
+  "sets": {
+    "base": {
+      "sources": [
+        {
+          "$ref": "tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "media": {
+      "contexts": {
+        "base": [],
+        "width-768px": [
+          {
+            "section": {
+              "pad": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 70,
+                  "unit": "px"
+                }
+              }
+            }
+          }
+        ],
+        "width-992px": [
+          {
+            "container": {
+              "$type": "dimension",
+              "$value": {
+                "value": 1130,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--container"
+                }
+              }
+            },
+            "nav": {
+              "height": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 108,
+                  "unit": "px"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "default": "base",
+      "$extensions": {
+        "com.stardust": {
+          "conditions": {
+            "width-768px": "@media (width >= 768px)",
+            "width-992px": "@media (width >= 992px)"
+          }
+        }
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/base"
+    },
+    {
+      "$ref": "#/modifiers/media"
+    }
+  ]
+}

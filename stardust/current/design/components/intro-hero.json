@@ -1,0 +1,29 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "intro-hero",
+  "title": "Intro hero",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "text"
+    },
+    {
+      "name": "images",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

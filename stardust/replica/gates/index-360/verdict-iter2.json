@@ -1,0 +1,87 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/index-360/diff-iter2.png",
+    "json": "stardust/replica/gates/index-360/pixel-iter2.json",
+    "pct": 1.77,
+    "alignedPct": 0.7,
+    "alignedUsed": true,
+    "totalShift": 5,
+    "steps": [
+      {
+        "y": 1092,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2425,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 4306,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4490,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 5538,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 76,
+    "noiseFloor": 0.06,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-22T14:20:55.605Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "3452:76"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/index-360/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/index-360/units-iter2.txt"
+    },
+    "header-contract": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/index-360/header-contract-iter2.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/index-360/live-snapshot.json",
+    "capturedAt": "2026-12-22T14:20:30.968Z",
+    "contentHash": "sha256:609e99965c66a4e2f3cee460ec226533dfe4ef5ee9fbf27872c42b4d7a33789e"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-22T14:26:42.316Z"
+}

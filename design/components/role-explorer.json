@@ -1,0 +1,84 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "role-explorer",
+  "title": "Role explorer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bg",
+      "selector": ".role-explorer-bg",
+      "description": "world-map image positioned against the section"
+    },
+    {
+      "part": "title",
+      "selector": ".role-explorer-title",
+      "description": "authored h2 (module heading)"
+    },
+    {
+      "part": "intro",
+      "selector": ".role-explorer-intro",
+      "description": "authored lead paragraph"
+    },
+    {
+      "part": "chip",
+      "selector": ".role-explorer-chip",
+      "description": "desktop pill per role (authored name), slider with arrows + progress",
+      "repeats": true
+    },
+    {
+      "part": "card",
+      "selector": ".role-explorer-card",
+      "description": "mobile image card per role (scroll-snap)",
+      "repeats": true
+    },
+    {
+      "part": "panel",
+      "selector": ".role-explorer-panel",
+      "description": "role panel: pill, panel image, description, jobs, See all vacancies (desktop in place; mobile bottom sheet)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "intro",
+      "type": "text"
+    },
+    {
+      "name": "background",
+      "type": "image"
+    },
+    {
+      "name": "roles",
+      "type": "list",
+      "of": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "card-image",
+          "type": "image"
+        },
+        {
+          "name": "panel-image",
+          "type": "image"
+        },
+        {
+          "name": "description",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

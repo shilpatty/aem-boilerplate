@@ -1,0 +1,189 @@
+/* dress-code — lifted from stardust/prototypes/cabin-crew.css (.cc-dress*) + canon.css (.h2-module);
+   source dress-code + nav__tabs. Mobile-first (prototype max-width rules inverted). */
+
+main > .section.dress-code-container {
+  overflow: hidden;
+  background: transparent;
+}
+
+.dress-code {
+  text-align: center;
+}
+
+.dress-code-title :is(h1, h2, h3) {
+  margin: 0 0 30px;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--primary-333);
+}
+
+.dress-code-wrap {
+  position: relative;
+}
+
+.dress-code-rule {
+  position: absolute;
+  top: 23px;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  height: 0.5px;
+  background: #dedede;
+}
+
+.dress-code-box {
+  position: relative;
+  max-width: 470px;
+  min-height: 465px;
+  margin: 0 auto;
+}
+
+.dress-code-mobile {
+  position: relative;
+}
+
+.dress-code-tabs {
+  --dress-code-count: 2;
+  --dress-code-index: 0;
+
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 46px;
+  border-radius: 8px;
+  background-color: #efefef;
+}
+
+.dress-code-tab {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-family: var(--open-sans-light);
+  font-weight: 400;
+  font-size: 10px;
+  color: var(--primary-666);
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+.dress-code-tab p {
+  margin: 0;
+}
+
+.dress-code-tab.is-active,
+.dress-code-tab:hover {
+  color: var(--primary-444);
+}
+
+.dress-code-slider {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  padding: 8px;
+  pointer-events: none;
+}
+
+.dress-code-rect {
+  width: calc(100% / var(--dress-code-count));
+  height: 100%;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 1.4px 7px 0.7px rgb(0 0 0 / 8%);
+  transform: translateX(calc(100% * var(--dress-code-index)));
+  transition: transform 0.4s;
+}
+
+.dress-code-panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  padding: 6px 12px;
+  text-align: center;
+  opacity: 0;
+  transition: 0.5s ease-in-out;
+}
+
+.dress-code-panel.is-active {
+  opacity: 1;
+}
+
+.dress-code-panel :is(p, picture) {
+  display: contents;
+}
+
+.dress-code-panel img {
+  display: inline-block;
+  max-width: 89%;
+  height: auto;
+}
+
+.dress-code-desktop {
+  display: none;
+}
+
+.dress-code :is(.dress-code-desktop, .dress-code-all) :is(p, picture) {
+  margin: 0;
+}
+
+.dress-code :is(.dress-code-desktop, .dress-code-all) img {
+  display: block;
+  max-width: 90%;
+  height: auto;
+  margin: 0 auto;
+}
+
+@media (width >= 375px) {
+  .dress-code-box {
+    min-height: 474px;
+  }
+}
+
+@media (width >= 400px) {
+  .dress-code-box {
+    min-height: 529px;
+  }
+}
+
+@media (width >= 414px) {
+  .dress-code-box {
+    min-height: 560px;
+  }
+}
+
+@media (width >= 450px) {
+  .dress-code-box {
+    min-height: 599px;
+  }
+}
+
+@media (width >= 500px) {
+  .dress-code-box {
+    min-height: 667px;
+  }
+}
+
+@media (width >= 992px) {
+  .dress-code-title :is(h1, h2, h3) {
+    font-size: 24px;
+    line-height: 39px;
+    color: var(--primary-444);
+    text-align: left;
+  }
+
+  .dress-code-rule,
+  .dress-code-mobile {
+    display: none;
+  }
+
+  .dress-code-box {
+    max-width: none;
+    min-height: 0;
+  }
+
+  .dress-code-desktop {
+    display: block;
+  }
+}

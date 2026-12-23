@@ -1,0 +1,72 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-22T16:25:49.157Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/index-1440/live-snapshot.json",
+  "capturedAt": "2026-12-22T14:20:41.868Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 1,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 89,
+   "textNodes": 178,
+   "controls": 54,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.marquee",
+    "path": "div.country > figure > figcaption > span.title",
+    "text": "united states of america",
+    "cutMin": 6,
+    "cutMax": 85
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.clamp",
+    "path": "article.insta-post > figure > figcaption.light > div.clamp",
+    "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.clamp",
+    "path": "article.insta-post > figure > figcaption.light > div.clamp",
+    "text": "each flight is a team effort, and everyone plays their part.",
+    "cutMin": 8,
+    "cutMax": 8
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 30,
+   "within": 47,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

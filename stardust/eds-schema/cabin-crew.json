@@ -1,0 +1,4372 @@
+{
+ "source": "http://127.0.0.1:8791/cabin-crew-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "subnav",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Cabin Crew"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "FAQ"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Upcoming Events",
+     "href": "#upcoming_events_comp"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Training",
+     "href": "#training_journey_comp"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Pay and Benefits",
+     "href": "#pay_benefits_comp"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Career Progression",
+     "href": "#meet_the_team_comp"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "FAQ",
+     "href": "#faq_comp"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Apply",
+     "href": "https://emiratesjobs.avature.net/careersmarketplace/ApplicationMethods?jobId=267&source=CareerWebsite"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "EMIRATES GROUP CAREERS"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Experience the world as part of your career"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "View recruitment events",
+     "href": "#upcoming_events_comp"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Who we are looking for"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "To be considered for Emirates cabin crew you’ll need to be:"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Fluent in written and spoken English (additional languages are an advantage)"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "A natural team player with a personality that shines"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "At least 160cm tall and able to reach 212cm high"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Able to meet the UAE’s employment visa requirements"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "At least 21 years old"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "And have:"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "At least 1 year of hospitality or customer service experience"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "A minimum of high school (Grade 12) education"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "No visible tattoos while in Emirates cabin crew uniform"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Who we are looking for"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 6,
+   "repeats": [
+    {
+     "unitSelector": "UL.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 5
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "cc-events",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Upcoming recruitment events"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We’re travelling around the world to find the best candidates for our cabin crew team. Don’t see your city? Apply online and we’ll inform you when we are visiting nearby."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Learn more about our Recruitment Day process",
+     "href": "#more_about_upcom_rec"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Location"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "All countries"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "All countries"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Africa"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Algeria"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Angola"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Egypt"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Mauritius"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Morocco"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Namibia"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "South Africa"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Tunisia"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Asia"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Armenia"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Azerbaijan"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Bangladesh"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Cambodia"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "China"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Hong Kong"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "India"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Indonesia"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Japan"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Kazakhstan"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Malaysia"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Pakistan"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Philippines"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Singapore"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "South Korea"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Sri Lanka"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Taiwan"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Thailand"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "Uzbekistan"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Vietnam"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Europe"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "Albania"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Austria"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "Belarus"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "Belgium"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Bosnia and Herzegovina"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Bulgaria"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "Croatia"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Cyprus"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "Czech Republic"
+    },
+    {
+     "role": "body",
+     "order": 46,
+     "text": "Denmark"
+    },
+    {
+     "role": "body",
+     "order": 47,
+     "text": "Estonia"
+    },
+    {
+     "role": "body",
+     "order": 48,
+     "text": "Finland"
+    },
+    {
+     "role": "body",
+     "order": 49,
+     "text": "France"
+    },
+    {
+     "role": "body",
+     "order": 50,
+     "text": "Georgia"
+    },
+    {
+     "role": "body",
+     "order": 51,
+     "text": "Germany"
+    },
+    {
+     "role": "body",
+     "order": 52,
+     "text": "Greece"
+    },
+    {
+     "role": "body",
+     "order": 53,
+     "text": "Hungary"
+    },
+    {
+     "role": "body",
+     "order": 54,
+     "text": "Iceland"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "Ireland"
+    },
+    {
+     "role": "body",
+     "order": 56,
+     "text": "Italy"
+    },
+    {
+     "role": "body",
+     "order": 57,
+     "text": "Latvia"
+    },
+    {
+     "role": "body",
+     "order": 58,
+     "text": "Lithuania"
+    },
+    {
+     "role": "body",
+     "order": 59,
+     "text": "Macedonia"
+    },
+    {
+     "role": "body",
+     "order": 60,
+     "text": "Malta"
+    },
+    {
+     "role": "body",
+     "order": 61,
+     "text": "Moldova"
+    },
+    {
+     "role": "body",
+     "order": 62,
+     "text": "Montenegro"
+    },
+    {
+     "role": "body",
+     "order": 63,
+     "text": "Norway"
+    },
+    {
+     "role": "body",
+     "order": 64,
+     "text": "Poland"
+    },
+    {
+     "role": "body",
+     "order": 65,
+     "text": "Portugal"
+    },
+    {
+     "role": "body",
+     "order": 66,
+     "text": "Romania"
+    },
+    {
+     "role": "body",
+     "order": 67,
+     "text": "Russia"
+    },
+    {
+     "role": "body",
+     "order": 68,
+     "text": "Serbia"
+    },
+    {
+     "role": "body",
+     "order": 69,
+     "text": "Slovakia"
+    },
+    {
+     "role": "body",
+     "order": 70,
+     "text": "Slovenia"
+    },
+    {
+     "role": "body",
+     "order": 71,
+     "text": "Spain"
+    },
+    {
+     "role": "body",
+     "order": 72,
+     "text": "Sweden"
+    },
+    {
+     "role": "body",
+     "order": 73,
+     "text": "Switzerland"
+    },
+    {
+     "role": "body",
+     "order": 74,
+     "text": "The Netherlands"
+    },
+    {
+     "role": "body",
+     "order": 75,
+     "text": "Turkey"
+    },
+    {
+     "role": "body",
+     "order": 76,
+     "text": "Ukraine"
+    },
+    {
+     "role": "body",
+     "order": 77,
+     "text": "United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 78,
+     "text": "Middle East"
+    },
+    {
+     "role": "body",
+     "order": 79,
+     "text": "United Arab Emirates"
+    },
+    {
+     "role": "body",
+     "order": 80,
+     "text": "North America"
+    },
+    {
+     "role": "body",
+     "order": 81,
+     "text": "Canada"
+    },
+    {
+     "role": "body",
+     "order": 82,
+     "text": "Mexico"
+    },
+    {
+     "role": "body",
+     "order": 83,
+     "text": "USA"
+    },
+    {
+     "role": "body",
+     "order": 84,
+     "text": "Oceania"
+    },
+    {
+     "role": "body",
+     "order": 85,
+     "text": "Australia"
+    },
+    {
+     "role": "body",
+     "order": 86,
+     "text": "New Zealand"
+    },
+    {
+     "role": "body",
+     "order": 87,
+     "text": "South America"
+    },
+    {
+     "role": "body",
+     "order": 88,
+     "text": "Argentina"
+    },
+    {
+     "role": "body",
+     "order": 89,
+     "text": "Brazil"
+    },
+    {
+     "role": "body",
+     "order": 90,
+     "text": "Colombia"
+    },
+    {
+     "role": "body",
+     "order": 91,
+     "text": "Open day"
+    },
+    {
+     "role": "body",
+     "order": 92,
+     "text": "Walk into any of our Open Days happening all over the world. Take a moment to review the role requirements in advance and arrive at the venue on time to ensure a smooth start to your journey with us."
+    },
+    {
+     "role": "cta",
+     "order": 93,
+     "text": "Apply",
+     "href": "https://emiratesjobs.avature.net/careersmarketplace/ApplicationMethods?jobId=267&source=CareerWebsite&_gl=1*rgd3g2*_gcl_au*ODA4Nzg0NzM0LjE3NDQ2MzE4MTA.*_ga*MTA4NzE3NDIzNC4xNzQ0NjMxODA4*_ga_YKTHJBYFKH*czE3NTEwOTQwMDYkbzckZzEkdDE3NTEwOTQwOTAkajM5JGwwJGgw?jobId=267&source=CareerWebsite"
+    },
+    {
+     "role": "body",
+     "order": 94,
+     "text": "Skopje, Macedonia"
+    },
+    {
+     "role": "body",
+     "order": 95,
+     "text": "22 Dec"
+    },
+    {
+     "role": "body",
+     "order": 96,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 97,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 98,
+     "text": "Marriott Skopje, Macedonia Square 7, 1000 Skopje, North Macedonia",
+     "href": "https://maps.app.goo.gl/EL8SnLzx7FTXhwJAA"
+    },
+    {
+     "role": "body",
+     "order": 99,
+     "text": "Tbilisi, Georgia"
+    },
+    {
+     "role": "body",
+     "order": 100,
+     "text": "23 Dec"
+    },
+    {
+     "role": "body",
+     "order": 101,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 102,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 103,
+     "text": "Wyndham Grand Tbilisi - 3 Lado Gudiashvili St, Tbilisi 1105, Georgia",
+     "href": "https://maps.app.goo.gl/6g2sAXcSmwGZ8bk79"
+    },
+    {
+     "role": "body",
+     "order": 104,
+     "text": "Paris, France"
+    },
+    {
+     "role": "body",
+     "order": 105,
+     "text": "03 Jan"
+    },
+    {
+     "role": "body",
+     "order": 106,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 107,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 108,
+     "text": "M SOCIAL HOTEL PARIS / 12 Boulevard Haussmann 75009 Paris",
+     "href": "https://maps.app.goo.gl/QhdBCdCh2J8zkgsY9"
+    },
+    {
+     "role": "body",
+     "order": 109,
+     "text": "Trieste, Italy"
+    },
+    {
+     "role": "body",
+     "order": 110,
+     "text": "03 Jan"
+    },
+    {
+     "role": "body",
+     "order": 111,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 112,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 113,
+     "text": "DoubleTree by Hilton Trieste Piazza della Repubblica 1 – 34122 Trieste (TS), Italy",
+     "href": "https://maps.app.goo.gl/BCYCBJHqBHERoSrTA"
+    },
+    {
+     "role": "body",
+     "order": 114,
+     "text": "Bratislava, Slovakia"
+    },
+    {
+     "role": "body",
+     "order": 115,
+     "text": "03 Jan"
+    },
+    {
+     "role": "body",
+     "order": 116,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 117,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 118,
+     "text": "Crowne Plaza Bratislava, an IHG Hotel Hodžovo námestie 2, 816 25 Bratislava, Slovakia",
+     "href": "https://maps.app.goo.gl/7JJTnDEKJ356kjLn9"
+    },
+    {
+     "role": "body",
+     "order": 119,
+     "text": "Cairns, Australia"
+    },
+    {
+     "role": "body",
+     "order": 120,
+     "text": "05 Jan"
+    },
+    {
+     "role": "body",
+     "order": 121,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 122,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 123,
+     "text": "Pullman Cairns International, 17 Abbott St, Cairns City QLD 4870, Australia",
+     "href": "https://maps.app.goo.gl/U7myFnBhRdECpuhBA"
+    },
+    {
+     "role": "body",
+     "order": 124,
+     "text": "Vienna, Austria"
+    },
+    {
+     "role": "body",
+     "order": 125,
+     "text": "05 Jan"
+    },
+    {
+     "role": "body",
+     "order": 126,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 127,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 128,
+     "text": "RENAISSANCE VIENNA SCHÖNBRUNN HOTEL, LINKE WIENZEILE / ULLMANNSTRASSE 71, 1150 VIENNA, AUSTRIA",
+     "href": "https://maps.app.goo.gl/Z1E2fhajyjUZax8KA"
+    },
+    {
+     "role": "body",
+     "order": 129,
+     "text": "Nice, France"
+    },
+    {
+     "role": "body",
+     "order": 130,
+     "text": "05 Jan"
+    },
+    {
+     "role": "body",
+     "order": 131,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 132,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 133,
+     "text": "Sheraton Nice / 480 Promenade des Anglais, 06200 Nice",
+     "href": "https://maps.app.goo.gl/mEv932HAew8cqtv49"
+    },
+    {
+     "role": "body",
+     "order": 134,
+     "text": "Frankfurt , Germany"
+    },
+    {
+     "role": "body",
+     "order": 135,
+     "text": "05 Jan"
+    },
+    {
+     "role": "body",
+     "order": 136,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 137,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 138,
+     "text": "Novotel Frankfurt City / Lise-Meitner-Str. 2 - 60486 Frankfurt am Main - Germany",
+     "href": "https://maps.app.goo.gl/xBen1draz3cFAiow5"
+    },
+    {
+     "role": "body",
+     "order": 139,
+     "text": "Florence , Italy"
+    },
+    {
+     "role": "body",
+     "order": 140,
+     "text": "05 Jan"
+    },
+    {
+     "role": "body",
+     "order": 141,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 142,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 143,
+     "text": "Hilton Garden Inn Florence Novoli via Sandro Pertini 2/9 | 50127 Florence | Italy",
+     "href": "https://maps.app.goo.gl/1GgRxFg8NGtBp86V8"
+    },
+    {
+     "role": "body",
+     "order": 144,
+     "text": "London, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 145,
+     "text": "06 Jan"
+    },
+    {
+     "role": "body",
+     "order": 146,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 147,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 148,
+     "text": "Radisson Blu, South Kensington / 68-86 Cromwell Rd, South Kensington, London SW7 5BT, United Kingdom",
+     "href": "https://maps.app.goo.gl/f2wgxh1j5DhifZS88"
+    },
+    {
+     "role": "body",
+     "order": 149,
+     "text": "Dusseldorf, Germany"
+    },
+    {
+     "role": "body",
+     "order": 150,
+     "text": "07 Jan"
+    },
+    {
+     "role": "body",
+     "order": 151,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 152,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 153,
+     "text": "Radisson Blu Dusseldorf/ Karl-Arnold-Platz 5, 40474 Düsseldorf, Germany",
+     "href": "https://maps.app.goo.gl/ZPx3KRgUo27nT1AC8"
+    },
+    {
+     "role": "body",
+     "order": 154,
+     "text": "Glasgow, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 155,
+     "text": "07 Jan"
+    },
+    {
+     "role": "body",
+     "order": 156,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 157,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 158,
+     "text": "Maldron Hotel Glasgow/ 50 Renfrew St, Glasgow G2 3BW, United Kingdom",
+     "href": "https://maps.app.goo.gl/12ajjQhAezoQyhvt7"
+    },
+    {
+     "role": "body",
+     "order": 159,
+     "text": "Cluj-Napuca, Romania"
+    },
+    {
+     "role": "body",
+     "order": 160,
+     "text": "08 Jan"
+    },
+    {
+     "role": "body",
+     "order": 161,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 162,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 163,
+     "text": "HOTEL VIBRE Cluj - Strada Constantin Brâncuși 48-54, 400347 Cluj-Napoca, Romania",
+     "href": "https://maps.app.goo.gl/aDaxoYa9JL14TJNw6"
+    },
+    {
+     "role": "body",
+     "order": 164,
+     "text": "Dallas, USA"
+    },
+    {
+     "role": "body",
+     "order": 165,
+     "text": "08 Jan"
+    },
+    {
+     "role": "body",
+     "order": 166,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 167,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 168,
+     "text": "Sheraton Dallas Hotel /400 N Olive Street Dallas, TX 75201",
+     "href": "https://maps.app.goo.gl/dvAEywr5E8xAUyGp9"
+    },
+    {
+     "role": "body",
+     "order": 169,
+     "text": "Christchurch, New Zealand"
+    },
+    {
+     "role": "body",
+     "order": 170,
+     "text": "09 Jan"
+    },
+    {
+     "role": "body",
+     "order": 171,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 172,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 173,
+     "text": "Novotel Christchurch Cathedral Square/52 Cathedral Square, Christchurch 8011, New Zealand",
+     "href": "https://maps.app.goo.gl/D7BkQuJUjmpNy4Q56"
+    },
+    {
+     "role": "body",
+     "order": 174,
+     "text": "Newcastle, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 175,
+     "text": "09 Jan"
+    },
+    {
+     "role": "body",
+     "order": 176,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 177,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 178,
+     "text": "Maldron Hotel Newcastle, 17 Newgate St, Newcastle upon Tyne NE1 5RE, United Kingdom",
+     "href": "https://maps.app.goo.gl/onkEBVahwr8KqjtJ9"
+    },
+    {
+     "role": "body",
+     "order": 179,
+     "text": "Brussels, Belgium"
+    },
+    {
+     "role": "body",
+     "order": 180,
+     "text": "10 Jan"
+    },
+    {
+     "role": "body",
+     "order": 181,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 182,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 183,
+     "text": "Hotel NH Collection Brussels Centre - Bd Adolphe Max 7, 1000 Bruxelles, Belgium",
+     "href": "https://maps.app.goo.gl/uFZhBGUdFjnzoVfX7"
+    },
+    {
+     "role": "body",
+     "order": 184,
+     "text": "Bucharest, Romania"
+    },
+    {
+     "role": "body",
+     "order": 185,
+     "text": "10 Jan"
+    },
+    {
+     "role": "body",
+     "order": 186,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 187,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 188,
+     "text": "Hilton Garden Inn Bucharest Old Town Street Doamnei, 12 Costache Ionela, \"",
+     "href": "https://maps.app.goo.gl/4B3AwqZ9FRitQvuK6"
+    },
+    {
+     "role": "body",
+     "order": 189,
+     "text": "Los Angeles, USA"
+    },
+    {
+     "role": "body",
+     "order": 190,
+     "text": "10 Jan"
+    },
+    {
+     "role": "body",
+     "order": 191,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 192,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 193,
+     "text": "Sofitel Los Angeles at Beverly Hills, 8555 Beverly Blvd. Los Angeles, CA 90048 USA",
+     "href": "https://maps.app.goo.gl/pNcDa6ZBMW2WnXnC7"
+    },
+    {
+     "role": "body",
+     "order": 194,
+     "text": "Zagreb, Croatia"
+    },
+    {
+     "role": "body",
+     "order": 195,
+     "text": "11 Jan"
+    },
+    {
+     "role": "body",
+     "order": 196,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 197,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 198,
+     "text": "Hotel Dubrovnik - Ljudevita Gaja 1, PP 246, 10000, Zagreb, Croatia",
+     "href": "https://www.google.com/maps/dir//Hotel+Dubrovnik,+Ljudevita+Gaja+1,+PP+246,+10000,+Zagreb,+Croatia/@25.3112873,55.4561793,14z/data=!3m1!4b1!4m8!4m7!1m0!1m5!1m1!1s0x4765d7be556ca775:0xdf848f5683954d00!2m2!1d15.9764828!2d45.8122543?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+     "role": "body",
+     "order": 199,
+     "text": "Auckland, New Zealand"
+    },
+    {
+     "role": "body",
+     "order": 200,
+     "text": "11 Jan"
+    },
+    {
+     "role": "body",
+     "order": 201,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 202,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 203,
+     "text": "Grand Millennium Hotel Auckland 71 Mayoral Drive, Auckland CBD 1010, New Zealand",
+     "href": "https://maps.app.goo.gl/qqeex9euuZXmAFxr6"
+    },
+    {
+     "role": "body",
+     "order": 204,
+     "text": "London, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 205,
+     "text": "11 Jan"
+    },
+    {
+     "role": "body",
+     "order": 206,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 207,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 208,
+     "text": "Marlin Hotel Waterloo / 111 Westminster Bridge Road, London SE1 7HR, UK",
+     "href": "https://maps.app.goo.gl/QkehcraQL4ZKQdXR7"
+    },
+    {
+     "role": "body",
+     "order": 209,
+     "text": "Sofia , Bulgaria"
+    },
+    {
+     "role": "body",
+     "order": 210,
+     "text": "12 Jan"
+    },
+    {
+     "role": "body",
+     "order": 211,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 212,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 213,
+     "text": "Grand Hotel Sofia, 1, Gurko Str., 1000 Sofia, Bulgaria",
+     "href": "https://maps.app.goo.gl/Lc9VRZQP3kWpY9p69"
+    },
+    {
+     "role": "body",
+     "order": 214,
+     "text": "Rome, Italy"
+    },
+    {
+     "role": "body",
+     "order": 215,
+     "text": "12 Jan"
+    },
+    {
+     "role": "body",
+     "order": 216,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 217,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 218,
+     "text": "Aleph Rome Hotel, Curio Collection by Hilton / Via di San Basilio, 15 – 00187 Roma – Italy",
+     "href": "google.com/maps?rlz=1C1GCEA_enAE1026AE1026&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzI4MmowajeoAgCwAgA&um=1&ie=UTF-8&fb=1&gl=ae&sa=X&geocode=KWEhKzLjhyUTMX1iqYS_yS61&daddr=Via+di+S.+Basilio,+15,+00187+Roma+RM,+Italy"
+    },
+    {
+     "role": "body",
+     "order": 219,
+     "text": "Gdansk, Poland"
+    },
+    {
+     "role": "body",
+     "order": 220,
+     "text": "12 Jan"
+    },
+    {
+     "role": "body",
+     "order": 221,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 222,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 223,
+     "text": "Hilton Gdańsk Targ Rybny 1, 80-838 Gdańsk",
+     "href": "https://maps.app.goo.gl/nq2xXkqpeu5LbXE19"
+    },
+    {
+     "role": "body",
+     "order": 224,
+     "text": "Rotterdam, The Netherlands"
+    },
+    {
+     "role": "body",
+     "order": 225,
+     "text": "13 Jan"
+    },
+    {
+     "role": "body",
+     "order": 226,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 227,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 228,
+     "text": "Hilton Rotterdam, Weena 10, 3012 CM Rotterdam, The Netherlands",
+     "href": "https://maps.app.goo.gl/hacchmtnWBv6LWD26"
+    },
+    {
+     "role": "body",
+     "order": 229,
+     "text": "Liverpool, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 230,
+     "text": "13 Jan"
+    },
+    {
+     "role": "body",
+     "order": 231,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 232,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 233,
+     "text": "Hilton Liverpool City Centre / 3 Thomas Steers Way Liverpool L1 8LW United Kingdom",
+     "href": "https://maps.app.goo.gl/r3gpP2FRLACGbS3E9"
+    },
+    {
+     "role": "body",
+     "order": 234,
+     "text": "Brno, Czech Republic"
+    },
+    {
+     "role": "body",
+     "order": 235,
+     "text": "14 Jan"
+    },
+    {
+     "role": "body",
+     "order": 236,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 237,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 238,
+     "text": "Hotel Passage, Lidická 23, 602 00 Brno",
+     "href": "https://maps.app.goo.gl/iX3zgae7Ti85ttn77"
+    },
+    {
+     "role": "body",
+     "order": 239,
+     "text": "Milan, Italy"
+    },
+    {
+     "role": "body",
+     "order": 240,
+     "text": "14 Jan"
+    },
+    {
+     "role": "body",
+     "order": 241,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 242,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 243,
+     "text": "Meliá Milano Via Masaccio, 19, 20149 Milano MI, Italy",
+     "href": "https://www.google.com/maps/dir//Meli%C3%A1+Milano,+Via+Masaccio,+19,+20149+Milano+MI,+Italy/@25.3112925,55.4561877,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x4786c174e4544385:0x2fcc54f80c641a1b!2m2!1d9.145465!2d45.47898?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+     "role": "body",
+     "order": 244,
+     "text": "Lublin, Poland"
+    },
+    {
+     "role": "body",
+     "order": 245,
+     "text": "14 Jan"
+    },
+    {
+     "role": "body",
+     "order": 246,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 247,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 248,
+     "text": "Hotel Ilan Lublin - Lubartowska 85, 20-123 Lublin, Poland",
+     "href": "https://maps.app.goo.gl/Pr8KALyFBVvobPiL9"
+    },
+    {
+     "role": "body",
+     "order": 249,
+     "text": "Tirana, Albania"
+    },
+    {
+     "role": "body",
+     "order": 250,
+     "text": "15 Jan"
+    },
+    {
+     "role": "body",
+     "order": 251,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 252,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 253,
+     "text": "Hilton Garden Inn, Tirana, Bulevardi Gjergj Fishta Nr. 146",
+     "href": "https://maps.app.goo.gl/3ke5siBRij4n7EQV7"
+    },
+    {
+     "role": "body",
+     "order": 254,
+     "text": "Budapest, Hungary"
+    },
+    {
+     "role": "body",
+     "order": 255,
+     "text": "15 Jan"
+    },
+    {
+     "role": "body",
+     "order": 256,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 257,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 258,
+     "text": "Al Habtoor Palace Budapest Erzsébet tér 9-10., 1051 Budapest, Hungary",
+     "href": "https://maps.app.goo.gl/wfnoz6cmdgBQ2oid7"
+    },
+    {
+     "role": "body",
+     "order": 259,
+     "text": "Oslo, Norway"
+    },
+    {
+     "role": "body",
+     "order": 260,
+     "text": "15 Jan"
+    },
+    {
+     "role": "body",
+     "order": 261,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 262,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 263,
+     "text": "Clarion Hotel The Hub, Biskop Gunnerusgate 3, 0155 Oslo",
+     "href": "https://maps.app.goo.gl/Aiw1JVgWq4HNqVS19"
+    },
+    {
+     "role": "body",
+     "order": 264,
+     "text": "Amsterdam, The Netherlands"
+    },
+    {
+     "role": "body",
+     "order": 265,
+     "text": "15 Jan"
+    },
+    {
+     "role": "body",
+     "order": 266,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 267,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 268,
+     "text": "Park Centraal Amsterdam, Stadhouderskade 25 1071 ZD Amsterdam",
+     "href": "https://maps.app.goo.gl/Bb7M4cGDeebYfeWx5"
+    },
+    {
+     "role": "body",
+     "order": 269,
+     "text": "Prague , Czech Republic"
+    },
+    {
+     "role": "body",
+     "order": 270,
+     "text": "16 Jan"
+    },
+    {
+     "role": "body",
+     "order": 271,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 272,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 273,
+     "text": "Radisson Blu Hotel, Prague, Žitná 561/8, 120 00 Nové Město, Czechia",
+     "href": "https://maps.app.goo.gl/A1kMXU3RzSSpU5WP8"
+    },
+    {
+     "role": "body",
+     "order": 274,
+     "text": "Alicante, Spain"
+    },
+    {
+     "role": "body",
+     "order": 275,
+     "text": "16 Jan"
+    },
+    {
+     "role": "body",
+     "order": 276,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 277,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 278,
+     "text": "NH ALICANTE Calle Mexico, 18 (Hotel NH Alicante), 03008 Alicante, SPAIN",
+     "href": "https://maps.app.goo.gl/9XEksCvy8cbi6C2v7"
+    },
+    {
+     "role": "body",
+     "order": 279,
+     "text": "Cardiff, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 280,
+     "text": "16 Jan"
+    },
+    {
+     "role": "body",
+     "order": 281,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 282,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 283,
+     "text": "Novotel Cardiff Centre, Schooner Way, Cardiff, CF10 4RT",
+     "href": "https://maps.app.goo.gl/Nc7D8Rbmqd7sF7118"
+    },
+    {
+     "role": "body",
+     "order": 284,
+     "text": "Bordeaux, France"
+    },
+    {
+     "role": "body",
+     "order": 285,
+     "text": "17 Jan"
+    },
+    {
+     "role": "body",
+     "order": 286,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 287,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 288,
+     "text": "InterContinental Bordeaux - Le Grand Hôtel / 2-5 place de la Comédie, 33000 Bordeaux, France",
+     "href": "https://maps.app.goo.gl/bC8axwgpvhAxUrhv6"
+    },
+    {
+     "role": "body",
+     "order": 289,
+     "text": "Strasbourg, France"
+    },
+    {
+     "role": "body",
+     "order": 290,
+     "text": "17 Jan"
+    },
+    {
+     "role": "body",
+     "order": 291,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 292,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 293,
+     "text": "HILTON HOTEL STRASBOURG/ 1, avenue Herrenschmidt, 67000 Strasbourg, France",
+     "href": "https://maps.app.goo.gl/jiEdAjEbbLQzMJrS8"
+    },
+    {
+     "role": "body",
+     "order": 294,
+     "text": "Dublin, Ireland"
+    },
+    {
+     "role": "body",
+     "order": 295,
+     "text": "17 Jan"
+    },
+    {
+     "role": "body",
+     "order": 296,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 297,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 298,
+     "text": "Hilton Dublin Charlemont Place, Saint Kevin’s, Dublin, D02 A893, Ireland",
+     "href": "https://maps.app.goo.gl/GSt9jQq7XwkmEVoi9"
+    },
+    {
+     "role": "body",
+     "order": 299,
+     "text": "Vancouver , Canada"
+    },
+    {
+     "role": "body",
+     "order": 300,
+     "text": "18 Jan"
+    },
+    {
+     "role": "body",
+     "order": 301,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 302,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 303,
+     "text": "JW Marriott Parq Vancouver, 39 Smithe Street, Vancouver, BC V6B 0R3",
+     "href": "https://maps.app.goo.gl/tAz1cwzoKamnMMv36"
+    },
+    {
+     "role": "body",
+     "order": 304,
+     "text": "Larnaca, Cyprus"
+    },
+    {
+     "role": "body",
+     "order": 305,
+     "text": "18 Jan"
+    },
+    {
+     "role": "body",
+     "order": 306,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 307,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 308,
+     "text": "Radisson Blu Hotel, Larnaca Atlantidon 2, 6058, Larnaca, Cyprus",
+     "href": "https://maps.app.goo.gl/3QMpueZ1vB7kyReQ9"
+    },
+    {
+     "role": "body",
+     "order": 309,
+     "text": "Barcelona, Spain"
+    },
+    {
+     "role": "body",
+     "order": 310,
+     "text": "18 Jan"
+    },
+    {
+     "role": "body",
+     "order": 311,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 312,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 313,
+     "text": "Four Points by Sheraton Barcelona Diagonal Avinguda Diagonal, 161-163, 08018, Barcelona",
+     "href": "https://maps.app.goo.gl/vnia4zz4CFysmuQg8"
+    },
+    {
+     "role": "body",
+     "order": 314,
+     "text": "Malmo, Sweden"
+    },
+    {
+     "role": "body",
+     "order": 315,
+     "text": "18 Jan"
+    },
+    {
+     "role": "body",
+     "order": 316,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 317,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 318,
+     "text": "Radisson Blu Hotel Malmo Ostergatan 10. SE-211 25 Malmo, Sweden",
+     "href": "https://maps.app.goo.gl/VKVNmGQEhkndaPgu5"
+    },
+    {
+     "role": "body",
+     "order": 319,
+     "text": "Lyon, France"
+    },
+    {
+     "role": "body",
+     "order": 320,
+     "text": "19 Jan"
+    },
+    {
+     "role": "body",
+     "order": 321,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 322,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 323,
+     "text": "Sofitel Lyon Bellecour / 20 Quai du Docteur Gailleton – 69002 Lyon, France",
+     "href": "https://maps.app.goo.gl/Fne2beodC2WKdC6u5"
+    },
+    {
+     "role": "body",
+     "order": 324,
+     "text": "Krakow, Poland"
+    },
+    {
+     "role": "body",
+     "order": 325,
+     "text": "19 Jan"
+    },
+    {
+     "role": "body",
+     "order": 326,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 327,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 328,
+     "text": "Hilton Garden Inn Kraków - Marii Konopnickiej 33 30-302 Krakow Poland",
+     "href": "https://maps.app.goo.gl/ZZf7mZMiK7ThDNSD9"
+    },
+    {
+     "role": "body",
+     "order": 329,
+     "text": "Zurich, Switzerland"
+    },
+    {
+     "role": "body",
+     "order": 330,
+     "text": "19 Jan"
+    },
+    {
+     "role": "body",
+     "order": 331,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 332,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 333,
+     "text": "Crowne Plaza Zurich, Badenerstrasse 420, 8040 Zürich, Switzerland",
+     "href": "https://maps.app.goo.gl/Z1HkDyh4Dck3UUvV6"
+    },
+    {
+     "role": "body",
+     "order": 334,
+     "text": "Helsinki, Finland"
+    },
+    {
+     "role": "body",
+     "order": 335,
+     "text": "20 Jan"
+    },
+    {
+     "role": "body",
+     "order": 336,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 337,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 338,
+     "text": "RADISSON BLU ROYAL HELSINKI, Runeberginkatu 2, 00100 Helsinki, Finland",
+     "href": "https://maps.app.goo.gl/EhAZvLX4fWML1BZs6"
+    },
+    {
+     "role": "body",
+     "order": 339,
+     "text": "Gothenburg, Sweden"
+    },
+    {
+     "role": "body",
+     "order": 340,
+     "text": "20 Jan"
+    },
+    {
+     "role": "body",
+     "order": 341,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 342,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 343,
+     "text": "Scandic Göteborg Central - Vikingsgatan 7, 411 04 Göteborg, Sweden",
+     "href": "https://maps.app.goo.gl/Gq7fZupdi41zqTZj6"
+    },
+    {
+     "role": "body",
+     "order": 344,
+     "text": "Warsaw, Poland"
+    },
+    {
+     "role": "body",
+     "order": 345,
+     "text": "21 Jan"
+    },
+    {
+     "role": "body",
+     "order": 346,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 347,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 348,
+     "text": "Sheraton Grand Warsaw, Boleslawa Prusa 2, 00-493 Warsaw",
+     "href": "https://maps.app.goo.gl/esihStshN8gR9WCC8"
+    },
+    {
+     "role": "body",
+     "order": 349,
+     "text": "London Heathrow, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 350,
+     "text": "21 Jan"
+    },
+    {
+     "role": "body",
+     "order": 351,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 352,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 353,
+     "text": "Delta Hotels by Marriott Heathrow Windsor / Ditton Rd, Langley, Slough SL3 8PT, United Kingdom",
+     "href": "https://maps.app.goo.gl/UHWK6huKaAi1YtL98"
+    },
+    {
+     "role": "body",
+     "order": 354,
+     "text": "Melbourne, Australia"
+    },
+    {
+     "role": "body",
+     "order": 355,
+     "text": "22 Jan"
+    },
+    {
+     "role": "body",
+     "order": 356,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 357,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 358,
+     "text": "Dorsett Melbourne, 615 Little Lonsdale Street Melbourne Victoria 3000 Australia",
+     "href": "https://www.google.com/maps/place/Dorsett+Melbourne/@-37.813933,144.9532924,559m/data=!3m2!1e3!4b1!4m9!3m8!1s0x6ad65d592a0de629:0x99ac45a3c657249e!5m2!4m1!1i2!8m2!3d-37.813933!4d144.9532924!16s%2Fg%2F11twhhktjp?entry=ttu&g_ep=EgoyMDI2MDMyMi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+     "role": "body",
+     "order": 359,
+     "text": "Copenhagen, Denmark"
+    },
+    {
+     "role": "body",
+     "order": 360,
+     "text": "22 Jan"
+    },
+    {
+     "role": "body",
+     "order": 361,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 362,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 363,
+     "text": "Crowne Plaza Copenhagen Towers, Ørestads Boulevard 114 - 118 | DK-2300 Copenhagen S | Denmark",
+     "href": "https://maps.app.goo.gl/LjWxpXyFvHuqvwYt6"
+    },
+    {
+     "role": "body",
+     "order": 364,
+     "text": "Belgrade, Serbia"
+    },
+    {
+     "role": "body",
+     "order": 365,
+     "text": "22 Jan"
+    },
+    {
+     "role": "body",
+     "order": 366,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 367,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 368,
+     "text": "Crowne Plaza Belgrade, Vladimira Popovica 10, Beograd 11070, Serbia",
+     "href": "https://maps.app.goo.gl/gory2T1cZgX9WSnK7"
+    },
+    {
+     "role": "body",
+     "order": 369,
+     "text": "Stockholm , Sweden"
+    },
+    {
+     "role": "body",
+     "order": 370,
+     "text": "22 Jan"
+    },
+    {
+     "role": "body",
+     "order": 371,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 372,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 373,
+     "text": "Hilton Stockholm Slussen - Guldgränd 8, 104 65 Stockholm, Sweden",
+     "href": "https://maps.app.goo.gl/zA5rwpYmxDHDif1fA"
+    },
+    {
+     "role": "body",
+     "order": 374,
+     "text": "Miami, USA"
+    },
+    {
+     "role": "body",
+     "order": 375,
+     "text": "22 Jan"
+    },
+    {
+     "role": "body",
+     "order": 376,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 377,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 378,
+     "text": "InterContinental Miami/, 100 Chopin Plaza Miami, FL 33131",
+     "href": "https://maps.app.goo.gl/sLix9swfor6mpnoF7"
+    },
+    {
+     "role": "body",
+     "order": 379,
+     "text": "Berlin, Germany"
+    },
+    {
+     "role": "body",
+     "order": 380,
+     "text": "23 Jan"
+    },
+    {
+     "role": "body",
+     "order": 381,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 382,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 383,
+     "text": "Berlin Marriott Hotel - Inge-Beisheim-Platz 1, 10785 Berlin",
+     "href": "https://maps.app.goo.gl/oTg3YvayWdPgHzdG7"
+    },
+    {
+     "role": "body",
+     "order": 384,
+     "text": "Gold Coast, Australia"
+    },
+    {
+     "role": "body",
+     "order": 385,
+     "text": "24 Jan"
+    },
+    {
+     "role": "body",
+     "order": 386,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 387,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 388,
+     "text": "Novotel Surfers Paradise, 3105 Surfers Paradise Blvd, Surfers Paradise, QLD 4217",
+     "href": "https://maps.app.goo.gl/kjAhvgEzk8EbrAHS6"
+    },
+    {
+     "role": "body",
+     "order": 389,
+     "text": "Baku, Azerbaijan"
+    },
+    {
+     "role": "body",
+     "order": 390,
+     "text": "24 Jan"
+    },
+    {
+     "role": "body",
+     "order": 391,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 392,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 393,
+     "text": "InterContinental Baku, Zarifa Aliyeva str.31, Baku, Azerbaijan",
+     "href": "https://maps.app.goo.gl/zHCq4ND26eWs4EiA9"
+    },
+    {
+     "role": "body",
+     "order": 394,
+     "text": "Sarajevo, Bosnia and Herzegovina"
+    },
+    {
+     "role": "body",
+     "order": 395,
+     "text": "25 Jan"
+    },
+    {
+     "role": "body",
+     "order": 396,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 397,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 398,
+     "text": "Swissôtel Sarajevo, Vrbanja 1 | 71000 Sarajevo | Bosnia and Herzegovina",
+     "href": "https://maps.app.goo.gl/kuYEw2j1hUfZ6j5y6"
+    },
+    {
+     "role": "body",
+     "order": 399,
+     "text": "Hamburg, Germany"
+    },
+    {
+     "role": "body",
+     "order": 400,
+     "text": "25 Jan"
+    },
+    {
+     "role": "body",
+     "order": 401,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 402,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 403,
+     "text": "Crowne Plaza Hamburg-City Alster, Graumannsweg 10, 22087 Hamburg",
+     "href": "https://maps.app.goo.gl/dYmSqXnaKYSPWWdm8"
+    },
+    {
+     "role": "body",
+     "order": 404,
+     "text": "Vilnius, Lithuania"
+    },
+    {
+     "role": "body",
+     "order": 405,
+     "text": "25 Jan"
+    },
+    {
+     "role": "body",
+     "order": 406,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 407,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 408,
+     "text": "Hilton Garden Inn Vilnius City Center, Gedimino av. 44B-1, LT-01110 Vilnius",
+     "href": "https://maps.app.goo.gl/PQd26AdHg9fBTzig7"
+    },
+    {
+     "role": "body",
+     "order": 409,
+     "text": "Manchester, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 410,
+     "text": "25 Jan"
+    },
+    {
+     "role": "body",
+     "order": 411,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 412,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 413,
+     "text": "DoubleTree by Hilton Manchester - One Piccadilly Place, 1 Auburn Street, Manchester, M1 3DG",
+     "href": "https://maps.app.goo.gl/CHJSpAdrQpZqf12J6"
+    },
+    {
+     "role": "body",
+     "order": 414,
+     "text": "Malaga, Spain"
+    },
+    {
+     "role": "body",
+     "order": 415,
+     "text": "26 Jan"
+    },
+    {
+     "role": "body",
+     "order": 416,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 417,
+     "text": "Open day"
+    },
+    {
+     "role": "body",
+     "order": 418,
+     "text": "Sydney, Australia"
+    },
+    {
+     "role": "body",
+     "order": 419,
+     "text": "27 Jan"
+    },
+    {
+     "role": "body",
+     "order": 420,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 421,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 422,
+     "text": "Four Points by Sheraton Sydney, Central Park - Hotel entrance via, 88 Broadway, 4 Central Park Ave, Chippendale NSW 2008, Australia",
+     "href": "https://maps.app.goo.gl/dAeZ7tHjCVZi6XcP9"
+    },
+    {
+     "role": "body",
+     "order": 423,
+     "text": "Tallinn, Estonia"
+    },
+    {
+     "role": "body",
+     "order": 424,
+     "text": "27 Jan"
+    },
+    {
+     "role": "body",
+     "order": 425,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 426,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 427,
+     "text": "Tallink City Hotel, A. Laikmaa 5Tallinn Estonia",
+     "href": "https://maps.app.goo.gl/oatyZmsYo4WTfiah7"
+    },
+    {
+     "role": "body",
+     "order": 428,
+     "text": "Guadalajara, Mexico"
+    },
+    {
+     "role": "body",
+     "order": 429,
+     "text": "27 Jan"
+    },
+    {
+     "role": "body",
+     "order": 430,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 431,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 432,
+     "text": "Hilton Guadalajara Midtown / Av. Adolfo López Mateos 2405 – 300 Col. Italia Providencia Guadalajara, Jalisco, 44648 México",
+     "href": "https://maps.app.goo.gl/NJ5qrGJDc5J45iBo7"
+    },
+    {
+     "role": "body",
+     "order": 433,
+     "text": "Leeds, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 434,
+     "text": "27 Jan"
+    },
+    {
+     "role": "body",
+     "order": 435,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 436,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 437,
+     "text": "Radisson Blu Hotel, Leeds City Centre/ No 1 , The Light, The Headrow, Leeds, LS1 8TL",
+     "href": "https://maps.app.goo.gl/guGasQZ8vRi2TfYU9"
+    },
+    {
+     "role": "body",
+     "order": 438,
+     "text": "Iasi , Romania"
+    },
+    {
+     "role": "body",
+     "order": 439,
+     "text": "28 Jan"
+    },
+    {
+     "role": "body",
+     "order": 440,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 441,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 442,
+     "text": "Hotel INTERNATIONAL Iasi, 5A, Palat Street, 700032",
+     "href": "https://www.google.com/maps/dir//Hotel+International,+Strada+Palat+5A,+700032+Ia%C8%99i,+Romania/@46.5806015,13.0751241,6z/data=!4m8!4m7!1m0!1m5!1m1!1s0x40cafb9e70bc4329:0x7ad04b7ad1a952eb!2m2!1d27.5867696!2d47.1546885?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+     "role": "body",
+     "order": 443,
+     "text": "Madrid, Spain"
+    },
+    {
+     "role": "body",
+     "order": 444,
+     "text": "28 Jan"
+    },
+    {
+     "role": "body",
+     "order": 445,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 446,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 447,
+     "text": "Novotel Madrid Center O´Donnell 53 – 28009 – Madrid - Spain",
+     "href": "https://maps.app.goo.gl/nhWyPmtK9nM6GdZc8"
+    },
+    {
+     "role": "body",
+     "order": 448,
+     "text": "London Gatwick, United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 449,
+     "text": "28 Jan"
+    },
+    {
+     "role": "body",
+     "order": 450,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 451,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 452,
+     "text": "Sofitel Gatwick (North), London Gatwick Airport, North Terminal, Crawley, Horley, Gatwick RH6 0PH, United Kingdom",
+     "href": "https://maps.app.goo.gl/w1gNgfRUaKKymnJh8"
+    },
+    {
+     "role": "body",
+     "order": 453,
+     "text": "Marseille, France"
+    },
+    {
+     "role": "body",
+     "order": 454,
+     "text": "29 Jan"
+    },
+    {
+     "role": "body",
+     "order": 455,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 456,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 457,
+     "text": "Radisson Blu Hotel, Marseille Vieux Port, 38-40 Quai de Rive Neuve, 13007 Marseille, France",
+     "href": "https://maps.app.goo.gl/RYtAnfoF3VpGWfjc7"
+    },
+    {
+     "role": "body",
+     "order": 458,
+     "text": "Chisinau, Moldova"
+    },
+    {
+     "role": "body",
+     "order": 459,
+     "text": "30 Jan"
+    },
+    {
+     "role": "body",
+     "order": 460,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 461,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 462,
+     "text": "BERD'S Hotel Chisinau, 12th Dimitrie Cantemir Blvd, Chisinau, MD-2001",
+     "href": "https://maps.app.goo.gl/gmf8akXUvCbGpB4M8"
+    },
+    {
+     "role": "body",
+     "order": 463,
+     "text": "Toronto, Canada"
+    },
+    {
+     "role": "body",
+     "order": 464,
+     "text": "31 Jan"
+    },
+    {
+     "role": "body",
+     "order": 465,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 466,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 467,
+     "text": "Hilton Toronto, 145 Richmond Street West, Toronto, ON M5H 2L2",
+     "href": "https://maps.app.goo.gl/rVp19YmyMuqREJmx8"
+    },
+    {
+     "role": "body",
+     "order": 468,
+     "text": "Toulouse, France"
+    },
+    {
+     "role": "body",
+     "order": 469,
+     "text": "31 Jan"
+    },
+    {
+     "role": "body",
+     "order": 470,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 471,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 472,
+     "text": "Mercure Toulouse Centre Compans/ 8 esplanade Compans caffarelli - 31000 Toulouse",
+     "href": "https://maps.app.goo.gl/fH1pW2GRXQfV3VWY7"
+    },
+    {
+     "role": "body",
+     "order": 473,
+     "text": "Washington, USA"
+    },
+    {
+     "role": "body",
+     "order": 474,
+     "text": "Recruiting now"
+    },
+    {
+     "role": "body",
+     "order": 475,
+     "text": "Open day"
+    },
+    {
+     "role": "cta",
+     "order": 476,
+     "text": "Apply",
+     "href": "https://emiratesjobs.avature.net/careersmarketplace/ApplicationMethods?jobId=267&source=CareerWebsite&_gl=1*rgd3g2*_gcl_au*ODA4Nzg0NzM0LjE3NDQ2MzE4MTA.*_ga*MTA4NzE3NDIzNC4xNzQ0NjMxODA4*_ga_YKTHJBYFKH*czE3NTEwOTQwMDYkbzckZzEkdDE3NTEwOTQwOTAkajM5JGwwJGgw?jobId=267&source=CareerWebsite"
+    },
+    {
+     "role": "body",
+     "order": 477,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 478,
+     "text": "Candidates are required to complete an application online to be selected for our invitation-only recruitment events."
+    },
+    {
+     "role": "cta",
+     "order": 479,
+     "text": "Apply",
+     "href": "https://emiratesjobs.avature.net/careersmarketplace/ApplicationMethods?jobId=267&source=CareerWebsite&_gl=1*rgd3g2*_gcl_au*ODA4Nzg0NzM0LjE3NDQ2MzE4MTA.*_ga*MTA4NzE3NDIzNC4xNzQ0NjMxODA4*_ga_YKTHJBYFKH*czE3NTEwOTQwMDYkbzckZzEkdDE3NTEwOTQwOTAkajM5JGwwJGgw?jobId=267&source=CareerWebsite"
+    },
+    {
+     "role": "body",
+     "order": 480,
+     "text": "Phnom Penh, Cambodia"
+    },
+    {
+     "role": "body",
+     "order": 481,
+     "text": "22 Dec"
+    },
+    {
+     "role": "body",
+     "order": 482,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 483,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 484,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 485,
+     "text": "Marrakesh, Morocco"
+    },
+    {
+     "role": "body",
+     "order": 486,
+     "text": "24 Dec"
+    },
+    {
+     "role": "body",
+     "order": 487,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 488,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 489,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 490,
+     "text": "Casablanca, Morocco"
+    },
+    {
+     "role": "body",
+     "order": 491,
+     "text": "26 Dec"
+    },
+    {
+     "role": "body",
+     "order": 492,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 493,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 494,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 495,
+     "text": "Ankara, Turkey"
+    },
+    {
+     "role": "body",
+     "order": 496,
+     "text": "26 Dec"
+    },
+    {
+     "role": "body",
+     "order": 497,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 498,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 499,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 500,
+     "text": "Mumbai, India"
+    },
+    {
+     "role": "body",
+     "order": 501,
+     "text": "28 Dec"
+    },
+    {
+     "role": "body",
+     "order": 502,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 503,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 504,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 505,
+     "text": "Istanbul, Turkey"
+    },
+    {
+     "role": "body",
+     "order": 506,
+     "text": "28 Dec"
+    },
+    {
+     "role": "body",
+     "order": 507,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 508,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 509,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 510,
+     "text": "Kolkata, India"
+    },
+    {
+     "role": "body",
+     "order": 511,
+     "text": "29 Dec"
+    },
+    {
+     "role": "body",
+     "order": 512,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 513,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 514,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 515,
+     "text": "Astana, Kazakhstan"
+    },
+    {
+     "role": "body",
+     "order": 516,
+     "text": "03 Jan"
+    },
+    {
+     "role": "body",
+     "order": 517,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 518,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 519,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 520,
+     "text": "Hanoi, Vietnam"
+    },
+    {
+     "role": "body",
+     "order": 521,
+     "text": "03 Jan"
+    },
+    {
+     "role": "body",
+     "order": 522,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 523,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 524,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 525,
+     "text": "Stellenbosch, South Africa"
+    },
+    {
+     "role": "body",
+     "order": 526,
+     "text": "04 Jan"
+    },
+    {
+     "role": "body",
+     "order": 527,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 528,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 529,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 530,
+     "text": "Taipei, Taiwan"
+    },
+    {
+     "role": "body",
+     "order": 531,
+     "text": "04 Jan"
+    },
+    {
+     "role": "body",
+     "order": 532,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 533,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 534,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 535,
+     "text": "Izmir, Turkey"
+    },
+    {
+     "role": "body",
+     "order": 536,
+     "text": "04 Jan"
+    },
+    {
+     "role": "body",
+     "order": 537,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 538,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 539,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 540,
+     "text": "Phuket, Thailand"
+    },
+    {
+     "role": "body",
+     "order": 541,
+     "text": "05 Jan"
+    },
+    {
+     "role": "body",
+     "order": 542,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 543,
+     "text": "Invite only"
+    },
+    {
+     "role": "cta",
+     "order": 544,
+     "text": "Please apply online to be invited.",
+     "href": "https://www.emiratesgroupcareers.com/cabin-crew/"
+    },
+    {
+     "role": "body",
+     "order": 545,
+     "text": "Tashkent, Uzbekistan"
+    },
+    {
+     "role": "body",
+     "order": 546,
+     "text": "05 Jan"
+    },
+    {
+     "role": "body",
+     "order": 547,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 548,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 549,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 550,
+     "text": "Cape Town, South Africa"
+    },
+    {
+     "role": "body",
+     "order": 551,
+     "text": "06 Jan"
+    },
+    {
+     "role": "body",
+     "order": 552,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 553,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 554,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 555,
+     "text": "Antalya , Turkey"
+    },
+    {
+     "role": "body",
+     "order": 556,
+     "text": "06 Jan"
+    },
+    {
+     "role": "body",
+     "order": 557,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 558,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 559,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 560,
+     "text": "Hong Kong City, Hong Kong"
+    },
+    {
+     "role": "body",
+     "order": 561,
+     "text": "07 Jan"
+    },
+    {
+     "role": "body",
+     "order": 562,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 563,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 564,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 565,
+     "text": "Fez, Morocco"
+    },
+    {
+     "role": "body",
+     "order": 566,
+     "text": "07 Jan"
+    },
+    {
+     "role": "body",
+     "order": 567,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 568,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 569,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 570,
+     "text": "Tangier, Morocco"
+    },
+    {
+     "role": "body",
+     "order": 571,
+     "text": "09 Jan"
+    },
+    {
+     "role": "body",
+     "order": 572,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 573,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 574,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 575,
+     "text": "Singapore City, Singapore"
+    },
+    {
+     "role": "body",
+     "order": 576,
+     "text": "09 Jan"
+    },
+    {
+     "role": "body",
+     "order": 577,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 578,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 579,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 580,
+     "text": "George, South Africa"
+    },
+    {
+     "role": "body",
+     "order": 581,
+     "text": "12 Jan"
+    },
+    {
+     "role": "body",
+     "order": 582,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 583,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 584,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 585,
+     "text": "Pretoria, South Africa"
+    },
+    {
+     "role": "body",
+     "order": 586,
+     "text": "14 Jan"
+    },
+    {
+     "role": "body",
+     "order": 587,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 588,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 589,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 590,
+     "text": "Johannesburg, South Africa"
+    },
+    {
+     "role": "body",
+     "order": 591,
+     "text": "16 Jan"
+    },
+    {
+     "role": "body",
+     "order": 592,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 593,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 594,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 595,
+     "text": "Sao Paulo, Brazil"
+    },
+    {
+     "role": "body",
+     "order": 596,
+     "text": "23 Jan"
+    },
+    {
+     "role": "body",
+     "order": 597,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 598,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 599,
+     "text": "“In collaboration with our appointed agency in Brazil, Fly Right Intl. Please reach out to : .”"
+    },
+    {
+     "role": "cta",
+     "order": 600,
+     "text": "https://flyrightintl.com",
+     "href": "https://flyrightintl.com"
+    },
+    {
+     "role": "body",
+     "order": 601,
+     "text": "Sao Paulo, Brazil"
+    },
+    {
+     "role": "body",
+     "order": 602,
+     "text": "24 Jan"
+    },
+    {
+     "role": "body",
+     "order": 603,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 604,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 605,
+     "text": "“In collaboration with our appointed agency in Brazil, Fly Right Intl. Please reach out to : .”"
+    },
+    {
+     "role": "cta",
+     "order": 606,
+     "text": "https://flyrightintl.com",
+     "href": "https://flyrightintl.com"
+    },
+    {
+     "role": "body",
+     "order": 607,
+     "text": "Coimbra, Portugal"
+    },
+    {
+     "role": "body",
+     "order": 608,
+     "text": "25 Jan"
+    },
+    {
+     "role": "body",
+     "order": 609,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 610,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 611,
+     "text": "“In collaboration with our appointed agency in Portugal, Fly Right Intl. Please reach out to : .”"
+    },
+    {
+     "role": "cta",
+     "order": 612,
+     "text": "https://flyrightintl.com",
+     "href": "https://flyrightintl.com"
+    },
+    {
+     "role": "body",
+     "order": 613,
+     "text": "Rio de Janeiro, Brazil"
+    },
+    {
+     "role": "body",
+     "order": 614,
+     "text": "26 Jan"
+    },
+    {
+     "role": "body",
+     "order": 615,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 616,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 617,
+     "text": "“In collaboration with our appointed agency in Brazil, Fly Right Intl. Please reach out to : .”"
+    },
+    {
+     "role": "cta",
+     "order": 618,
+     "text": "https://flyrightintl.com",
+     "href": "https://flyrightintl.com"
+    },
+    {
+     "role": "body",
+     "order": 619,
+     "text": "Lisbon, Portugal"
+    },
+    {
+     "role": "body",
+     "order": 620,
+     "text": "27 Jan"
+    },
+    {
+     "role": "body",
+     "order": 621,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 622,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 623,
+     "text": "“In collaboration with our appointed agency in Portugal, Fly Right Intl. Please reach out to : .”"
+    },
+    {
+     "role": "cta",
+     "order": 624,
+     "text": "https://flyrightintl.com",
+     "href": "https://flyrightintl.com"
+    },
+    {
+     "role": "body",
+     "order": 625,
+     "text": "Mar del Plata , Argentina"
+    },
+    {
+     "role": "body",
+     "order": 626,
+     "text": "30 Jan"
+    },
+    {
+     "role": "body",
+     "order": 627,
+     "text": "9AM"
+    },
+    {
+     "role": "body",
+     "order": 628,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 629,
+     "text": "In collaboration with our appointed agency in Argentina, Top Fly Recruitment Academy. Please reach out through:"
+    },
+    {
+     "role": "cta",
+     "order": 630,
+     "text": "www.topflyra.com",
+     "href": "http://www.topflyra.com"
+    },
+    {
+     "role": "body",
+     "order": 631,
+     "text": "Sfax, Tunisia"
+    },
+    {
+     "role": "body",
+     "order": 632,
+     "text": "Postponed"
+    },
+    {
+     "role": "body",
+     "order": 633,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 634,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 635,
+     "text": "Sousse, Tunisia"
+    },
+    {
+     "role": "body",
+     "order": 636,
+     "text": "Postponed"
+    },
+    {
+     "role": "body",
+     "order": 637,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 638,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "body",
+     "order": 639,
+     "text": "Dubai, United Arab Emirates"
+    },
+    {
+     "role": "body",
+     "order": 640,
+     "text": "Recruiting now"
+    },
+    {
+     "role": "body",
+     "order": 641,
+     "text": "Invite only"
+    },
+    {
+     "role": "body",
+     "order": 642,
+     "text": "Please apply online to be invited."
+    },
+    {
+     "role": "cta",
+     "order": 643,
+     "text": "Apply",
+     "href": "https://emiratesjobs.avature.net/careersmarketplace/ApplicationMethods?jobId=267&source=CareerWebsite&_gl=1*rgd3g2*_gcl_au*ODA4Nzg0NzM0LjE3NDQ2MzE4MTA.*_ga*MTA4NzE3NDIzNC4xNzQ0NjMxODA4*_ga_YKTHJBYFKH*czE3NTEwOTQwMDYkbzckZzEkdDE3NTEwOTQwOTAkajM5JGwwJGgw"
+    },
+    {
+     "role": "body",
+     "order": 644,
+     "text": "No results found"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.cc-events__group",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 77,
+      "imgs": 0,
+      "textRuns": 386
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "OPTGROUP.",
+     "count": 8,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Europe Online Information Session"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Meet the Emirates Recruitment team online to learn more about a career as cabin crew. From training and rosters to benefits, packages and more."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "2 February - Register",
+     "href": "https://external.emiratesgroupcareers.com/en_US/careersmarketplace/EventDetail?eventId=27728&tags=eurws012027"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ivc-col",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Recruitment event dress code"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Female",
+     "href": "#tab_female"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Male",
+     "href": "#tab_male"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.cc-dress__panel",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 0
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "LI.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Cabin crew training process"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Our new recruits undergo an intense seven and a half weeks of training in the highest standards of safety and service delivery in our state-of-the-art facility in Dubai. Learn more about the training journey."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "STEP 1"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Induction Experience"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "3 days"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Duration:"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "As a new joiner we welcome you to your new home, Dubai and the Emirates Group. We assist you in setting yourself up for success, all joining formalities and offer support throughout your entire learning journey."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "STEP 2"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Safety and Emergency (SEP)"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "13 days"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Duration:"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Safety is one of our top priorities, and your training will provide you with the skills and knowledge to ensure you, our customers and the aircraft stay safe. SEP covers aircraft equipment, fire-fighting, in-flight emergencies and evacuation procedures."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "STEP 3"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "Group Medical Training (GMT)"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "5 days"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Duration:"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "We at Emirates believe in being prepared for any situation. Your training will equip you with the skills to confidently manage any emergency, including CPR, attending to bleeding, burns, emergency childbirth and a variety of medical conditions."
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "STEP 4"
+    },
+    {
+     "role": "heading",
+     "order": 18,
+     "text": "Security Training"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "2 days"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Duration:"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "We don’t compromise on security, that’s why your training includes the correct procedures, techniques and skills to prevent and manage unruly behaviour, hijacking, sabotage and personal security, as well as implement security measures on board."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "STEP 5"
+    },
+    {
+     "role": "heading",
+     "order": 23,
+     "text": "Emirates Hospitality Experience"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "2 days"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Duration:"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Hospitality is our passion at Emirates, during your training, you’ll learn to create signature moments with excellence, enthusiasm, and attentiveness. And at the end of the two days, you’ll be ready to deliver Emirates Hospitality with finesse."
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "STEP 6"
+    },
+    {
+     "role": "heading",
+     "order": 28,
+     "text": "Uniform Learning Experience"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "1 day"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Duration:"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "You’re in the final stretch of training and it’s time for you to learn how to wear the iconic cabin crew uniform and represent Emirates. Your training will include all the details required to keep you looking immaculate and lead a healthy lifestyle."
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "STEP 7"
+    },
+    {
+     "role": "heading",
+     "order": 33,
+     "text": "Service Learning Experience"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "14 days"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Duration:"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "The quality of our inflight service is what sets us apart from all other airlines. You’ll learn all about the Emirates signature service at state-of-the-art facilities that simulate what it’s like to work on board our A380 and B777 aircraft."
+    }
+   ],
+   "imgCount": 7,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "LI.cc-train__item",
+     "count": 7,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 5
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Pay and benefits"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Travelling becomes more than part of your job, it becomes your lifestyle; and our concessional travel tickets make it easier to explore new cities outside of your layovers. That’s just one of the incredible rewards we offer you, here's what you can look forward to"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Starting Salary & Flying Pay"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Starting Monthly Salary: Grade II (Economy Class)"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Your pay is made up of three components: a fixed basic salary, an hourly pay for operated flights and an overseas meal allowance."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Basic salary"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "AED 4,980 / month"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Flying Pay"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "AED 69.6 / hour"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "based on avg. 80-100 hours / month"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Average monthly Pay"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "AED 11,244 / month"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "(USD )"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "USD 3,061"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "* These are approximate numbers for Grade II (Economy Class)"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Meal allowances for night stops are credited to the salary in arrears the following month. Hotel accommodation as well as transport to and from the airport is provided by the company."
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Concessional travel"
+    },
+    {
+     "role": "heading",
+     "order": 17,
+     "text": "Concessional travel"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Staff travel benefits on Emirates Airline can be availed as per the Staff Travel Manual. Staff travel benefits on other airlines can be availed as per inter-airline agreements/policies."
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Accommodation"
+    },
+    {
+     "role": "heading",
+     "order": 20,
+     "text": "Accommodation"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Furnished accommodation is provided free of charge, including utilities -water, electricity. Two/three colleagues (same gender) share a two/three bedroom apartment and each have their own bedroom but share the kitchen and the living area. Two people may have to share a second bathroom in some three-bedroom apartments."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Once probationary period is complete you may request to move to another apartment pending availability. Due to varying rosters of occupants and to ensure security, there are no visitors allowed past 01:00 unless they are Emirates (EK) crew. You may have two family members visit at the same time and stay in your accommodation twice a year for a maximum of 30 days each visit."
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Transport"
+    },
+    {
+     "role": "heading",
+     "order": 24,
+     "text": "Transport"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Transportation is provided by the company to/from work and to/from Training College"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Leave & Leave Travel"
+    },
+    {
+     "role": "heading",
+     "order": 27,
+     "text": "Leave & Leave Travel"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "30 calendar days leave per year. One firm free annual leave ticket is provided to your country of origin. The ticket can be changed to any EK destination from the first year of service."
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Medical and Insurance"
+    },
+    {
+     "role": "heading",
+     "order": 30,
+     "text": "Medical and Insurance"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "All Cabin Crew are insured on a 24-hour worldwide basis under life insurance and personal accident insurance policies."
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Emirates provides all Cabin Crew with a comprehensive package for medical and dental services at the designated Emirates Clinics."
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Emirates provides a non-contributory end of service benefit (EOSB) (a lump sum of money assessed according to salary scale) on completion of the term of your contract."
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 17,
+   "repeats": [
+    {
+     "unitSelector": "DIV.cc-pay__item",
+     "count": 6,
+     "unit": {
+      "headings": 2,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 14
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Grow your career at Emirates"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "From providing the best customer experience in Economy Class to managing and leading the whole team as purser, your career progresses as you grow in knowledge, skills and confidence."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Economy Class"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Crew provide a personalised service and Emirates hospitality shines through their personality, attitude and interactions. They deliver an excellent experience that keeps customers flying with us."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Business Class"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Crew create signature moments, and recognise opportunities where customers will take notice. Our Emirates hospitality shines at our A380 Onboard Lounge where they deliver our ‘Fly Better’ promise."
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "First Class"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Crew set the benchmark high by creating experiences that make us stand out among the rest. Our crew’s tailor-made service invoke unique and positive memories for our customers and our brand."
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Cabin Supervisor"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Leads and manages, they focus on service excellence and product knowledge to inspire performance. They understand responsibility, are confident in empowering their teams and encourage customer loyalty"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Purser"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Our on-board leaders promote the Emirates brand and play a key role in ensuring that safety and security standards are met. They infuse Emirates hospitality through their personality and interactions."
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "LI.cc-grow__item",
+     "count": 5,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "cc-video",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Welcome to Dubai, your new home"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Frequently asked questions"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Cabin crew Recruitment"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Cabin crew Onboarding"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Cabin crew career"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "What ID should I bring if I don’t have a passport yet?"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "No worries! If you don’t have a passport just yet, you’ll need to bring a photo ID (such as a driver’s license or national ID) to the assessment day. If you’re selected for the role, we’ll ask you to provide your passport at that stage."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Can I attend my assessment day online?"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "At the moment, we’re not offering online assessment days. But don’t worry! You can check out the Emirates Group website for upcoming assessment days in a city near you. We’d love to meet you in person!"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "What should I expect on the assessment day?"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Expect an interactive day! Here’s what you can look forward to:"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "This is your chance to shine in teamwork, communication, and problem-solving."
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Group discussions/activities:"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Relaxed one-on-one discussions about your motivations, your customer service experience, and why you’re perfect for the cabin crew role."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Individual interviews:"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Can I reschedule if I can't attend an assessment day I was invited to?"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Of course! If something comes up and you can’t make it, just reply to your invitation email and request to meet us on another day."
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "If I can’t attend an assessment day in my country, can I join one in another country?"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Absolutely! If you're unable to attend in your home country, feel free to check out the Emirates website for a list of open days happening around the world. You’re welcome to attend any of the ones listed!"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "If selected to join Emirates as Cabin Crew what medical tests are required?"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Prior to joining, you will be required to complete a self-declaration medical form. If additional information is required, you may have to visit your Doctor. A visit to the Dentist is also required to complete the dental form. Any costs incurred as part of your medical requirements will be borne by you. Once you join us, additional medicals will be conducted by The Emirates Group. These are required for residence visa and also to comply with GCAA requirements."
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "How do I get a UAE visa if I’ve been selected to join the cabin crew team?"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Once you’re selected, we’ve got you covered! Emirates will handle all the work permit and visa processing on your behalf."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Do I need to move to Dubai to work for Emirates?"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Yes, all Emirates cabin crew are based in Dubai. We’ll provide accommodation support, so finding a place to live when you move is one less thing to stress about."
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Do I have to live in cabin crew accommodation?"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Yes, you have to live in crew accommodation unless you’re married and your spouse lives in the UAE, or if you have immediate family members already living here. You can also choose to buy property if that suits you better."
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Can I choose my flatmates?"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Unfortunately, you won’t be able to choose your flatmates. However, you’ll always be paired with someone of the same gender. If accommodation swaps are allowed, you may have the chance to move into the same building as a friend, but that depends on availability."
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "If I’m married or have family in the UAE, can I live outside of crew accommodation?"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Yes, if you’re married or have immediate family in the UAE, you can opt out and live outside of crew housing."
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "What are promotions based on?"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Cabin Crew promotions are based on assessment of performance."
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Is this a rewarding career path and why?"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Working with Emirates will give you endless opportunities: to meet and work with people from over 120 nationalities; to increase your skills and rapidly advance your career. Currently, high performing Cabin Crew have been able to attain the position of Flight Purser within five years and many have also become trainers in cabin service. Many people in middle and upper management joined the airline as Cabin Crew and now work in other departments. Opportunities abound: waiting for you to pursue them, based on performance of course!"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "When do you get a roster? How many days off do you get in a month?"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "You are given a roster on the day of your graduation at the end of your training. Initially, you will fly as supernumerary so that your performance can be observed and feedback obtained in order to identify any further training needs prior to your first operational flight. Cabin crew have a monthly roster and have approximately eight days off per month in Dubai."
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Will I be assigned a region once I start flying?"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "No, you won’t be assigned to a specific region, but you’ll get to fly different routes each month! It keeps things exciting and gives you the chance to explore a variety of destinations"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Can I study while flying?"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "Absolutely! Many of our crew members balance their flying career with studies or personal development. You’ve got the flexibility to make it work!"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "How often & how soon can I go home?"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "All employees are on probation for the first six months of their service. They are, therefore, eligible for leave after the probation period. We fly to over 120 destinations and you could be rostered to your home country, based on operational requirements"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Am I allowed to wear a hijab?"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "The role of Emirates cabin crew requires crew members to wear the approved uniform, including the iconic red hat and cream scarf. Alternative head coverings are not part of the current cabin crew uniform. Applicants should ensure they are comfortable meeting the uniform and grooming requirements of the role before applying."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "DIV.container",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.cc-faq__pane",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 14
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "our cabin crew?"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Ready to join"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Take the first step to an exciting and rewarding career with us. Create your account to be invited to our recruitment events or explore all available opportunities at the Emirates Group."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Apply",
+     "href": "https://emiratesjobs.avature.net/careersmarketplace/ApplicationMethods?jobId=267&source=CareerWebsite"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

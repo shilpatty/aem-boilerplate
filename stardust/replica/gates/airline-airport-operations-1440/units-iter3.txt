@@ -1,0 +1,17 @@
+origin: the live snapshot stardust/replica/gates/airline-airport-operations-1440/live-snapshot.json (frozen 2026-12-22T15:21:31.947Z) — no live navigation
+unit-geometry @ 1440px, tol 4px — https://www.emiratesgroupcareers.com/airline-airport-operations/ vs http://localhost:8791/airline-airport-operations-proposed.html
+unit 1 of aao-role-chips (required) #job-chapters .roles-text=.ao-chip: origin 184,1042 252×80 vs served 184,1042 252×80 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of aao-role-chips (required) #job-chapters .roles-text=.ao-chip: origin 468,1002 359×80 vs served 468,1002 359×80 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of aao-role-chips (required) #job-chapters .roles-text=.ao-chip: origin 860,1042 394×80 vs served 860,1042 394×80 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 4 of aao-role-chips (required) #job-chapters .roles-text=.ao-chip: origin 1286,1002 274×80 vs served 1286,1002 274×80 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+#job-chapters-mobile .roles-image=.ao-card: no visible unit on the origin side (7 / 7 DOM matches)
+Units: 4 compared; elements within 0, off 0, hidden 0, missing 0; 1 selector error(s) → FAIL
+json → stardust/replica/gates/airline-airport-operations-1440/units-iter3.json

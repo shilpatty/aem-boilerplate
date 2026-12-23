@@ -1,0 +1,77 @@
+{
+ "url": "https://main--e64d9d43--aemcoder.aem.live/living-in-dubai/",
+ "at": "2026-12-22T21:03:52.782Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 4,
+  "offPage": 27,
+  "textNodes": 73,
+  "controls": 43,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.story-tabs-bar",
+   "path": "div.story-tabs-bar > div.story-tabs-list > p.story-tabs-tab-item > a.story-tabs-tab",
+   "text": "history",
+   "cutMin": 85,
+   "cutMax": 85
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item > a.card-carousel-link",
+   "text": "taste the world's flavours",
+   "cutMin": 297,
+   "cutMax": 297
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-title > h3#education--learning",
+   "text": "education & learning",
+   "cutMin": 146,
+   "cutMax": 146
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "choose from nurseries, schools, universities or classes acro",
+   "cutMin": 187,
+   "cutMax": 187
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 27,
+   "textNodes": 75,
+   "controls": 50,
+   "total": 0
+  }
+ }
+}

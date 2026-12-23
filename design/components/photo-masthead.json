@@ -1,0 +1,61 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "photo-masthead",
+  "title": "Photo masthead",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".photo-masthead-title",
+      "description": "authored h1 centred, Open Sans 600 32px/1.25 (24px below 992px)"
+    },
+    {
+      "part": "text",
+      "selector": ".photo-masthead-text",
+      "description": "authored intro paragraph 16px, centred"
+    },
+    {
+      "part": "cta",
+      "selector": ".photo-masthead-actions",
+      "description": "authored bold link = red button r8, min-width 170, 48px tall (44px below 992px), shadow on hover"
+    },
+    {
+      "part": "grid",
+      "selector": ".photo-masthead-grid",
+      "description": "3 photo columns 2.15fr/1fr/.85fr gap 20, 378px tall (320px 992-1199); below 992px only the lead column at 72.8% aspect, bleeding below 768px"
+    },
+    {
+      "part": "column",
+      "selector": ".photo-masthead-col",
+      "description": "one per authored cell; .stack = two images each half the height (gap 20, r8)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "text",
+      "type": "text"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    },
+    {
+      "name": "columns",
+      "type": "list",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

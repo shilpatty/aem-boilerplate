@@ -1,0 +1,292 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract --prep",
+    "writtenAt": "2026-12-22T13:54:16.907Z"
+  },
+  "modules": [
+    {
+      "id": "joinus-cta-band",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "section.joinus__comp_HxkZF"
+        },
+        {
+          "slug": "working-with-us",
+          "selector": "section.joinus__comp_HxkZF"
+        },
+        {
+          "slug": "living-in-dubai",
+          "selector": "section.joinus__comp_HxkZF"
+        },
+        {
+          "slug": "airline-airport-operations",
+          "selector": "section.joinus__comp_HxkZF"
+        },
+        {
+          "slug": "cabin-crew",
+          "selector": "section.joinus__comp_HxkZF"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "video-feature",
+      "slots": [
+        {
+          "name": "poster",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "video",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "working-with-us",
+          "selector": "section.video_comp__dlts"
+        },
+        {
+          "slug": "living-in-dubai",
+          "selector": "section.video_comp__dlts"
+        },
+        {
+          "slug": "airline-airport-operations",
+          "selector": "section.video_comp__dlts"
+        },
+        {
+          "slug": "cabin-crew",
+          "selector": "section.video_comp__dlts"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "faq-accordion",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "section.full-faq"
+        },
+        {
+          "slug": "working-with-us",
+          "selector": "section.full-faq"
+        },
+        {
+          "slug": "airline-airport-operations",
+          "selector": "section.full-faq"
+        },
+        {
+          "slug": "cabin-crew",
+          "selector": "section.full-faq"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "card-carousel",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "section.carousel__comp_HxkZF, section.carousel__comp_rmh"
+        },
+        {
+          "slug": "working-with-us",
+          "selector": "section.carousel__comp_HxkZF, section.carousel__comp_rmh"
+        },
+        {
+          "slug": "living-in-dubai",
+          "selector": "section.carousel__comp_HxkZF, section.carousel__comp_rmh"
+        },
+        {
+          "slug": "cabin-crew",
+          "selector": "section.carousel__comp_HxkZF, section.carousel__comp_rmh"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "gallery-carousel",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "slides",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "working-with-us",
+          "selector": "section.gallery_carousel_comp"
+        },
+        {
+          "slug": "living-in-dubai",
+          "selector": "section.gallery_carousel_comp"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "career-header",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "airline-airport-operations",
+          "selector": "section.cc-header"
+        },
+        {
+          "slug": "cabin-crew",
+          "selector": "section.cc-header"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "secondary-nav",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "anchors",
+          "type": "list",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "airline-airport-operations",
+          "selector": "section.secondary__nav_comp_HxkZF"
+        },
+        {
+          "slug": "cabin-crew",
+          "selector": "section.secondary__nav_comp_HxkZF"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "intro-hero",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "images",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "section.home_top_bjx"
+        },
+        {
+          "slug": "living-in-dubai",
+          "selector": "section.home_top_bjx"
+        }
+      ],
+      "status": "candidate"
+    }
+  ]
+}

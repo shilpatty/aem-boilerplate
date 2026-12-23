@@ -1,0 +1,1218 @@
+/* card-carousel — lifted from stardust/prototypes/cabin-crew.css (.cc-train*, .cc-grow*, .cc-controls)
+   + canon.css (.carousel-controls, .carousel-progress, .h2-module); source carousel__comp_HxkZF and
+   grow_careers__carousel_sh (variant `portrait`). Mobile-first (prototype max-width rules inverted). */
+
+/* stylelint-disable no-descending-specificity -- cascade order mirrors the prototype */
+
+main > .section.card-carousel-container {
+  overflow: hidden;
+}
+
+main > .section.card-carousel-container:has(.card-carousel:not(.portrait)) {
+  letter-spacing: 0.5px;
+}
+
+@media (width >= 768px) {
+  main > .section.card-carousel-container:has(.card-carousel:not(.portrait)) {
+    padding: 40px 0;
+  }
+}
+
+/* head */
+.card-carousel-heading :is(h1, h2, h3) {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--primary-333);
+}
+
+.card-carousel-intro {
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+}
+
+/* track */
+.card-carousel-viewport {
+  margin: 24px -15px 0;
+  overflow: hidden;
+}
+
+.card-carousel-track {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  touch-action: pan-y;
+  transition: transform 0.5s ease;
+}
+
+.card-carousel-item {
+  flex: 0 0 270.86px;
+  margin: 20px 0 20px 15px;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.card-carousel-item:last-child {
+  margin-right: 15px;
+}
+
+.card-carousel-media :is(p, picture) {
+  margin: 0;
+}
+
+.card-carousel-media img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px 8px 0 0;
+}
+
+.card-carousel-media .media-desktop {
+  display: none;
+}
+
+.card-carousel-item figcaption {
+  padding: 16px;
+  line-height: 1.79;
+}
+
+.card-carousel-eyebrow p {
+  display: block;
+  margin: 0;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 10px;
+  line-height: 1.79;
+  letter-spacing: 5px;
+  color: var(--primary-666);
+}
+
+.card-carousel-title :is(h2, h3, h4) {
+  margin: 20px 0 10px;
+  font-size: 18px;
+  line-height: 1.1;
+  color: var(--primary-444);
+}
+
+.card-carousel-meta p {
+  margin: 8px 0 12px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.79;
+  color: var(--primary-444);
+}
+
+.card-carousel-meta :is(em, i) {
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-style: normal;
+  color: var(--primary-666);
+}
+
+.card-carousel-text p {
+  margin: 0;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 26px;
+}
+
+/* controls (canon bLorh__carousel_controls) */
+.card-carousel .carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 32px;
+}
+
+.card-carousel .carousel-controls .arrow {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0.5px solid rgb(235 235 235 / 75%);
+  border-radius: 100px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.card-carousel .carousel-controls .arrow-right {
+  order: 1;
+}
+
+.card-carousel .carousel-controls .arrow[disabled] {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.card-carousel .carousel-progress {
+  display: flex;
+  min-width: 100px;
+  height: 5px;
+  margin: 0 20px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50px;
+  list-style: none;
+}
+
+.card-carousel .carousel-progress li {
+  flex: 1 1 0;
+  background: #e7e7e7;
+}
+
+.card-carousel .carousel-progress li.active {
+  background: #d0cece;
+}
+
+/* variant: portrait (grow your career) */
+.card-carousel.portrait .card-carousel-heading :is(h1, h2, h3) {
+  margin: 0 0 14px;
+  font-size: 24px;
+  line-height: 26px;
+  color: var(--primary-444);
+}
+
+.card-carousel.portrait .card-carousel-intro {
+  font-size: 14px;
+  color: var(--primary-444);
+}
+
+.card-carousel.portrait .card-carousel-intro p {
+  margin: 0 0 10px;
+}
+
+.card-carousel.portrait .card-carousel-viewport {
+  margin: 25px -16px 0 -8px;
+  padding: 0 8px;
+}
+
+.card-carousel.portrait .card-carousel-item {
+  display: flex;
+  flex: 0 0 302px;
+  flex-direction: column;
+  margin: 0 14px 0 0;
+  border-radius: 0;
+  background: transparent;
+  line-height: 1.57;
+}
+
+.card-carousel.portrait .card-carousel-item figure {
+  flex: 1 1 auto;
+  margin-bottom: 16px;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+}
+
+.card-carousel.portrait .card-carousel-media {
+  position: relative;
+  height: 188px;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+}
+
+.card-carousel.portrait .card-carousel-media img {
+  border-radius: 0;
+  transition: transform 0.3s;
+}
+
+.card-carousel.portrait .card-carousel-item figcaption {
+  padding: 23px 23px 30px;
+  line-height: 1.57;
+}
+
+.card-carousel.portrait .card-carousel-title :is(h2, h3, h4) {
+  margin: 20px 0 10px;
+  font-size: 18px;
+}
+
+.card-carousel.portrait .card-carousel-text p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.57;
+  color: var(--primary-444);
+}
+
+.card-carousel.portrait .carousel-controls {
+  margin-top: 0;
+  padding-top: 9px;
+}
+
+@media (width >= 768px) {
+  .card-carousel-viewport {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .card-carousel-item {
+    flex-basis: 334.43px;
+    margin: 20px 10px;
+  }
+
+  .card-carousel-item:first-child {
+    margin-left: 0;
+  }
+
+  .card-carousel-item:last-child {
+    margin-right: 10px;
+  }
+
+  .card-carousel-text p {
+    line-height: 28px;
+  }
+
+  .card-carousel .carousel-progress {
+    min-width: 170px;
+  }
+
+  .card-carousel.portrait .card-carousel-viewport {
+    margin: 25px -9px 0 3px;
+    padding: 0;
+  }
+
+  .card-carousel.portrait .card-carousel-item,
+  .card-carousel.portrait .card-carousel-item:first-child,
+  .card-carousel.portrait .card-carousel-item:last-child {
+    margin: 0 14px 0 0;
+  }
+}
+
+@media (width >= 992px) {
+  .card-carousel-heading :is(h1, h2, h3) {
+    font-size: 24px;
+    line-height: 39px;
+    color: var(--primary-444);
+  }
+
+  .card-carousel-viewport {
+    margin-bottom: 32px;
+  }
+
+  .card-carousel-media .media-desktop {
+    display: block;
+  }
+
+  .card-carousel-media .media-mobile {
+    display: none;
+  }
+
+  .card-carousel-item figcaption {
+    padding: 24px;
+  }
+
+  .card-carousel-title :is(h2, h3, h4) {
+    font-size: 22px;
+  }
+
+  .card-carousel-meta p {
+    margin-bottom: 16px;
+  }
+
+  .card-carousel .carousel-controls {
+    padding-top: 8px;
+    padding-bottom: 16px;
+  }
+
+  .card-carousel .carousel-controls .arrow {
+    display: flex;
+  }
+
+  .card-carousel.portrait .card-carousel-heading :is(h1, h2, h3) {
+    margin-bottom: 17px;
+    font-size: 28px;
+    line-height: 39px;
+  }
+
+  .card-carousel.portrait .card-carousel-intro {
+    font-size: 16px;
+  }
+
+  .card-carousel.portrait .card-carousel-viewport {
+    margin-top: 50px;
+    margin-bottom: 0;
+  }
+
+  .card-carousel.portrait .card-carousel-item figure {
+    margin-bottom: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .card-carousel.portrait .card-carousel-media {
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .card-carousel.portrait .card-carousel-item figcaption {
+    padding: 0;
+  }
+
+  .card-carousel.portrait .card-carousel-title :is(h2, h3, h4) {
+    font-size: 22px;
+  }
+
+  .card-carousel.portrait .card-carousel-text {
+    margin-top: 20px;
+  }
+
+  .card-carousel.portrait .card-carousel-text p {
+    margin-right: 25px;
+  }
+
+  .card-carousel.portrait .carousel-controls {
+    margin-top: 50px;
+    padding-top: 13px;
+    padding-bottom: 0;
+  }
+}
+
+/* variant: events — recruitment-event cards (home "upcoming recruitment events"; canon
+   .event-card / .events in stardust/prototypes/canon.css + index.css; source carousel__comp_rmh).
+   Additive: no effect without the class. */
+main > .section.card-carousel-container:has(.card-carousel.events) {
+  padding: var(--section-pad) 0;
+}
+
+.card-carousel.events .card-carousel-heading em {
+  font-style: normal;
+  color: var(--text-888);
+}
+
+.card-carousel.events .card-carousel-viewport {
+  margin-top: 44px;
+}
+
+.card-carousel.events .card-carousel-item {
+  position: relative;
+  flex: 0 0 266px;
+  margin: 0 0 20px 15px;
+  line-height: 1.4;
+}
+
+.card-carousel.events .card-carousel-item:last-child {
+  margin-right: 15px;
+}
+
+.card-carousel.events .card-carousel-item figcaption {
+  padding: 16px;
+  line-height: 1.79;
+  color: var(--primary-666);
+}
+
+.card-carousel.events .card-carousel-title :is(h2, h3, h4) {
+  margin: 0 0 9.5px;
+  font-size: 18px;
+  line-height: 1.57;
+  color: var(--primary-333);
+}
+
+.card-carousel.events .card-carousel-text p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.79;
+}
+
+/* the CTA's own paragraph keeps the source's spacer line; the link is the bottom bar */
+.card-carousel.events .card-carousel-actions {
+  height: 35px;
+}
+
+.card-carousel.events .card-carousel-actions p {
+  margin: 0;
+}
+
+.card-carousel.events .card-carousel-actions a:any-link {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  border-top: 0.5px solid rgb(235 235 235 / 75%);
+  font-size: 14px;
+  line-height: 46px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--primary-red);
+}
+
+@media (width >= 768px) {
+  .card-carousel.events .card-carousel-item,
+  .card-carousel.events .card-carousel-item:last-child {
+    flex-basis: 338px;
+    margin: 0 10px 20px;
+  }
+
+  .card-carousel.events .card-carousel-item:first-child {
+    margin-left: 0;
+  }
+
+  .card-carousel.events .card-carousel-item figcaption {
+    padding: 24px;
+  }
+
+  .card-carousel.events .card-carousel-text p {
+    line-height: 1.79;
+  }
+
+  .card-carousel.events .card-carousel-title :is(h2, h3, h4) {
+    margin-bottom: 10px;
+  }
+}
+
+@media (width >= 992px) {
+  .card-carousel.events .card-carousel-title :is(h2, h3, h4) {
+    font-size: 18px;
+  }
+
+  .card-carousel.events .carousel-controls {
+    display: none;
+  }
+}
+
+/* variant: spotlight — "Things to do" image cards with the caption over the image, one position
+   per card, the current card lit (stardust/prototypes/living-in-dubai.css .ld-exp*; source
+   exp-carousel-comp). Additive: no effect without the class. */
+main > .section.card-carousel-container:has(.card-carousel.spotlight) {
+  padding: var(--section-pad) 0;
+  letter-spacing: 0;
+}
+
+.card-carousel.spotlight {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-carousel.spotlight .card-carousel-head {
+  display: contents;
+}
+
+.card-carousel.spotlight .card-carousel-heading :is(h1, h2, h3) {
+  margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 26px;
+  text-align: center;
+  color: var(--primary-444);
+}
+
+.card-carousel.spotlight .card-carousel-intro {
+  order: 3;
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.57;
+  text-align: center;
+}
+
+.card-carousel.spotlight .card-carousel-intro p {
+  margin: 0;
+}
+
+.card-carousel.spotlight .card-carousel-intro a:any-link {
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--primary-444);
+}
+
+.card-carousel.spotlight .card-carousel-intro .icon {
+  margin-left: 4px;
+  font-size: 8px;
+  color: var(--primary-red);
+}
+
+.card-carousel.spotlight .card-carousel-viewport {
+  order: 1;
+  margin: 30px calc(50% - 50vw) 0;
+}
+
+.card-carousel.spotlight .card-carousel-track {
+  margin-left: 15px;
+}
+
+.card-carousel.spotlight .card-carousel-item,
+.card-carousel.spotlight .card-carousel-item:first-child,
+.card-carousel.spotlight .card-carousel-item:last-child {
+  position: relative;
+  flex: 0 0 313px;
+  margin: 0 16px 0 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: inherit;
+  line-height: 1.57;
+}
+
+.card-carousel.spotlight .card-carousel-link {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+}
+
+.card-carousel.spotlight .card-carousel-item figure {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  opacity: 0.4;
+  transition: 0.3s linear;
+}
+
+.card-carousel.spotlight .card-carousel-item figure::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  opacity: 0;
+  background: linear-gradient(to bottom, rgb(37 141 200 / 0%) 0%, rgb(0 0 0) 100%);
+  pointer-events: none;
+  transition: 0.3s linear;
+}
+
+.card-carousel.spotlight .card-carousel-media img {
+  border-radius: 0;
+}
+
+.card-carousel.spotlight .card-carousel-item figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  width: 89%;
+  max-width: 325px;
+  padding: 15px;
+  opacity: 0;
+  line-height: 24px;
+  color: #fff;
+  transition: 1s linear;
+}
+
+.card-carousel.spotlight .card-carousel-item.is-current figure,
+.card-carousel.spotlight .card-carousel-item.is-current figure::after,
+.card-carousel.spotlight .card-carousel-item.is-current figcaption {
+  opacity: 1;
+  transition: 1s linear;
+}
+
+.card-carousel.spotlight .card-carousel-title :is(h2, h3, h4) {
+  margin: 0;
+  font-family: Emirates-Bold, var(--open-sans);
+  font-weight: 600;
+  font-size: 8px;
+  line-height: 1.1;
+  color: inherit;
+}
+
+.card-carousel.spotlight .card-carousel-text {
+  margin-top: 10px;
+}
+
+.card-carousel.spotlight .card-carousel-text p {
+  margin: 0 0 10px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: inherit;
+}
+
+.card-carousel.spotlight .carousel-controls {
+  order: 2;
+  position: relative;
+  margin-top: 25px;
+  padding: 32px 0 0;
+}
+
+.card-carousel.spotlight .carousel-progress {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  .card-carousel.spotlight .card-carousel-viewport {
+    margin-right: calc(50% - 50vw);
+    margin-left: calc(50% - 50vw);
+  }
+
+  .card-carousel.spotlight .card-carousel-track {
+    margin-left: calc((100% - 750px) / 2 + 15px);
+  }
+
+  .card-carousel.spotlight .carousel-progress {
+    margin: 0 20px;
+  }
+}
+
+@media (width >= 992px) {
+  .card-carousel.spotlight .card-carousel-head {
+    display: block;
+  }
+
+  .card-carousel.spotlight .card-carousel-heading :is(h1, h2, h3) {
+    line-height: 39px;
+    text-align: left;
+  }
+
+  .card-carousel.spotlight .card-carousel-intro {
+    margin-top: 0;
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .card-carousel.spotlight .card-carousel-intro a:any-link {
+    color: #333;
+  }
+
+  .card-carousel.spotlight .card-carousel-viewport {
+    margin-bottom: 0;
+  }
+
+  .card-carousel.spotlight .card-carousel-track {
+    margin-left: calc((100% - 970px) / 2 + 15px);
+  }
+
+  .card-carousel.spotlight .card-carousel-item,
+  .card-carousel.spotlight .card-carousel-item:first-child,
+  .card-carousel.spotlight .card-carousel-item:last-child {
+    flex-basis: 440px;
+  }
+
+  .card-carousel.spotlight .card-carousel-item figcaption {
+    padding: 23px;
+  }
+
+  .card-carousel.spotlight .card-carousel-title :is(h2, h3, h4) {
+    font-size: 8px;
+  }
+
+  .card-carousel.spotlight .carousel-controls {
+    margin-top: 0;
+    padding: 8px 0 16px;
+  }
+
+  .card-carousel.spotlight .carousel-progress {
+    visibility: hidden;
+  }
+
+  .card-carousel.spotlight .carousel-controls .arrow {
+    position: absolute;
+    top: -167.5px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .card-carousel.spotlight .carousel-controls .arrow-left {
+    left: -7px;
+  }
+
+  .card-carousel.spotlight .carousel-controls .arrow-right {
+    right: 35px;
+  }
+
+  .card-carousel.spotlight .carousel-controls .arrow[disabled] {
+    opacity: 0;
+  }
+}
+
+@media (width >= 1200px) {
+  .card-carousel.spotlight .card-carousel-track {
+    margin-left: calc((100% - 1130px) / 2 + 15px);
+  }
+
+  .card-carousel.spotlight .card-carousel-item,
+  .card-carousel.spotlight .card-carousel-item:first-child,
+  .card-carousel.spotlight .card-carousel-item:last-child {
+    flex-basis: 519px;
+  }
+
+  .card-carousel.spotlight .carousel-controls .arrow {
+    top: -190px;
+  }
+}
+
+/* variant: compact — "Emirates Platinum Programme" offer cards (stardust/prototypes/
+   living-in-dubai.css .ld-plat*; source carousel__comp_rmh). Additive. */
+main > .section.card-carousel-container:has(.card-carousel.compact) {
+  padding: var(--section-pad) 0;
+  font-size: 14px;
+}
+
+.card-carousel.compact .card-carousel-intro {
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.card-carousel.compact .card-carousel-viewport {
+  margin-top: 34px;
+}
+
+.card-carousel.compact .card-carousel-item {
+  flex-basis: 271px;
+  color: var(--primary-666);
+}
+
+.card-carousel.compact .card-carousel-media img {
+  height: 185px;
+  object-fit: cover;
+  object-position: 50% 0%;
+}
+
+.card-carousel.compact .card-carousel-title :is(h2, h3, h4) {
+  margin: 0 0 10px;
+  font-size: 18px;
+  line-height: 1.57;
+  color: #333;
+}
+
+.card-carousel.compact .card-carousel-text p {
+  margin: 0;
+  font-family: inherit;
+  font-weight: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+@media (width >= 768px) {
+  .card-carousel.compact .card-carousel-item {
+    flex-basis: 334px;
+  }
+
+  .card-carousel.compact .card-carousel-item figcaption {
+    padding: 24px;
+  }
+}
+
+@media (width >= 992px) {
+  .card-carousel.compact .card-carousel-intro {
+    width: 75%;
+    line-height: 28px;
+  }
+
+  .card-carousel.compact .card-carousel-title :is(h2, h3, h4) {
+    font-size: 18px;
+  }
+}
+
+/* variant: duo — "Our initiatives" two-card row (stardust/prototypes/working-with-us.css
+   .wwu-init*, .wwu-card*; source carousel__comp_HxkZF.two-card-carousel). Additive. */
+.card-carousel.duo .card-carousel-intro p {
+  margin: 0 0 10px;
+  line-height: 1.88;
+}
+
+.card-carousel.duo .card-carousel-viewport {
+  margin: -6px -15px 0;
+}
+
+.card-carousel.duo .card-carousel-item {
+  flex: 0 0 auto;
+  width: 300px;
+  margin: 20px 0 20px 15px;
+  box-shadow: var(--box-shadow-regular);
+}
+
+.card-carousel.duo .card-carousel-item:last-child {
+  margin-right: 15px;
+}
+
+.card-carousel.duo .card-carousel-item figure {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0;
+  padding: 16px;
+}
+
+.card-carousel.duo .card-carousel-media {
+  height: 160px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.card-carousel.duo .card-carousel-media div,
+.card-carousel.duo .card-carousel-media :is(p, picture) {
+  display: block;
+  height: 100%;
+}
+
+.card-carousel.duo .card-carousel-media .media-desktop {
+  display: none;
+}
+
+.card-carousel.duo .card-carousel-media img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+
+.card-carousel.duo .card-carousel-item figcaption {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 16px 0 8px;
+  line-height: 1.79;
+}
+
+.card-carousel.duo .card-carousel-title :is(h2, h3, h4, h5, h6) {
+  margin: 8px 0 10px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.22;
+  color: var(--primary-333);
+}
+
+/* inline run, as the source's <span> inside its paragraph (the paragraph's 10px margin is the
+   wrapper's) */
+.card-carousel.duo .card-carousel-text {
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.57;
+}
+
+.card-carousel.duo .card-carousel-text p {
+  display: inline;
+  margin: 0;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 1.57;
+  color: var(--primary-666);
+}
+
+.card-carousel.duo .card-carousel-actions {
+  margin-top: auto;
+}
+
+.card-carousel.duo .card-carousel-actions p {
+  margin: 0;
+}
+
+.card-carousel.duo .card-carousel-actions a:any-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 14px;
+  color: var(--primary-444);
+  transition: 0.4s ease-in-out;
+}
+
+/* the live link's chevron glyph (decorative) */
+.card-carousel.duo .card-carousel-actions a:any-link::after {
+  /* stylelint-disable-next-line font-family-no-missing-generic-family-keyword */
+  font-family: iconography !important;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 8px;
+  line-height: 1;
+  content: " \f14a";
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-carousel.duo .card-carousel-actions a:any-link:hover {
+    color: var(--primary-red);
+  }
+}
+
+@media (width >= 992px) {
+  .card-carousel.duo .card-carousel-heading :is(h1, h2, h3) {
+    line-height: 48px;
+  }
+
+  .card-carousel.duo .card-carousel-viewport {
+    margin: 24px 0 71px;
+  }
+
+  .card-carousel.duo .card-carousel-item {
+    flex: 1 1 0;
+    width: auto;
+    margin: 20px 14px 20px 10px;
+    box-shadow: none;
+  }
+
+  .card-carousel.duo .card-carousel-item:first-child {
+    margin-left: 0;
+  }
+
+  .card-carousel.duo .card-carousel-item:last-child {
+    margin-right: 14px;
+  }
+
+  .card-carousel.duo .card-carousel-item figure {
+    flex-direction: row;
+    height: auto;
+  }
+
+  .card-carousel.duo .card-carousel-media {
+    flex: 0 0 185px;
+    width: 185px;
+    height: 280px;
+  }
+
+  .card-carousel.duo .card-carousel-media .media-desktop {
+    display: block;
+  }
+
+  .card-carousel.duo .card-carousel-media .media-mobile {
+    display: none;
+  }
+
+  .card-carousel.duo .card-carousel-item figcaption {
+    justify-content: center;
+    margin-right: 10px;
+    padding: 0 0 0 25px;
+  }
+
+  .card-carousel.duo .card-carousel-title :is(h2, h3, h4, h5, h6) {
+    margin-top: 0;
+    font-size: 18px;
+  }
+
+  .card-carousel.duo .card-carousel-text {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+  }
+
+  .card-carousel.duo .card-carousel-actions {
+    margin-top: 10px;
+  }
+
+  .card-carousel.duo .card-carousel-actions a:any-link {
+    margin-top: 2px;
+  }
+
+  .card-carousel.duo .carousel-controls {
+    display: none;
+  }
+}
+
+/* variant: brands — "Discover Emirates Group Brands" banner + logo cards (stardust/prototypes/
+   working-with-us.css .wwu-brands*, .wwu-brand*; source awards_hm_comp.groupbrand-awards). Additive. */
+main > .section.card-carousel-container:has(.card-carousel.brands) {
+  padding: 0 0 35px;
+  letter-spacing: 0;
+}
+
+.card-carousel.brands .card-carousel-head {
+  position: relative;
+  margin-top: 20px;
+}
+
+.card-carousel.brands .card-carousel-banner {
+  display: none;
+}
+
+.card-carousel.brands .card-carousel-heading :is(h1, h2, h3) {
+  position: relative;
+  margin: 0 0 -1px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-align: center;
+  color: var(--primary-444);
+}
+
+.card-carousel.brands .card-carousel-heading strong {
+  display: block;
+  font-family: var(--open-sans);
+  font-weight: 400;
+}
+
+.card-carousel.brands .card-carousel-viewport {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 0 -8px;
+  overflow: visible;
+}
+
+.card-carousel.brands .card-carousel-item,
+.card-carousel.brands .card-carousel-item:first-child,
+.card-carousel.brands .card-carousel-item:last-child {
+  display: inline-flex;
+  flex: 0 0 248px;
+  margin: 0;
+  padding: 25px 8.5px;
+  border-radius: 0;
+  background: none;
+  letter-spacing: 0;
+}
+
+.card-carousel.brands .card-carousel-item figure {
+  position: relative;
+  width: 100%;
+  min-height: 249px;
+  margin: 0;
+  padding-top: 24px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 10px 0 rgb(0 0 0 / 5%);
+  line-height: 1.57;
+}
+
+.card-carousel.brands .card-carousel-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.card-carousel.brands .card-carousel-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--gray-f9f9f9);
+}
+
+.card-carousel.brands .card-carousel-media div,
+.card-carousel.brands .card-carousel-media :is(p, picture) {
+  display: contents;
+}
+
+.card-carousel.brands .card-carousel-media img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.card-carousel.brands .card-carousel-item figcaption {
+  height: 175px;
+  padding: 31px 24px;
+  overflow: hidden;
+  line-height: 1.57;
+}
+
+.card-carousel.brands .card-carousel-title :is(h2, h3, h4) {
+  margin: 0;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.1;
+  color: var(--primary-333);
+}
+
+.card-carousel.brands .card-carousel-text p {
+  display: -webkit-box;
+  margin: 10px 0 0;
+  overflow: hidden;
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 1.57;
+  text-overflow: ellipsis;
+  color: var(--primary-666);
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.card-carousel.brands .carousel-controls {
+  margin-top: 0;
+  padding-top: 10px;
+}
+
+@media (width >= 768px) {
+  main > .section.card-carousel-container:has(.card-carousel.brands) {
+    padding: 0 0 70px;
+  }
+
+  .card-carousel.brands .card-carousel-banner {
+    position: relative;
+    display: block;
+    height: 189px;
+    margin: 0 -15px;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  .card-carousel.brands .card-carousel-banner :is(p, picture) {
+    display: block;
+    height: 100%;
+    margin: 0;
+  }
+
+  .card-carousel.brands .card-carousel-banner img {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .card-carousel.brands .card-carousel-heading :is(h1, h2, h3) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    margin: 20px 0 10px;
+    font-size: 40px;
+    line-height: 1.2;
+    color: #fff;
+    transform: translateY(50px);
+  }
+
+  .card-carousel.brands .card-carousel-heading strong {
+    display: inline;
+  }
+
+  .card-carousel.brands .card-carousel-viewport {
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .card-carousel.brands .card-carousel-item,
+  .card-carousel.brands .card-carousel-item:first-child,
+  .card-carousel.brands .card-carousel-item:last-child {
+    flex: 0 0 25%;
+  }
+
+  .card-carousel.brands .card-carousel-item figure {
+    min-height: 357px;
+  }
+}
+
+@media (width >= 992px) {
+  .card-carousel.brands .card-carousel-head {
+    margin-top: 0;
+  }
+
+  .card-carousel.brands .card-carousel-banner {
+    height: 397px;
+    margin: 0 calc(50% - 50vw);
+    border-radius: 0;
+  }
+
+  .card-carousel.brands .card-carousel-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: rgb(0 0 0 / 40%);
+  }
+
+  .card-carousel.brands .card-carousel-banner img {
+    object-position: 50% 0%;
+  }
+
+  .card-carousel.brands .card-carousel-heading :is(h1, h2, h3) {
+    transform: translateY(228px);
+  }
+
+  .card-carousel.brands .card-carousel-viewport {
+    margin-top: -63px;
+  }
+
+  .card-carousel.brands .carousel-controls {
+    margin-top: 16px;
+    padding-top: 8px;
+    padding-bottom: 0;
+  }
+}

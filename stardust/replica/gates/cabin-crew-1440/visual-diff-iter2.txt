@@ -1,0 +1,1186 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/cabin-crew-1440/vdiff-iter2/
+source side: the live snapshot stardust/replica/gates/cabin-crew-1440/live-snapshot.json (frozen 2026-12-22T15:59:01.096Z) — no live navigation; proto-full.png = stardust/replica/gates/cabin-crew-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 25303,
+  "textLen": 21804,
+  "images": [
+   {
+    "src": "02-w1200x750.jpg",
+    "natural": "1200x750",
+    "rendered": "600x375",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "01-w800x1236.jpg",
+    "natural": "400x618",
+    "rendered": "400x618",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1400x397_recruitment-events.jpg",
+    "natural": "1400x397",
+    "rendered": "1440x397",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-crew-541x338.jpg",
+    "natural": "541x338",
+    "rendered": "541x338",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "desktop-cabin-crew.jpg",
+    "natural": "1560x1049",
+    "rendered": "990x666",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "332x185_induction-learning-experience.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "332x185_safety-and-emergency.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "332x185_group-medical-training.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "664-x-370.jpg",
+    "natural": "664x370",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-hospitaliy-experience-332x185px.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": true
+   },
+   {
+    "src": "359x208-desktop_starting-salary.jpg",
+    "natural": "359x208",
+    "rendered": "359x208",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "359x208-desktop_concessional-travel-1.jpg",
+    "natural": "359x208",
+    "rendered": "359x208",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "359x208-desktop_accomodation_rev.jpg",
+    "natural": "359x208",
+    "rendered": "359x208",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "transport_desktop.jpg",
+    "natural": "359x208",
+    "rendered": "359x208",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "359x208-desktop_leave-and-travel.jpg",
+    "natural": "359x208",
+    "rendered": "359x208",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "insurance_desktop.jpg",
+    "natural": "359x208",
+    "rendered": "359x208",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "714x1054_image-7.jpg",
+    "natural": "714x1054",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "714x1054_image-3.jpg",
+    "natural": "714x1054",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "714x1054_image-4.jpg",
+    "natural": "714x1054",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "357x527_csv.jpg",
+    "natural": "357x527",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "357x527_pur_desktop.jpg",
+    "natural": "357x527",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "videooverlay_desktop.jpg",
+    "natural": "1397x772",
+    "rendered": "1440x772",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-logo-badge.png",
+    "natural": "90x60",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=b265b127-59ba-48f1-bf7b-9605dc0e9f36&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=29&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=b265b127-59ba-48f1-bf7b-9605dc0e9f36&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=29&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=cd106a86-228a-4a24-8949-8475200b280a&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=32&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=cd106a86-228a-4a24-8949-8475200b280a&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=32&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=04632fca-dfbe-45ba-9a12-b85fdd6674e3&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=9&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=04632fca-dfbe-45ba-9a12-b85fdd6674e3&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=9&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=f858fcba-4956-45dd-a670-7f3e5eff0f46&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=10002&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=f858fcba-4956-45dd-a670-7f3e5eff0f46&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=10002&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=d074ebd4-0674-4794-9150-33c936608237&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=10005&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=d074ebd4-0674-4794-9150-33c936608237&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=10005&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=7fc1c568-a4a0-4200-9fb2-1bd5503ae4b2&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=10008&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=7fc1c568-a4a0-4200-9fb2-1bd5503ae4b2&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d77d0753-87f0-44c7-9e2a-574815e91c61&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fcabin-crew%2F&tw_engaged_ms=10008&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Experience the world as part of ",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Who we are looking for",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "28px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Who we are looking for",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "28px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Upcoming recruitment events",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "28px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Recruitment Day Process",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Europe Online Information Sessio",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Recruitment event dress code",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Cabin crew training process",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Induction  Experience",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Safety and Emergency (SEP)",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Group Medical Training (GMT)",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Security Training",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates Hospitality Experience",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uniform Learning Experience",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Service Learning Experience",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Pay and benefits",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Starting Monthly Salary: Grade I",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Your pay is made up of three com",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Concessional travel",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Accommodation",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transport",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Leave & Leave Travel",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Medical and Insurance",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Grow your career at Emirates",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "28px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Economy Class",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Business Class",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "First Class",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cabin Supervisor",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Purser",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to join our cabin crew?",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Always Active",
+    "color": "rgb(215, 25, 33)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "row",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "row",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "Jftvh_events_col_left",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "e-msg",
+    "width": 929,
+    "left": 170
+   },
+   {
+    "sel": "upcoming_event-heading",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "row",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "col-sm-12",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "slick-track",
+    "width": 2471,
+    "left": 170
+   },
+   {
+    "sel": "tc__vifd",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "tc__vifd",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "tc__vifd",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "tc__vifd",
+    "width": 1100,
+    "left": 170
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 25303,
+  "textLen": 21800,
+  "images": [
+   {
+    "src": "02-w1200x750.jpg",
+    "natural": "1200x750",
+    "rendered": "600x375",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "01-w800x1236.jpg",
+    "natural": "400x618",
+    "rendered": "400x618",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1400x397_recruitment-events.jpg",
+    "natural": "1400x397",
+    "rendered": "1440x397",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-crew-541x338.jpg",
+    "natural": "541x338",
+    "rendered": "541x338",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mobile-cabin-crew-female.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "mobile-cabin-crew-male.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "desktop-cabin-crew.jpg",
+    "natural": "1560x1049",
+    "rendered": "990x666",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "332x185_induction-learning-experience.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "332x185_safety-and-emergency.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "332x185_group-medical-training.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "664-x-370.jpg",
+    "natural": "664x370",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-hospitaliy-experience-332x185px.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "332x185_uniform-learning-experience.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "332x185_service-learning-experience_rev_desktop.jpg",
+    "natural": "332x185",
+    "rendered": "334x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "359x208-desktop_starting-salary.jpg",
+    "natural": "359x208",
+    "rendered": "92x53",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "359x208-desktop_concessional-travel-1.jpg",
+    "natural": "359x208",
+    "rendered": "232x135",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "359x208-desktop_accomodation_rev.jpg",
+    "natural": "359x208",
+    "rendered": "123x71",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "transport_desktop.jpg",
+    "natural": "359x208",
+    "rendered": "359x208",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "359x208-desktop_leave-and-travel.jpg",
+    "natural": "359x208",
+    "rendered": "229x133",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "insurance_desktop.jpg",
+    "natural": "359x208",
+    "rendered": "241x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "714x1054_image-7.jpg",
+    "natural": "714x1054",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "714x1054_image-3.jpg",
+    "natural": "714x1054",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "714x1054_image-4.jpg",
+    "natural": "714x1054",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "357x527_csv.jpg",
+    "natural": "357x527",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "357x527_pur_desktop.jpg",
+    "natural": "357x527",
+    "rendered": "302x446",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "videooverlay_desktop.jpg",
+    "natural": "1397x772",
+    "rendered": "1440x772",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Experience the world as part of ",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Who we are looking for",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "28px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Who we are looking for",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "28px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Upcoming recruitment events",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "28px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Recruitment Day Process",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Europe Online Information Sessio",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Recruitment event dress code",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Cabin crew training process",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Induction Experience",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Safety and Emergency (SEP)",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Group Medical Training (GMT)",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Security Training",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates Hospitality Experience",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uniform Learning Experience",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Service Learning Experience",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Pay and benefits",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Starting Monthly Salary: Grade I",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Your pay is made up of three com",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Concessional travel",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Accommodation",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transport",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Leave & Leave Travel",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Medical and Insurance",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Grow your career at Emirates",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "28px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Economy Class",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Business Class",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "First Class",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cabin Supervisor",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Purser",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "22px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently asked questions",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to join our cabin crew?",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "cc-events__intro-col",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "cc-events__msg",
+    "width": 929,
+    "left": 170
+   },
+   {
+    "sel": "cc-events__head",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "cc-train__track",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "cc-pay__full",
+    "width": 946,
+    "left": 308
+   },
+   {
+    "sel": "cc-pay__inner",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "cc-pay__content",
+    "width": 915,
+    "left": 339
+   },
+   {
+    "sel": "cc-pay__inner",
+    "width": 1100,
+    "left": 170
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "url": "https://main--e64d9d43--aemcoder.aem.live/cabin-crew/",
+ "at": "2026-12-22T21:03:09.031Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 8,
+  "offPage": 34,
+  "textNodes": 710,
+  "controls": 136,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-eyebrow > p",
+   "text": "step 2",
+   "cutMin": 17,
+   "cutMax": 247
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-title > h3#safety-and-emergency-sep",
+   "text": "safety and emergency (sep)",
+   "cutMin": 153,
+   "cutMax": 153
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figcaption > div.card-carousel-meta > p > em",
+   "text": "duration:",
+   "cutMin": 12,
+   "cutMax": 12
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.card-carousel-viewport",
+   "path": "figure > figcaption > div.card-carousel-title > h3#business-class",
+   "text": "business class",
+   "cutMin": 117,
+   "cutMax": 117
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.faq-accordion-tabs",
+   "path": "div.faq-accordion.block > div.faq-accordion-tabs > div.faq-accordion-tablist > div.faq-accordion-tab",
+   "text": "cabin crew onboarding",
+   "cutMin": 84,
+   "cutMax": 84
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.faq-accordion-tabs",
+   "path": "div.faq-accordion-tabs > div.faq-accordion-tablist > div.faq-accordion-tab > p",
+   "text": "cabin crew onboarding",
+   "cutMin": 68,
+   "cutMax": 68
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 34,
+   "textNodes": 712,
+   "controls": 145,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,70 @@
+origin: the live snapshot stardust/replica/gates/living-in-dubai-1440/live-snapshot.json (frozen 2026-12-22T14:55:03.566Z) — no live navigation
+unit-geometry @ 1440px, tol 4px — https://www.emiratesgroupcareers.com/living-in-dubai/ vs http://localhost:8791/living-in-dubai-proposed.html
+unit 1 of ld-tabs (required) .btn__tabs_gCLJ=.ld-tab: origin 369,2258 94×52 vs served 369,2258 94×52 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of ld-tabs (required) .btn__tabs_gCLJ=.ld-tab: origin 480,2258 81×52 vs served 480,2258 81×52 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of ld-tabs (required) .btn__tabs_gCLJ=.ld-tab: origin 578,2258 120×52 vs served 578,2258 120×52 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 1 of ld-exp-items (required) .exp_img_item=.ld-exp-item: origin 170,3216 519×322 vs served 170,3216 519×322 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 519×322 | 0,0 519×322 | 0 | 0 | 0 | 0 | ✓ |
+| image "things to do in your new home city" | 0,0 519×322 | 0,0 519×322 | 0 | 0 | 0 | 0 | ✓ |
+| heading "experience" | 23,247 279×9 | 23,247 279×9 | 0 | 0 | 0 | 0 | ✓ |
+| text "do what you enjoy most" | 23,265 279×24 | 23,265 279×24 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.ld-exp-link#1" | — | 0,0 519×322 | | | | | 🟡 extra |
+unit 2 of ld-exp-items (required) .exp_img_item=.ld-exp-item: origin 705,3216 519×322 vs served 705,3216 519×322 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 519×322 | 0,0 519×322 | 0 | 0 | 0 | 0 | ✓ |
+| image "things to do in your new home city" | 0,0 519×322 | 0,0 519×322 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.ld-exp-link#1" | — | 0,0 519×322 | | | | | 🟡 extra |
+unit 3 of ld-exp-items (required) .exp_img_item=.ld-exp-item: origin 1240,3216 519×322 vs served 1240,3216 519×322 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 519×322 | 0,0 519×322 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "things to do in your new home city" | 0,0 519×322 | 0,0 519×322 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| link "link:a.ld-exp-link#1" | — | 0,0 519×322 | | | | | 🟡 extra |
+unit 1 of ld-gallery-items (required) .gallery_carousel__item=.ld-gc-item: origin 720,3747 450×792 vs served 720,3747 450×792 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "initiatives and achievements" | 0,0 450×450 | 0,0 450×450 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 0,212 450×22 | 0,212 450×22 | 0 | 0 | 0 | 0 | ✓ |
+| heading "2026 is the "year of family"" | 0,478 390×24 | 0,478 390×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "as hh sheikh mohamed bin zayed al na" | 0,521 385×196 | 0,521 385×196 | 0 | 0 | 0 | 0 | ✓ |
+| link "find out more" | 0,768 99×19 | 0,768 99×19 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of ld-gallery-items (required) .gallery_carousel__item=.ld-gc-item: origin 1202,3747 450×792 vs served 1202,3747 450×792 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "initiatives and achievements" | 0,0 450×450 | 0,0 450×450 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 0,212 450×22 | 0,212 450×22 | 0 | 0 | 0 | 0 | ✓ |
+| heading "the world’s business hub" | 0,478 390×24 | 0,478 390×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "launched in 2023, the dubai economic" | 0,521 390×196 | 0,521 390×196 | 0 | 0 | 0 | 0 | ✓ |
+| link "find out more" | 0,768 99×19 | 0,768 99×19 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of ld-platinum-cards (required) .carousel__item_HxkZF=.ld-plat-card: origin 170,4884 334×321 vs served 170,4884 334×321 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 334×185 | 0,0 334×185 | 0 | 0 | 0 | 0 | ✓ |
+| image "emirates platinum programme" | 0,0 334×185 | 0,0 334×185 | 0 | 0 | 0 | 0 | ✓ |
+| heading "automotive" | 24,209 286×28 | 24,209 286×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "car servicing, tyres & batteries, ne" | 24,247 286×50 | 24,247 286×50 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of ld-platinum-cards (required) .carousel__item_HxkZF=.ld-plat-card: origin 524,4884 334×321 vs served 524,4884 334×321 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 334×185 | 0,0 334×185 | 0 | 0 | 0 | 0 | ✓ |
+| image "emirates platinum programme" | 0,0 334×185 | 0,0 334×185 | 0 | 0 | 0 | 0 | ✓ |
+| heading "education & learning" | 24,209 286×28 | 24,209 286×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "choose from nurseries, schools, univ" | 24,247 286×50 | 24,247 286×50 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of ld-platinum-cards (required) .carousel__item_HxkZF=.ld-plat-card: origin 879,4884 334×321 vs served 878,4884 334×321 → Δx -1 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 334×185 | 0,0 334×185 | 0 | 0 | 0 | 0 | ✓ |
+| image "emirates platinum programme" | 0,0 334×185 | 0,0 334×185 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fashion" | 24,209 286×28 | 24,209 286×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "get discounts on jewellery, clothing" | 24,247 286×50 | 24,247 286×50 | 0 | 0 | 0 | 0 | ✓ |
+Units: 11 compared; elements within 30, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/living-in-dubai-1440/units-iter3.json

@@ -1,0 +1,1475 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/working-with-us-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/working-with-us-360/live-snapshot.json (frozen 2026-12-22T15:02:50.345Z) — no live navigation; proto-full.png = stardust/replica/gates/working-with-us-360/baseline.png
+
+build red flags (advisory): 
+  • SURFACE/GROUND MISMATCH: heading "Discover Emirates Group Brands" is rgb(255, 255, 255) in build vs rgb(68, 68, 68) in source (luminance 255 vs 68). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • HEADING FACE: <h2> "Discover Emirates Group Brands" is 40px Open Sans Light in build vs 24px Open Sans Light in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5118,
+  "textLen": 3925,
+  "images": [
+   {
+    "src": "masthead_568x378px_burj-girl_desktop.jpg",
+    "natural": "568x378",
+    "rendered": "360x240",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "masthead_269x179_emiratesplayers.jpg",
+    "natural": "269x179",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bottom-2.png",
+    "natural": "538x358",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "masthead_226x378_emiratescrew.jpg",
+    "natural": "226x378",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "01-686x1036.jpg",
+    "natural": "686x1036",
+    "rendered": "330x498",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-safety.svg",
+    "natural": "47x47",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-inclusivity.svg",
+    "natural": "48x48",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-financial.svg",
+    "natural": "44x44",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-people.svg",
+    "natural": "40x40",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-environment.svg",
+    "natural": "39x39",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-excellence.svg",
+    "natural": "48x48",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "benefits-mobile.jpg",
+    "natural": "94x161",
+    "rendered": "330x509",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "45x45",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-1.jpg",
+    "natural": "600x600",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-4.jpg",
+    "natural": "600x600",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-5.jpg",
+    "natural": "600x600",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-3.jpg",
+    "natural": "0x0",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "trax-4436-2.jpg",
+    "natural": "0x0",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "the-emirates-airline-foundation-mobile.jpg",
+    "natural": "280x158",
+    "rendered": "268x160",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "dnata4good-mobile.jpg",
+    "natural": "280x158",
+    "rendered": "268x160",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates.png",
+    "natural": "400x469",
+    "rendered": "180x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dnata.png",
+    "natural": "422x319",
+    "rendered": "180x136",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "eksc_logo.png",
+    "natural": "1229x1125",
+    "rendered": "180x165",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marhaba.png",
+    "natural": "156x107",
+    "rendered": "180x123",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "180x180",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "180x180",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "180x180",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "1x1",
+    "rendered": "180x180",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-logo-badge.png",
+    "natural": "90x60",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=4fa594a3-9c1b-4d91-aaae-65fa98a7e66b&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=29&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=4fa594a3-9c1b-4d91-aaae-65fa98a7e66b&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=29&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=20f342eb-4679-4a55-96ab-bf9cc6be3d34&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=33&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=20f342eb-4679-4a55-96ab-bf9cc6be3d34&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=33&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=068c8a3b-62ea-4625-8df7-9d2cacb48d3c&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=9&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=068c8a3b-62ea-4625-8df7-9d2cacb48d3c&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=9&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=7aa9cdbf-73fd-4031-80ec-0f40f21c9ff8&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=10008&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=7aa9cdbf-73fd-4031-80ec-0f40f21c9ff8&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=10008&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=d4e40a34-056b-45c9-a011-a9fe8eba546c&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=10011&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=d4e40a34-056b-45c9-a011-a9fe8eba546c&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=10011&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=5ab1d457-679f-4ac7-8f68-5220d917d330&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=10012&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=5ab1d457-679f-4ac7-8f68-5220d917d330&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=433a5976-60dc-47a0-b246-59d3d0b0ec50&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fworking-with-us%2F&tw_engaged_ms=10012&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Working with us",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Message from our chairman",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our key employee focus areas.",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Safety & wellbeing",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Diversity & belonging",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reward & recognition",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Community responsibility",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Environment",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Development & career",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Employee benefits",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Employee benefits",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cash Benefits",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Medical Insurance",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Concessional Travel",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates Platinum Card",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "dnata Travel Discounts",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Annual Leave",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "End Of Service Benefits",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our culture\n                    ",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A warm welcome everywhere you go",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Connecting people and places",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Making diversity our strength",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Working seamlessly together",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "120,000 strong and still growing",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our initiatives",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Discover Emirates Group Brands",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Discover Emirates Group Brands",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "dnata",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates SkyCargo",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "marhaba",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates Flight Training Academy",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "dnata Travel",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates Aviation University",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arabian Adventures",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "We speak your language",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "You’ll see more of the w",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "We’re all about travel",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "We’re a melting pot of s",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "We’re always looking for",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "Always Active",
+    "color": "rgb(215, 25, 33)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "As an organisation dedicated",
+    "left": -242
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "text-16",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "open-sans-light",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "container",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "slick-track",
+    "width": 990,
+    "left": -582
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "col-md-5",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "description",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "description",
+    "width": 274,
+    "left": 377
+   },
+   {
+    "sel": "description",
+    "width": 274,
+    "left": 711
+   },
+   {
+    "sel": "description",
+    "width": 274,
+    "left": 1045
+   },
+   {
+    "sel": "description",
+    "width": 274,
+    "left": 1379
+   },
+   {
+    "sel": "carousel__item_HxkZF",
+    "width": 300,
+    "left": -258
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5118,
+  "textLen": 3925,
+  "images": [
+   {
+    "src": "masthead_568x378px_burj-girl_desktop.jpg",
+    "natural": "568x378",
+    "rendered": "360x240",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "masthead_269x179_emiratesplayers.jpg",
+    "natural": "269x179",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bottom-2.png",
+    "natural": "538x358",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "masthead_226x378_emiratescrew.jpg",
+    "natural": "226x378",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "01-686x1036.jpg",
+    "natural": "686x1036",
+    "rendered": "330x498",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-safety.svg",
+    "natural": "47x47",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-inclusivity.svg",
+    "natural": "48x48",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-financial.svg",
+    "natural": "44x44",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-people.svg",
+    "natural": "40x40",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-environment.svg",
+    "natural": "39x39",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ourcorevalues-excellence.svg",
+    "natural": "48x48",
+    "rendered": "38x38",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "employeebenefits-362x204_cash-benefits.jpg",
+    "natural": "362x204",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "employeebenefits-362x204_medical-insurance.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "employeebenefits-362x204_concessional-travel.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "employeebenefits-362x204_ek-platinum-card.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "employeebenefits-362x204_dnata-travel-discounts.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "employeebenefits-362x204_annual-leave.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "employeebenefits-362x204_end-of-service-benefits.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "benefits-mobile.jpg",
+    "natural": "94x161",
+    "rendered": "330x509",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "45x45",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-1.jpg",
+    "natural": "600x600",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-4.jpg",
+    "natural": "600x600",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-5.jpg",
+    "natural": "600x600",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-3.jpg",
+    "natural": "600x600",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-2.jpg",
+    "natural": "600x600",
+    "rendered": "318x318",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "the-emirates-airline-foundation-mobile.jpg",
+    "natural": "280x158",
+    "rendered": "268x160",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "dnata4good-mobile.jpg",
+    "natural": "280x158",
+    "rendered": "268x160",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "1400x395_20241_discover-group-brands.jpg",
+    "natural": "1400x395",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1400x395_20241_discover-group-brands.jpg",
+    "natural": "1400x395",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates.png",
+    "natural": "400x469",
+    "rendered": "180x211",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dnata.png",
+    "natural": "422x319",
+    "rendered": "180x136",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "eksc_logo.png",
+    "natural": "1229x1125",
+    "rendered": "180x165",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marhaba.png",
+    "natural": "156x107",
+    "rendered": "180x123",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-flight-training-academy1.png",
+    "natural": "0x0",
+    "rendered": "180x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dnata-travel.png",
+    "natural": "0x0",
+    "rendered": "180x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-aviation.png",
+    "natural": "0x0",
+    "rendered": "180x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "b2c_en-blue.png",
+    "natural": "0x0",
+    "rendered": "180x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Working with us",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Message from our chairman",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our key employee focus areas.",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Safety & wellbeing",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Diversity & belonging",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reward & recognition",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Community responsibility",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Environment",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Development & career",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "16px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Employee benefits",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Employee benefits",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cash Benefits",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Medical Insurance",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Concessional Travel",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates Platinum Card",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "dnata Travel Discounts",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Annual Leave",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "End Of Service Benefits",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "14px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our culture and diversity",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A warm welcome everywhere you go",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Connecting people and places",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Making diversity our strength",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Working seamlessly together",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "120,000 strong and still growing",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our initiatives",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Discover Emirates Group Brands",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Discover Emirates Group Brands",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "dnata",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates SkyCargo",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "marhaba",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates Flight Training Academy",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "dnata Travel",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Emirates Aviation University",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Arabian Adventures",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "We speak your language",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "You’ll see more of the w",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "We’re all about travel",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "We’re a melting pot of s",
+    "color": "rgb(68, 68, 68)"
+   },
+   {
+    "text": "We’re always looking for",
+    "color": "rgb(68, 68, 68)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "wwu-mast__text",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "light",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "container",
+    "width": 324,
+    "left": 18
+   },
+   {
+    "sel": "wwu-tiles",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "wwu-gallery__left",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "wwu-slide__desc",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "wwu-slide__desc",
+    "width": 274,
+    "left": 377
+   },
+   {
+    "sel": "wwu-slide__desc",
+    "width": 274,
+    "left": 711
+   },
+   {
+    "sel": "wwu-slide__desc",
+    "width": 274,
+    "left": 1045
+   },
+   {
+    "sel": "wwu-slide__desc",
+    "width": 274,
+    "left": 1379
+   },
+   {
+    "sel": "wwu-card",
+    "width": 300,
+    "left": 15
+   }
+  ]
+ }
+}

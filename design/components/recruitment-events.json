@@ -1,0 +1,130 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "recruitment-events",
+  "title": "Recruitment events",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".recruitment-events-title",
+      "description": "authored h2, 28/39 (24/26 below 992px)"
+    },
+    {
+      "part": "intro",
+      "selector": ".recruitment-events-text",
+      "description": "authored light 16px paragraphs"
+    },
+    {
+      "part": "more",
+      "selector": ".recruitment-events-more a",
+      "description": "authored #link opening the dialog, chevron glyph"
+    },
+    {
+      "part": "banner",
+      "selector": ".recruitment-events-banner",
+      "description": "full-bleed cover image 397px (103px below 768px)"
+    },
+    {
+      "part": "filter",
+      "selector": ".recruitment-events-select",
+      "description": "518x67 r8 white field over the banner edge; native select"
+    },
+    {
+      "part": "group",
+      "selector": ".recruitment-events-group",
+      "description": "label (green open day / blue invite only), message, Apply CTA"
+    },
+    {
+      "part": "card",
+      "selector": ".recruitment-events-slide",
+      "description": "white r8 event card: location, date | time, type pill, details"
+    },
+    {
+      "part": "dialog",
+      "selector": ".recruitment-events-modal",
+      "description": "blurred backdrop + 962px r8 box (bottom sheet below 992px)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "intro",
+      "type": "text"
+    },
+    {
+      "name": "dialog",
+      "type": "richtext"
+    },
+    {
+      "name": "banner",
+      "type": "image"
+    },
+    {
+      "name": "locations",
+      "type": "list",
+      "of": [
+        {
+          "name": "region",
+          "type": "text"
+        },
+        {
+          "name": "countries",
+          "type": "list",
+          "of": [
+            {
+              "name": "country",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "groups",
+      "type": "list",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        },
+        {
+          "name": "message",
+          "type": "text"
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        },
+        {
+          "name": "events",
+          "type": "list",
+          "of": [
+            {
+              "name": "location",
+              "type": "text"
+            },
+            {
+              "name": "date",
+              "type": "text"
+            },
+            {
+              "name": "time",
+              "type": "text"
+            },
+            {
+              "name": "details",
+              "type": "richtext"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

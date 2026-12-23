@@ -1,0 +1,360 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/working-with-us/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/working-with-us/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6971,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 3815,
+  "pct": 0.04,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/working-with-us/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.2
+    },
+    {
+      "y0": 6500,
+      "y1": 6971,
+      "pct": 0.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.03,
+    "differingPixels": 3255,
+    "compared": {
+      "width": 1440,
+      "height": 6972,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6414,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6789,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 2,
+    "insertedRows": 1,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 6500,
+        "y1": 6971,
+        "pct": 0.2,
+        "unaligned": 0.3
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-1440/working-with-us/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8793/working-with-us-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8793/working-with-us-proposed.html",
+      "source": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "c052c413db8773f2",
+      "options": "8c831c41e5234bf5",
+      "reference": "6ba329df706b62a9",
+      "archetype": "cadfa8c9c3340bb4",
+      "captures": "ec1b7cb35cf98afe",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "9ee3c8bc4e7763e1",
+      "page content": "8ccc08fe9e5fdadd"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 8,
+          "offPage": 18,
+          "textNodes": 106,
+          "controls": 56,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "p",
+            "path": "article.wwu-brand > figure > figcaption > p",
+            "text": "emirates is one of the world’s fastest growing airlines. bas",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-tabs.light",
+            "path": "section#employee_benefits_home > div.container > div.wwu-tabs.light > a.wwu-tab",
+            "text": "end of service benefits",
+            "cutMin": 77,
+            "cutMax": 77
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-tabs.light",
+            "path": "section#employee_benefits_home > div.container > div.wwu-tabs.light > a.wwu-tab",
+            "text": "end of service benefits",
+            "cutMin": 61,
+            "cutMax": 61
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-gallery__viewport",
+            "path": "div.wwu-gallery__track > div.wwu-slide > figcaption > div.wwu-slide__pre",
+            "text": "you’ll see more of the world with us",
+            "cutMin": 147,
+            "cutMax": 147
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-gallery__viewport",
+            "path": "div.wwu-gallery__track > div.wwu-slide > figcaption > h3",
+            "text": "connecting people and places",
+            "cutMin": 55,
+            "cutMax": 55
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-gallery__viewport",
+            "path": "div.wwu-slide > figcaption > div.wwu-slide__desc.light > span",
+            "text": "emirates is the world’s largest international airline, flyin",
+            "cutMin": 143,
+            "cutMax": 143
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-brands__viewport",
+            "path": "div.wwu-brands__track > article.wwu-brand > figure > a.wwu-brand__link",
+            "text": "emirates flight training academy",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "figcaption",
+            "path": "article.wwu-brand > figure > figcaption > h3",
+            "text": "emirates flight training academy",
+            "cutMin": 60,
+            "cutMax": 60
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p",
+            "path": "article.wwu-brand > figure > figcaption > p",
+            "text": "the new world class facility providing ab initio flight trai",
+            "cutMin": 39,
+            "cutMax": 39
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 22,
+          "within": 53,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T16:26:15.281Z"
+  }
+}

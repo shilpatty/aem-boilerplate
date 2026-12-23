@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "emirates-light",
+        "createdAt": "2026-12-22T16:39:09.092Z",
+        "reason": "captured source brand face (register R-01), used by per-page modules"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "emirates-bold",
+        "createdAt": "2026-12-22T16:39:09.102Z",
+        "reason": "captured source brand face (register R-01), used by per-page modules"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "open-sans-fallback",
+        "createdAt": "2026-12-22T16:39:47.908Z",
+        "reason": "metric fallback / icon font for captured brand faces"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "open-sans-light-fallback",
+        "createdAt": "2026-12-22T16:39:47.919Z",
+        "reason": "metric fallback / icon font for captured brand faces"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "iconography",
+        "createdAt": "2026-12-22T16:39:47.931Z",
+        "reason": "metric fallback / icon font for captured brand faces"
+      },
+      {
+        "rule": "overused-font",
+        "value": "Open Sans",
+        "createdAt": "2026-12-22T17:26:34.380Z",
+        "reason": "captured source body face; same-design replica keeps it (no register entry permits a font change)"
+      }
+    ]
+  }
+}

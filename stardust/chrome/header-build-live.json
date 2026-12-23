@@ -1,0 +1,641 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--e64d9d43--aemcoder.aem.live/",
+ "at": "2026-12-22T20:57:15.616Z",
+ "shots": "stardust/.work/chrome/header-build-live",
+ "widths": {
+  "390": {
+   "root": "body>header>div>div",
+   "controls": [
+    {
+     "name": "Emirates Group Careers",
+     "key": "emirates group careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>nav>div:nth-of-type(1)>p>a",
+     "href": "https://main--e64d9d43--aemcoder.aem.live/",
+     "expanded": null,
+     "rect": [
+      15,
+      16,
+      79,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Menu",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>header>div>div>div>nav>button",
+     "expanded": "false",
+     "rect": [
+      345,
+      18,
+      30,
+      26
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Working with us",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/working-with-us/"
+         },
+         {
+          "text": "Living in Dubai",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/living-in-dubai/"
+         },
+         {
+          "text": "Careers",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/#"
+         },
+         {
+          "text": "UAE Nationals",
+          "href": "https://www.emiratesgroupcareers.com/uae-nationals/"
+         },
+         {
+          "text": "Login",
+          "href": "https://emiratesjobs.avature.net/careersmarketplace/Login"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Careers"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         70,
+         390,
+         774
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span"
+        }
+       ],
+       "shot": "390-001-Menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Working with us",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/working-with-us/"
+         },
+         {
+          "text": "Living in Dubai",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/living-in-dubai/"
+         },
+         {
+          "text": "Careers",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/#"
+         },
+         {
+          "text": "UAE Nationals",
+          "href": "https://www.emiratesgroupcareers.com/uae-nationals/"
+         },
+         {
+          "text": "Login",
+          "href": "https://emiratesjobs.avature.net/careersmarketplace/Login"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Careers"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         70,
+         390,
+         774
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span"
+        }
+       ],
+       "shot": "390-002-Menu-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Careers",
+       "key": "careers",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-wrapper>div:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+       "expanded": "false",
+       "rect": [
+        24,
+        172,
+        342,
+        31
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Airline & Airport Operations",
+            "href": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations/"
+           },
+           {
+            "text": "Cabin Crew",
+            "href": "https://main--e64d9d43--aemcoder.aem.live/cabin-crew/"
+           },
+           {
+            "text": "Commercial",
+            "href": "https://www.emiratesgroupcareers.com/commercial/"
+           },
+           {
+            "text": "Corporate",
+            "href": "https://www.emiratesgroupcareers.com/corporate/"
+           },
+           {
+            "text": "Customer Services",
+            "href": "https://www.emiratesgroupcareers.com/customer-services/"
+           },
+           {
+            "text": "Engineering",
+            "href": "https://www.emiratesgroupcareers.com/engineering/"
+           },
+           {
+            "text": "Information Technology",
+            "href": "https://www.emiratesgroupcareers.com/information-technology/"
+           },
+           {
+            "text": "Pilots",
+            "href": "https://www.emiratesgroupcareers.com/pilots/"
+           },
+           {
+            "text": "All open positions",
+            "href": "https://www.emiratesgroupcareers.com/search-and-apply/#all"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           24,
+           203,
+           342,
+           358
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "390-003-Careers-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Airline & Airport Operations",
+            "href": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations/"
+           },
+           {
+            "text": "Cabin Crew",
+            "href": "https://main--e64d9d43--aemcoder.aem.live/cabin-crew/"
+           },
+           {
+            "text": "Commercial",
+            "href": "https://www.emiratesgroupcareers.com/commercial/"
+           },
+           {
+            "text": "Corporate",
+            "href": "https://www.emiratesgroupcareers.com/corporate/"
+           },
+           {
+            "text": "Customer Services",
+            "href": "https://www.emiratesgroupcareers.com/customer-services/"
+           },
+           {
+            "text": "Engineering",
+            "href": "https://www.emiratesgroupcareers.com/engineering/"
+           },
+           {
+            "text": "Information Technology",
+            "href": "https://www.emiratesgroupcareers.com/information-technology/"
+           },
+           {
+            "text": "Pilots",
+            "href": "https://www.emiratesgroupcareers.com/pilots/"
+           },
+           {
+            "text": "All open positions",
+            "href": "https://www.emiratesgroupcareers.com/search-and-apply/#all"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           24,
+           203,
+           342,
+           358
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "390-004-Careers-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": true
+       },
+       "children": []
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "absolute",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1072,
+     "height": 72,
+     "position": "absolute",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 72,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "absolute",
+     "inView": true
+    }
+   ],
+   "states": 4,
+   "truncated": null,
+   "loads": 1,
+   "requests": 59,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header>div>div",
+   "controls": [
+    {
+     "name": "Emirates Group Careers",
+     "key": "emirates group careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>nav>div:nth-of-type(1)>p>a",
+     "href": "https://main--e64d9d43--aemcoder.aem.live/",
+     "expanded": null,
+     "rect": [
+      170,
+      31,
+      91,
+      46
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Working with us",
+     "key": "working with us",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-wrapper>div:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+     "href": "https://main--e64d9d43--aemcoder.aem.live/working-with-us/",
+     "expanded": null,
+     "rect": [
+      558,
+      42,
+      127,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Living in Dubai",
+     "key": "living in dubai",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-wrapper>div:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+     "href": "https://main--e64d9d43--aemcoder.aem.live/living-in-dubai/",
+     "expanded": null,
+     "rect": [
+      713,
+      42,
+      117,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#nav-wrapper>div:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+     "expanded": "false",
+     "rect": [
+      859,
+      42,
+      79,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Airline & Airport Operations",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations/"
+         },
+         {
+          "text": "Cabin Crew",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/cabin-crew/"
+         },
+         {
+          "text": "Commercial",
+          "href": "https://www.emiratesgroupcareers.com/commercial/"
+         },
+         {
+          "text": "Corporate",
+          "href": "https://www.emiratesgroupcareers.com/corporate/"
+         },
+         {
+          "text": "Customer Services",
+          "href": "https://www.emiratesgroupcareers.com/customer-services/"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://www.emiratesgroupcareers.com/engineering/"
+         },
+         {
+          "text": "Information Technology",
+          "href": "https://www.emiratesgroupcareers.com/information-technology/"
+         },
+         {
+          "text": "Pilots",
+          "href": "https://www.emiratesgroupcareers.com/pilots/"
+         },
+         {
+          "text": "All open positions",
+          "href": "https://www.emiratesgroupcareers.com/search-and-apply/#all"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         859,
+         78,
+         340,
+         383
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-Careers-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Airline & Airport Operations",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations/"
+         },
+         {
+          "text": "Cabin Crew",
+          "href": "https://main--e64d9d43--aemcoder.aem.live/cabin-crew/"
+         },
+         {
+          "text": "Commercial",
+          "href": "https://www.emiratesgroupcareers.com/commercial/"
+         },
+         {
+          "text": "Corporate",
+          "href": "https://www.emiratesgroupcareers.com/corporate/"
+         },
+         {
+          "text": "Customer Services",
+          "href": "https://www.emiratesgroupcareers.com/customer-services/"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://www.emiratesgroupcareers.com/engineering/"
+         },
+         {
+          "text": "Information Technology",
+          "href": "https://www.emiratesgroupcareers.com/information-technology/"
+         },
+         {
+          "text": "Pilots",
+          "href": "https://www.emiratesgroupcareers.com/pilots/"
+         },
+         {
+          "text": "All open positions",
+          "href": "https://www.emiratesgroupcareers.com/search-and-apply/#all"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         859,
+         78,
+         340,
+         383
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-Careers-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "UAE Nationals",
+     "key": "uae nationals",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-wrapper>div:nth-of-type(1)>ul>li:nth-of-type(4)>a",
+     "href": "https://www.emiratesgroupcareers.com/uae-nationals/",
+     "expanded": null,
+     "rect": [
+      966,
+      42,
+      112,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Login",
+     "key": "login",
+     "role": "link",
+     "kind": "account",
+     "sel": "#nav-wrapper>div:nth-of-type(2)>p>a",
+     "href": "https://emiratesjobs.avature.net/careersmarketplace/Login",
+     "expanded": null,
+     "rect": [
+      1120,
+      32,
+      150,
+      44
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 108,
+     "position": "absolute",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1108,
+     "height": 108,
+     "position": "absolute",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 108,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 108,
+     "position": "absolute",
+     "inView": true
+    }
+   ],
+   "states": 2,
+   "truncated": null,
+   "loads": 1,
+   "requests": 61,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

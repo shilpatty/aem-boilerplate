@@ -1,0 +1,145 @@
+/* criteria-split — lifted from stardust/prototypes/cabin-crew.css (.cc-look*);
+   source we-are-looking-for ivc row */
+
+.criteria-split-row {
+  display: grid;
+  grid-template-areas: "title" "media" "body";
+  margin: 0 -15px;
+}
+
+.criteria-split-title {
+  grid-area: title;
+  padding: 0 15px;
+}
+
+.criteria-split-title :is(h1, h2, h3) {
+  margin: 0;
+  font-size: 24px;
+  line-height: 26px;
+  color: var(--primary-444);
+}
+
+.criteria-split-media {
+  grid-area: media;
+  margin-top: 16px;
+}
+
+.criteria-split-media :is(p, picture) {
+  margin: 0;
+}
+
+.criteria-split-media img {
+  width: 100%;
+  height: 173px;
+  max-height: 350px;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.criteria-split-media .media-desktop {
+  display: none;
+}
+
+.criteria-split-body {
+  grid-area: body;
+  margin-top: 17px;
+  padding: 0 15px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 16px;
+  color: var(--primary-222);
+}
+
+.criteria-split-body p {
+  margin: 0 0 16px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.88;
+}
+
+.criteria-split-body ul {
+  margin: 0 0 31px 15px;
+  list-style: disc;
+}
+
+.criteria-split-body li {
+  letter-spacing: 0.5px;
+  line-height: 1.88;
+}
+
+.criteria-split-body li::marker {
+  content: "\2022";
+  font-size: 20px;
+  color: #000;
+  letter-spacing: 5px;
+  line-height: 1.88;
+}
+
+@media (width >= 468px) {
+  .criteria-split-media img {
+    height: auto;
+  }
+}
+
+@media (width >= 768px) {
+  .criteria-split-media img {
+    max-height: 450px;
+  }
+}
+
+@media (width >= 992px) {
+  .criteria-split-row {
+    grid-template:
+      ". media" 1fr
+      "title media" auto
+      "body media" auto
+      ". media" 1fr / minmax(0, 1fr) 400px;
+    column-gap: 134px;
+    margin: 0;
+  }
+
+  .criteria-split-title {
+    padding: 0;
+  }
+
+  .criteria-split-title :is(h1, h2, h3) {
+    margin: 0 0 35px;
+    font-size: 28px;
+    line-height: 39px;
+  }
+
+  .criteria-split-media {
+    margin-top: 0;
+  }
+
+  .criteria-split-media img {
+    height: auto;
+    max-height: none;
+    border-radius: 8px;
+    object-fit: initial;
+  }
+
+  .criteria-split-media .media-desktop {
+    display: block;
+  }
+
+  .criteria-split-media .media-mobile {
+    display: none;
+  }
+
+  .criteria-split-body {
+    margin-top: 0;
+    padding: 0;
+    font-size: inherit;
+    color: var(--primary-444);
+  }
+
+  .criteria-split-body p {
+    margin: 0;
+  }
+
+  .criteria-split-body ul {
+    margin: 0 0 35px 24px;
+  }
+}

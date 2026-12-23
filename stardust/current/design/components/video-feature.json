@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "video-feature",
+  "title": "Video feature",
+  "properties": [
+    {
+      "name": "poster",
+      "type": "image"
+    },
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "video",
+      "type": "link"
+    }
+  ]
+}

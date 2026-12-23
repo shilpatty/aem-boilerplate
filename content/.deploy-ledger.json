@@ -1,0 +1,65 @@
+{
+  "/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-22T20:55:36.007Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/airline-airport-operations/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-22T20:55:36.006Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/cabin-crew/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-22T20:55:36.007Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-22T20:55:36.007Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/living-in-dubai/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-22T20:55:42.206Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-22T20:55:44.309Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/working-with-us/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-22T20:55:45.760Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

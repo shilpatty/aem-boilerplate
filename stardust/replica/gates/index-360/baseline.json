@@ -1,0 +1,83 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-22T14:20:55.605Z",
+  "url": "https://www.emiratesgroupcareers.com/",
+  "width": 360,
+  "vh": 900,
+  "height": 5539,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 26,
+    "intervals": 11,
+    "chains": 15,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      3500,
+      5000,
+      30000,
+      180000,
+      1800000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5539,
+    "pct": 0.11,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5539,
+    5539
+  ],
+  "noiseFloor": 0.06,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3452,
+      "h": 76,
+      "pct": 12.1
+    }
+  ],
+  "variableShare": 1.37,
+  "maskArg": "3452:76",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-22T14:21:33.598Z",
+  "flags": {
+    "consent": "#onetrust-accept-btn-handler",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-22T14:20:30.968Z",
+    "contentHash": "sha256:609e99965c66a4e2f3cee460ec226533dfe4ef5ee9fbf27872c42b4d7a33789e"
+  }
+}

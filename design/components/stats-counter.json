@@ -1,0 +1,66 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "stats-counter",
+  "title": "Stats counter",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "lead",
+      "selector": ".stats-counter-lead",
+      "description": "lead line 18/26 (24/28 from 992px); italic part muted light"
+    },
+    {
+      "part": "grid",
+      "selector": ".stats-counter-grid",
+      "description": "figures stacked; 3 columns, 88px gap from 992px"
+    },
+    {
+      "part": "count",
+      "selector": ".stats-counter-count",
+      "description": "figure 32px (48px) light; first two digits roll as an odometer on first view (5s ease-in-out)"
+    },
+    {
+      "part": "divider",
+      "selector": ".stats-counter-divider",
+      "description": "hairline rule"
+    },
+    {
+      "part": "label",
+      "selector": ".stats-counter-label",
+      "description": "10px bold tracked caps label"
+    },
+    {
+      "part": "text",
+      "selector": ".stats-counter-text",
+      "description": "14px light description"
+    }
+  ],
+  "properties": [
+    {
+      "name": "lead",
+      "type": "text"
+    },
+    {
+      "name": "figures",
+      "type": "list",
+      "of": [
+        {
+          "name": "value",
+          "type": "text"
+        },
+        {
+          "name": "label",
+          "type": "text"
+        },
+        {
+          "name": "description",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

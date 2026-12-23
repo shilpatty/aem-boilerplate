@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-22T20:16:53.085Z",
+  "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+  "width": 2560,
+  "vh": 900,
+  "height": 6299,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 28,
+    "intervals": 10,
+    "chains": 18,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      3500,
+      5000,
+      30000,
+      180000,
+      1800000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6299,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6299,
+    6299
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-22T20:17:44.851Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-22T20:16:45.321Z",
+    "contentHash": "sha256:03ff2ce93fad322a9fbf0f91300ced26b464b6124a8818664342f61247440ddb"
+  }
+}

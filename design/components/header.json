@@ -1,0 +1,90 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".header .site-header",
+      "description": "absolute 72/108px bar; .sticky = fixed on scroll-up, .out = slid away"
+    },
+    {
+      "part": "logo",
+      "selector": ".header .logo a",
+      "description": "authored home link; code-owned /icons/egc-logo.svg mark, link text visually hidden"
+    },
+    {
+      "part": "menu",
+      "selector": ".header .nav-menu ul",
+      "description": "authored top-level link list"
+    },
+    {
+      "part": "menu-link",
+      "selector": ".header .nav-menu li a",
+      "repeats": true
+    },
+    {
+      "part": "menu-trigger",
+      "selector": ".header .menu-trigger",
+      "description": "label of a list item with a nested list; click/Enter/Space toggles its panel"
+    },
+    {
+      "part": "panel",
+      "selector": ".header .sub-menu",
+      "description": "Careers panel; last item carries the divider"
+    },
+    {
+      "part": "tools",
+      "selector": ".header .nav-tools a",
+      "description": "Login outline button; full width in the mobile panel"
+    },
+    {
+      "part": "burger",
+      "selector": ".header .collapse-button",
+      "description": "below 992px, opens .nav-wrapper"
+    }
+  ],
+  "properties": [
+    {
+      "name": "home-link",
+      "type": "link",
+      "required": true,
+      "part": "logo",
+      "description": "/nav section 1: one paragraph link to /"
+    },
+    {
+      "name": "menu",
+      "type": "list",
+      "required": true,
+      "part": "menu",
+      "description": "/nav section 2: list of links; an item with a nested list becomes a panel trigger",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        },
+        {
+          "name": "children",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "login",
+      "type": "link",
+      "part": "tools",
+      "description": "/nav section 3: the Login link"
+    }
+  ]
+}

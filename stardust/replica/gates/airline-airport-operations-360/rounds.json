@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-22T15:26:29.700Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-22T15:28:31.256Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-22T15:33:46.177Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3: pixel 0.45% (|dh| 0), content-diff 0 red / 0 nothing-lost, clipped 0, overflow ok, units PASS (units-final.json, family re-declared visible-both-widths), header crop 0.00% / footer 0.00%, cap-probe PASS; the only failing probe is chrome-parity vs the frozen live snapshot (header scrolled away: live scripts.js .out state) — at-rest chrome-parity clean except aria-label Menu (gates/airline-airport-operations-chrome-rest/chrome-parity-360.json). Same accepted asymmetry as index / living-in-dubai.",
+          "at": "2026-12-22T15:34:45.069Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-22T17-15-27-246Z",
+          "at": "2026-12-22T17:16:39.754Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-22T17-20-45-318Z",
+          "at": "2026-12-22T17:21:56.576Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T18-16-10-044Z",
+          "at": "2026-12-22T18:17:20.673Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T18-43-42-296Z",
+          "at": "2026-12-22T18:44:54.597Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T20-01-42-517Z",
+          "at": "2026-12-22T20:03:34.197Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T20-22-59-041Z",
+          "at": "2026-12-22T20:24:51.325Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T20-49-27-290Z",
+          "at": "2026-12-22T20:50:46.134Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-22T21-01-24-220Z",
+          "at": "2026-12-22T21:02:24.663Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

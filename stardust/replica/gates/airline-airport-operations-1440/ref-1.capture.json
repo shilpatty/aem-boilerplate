@@ -1,0 +1,39 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+  "width": 1440,
+  "vh": 900,
+  "height": 3508,
+  "chunks": 4,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 17,
+    "intervals": 9,
+    "chains": 8,
+    "delays": [
+      2000,
+      2500,
+      3500,
+      5000,
+      30000,
+      180000,
+      1800000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/airline-airport-operations-1440/ref-1.snapshot.json",
+    "capturedAt": "2026-12-22T15:21:31.947Z",
+    "contentHash": "sha256:40d4e1af409564ece65011b0ec6a173f4f3324d4b75f948f2c9937dfd3782818"
+  },
+  "at": "2026-12-22T15:21:36.003Z"
+}

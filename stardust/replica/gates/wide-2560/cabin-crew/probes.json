@@ -1,0 +1,132 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-22T20:27:47.728Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/wide-2560/cabin-crew/live-snapshot.json",
+  "capturedAt": "2026-12-22T20:13:33.438Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 18,
+   "offPage": 6,
+   "textNodes": 718,
+   "controls": 144,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 7,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figure > figcaption > div.card-carousel-meta > p",
+    "text": "2 days",
+    "cutMin": 0,
+    "cutMax": 245
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figure > figcaption > div.card-carousel-eyebrow > p",
+    "text": "step 4",
+    "cutMin": 48,
+    "cutMax": 268
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figcaption > div.card-carousel-meta > p > em",
+    "text": "duration:",
+    "cutMin": 0,
+    "cutMax": 21
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figure > figcaption > div.card-carousel-title > h3#security-training",
+    "text": "security training",
+    "cutMin": 167,
+    "cutMax": 167
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figcaption > div.card-carousel-meta > p > em",
+    "text": "duration:",
+    "cutMin": 42,
+    "cutMax": 42
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figure > figcaption > div.card-carousel-title > h3#emirates-hospitality-experience",
+    "text": "emirates hospitality experience",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figure > figcaption > div.card-carousel-title > h3#uniform-learning-experience",
+    "text": "uniform learning experience",
+    "cutMin": 155,
+    "cutMax": 155
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figure > figcaption > div.card-carousel-title > h3#cabin-supervisor",
+    "text": "cabin supervisor",
+    "cutMin": 16,
+    "cutMax": 16
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.card-carousel-viewport",
+    "path": "figure > figcaption > div.card-carousel-title > h3#purser",
+    "text": "purser",
+    "cutMin": 0,
+    "cutMax": 0
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 28,
+   "within": 117,
+   "off": 4,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 4
+  },
+  "required": true,
+  "errors": []
+ }
+}

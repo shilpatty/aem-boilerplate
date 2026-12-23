@@ -1,0 +1,191 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-22T16:34:33.238Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-22T16:34:33.238Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "airline-airport-operations",
+    "cabin-crew",
+    "index",
+    "living-in-dubai",
+    "working-with-us"
+  ],
+  "steps": [
+    {
+      "slug": "airline-airport-operations",
+      "path": "/airline-airport-operations",
+      "templateId": "airline-airport-operations",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "joinus-cta-band",
+          "edsBlockName": "joinus-cta-band"
+        },
+        {
+          "id": "video-feature",
+          "edsBlockName": "video-feature"
+        },
+        {
+          "id": "faq-accordion",
+          "edsBlockName": "faq-accordion"
+        },
+        {
+          "id": "career-header",
+          "edsBlockName": "career-header"
+        },
+        {
+          "id": "secondary-nav",
+          "edsBlockName": "secondary-nav"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "cabin-crew",
+      "path": "/cabin-crew",
+      "templateId": "cabin-crew",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "card-carousel",
+          "edsBlockName": "card-carousel"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "joinus-cta-band",
+          "edsBlockName": "joinus-cta-band",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "video-feature",
+          "edsBlockName": "video-feature",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "faq-accordion",
+          "edsBlockName": "faq-accordion",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "career-header",
+          "edsBlockName": "career-header",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "secondary-nav",
+          "edsBlockName": "secondary-nav",
+          "convertedBy": "airline-airport-operations"
+        }
+      ]
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "intro-hero",
+          "edsBlockName": "intro-hero"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "joinus-cta-band",
+          "edsBlockName": "joinus-cta-band",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "faq-accordion",
+          "edsBlockName": "faq-accordion",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "card-carousel",
+          "edsBlockName": "card-carousel",
+          "convertedBy": "cabin-crew"
+        }
+      ]
+    },
+    {
+      "slug": "living-in-dubai",
+      "path": "/living-in-dubai",
+      "templateId": "living-in-dubai",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "gallery-carousel",
+          "edsBlockName": "gallery-carousel"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "joinus-cta-band",
+          "edsBlockName": "joinus-cta-band",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "video-feature",
+          "edsBlockName": "video-feature",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "card-carousel",
+          "edsBlockName": "card-carousel",
+          "convertedBy": "cabin-crew"
+        },
+        {
+          "id": "intro-hero",
+          "edsBlockName": "intro-hero",
+          "convertedBy": "index"
+        }
+      ]
+    },
+    {
+      "slug": "working-with-us",
+      "path": "/working-with-us",
+      "templateId": "working-with-us",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "joinus-cta-band",
+          "edsBlockName": "joinus-cta-band",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "video-feature",
+          "edsBlockName": "video-feature",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "faq-accordion",
+          "edsBlockName": "faq-accordion",
+          "convertedBy": "airline-airport-operations"
+        },
+        {
+          "id": "card-carousel",
+          "edsBlockName": "card-carousel",
+          "convertedBy": "cabin-crew"
+        },
+        {
+          "id": "gallery-carousel",
+          "edsBlockName": "gallery-carousel",
+          "convertedBy": "living-in-dubai"
+        }
+      ]
+    }
+  ]
+}

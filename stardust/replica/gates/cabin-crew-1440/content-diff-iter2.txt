@@ -1,0 +1,71 @@
+
+Content diff @ 1440px (profile "generic", roots: #main, header, footer)
+source side: the live snapshot stardust/replica/gates/cabin-crew-1440/live-snapshot.json (frozen 2026-12-22T15:59:01.096Z) — no live navigation
+root "#main"
+  source: 818 text nodes — 31 headings, 0 eyebrows, 98 CTAs, 689 body; 26 img
+  build: 818 text nodes — 31 headings, 0 eyebrows, 98 CTAs, 689 body; 26 img
+  editable texts (outermost h*/p/ul/ol): source 74 / build 52
+  attributes (placeholder/aria-label/title): source 1 / build 7; icons: source 84 / build 115
+  accepted (invisible, nothing lost): 75 SAME IMAGE — "0 0 12 15 / 1 shape(s) ↔ #cc-pin", "0 0 12 15 / 1 shape(s) ↔ #cc-pin", "0 0 12 15 / 1 shape(s) ↔ #cc-pin", "0 0 12 15 / 1 shape(s) ↔ #cc-pin" …
+root "header"
+  source: 15 text nodes — 0 headings, 0 eyebrows, 15 CTAs, 0 body; 0 img
+  build: 15 text nodes — 0 headings, 0 eyebrows, 15 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 1; icons: source 2 / build 2
+root "footer"
+  source: 22 text nodes — 0 headings, 0 eyebrows, 20 CTAs, 2 body; 0 img
+  build: 22 text nodes — 0 headings, 0 eyebrows, 20 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 7 / build 10; icons: source 8 / build 8
+
+Findings: 49 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 75 (owner 0, auto 75) · advisory 49
+  🟡 MISSING BODY [#main]: source body "Cabin Crew"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#main]: build body "FAQ" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [#main]: build has 52 outermost editable element(s) vs 74 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Close" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Play video: Welcome to Dubai, your new home" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [#main]: source icon-font glyph U+F148 (iconography, 0×0) at "cabin crew" is at "faq" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [#main]: source image data:image/gif… (1×1) at "female male" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main]: source image data:image/gif… (1×1) at "female male" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ICON [#main]: build inline svg no viewBox / 1 shape(s) (1×1) at "upcoming recruitment events we’re travel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 15×14) at "learn more about our recruitment day pro" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F1DC (iconography, 19×20) at "location all countries all countries afr" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 11×65) at "location all countries all countries afr" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F166 (iconography, 0×0) at "close" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F149 (iconography, 14×16) at "previous" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 14×16) at "next" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 11×11) at "starting salary & flying pay" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 11×11) at "concessional travel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 11×11) at "accommodation" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 11×11) at "transport" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 11×11) at "leave & leave travel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 11×11) at "medical and insurance" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F149 (iconography, 14×16) at "previous" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 14×16) at "next" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 15×16) at "what id should i bring if i don’t have a" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 15×16) at "can i attend my assessment day online?" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 15×16) at "what should i expect on the assessment d" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 15×16) at "can i reschedule if i can't attend an as" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 15×16) at "if i can’t attend an assessment day in m" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "if selected to join emirates as cabin cr" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "how do i get a uae visa if i’ve been sel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "do i need to move to dubai to work for e" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "do i have to live in cabin crew accommod" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "can i choose my flatmates?" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "if i’m married or have family in the uae" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "what are promotions based on?" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "is this a rewarding career path and why?" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "when do you get a roster? how many days " has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "will i be assigned a region once i start" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "can i study while flying?" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "how often & how soon can i go home?" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F148 (iconography, 0×0) at "am i allowed to wear a hijab?" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Careers" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="About" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Group" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

@@ -1,0 +1,224 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/airline-airport-operations/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/airline-airport-operations/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3508,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 10494,
+  "pct": 0.21,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/airline-airport-operations/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.3
+    },
+    {
+      "y0": 3500,
+      "y1": 3508,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.2,
+    "differingPixels": 9934,
+    "compared": {
+      "width": 1440,
+      "height": 3509,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2952,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 3327,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 2,
+    "insertedRows": 1,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 3500,
+        "y1": 3508,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-1440/airline-airport-operations/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8793/airline-airport-operations-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8793/airline-airport-operations-proposed.html",
+      "source": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "0c6e42759c3e6d65",
+      "options": "8c831c41e5234bf5",
+      "reference": "bdaa5b63c01a801c",
+      "archetype": "063c121e013ae8f3",
+      "captures": "780a58fdea7508c5",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "500f5a60ab895054",
+      "page content": "a775d38e0afded85"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 6,
+          "textNodes": 51,
+          "controls": 53,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ao-chips",
+            "path": "div.ao-roles__listing > div.ao-chips > div.ao-chips__track > button.ao-chip",
+            "text": "cargo & logistics",
+            "cutMin": 119,
+            "cutMax": 119
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ao-chips",
+            "path": "div.ao-roles__listing > div.ao-chips > div.ao-chips__track > button.ao-chip",
+            "text": "cargo & logistics",
+            "cutMin": 45,
+            "cutMax": 45
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 2,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T16:26:45.858Z"
+  }
+}

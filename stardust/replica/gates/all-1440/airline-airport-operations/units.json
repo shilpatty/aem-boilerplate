@@ -1,0 +1,162 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-22T20:59:12.959Z",
+  "tol": 4,
+  "n": 2,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+  "at": "2026-12-22T15:21:31.947Z",
+  "docH": 3508
+ },
+ "eds": {
+  "url": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations/",
+  "at": "2026-12-22T20:59:12.873Z",
+  "docH": 3508
+ },
+ "results": [
+  {
+   "sel": "#job-chapters .roles-text, #job-chapters-mobile .roles-image=.ao-chip, .ao-card, .role-explorer-chip, .role-explorer-card",
+   "family": null,
+   "required": true,
+   "originMatches": 14,
+   "edsMatches": 14,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide00"
+     },
+     "eds": {
+      "path": "div.role-explorer-chips > div.role-explorer-chips-track > div.role-explorer-chip.is-odd"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "group security",
+       "boxed": false,
+       "x": 32,
+       "y": 26,
+       "w": 146,
+       "h": 28,
+       "absY": 1068,
+       "hidden": false,
+       "fs": 20,
+       "lh": 28,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "static",
+       "key": "text:group security"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 184,
+       "y": 1042,
+       "w": 252,
+       "h": 80
+      },
+      "eds": {
+       "x": 184,
+       "y": 1042,
+       "w": 252,
+       "h": 80
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide01"
+     },
+     "eds": {
+      "path": "div.role-explorer-chips > div.role-explorer-chips-track > div.role-explorer-chip"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "ground handling services",
+       "boxed": false,
+       "x": 32,
+       "y": 26,
+       "w": 253,
+       "h": 28,
+       "absY": 1028,
+       "hidden": false,
+       "fs": 20,
+       "lh": 28,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "static",
+       "key": "text:ground handling services"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 468,
+       "y": 1002,
+       "w": 359,
+       "h": 80
+      },
+      "eds": {
+       "x": 468,
+       "y": 1002,
+       "w": 359,
+       "h": 80
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

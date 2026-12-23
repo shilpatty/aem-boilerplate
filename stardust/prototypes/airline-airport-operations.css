@@ -1,0 +1,138 @@
+/* airline-airport-operations — page modules. Values lifted from the source main.css (.discover-roles, .chapters,
+   .roles-text, .roles-image, .container-role-exploration, .selected-chapter, .modal-job, .video_comp__dlts, .full-faq ivc_*)
+   and measured with source-spec.mjs / measure.mjs. Loads after canon.css + career.css. */
+.icon-plus::before { content: "\f215"; }
+.icon-close::before { content: "\f154"; }
+
+/* ---------- Explore opportunities (discover-roles) ---------- */
+.ao-roles { width: 100%; overflow: hidden; }
+.ao-roles__bg { position: absolute; z-index: 0; left: 0; top: -24px; width: 100%; text-align: right; }
+.ao-roles__bg img { float: right; width: 1400px; height: 658px; max-width: none; object-fit: none; }
+.ao-roles__sub { max-width: 518px; margin: 6px 0 0; font-size: 14px; line-height: 1.57; letter-spacing: .5px; }
+.ao-roles__listing { position: relative; z-index: 4; padding: 50px 0 0; transition: all 1s ease; }
+.ao-roles.is-open .ao-roles__listing { opacity: 0; z-index: 0; }
+.ao-chips { overflow: hidden; padding: 1%; margin-bottom: 80px; text-align: center; }
+.ao-chips__track { display: flex; align-items: flex-start; margin-left: calc((100vw - var(--container)) / 2 + 15px); transition: transform .5s ease; }
+.ao-chip { flex: none; display: flex; width: max-content; margin: 0 32px 0 0; padding: 26px 24px 26px 32px; border: 0; border-radius: 50px;
+  background-color: #fff; box-shadow: 0 4px 20px 0 rgba(96, 96, 96, .2); font-family: var(--open-sans); font-weight: 300; font-size: 20px;
+  line-height: 28px; letter-spacing: .5px; color: var(--primary-444); text-align: center; cursor: pointer; transition: all 1s ease; }
+.ao-chip:nth-child(odd) { margin-top: 40px; }
+.ao-chip:hover { box-shadow: 0 4px 20px 0 rgba(96, 96, 96, .3); }
+.ao-chip.is-hidden-pill { visibility: hidden; }
+.ao-chip span, .ao-explore__pill span { display: flex; text-align: right; }
+.ao-chip .icon, .ao-explore__pill .icon { display: block; width: 50px; margin-top: 5px; font-size: 17px; line-height: 23px; color: #888; }
+.ao-chip:hover .icon { color: #d71920; }
+.ao-chips-controls { padding-bottom: 16px; }
+.ao-roles .carousel-progress { pointer-events: none; }
+.ao-roles .carousel-progress button { display: block; width: 100%; height: 5px; padding: 0; border: 0; background: transparent; }
+.ao-cards, .ao-cards-controls { display: none; }
+@media (max-width: 991px) {
+  .ao-roles__bg img { width: 428px; height: 322px; }
+  .ao-roles__sub { margin: 6px 0 30px; }
+  .ao-roles__listing { padding: 0; }
+  .ao-chips, .ao-chips-controls { display: none; }
+  .ao-cards { display: block; padding-left: 15px; }
+  .ao-cards-controls { display: flex; }
+  .ao-cards__track { display: flex; align-items: center; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .ao-cards__track::-webkit-scrollbar { display: none; }
+  .ao-card { position: relative; flex: none; display: flex; justify-content: space-between; align-items: center; margin: 0 16px 0 0; padding: 0;
+    border: none; border-radius: 10px; background-color: rgba(0, 0, 0, .4); scroll-snap-align: start; cursor: pointer; }
+  .ao-card::before { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 10px; background: rgba(0, 0, 0, .4); }
+  .ao-card img { width: 175px; height: 217px; border-radius: 10px; }
+  .ao-card span { position: absolute; z-index: 2; display: block; width: 100%; padding: 0 20px; font-family: var(--open-sans); font-weight: 400;
+    font-size: 16px; line-height: 1.38; letter-spacing: .5px; text-align: center; color: #fff; }
+}
+
+/* role exploration (container-role-exploration): desktop panel in place of the chips, mobile bottom sheet */
+.ao-explore { position: relative; }
+.ao-explore__pill { display: flex; width: max-content; margin: 0 32px 56px 0; padding: 26px 24px 26px 32px; border: 0; border-radius: 50px; background: #fff;
+  box-shadow: 0 4px 20px 0 rgba(96, 96, 96, .2); font-family: var(--open-sans); font-weight: 300; font-size: 20px; line-height: 28px; letter-spacing: .5px; color: var(--primary-444); }
+.ao-explore__pill .icon { line-height: 1; color: #d71920; }
+.ao-explore__row { display: flex; }
+.ao-explore__media { flex: 0 0 33.3333%; padding-right: 15px; }
+.ao-explore__media img { width: 282px; height: 430px; object-fit: cover; border-radius: 8px; }
+.ao-explore__body { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; }
+.ao-explore__close, .ao-explore__title, .ao-explore__name { display: none; }
+.ao-explore__title { font-family: var(--open-sans); font-weight: 300; font-size: 22px; }
+.ao-explore__summary p { max-width: 772px; margin: 0 16px 0 0; font-size: 14px; line-height: 1.71; color: var(--primary-444); }
+.ao-explore__jobs:empty { display: none; }
+.ao-explore__jobs { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; font-size: 14px; line-height: 1.57; }
+.ao-explore__job { width: 240px; padding: 16px; border-radius: 8px; background: #fff; box-shadow: var(--box-shadow-regular); }
+.ao-explore__job strong { display: block; font-weight: 400; color: var(--primary-333); }
+.ao-explore__all { display: inline-block; margin-top: 24px; }
+@media (min-width: 992px) {
+  .ao-explore { top: -270px; height: 0; opacity: 0; transition: all .5s ease; }
+  .ao-roles.is-open .ao-explore { height: 300px; opacity: 1; }
+}
+@media (min-width: 1200px) { .ao-explore__body { margin-left: -5%; } }
+@media (max-width: 991px) {
+  .ao-explore { min-height: 2px; }
+  .ao-explore__pill, .ao-explore__media { display: none; }
+  .ao-scroll-lock { overflow: hidden; }
+  .ao-explore__panel:not([hidden]) { position: fixed; z-index: 99; inset: 1px 0 0; background-color: rgba(0, 0, 0, .4);
+    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: ao-fade-in .5s; }
+  .ao-explore__panel:not([hidden]) .ao-explore__body { animation: ao-slide-up 1s; }
+  .ao-explore__body { position: fixed; left: 0; bottom: 0; width: 100%; max-height: 95vh; overflow-y: auto; display: block; padding: 22px 16px 21px;
+    border-radius: 8px 8px 0 0; background: #fff; box-shadow: 0 4px 100px 0 rgba(96, 96, 96, .1); }
+  .ao-explore__close { display: block; float: right; margin: -10px 0 0; padding: 0; border: 0; background: none; font-size: 30px; line-height: 1; color: #333; }
+  .ao-explore__title { display: block; padding: 0 35px 0 10px; font-size: 10px; line-height: 1.4; letter-spacing: 5px;
+    text-align: center; color: var(--primary-666); text-transform: uppercase; }
+  .ao-explore__name { display: block; padding: 0 35px 0 10px; font-family: var(--open-sans); font-weight: 500; font-size: 16px; line-height: 1.25;
+    letter-spacing: .08px; text-align: center; color: var(--primary-444); }
+}
+
+/* ---------- video band (video_comp__dlts, thumbless variant: .thumb__dlts.no_img) ---------- */
+.ao-video { position: relative; isolation: isolate; display: flex; align-items: center; height: 772px; padding: 70px 0; overflow: hidden; color: #fff; }
+.ao-video__media { position: absolute; inset: 0; z-index: -1; width: 100%; overflow: hidden; }
+.ao-video__media::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(0, 0, 0, .4); }
+.ao-video__media picture, .ao-video__media img { display: block; width: 100%; height: 100%; }
+.ao-video__media img { max-width: none; object-fit: cover; object-position: center 10%; }
+.ao-video__inner { display: flex; padding-right: 25px; }
+.ao-video__inner::before, .ao-video__inner::after { display: none; }
+.ao-video__thumb { width: 25px; height: 45px; }
+.ao-video__content { max-width: 565px; line-height: 1.5; }
+.ao-video__content p { line-height: inherit; }
+.ao-video__quote { display: flex; align-items: center; font-family: var(--open-sans); font-weight: 400; font-size: 16px; letter-spacing: .5px; }
+.ao-video__name { margin-top: 10px; font-family: var(--open-sans); font-weight: 500; font-size: 10px; letter-spacing: 4px; }
+.ao-video__play { position: absolute; z-index: 2; top: 50%; right: 50%; }
+.btn-play-video { position: absolute; left: 50%; top: 50%; width: 45px; height: 45px; padding: 0; border: none; border-radius: 100px; transform: translate(-50%, -50%);
+  background: transparent url("assets/img/play-circle.svg") center / contain no-repeat; transition: .15s ease-in; }
+.btn-play-video--lg { width: 69px; height: 69px; top: calc(50% - 5px); }
+@media (min-width: 992px) { .btn-play-video:hover { box-shadow: 0 2px 32px 0 rgba(0, 0, 0, .25); } }
+@media (min-width: 768px) {
+  .ao-video__thumb { height: 95px; }
+  .ao-video__content { position: relative; min-width: 500px; }
+  .ao-video__quote { font-size: 32px; }
+  .ao-video__play { right: 0; transform: translate(0, -50%); }
+}
+@media (min-width: 992px) {
+  .ao-video__inner { padding-right: 40px; }
+  .ao-video__play { transform: translate(140px, -50%); }
+}
+@media (max-width: 991px) { .ao-video__content { padding-right: 50px; } }
+@media (max-width: 767px) {
+  .ao-video { align-items: flex-end; height: 509px; padding: 35px 0; }
+  .ao-video__content { padding-right: 0; }
+  .ao-video__content p { margin-bottom: 0; }
+}
+
+/* ---------- Our people (full-faq ivc row with a video thumbnail) ---------- */
+.ao-people { display: flex; align-items: center; }
+.ao-people__p { margin: 24px 0 10px; }
+.ao-people__media figure { position: relative; }
+.ao-people__media img { height: auto; border-radius: 8px; }
+@media (min-width: 992px) {
+  .ao-people__row { display: flex; align-items: center; }
+  .ao-people__text { width: 50%; padding-right: 10%; }
+  .ao-people__media { width: 50%; display: flex; justify-content: flex-end; }
+}
+@media (max-width: 991px) { .ao-people__media { margin-top: 32px; } }
+@media (max-width: 767px) {
+  .ao-people__p { margin-top: 16px; }
+  .ao-people__media { margin-left: -15px; margin-right: -15px; }
+  .ao-people__media img { width: 100%; border-radius: 0; }
+}
+
+@keyframes ao-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ao-slide-up { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .ao-explore__panel, .ao-explore__body { animation: none !important; } }

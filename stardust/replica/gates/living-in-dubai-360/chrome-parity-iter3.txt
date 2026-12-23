@@ -1,0 +1,17 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.emiratesgroupcareers.com/living-in-dubai/ (live side from the live snapshot stardust/replica/gates/living-in-dubai-360/live-snapshot.json, frozen 2026-12-22T14:58:32.098Z — no live navigation)
+  build: http://localhost:8791/living-in-dubai-proposed.html
+
+■ header: 3 delta(s) — 0 paired of 0/0 texts, 0/1 icons
+  region live:  section#support-hero.hero.smaller — auto-detected (no usable <header> landmark), box 0,0 360×72; selector #support-hero
+  region build: section#support-hero.site-top — auto-detected (no usable <header> landmark), box 0,0 360×72; selector #support-hero
+  EXTRA        "Emirates Group Careers"  build hidden text "Emirates Group Careers" on <span> has no live source in any channel
+  EXTRA        "Menu"  build aria-label "Menu" on <button> has no live source in any channel
+  advisory     REST STATE: 1 live / 0 build text(s) inside panels not shown at rest left out (live: off-canvas 1; build: none) — --strict-names counts them
+  ICONS        0 live vs 1 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+
+■ footer: ✓ parity — 22 paired of 22/22 texts, 5/5 icons
+  region live:  footer.helvetica-neue-light — outermost <footer>, box 0,4292 360×973; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,4292 360×973; selector body > footer
+
+✗ 3 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

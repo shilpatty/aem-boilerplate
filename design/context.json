@@ -1,0 +1,21 @@
+{
+  "$schema": "https://stardust/schema/context/1",
+  "schemaVersion": 1,
+  "pageTypes": [
+    {
+      "name": "destination"
+    },
+    {
+      "name": "landing"
+    },
+    {
+      "name": "program"
+    },
+    {
+      "name": "recruitment"
+    },
+    {
+      "name": "static"
+    }
+  ]
+}

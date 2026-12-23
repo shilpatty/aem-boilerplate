@@ -1,0 +1,56 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dress-code",
+  "title": "Dress code",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".dress-code-title",
+      "description": "authored h2 module heading (centred below 992px)"
+    },
+    {
+      "part": "desktop",
+      "selector": ".dress-code-desktop",
+      "description": "one wide image, 90% max width (992px and up)"
+    },
+    {
+      "part": "tabs",
+      "selector": ".dress-code-tabs",
+      "description": "grey 46px segmented bar, sliding white marker (below 992px)"
+    },
+    {
+      "part": "panel",
+      "selector": ".dress-code-panel",
+      "description": "per-tab image, cross-fade .5s"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "tabs",
+      "type": "list",
+      "of": [
+        {
+          "name": "label",
+          "type": "link"
+        },
+        {
+          "name": "image",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

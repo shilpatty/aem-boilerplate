@@ -1,0 +1,119 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-22T16:34:18.909Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-22T21:04:32.128Z",
+  "templates": [
+    {
+      "id": "airline-airport-operations",
+      "representativeSlug": "airline-airport-operations",
+      "pages": [
+        "airline-airport-operations"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "career-header",
+        "faq-accordion",
+        "joinus-cta-band",
+        "secondary-nav",
+        "video-feature"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "cabin-crew",
+      "representativeSlug": "cabin-crew",
+      "pages": [
+        "cabin-crew"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-carousel",
+        "career-header",
+        "faq-accordion",
+        "joinus-cta-band",
+        "secondary-nav",
+        "video-feature"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "index",
+      "representativeSlug": "index",
+      "pages": [
+        "index"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-carousel",
+        "faq-accordion",
+        "intro-hero",
+        "joinus-cta-band"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "living-in-dubai",
+      "representativeSlug": "living-in-dubai",
+      "pages": [
+        "living-in-dubai"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-carousel",
+        "gallery-carousel",
+        "intro-hero",
+        "joinus-cta-band",
+        "video-feature"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "working-with-us",
+      "representativeSlug": "working-with-us",
+      "pages": [
+        "working-with-us"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-carousel",
+        "faq-accordion",
+        "gallery-carousel",
+        "joinus-cta-band",
+        "video-feature"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

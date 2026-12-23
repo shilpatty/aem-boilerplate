@@ -1,0 +1,17 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonRule": "p a[href] alone in its <p>, wrapped in <strong> (primary), <em> (secondary) or both (accent); no <img>; not a URL-display link",
+  "cellNormalization": "wrapTextNodes in decorateBlock",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "autoBlocks": ["fragment links (/fragments/)", "widget links (/widgets/)"],
+  "fontsLoader": "loadFonts(): styles/fonts.css, eager at width >= 900 or fonts-loaded session flag, always in loadLazy",
+  "chrome": "header/footer blocks load /nav and /footer fragments (nav/footer metadata overrides)",
+  "martech": "scripts/martech.js loadConsent() in loadEager; scripts/consent-check.js in loadDelayed (scaffold, all parts disabled)",
+  "breakpoints": { "source": [768, 992, 1200], "direction": "mobile-first min-width", "target": null }
+}

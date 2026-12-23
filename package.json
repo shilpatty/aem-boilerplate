@@ -6,12 +6,10 @@
   "scripts": {
     "lint:js": "eslint .",
     "lint:css": "stylelint \"blocks/**/*.css\" \"styles/*.css\"",
-    "lint": "npm run lint:js && npm run lint:css",
+    "lint": "npm run lint:js && npm run lint:css && npm run lint:breakpoints && npm run lint:tokens",
     "lint:fix": "npm run lint:js -- --fix && npm run lint:css -- --fix",
-    "build:json": "npm-run-all -p build:json:models build:json:definitions build:json:filters",
-    "build:json:models": "merge-json-cli -i \"models/_component-models.json\" \"blocks/**/_*.json\" -o \"component-models.json\"",
-    "build:json:definitions": "merge-json-cli -i \"models/_component-definition.json\" \"blocks/**/_*.json\" -o \"component-definition.json\"",
-    "build:json:filters": "merge-json-cli -i \"models/_component-filters.json\" \"blocks/**/_*.json\" -o \"component-filters.json\""
+    "lint:breakpoints": "node stardust/scripts/replica/breakpoint-lint.mjs",
+    "lint:tokens": "node stardust/scripts/stardust/design-tokens.mjs check"
   },
   "repository": {
     "type": "git",
@@ -24,13 +22,11 @@
   },
   "homepage": "https://github.com/adobe/aem-boilerplate#readme",
   "devDependencies": {
-    "@babel/eslint-parser": "7.28.6",
+    "@babel/eslint-parser": "7.29.20",
     "eslint": "8.57.1",
     "eslint-config-airbnb-base": "15.0.0",
     "eslint-plugin-import": "2.32.0",
-    "merge-json-cli": "^1.0.4",
-    "npm-run-all": "^4.1.5",
-    "stylelint": "17.4.0",
-    "stylelint-config-standard": "40.0.0"
+    "stylelint": "18.2.0",
+    "stylelint-config-standard": "41.1.0"
   }
 }

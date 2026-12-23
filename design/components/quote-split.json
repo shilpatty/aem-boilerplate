@@ -1,0 +1,54 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "quote-split",
+  "title": "Quote split",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".quote-split-heading",
+      "description": "authored h2 24/39 #444 (16/26 #333 below 992px)"
+    },
+    {
+      "part": "quote",
+      "selector": ".quote-split-quote",
+      "description": "first authored paragraph, light, 24px above (16px below 768px)"
+    },
+    {
+      "part": "cite",
+      "selector": ".quote-split-cite",
+      "description": "further authored paragraph(s), light (attribution)"
+    },
+    {
+      "part": "media",
+      "selector": ".quote-split-media",
+      "description": "portrait image r8, left half from 992px (text right, padding 0 4.5% 0 5%); below the text otherwise; optional mobile art direction below 768px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "quote",
+      "type": "text"
+    },
+    {
+      "name": "attribution",
+      "type": "text"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "mobile-image",
+      "type": "image"
+    }
+  ]
+}

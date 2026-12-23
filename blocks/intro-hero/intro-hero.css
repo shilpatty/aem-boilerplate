@@ -1,0 +1,370 @@
+/* intro-hero — lifted from stardust/prototypes/index.css (.home-top, .home-search, .search-jobs,
+   .home-gallery); source home_top_bjx. Mobile-first (prototype max-width rules inverted). */
+main > .section.intro-hero-container {
+  padding-bottom: 0;
+  overflow: hidden;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.intro-hero-text {
+  padding: 0 30px;
+}
+
+.intro-hero-title :is(h1, h2, h3) {
+  margin: 16px 0 10px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.4;
+  letter-spacing: 0.5px;
+  color: var(--primary-444);
+}
+
+.intro-hero-eyebrow p {
+  margin: 0;
+  font-family: var(--open-sans);
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 26px;
+  letter-spacing: 4px;
+  color: var(--primary-666);
+}
+
+.intro-hero-body {
+  max-width: 480px;
+  margin: 16px auto 0;
+}
+
+.intro-hero-body p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* search box */
+.intro-hero-search {
+  margin: 30px auto 0;
+  text-align: left;
+}
+
+.intro-hero-search-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.intro-hero-search-label p {
+  margin: 0;
+}
+
+.intro-hero-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 66px;
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--box-shadow-regular);
+}
+
+.intro-hero-search-box input {
+  width: 100%;
+  height: 66px;
+  padding: 0 56px 0 22px;
+  border: 0;
+  border-radius: var(--radius);
+  outline: none;
+  background: transparent;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0.5px;
+  color: var(--primary-444);
+}
+
+.intro-hero-search-box input::placeholder {
+  color: var(--primary-444);
+  opacity: 1;
+}
+
+.intro-hero-search-box button {
+  position: absolute;
+  top: 23px;
+  right: 22px;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.intro-hero-search-box button svg {
+  display: block;
+}
+
+/* banner image: full module width below 992px, desktop art direction from 768px */
+.intro-hero-media {
+  margin: 30px -15px 0;
+}
+
+.intro-hero-media :is(p, picture) {
+  margin: 0;
+}
+
+.intro-hero-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.intro-hero-media .media-desktop {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .intro-hero-media .media-desktop {
+    display: block;
+  }
+
+  .intro-hero-media .media-mobile {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  .intro-hero-text {
+    padding: 0;
+  }
+
+  .intro-hero-title :is(h1, h2, h3) {
+    font-size: 40px;
+  }
+
+  .intro-hero-eyebrow p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 28px;
+    letter-spacing: 8px;
+    color: inherit;
+  }
+
+  .intro-hero-search {
+    width: 513px;
+    margin-top: 40px;
+  }
+
+  .intro-hero-search-box input {
+    line-height: 28px;
+  }
+
+  .intro-hero-media {
+    margin: 50px 0 0;
+  }
+
+  .intro-hero-media img {
+    width: 1100px;
+    max-width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: var(--radius);
+  }
+}
+
+/* variant: collage — living-in-dubai intro + scroll-driven image collage around a video band
+   (stardust/prototypes/living-in-dubai.css .ld-top / .ld-gal*; source home_top_bjx h-gallery).
+   Additive: no effect without the class. */
+.intro-hero.collage .intro-hero-text {
+  display: flow-root; /* source .container clearfix: the last paragraph's margin stays inside */
+}
+
+.intro-hero.collage .intro-hero-body p {
+  margin: 0 0 10px;
+}
+
+.intro-hero.collage .intro-hero-title {
+  transform-origin: 50% 50%;
+}
+
+.intro-hero.collage .intro-hero-gallery {
+  margin: 30px calc(50% - 50vw) 0;
+}
+
+.intro-hero.collage .intro-hero-gal {
+  position: relative;
+  height: 570px;
+}
+
+.intro-hero.collage .intro-hero-overlay {
+  height: 100%;
+}
+
+.intro-hero.collage .intro-hero-video {
+  position: relative;
+  height: 100%;
+  color: #fff;
+}
+
+.intro-hero.collage .intro-hero-video-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.intro-hero.collage .intro-hero-video-media :is(p, picture) {
+  display: contents;
+  margin: 0;
+}
+
+.intro-hero.collage .intro-hero-video-media img {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 10%;
+}
+
+.intro-hero.collage .intro-hero-video-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  visibility: hidden;
+  background: rgb(0 0 0 / 40%);
+  pointer-events: none;
+}
+
+.intro-hero.collage .intro-hero-video-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.intro-hero.collage .intro-hero-video iframe {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.intro-hero.collage .intro-hero-play p {
+  margin: 0;
+}
+
+.intro-hero.collage .intro-hero-play a:any-link {
+  position: absolute;
+  top: calc(50% - 5px);
+  left: 50%;
+  width: 69px;
+  height: 69px;
+  overflow: hidden;
+  border-radius: 100px;
+  background: transparent url("play-circle.svg") center / contain no-repeat;
+  font-size: 0;
+  line-height: 0;
+  color: transparent;
+  transform: translate(-50%, -50%);
+  transition: 0.15s ease-in;
+}
+
+.intro-hero.collage .intro-hero-collage {
+  display: none;
+}
+
+@media (width >= 992px) {
+  .intro-hero.collage .intro-hero-gallery {
+    margin: 50px calc(50% - 58vw) 0;
+  }
+
+  .intro-hero.collage .intro-hero-pin {
+    position: relative;
+    height: 200vh;
+    margin-top: -100px;
+  }
+
+  .intro-hero.collage .intro-hero-gal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    padding-top: 100px;
+  }
+
+  .intro-hero.collage .intro-hero-gal.is-pinned {
+    position: fixed;
+  }
+
+  .intro-hero.collage .intro-hero-gal.is-after {
+    top: 100vh;
+  }
+
+  .intro-hero.collage .intro-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    clip-path: inset(100px 34.27% 12% round 8px);
+  }
+
+  .intro-hero.collage .intro-hero-video-media::before {
+    visibility: visible;
+    opacity: 0.25;
+  }
+
+  .intro-hero.collage .intro-hero-video-content {
+    opacity: 0;
+    transform: translateY(75px);
+  }
+
+  .intro-hero.collage .intro-hero-play a:any-link:hover {
+    box-shadow: 0 2px 32px 0 rgb(0 0 0 / 25%);
+  }
+
+  .intro-hero.collage .intro-hero-collage {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr 1fr 1fr;
+    gap: 32px;
+  }
+
+  .intro-hero.collage .intro-hero-col :is(p, picture) {
+    margin: 0;
+  }
+
+  .intro-hero.collage .intro-hero-col img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .intro-hero.collage .intro-hero-col :is(p, picture) + :is(p, picture),
+  .intro-hero.collage .intro-hero-col img + img {
+    margin-top: 32px;
+  }
+
+  .intro-hero.collage .intro-hero-col-outer {
+    margin-top: 62px;
+  }
+}
+
+@media (width >= 992px) and (height >= 701px) {
+  .intro-hero.collage .intro-hero-overlay {
+    clip-path: inset(100px 34.27% 39% round 8px);
+  }
+}
+
+@media (width >= 1200px) and (height >= 701px) {
+  .intro-hero.collage .intro-hero-overlay {
+    clip-path: inset(100px 34.27% 21% round 8px);
+  }
+}

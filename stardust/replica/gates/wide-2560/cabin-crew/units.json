@@ -1,0 +1,5351 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-22T20:27:47.668Z",
+  "tol": 4,
+  "n": 6,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+  "at": "2026-12-22T20:13:33.438Z",
+  "docH": 26024
+ },
+ "eds": {
+  "url": "https://main--e64d9d43--aemcoder.aem.live/cabin-crew",
+  "at": "2026-12-22T20:27:47.574Z",
+  "docH": 26028
+ },
+ "results": [
+  {
+   "sel": ".upcoming_rec-container .cc_events_item=.cc-event, .recruitment-events-card",
+   "family": null,
+   "required": true,
+   "originMatches": 109,
+   "edsMatches": 109,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.upcoming_sec__chke._sec1 > div.js_eventList_container.upcoming_rec-container > div.cc_events_item"
+     },
+     "eds": {
+      "path": "div.recruitment-events-group.is-green > div.recruitment-events-list > div.recruitment-events-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.bLorh__carousel_slide.bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141,
+        "sel": "div.recruitment-events-slide",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/300",
+        "eds": "16/19/300"
+       }
+      },
+      {
+       "key": "text:skopje, macedonia",
+       "role": "text",
+       "text": "skopje, macedonia",
+       "edsText": "skopje, macedonia",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/300",
+        "eds": "14/17/300"
+       }
+      },
+      {
+       "key": "text:open day",
+       "role": "text",
+       "text": "open day",
+       "edsText": "open day",
+       "byPosition": false,
+       "origin": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22
+       },
+       "eds": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/14/300",
+        "eds": "12/14/300"
+       }
+      },
+      {
+       "key": "text:22 dec",
+       "role": "text",
+       "text": "22 dec",
+       "edsText": "22 dec",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 51,
+        "w": 60,
+        "h": 24
+       },
+       "eds": {
+        "x": 37,
+        "y": 51,
+        "w": 60,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:9am",
+       "role": "text",
+       "text": "9am",
+       "edsText": "9am",
+       "byPosition": false,
+       "origin": {
+        "x": 102,
+        "y": 53,
+        "w": 46,
+        "h": 22
+       },
+       "eds": {
+        "x": 102,
+        "y": 53,
+        "w": 46,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/300",
+        "eds": "18/22/300"
+       }
+      },
+      {
+       "key": "link:marriott skopje, macedonia square 7, 100",
+       "role": "link",
+       "text": "marriott skopje, macedonia square 7, 1000 skopje, north mace",
+       "edsText": "marriott skopje, macedonia square 7, 1000 skopje, north mace",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 94,
+        "w": 487,
+        "h": 26
+       },
+       "eds": {
+        "x": 24,
+        "y": 94,
+        "w": 487,
+        "h": 26,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15
+       },
+       "eds": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/400",
+        "eds": "14/26/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2319,
+       "w": 1100,
+       "h": 141
+      },
+      "eds": {
+       "x": 730,
+       "y": 2319,
+       "w": 1100,
+       "h": 141
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.upcoming_sec__chke._sec1 > div.js_eventList_container.upcoming_rec-container > div.cc_events_item"
+     },
+     "eds": {
+      "path": "div.recruitment-events-group.is-green > div.recruitment-events-list > div.recruitment-events-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.bLorh__carousel_slide.bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141,
+        "sel": "div.recruitment-events-slide",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/300",
+        "eds": "16/19/300"
+       }
+      },
+      {
+       "key": "text:tbilisi, georgia",
+       "role": "text",
+       "text": "tbilisi, georgia",
+       "edsText": "tbilisi, georgia",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/300",
+        "eds": "14/17/300"
+       }
+      },
+      {
+       "key": "text:open day",
+       "role": "text",
+       "text": "open day",
+       "edsText": "open day",
+       "byPosition": false,
+       "origin": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22
+       },
+       "eds": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/14/300",
+        "eds": "12/14/300"
+       }
+      },
+      {
+       "key": "text:23 dec",
+       "role": "text",
+       "text": "23 dec",
+       "edsText": "23 dec",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 51,
+        "w": 60,
+        "h": 24
+       },
+       "eds": {
+        "x": 37,
+        "y": 51,
+        "w": 60,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:9am",
+       "role": "text",
+       "text": "9am",
+       "edsText": "9am",
+       "byPosition": false,
+       "origin": {
+        "x": 102,
+        "y": 53,
+        "w": 46,
+        "h": 22
+       },
+       "eds": {
+        "x": 102,
+        "y": 53,
+        "w": 46,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/300",
+        "eds": "18/22/300"
+       }
+      },
+      {
+       "key": "link:wyndham grand tbilisi - 3 lado gudiashvi",
+       "role": "link",
+       "text": "wyndham grand tbilisi - 3 lado gudiashvili st, tbilisi 1105,",
+       "edsText": "wyndham grand tbilisi - 3 lado gudiashvili st, tbilisi 1105,",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 94,
+        "w": 477,
+        "h": 26
+       },
+       "eds": {
+        "x": 24,
+        "y": 94,
+        "w": 477,
+        "h": 26,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15
+       },
+       "eds": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/400",
+        "eds": "14/26/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2476,
+       "w": 1100,
+       "h": 141
+      },
+      "eds": {
+       "x": 730,
+       "y": 2476,
+       "w": 1100,
+       "h": 141
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.upcoming_sec__chke._sec1 > div.js_eventList_container.upcoming_rec-container > div.cc_events_item"
+     },
+     "eds": {
+      "path": "div.recruitment-events-group.is-green > div.recruitment-events-list > div.recruitment-events-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.bLorh__carousel_slide.bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141,
+        "sel": "div.recruitment-events-slide",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/300",
+        "eds": "16/19/300"
+       }
+      },
+      {
+       "key": "text:paris, france",
+       "role": "text",
+       "text": "paris, france",
+       "edsText": "paris, france",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/300",
+        "eds": "14/17/300"
+       }
+      },
+      {
+       "key": "text:open day",
+       "role": "text",
+       "text": "open day",
+       "edsText": "open day",
+       "byPosition": false,
+       "origin": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22
+       },
+       "eds": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/14/300",
+        "eds": "12/14/300"
+       }
+      },
+      {
+       "key": "text:03 jan",
+       "role": "text",
+       "text": "03 jan",
+       "edsText": "03 jan",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 51,
+        "w": 54,
+        "h": 24
+       },
+       "eds": {
+        "x": 37,
+        "y": 51,
+        "w": 54,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:9am",
+       "role": "text",
+       "text": "9am",
+       "edsText": "9am",
+       "byPosition": false,
+       "origin": {
+        "x": 96,
+        "y": 53,
+        "w": 46,
+        "h": 22
+       },
+       "eds": {
+        "x": 96,
+        "y": 53,
+        "w": 46,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/300",
+        "eds": "18/22/300"
+       }
+      },
+      {
+       "key": "link:m social hotel paris / 12 boulevard haus",
+       "role": "link",
+       "text": "m social hotel paris / 12 boulevard haussmann 75009 paris",
+       "edsText": "m social hotel paris / 12 boulevard haussmann 75009 paris",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 94,
+        "w": 451,
+        "h": 26
+       },
+       "eds": {
+        "x": 24,
+        "y": 94,
+        "w": 451,
+        "h": 26,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15
+       },
+       "eds": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/400",
+        "eds": "14/26/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2633,
+       "w": 1100,
+       "h": 141
+      },
+      "eds": {
+       "x": 730,
+       "y": 2633,
+       "w": 1100,
+       "h": 141
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.upcoming_sec__chke._sec1 > div.js_eventList_container.upcoming_rec-container > div.cc_events_item"
+     },
+     "eds": {
+      "path": "div.recruitment-events-group.is-green > div.recruitment-events-list > div.recruitment-events-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.bLorh__carousel_slide.bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141,
+        "sel": "div.recruitment-events-slide",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/300",
+        "eds": "16/19/300"
+       }
+      },
+      {
+       "key": "text:trieste, italy",
+       "role": "text",
+       "text": "trieste, italy",
+       "edsText": "trieste, italy",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/300",
+        "eds": "14/17/300"
+       }
+      },
+      {
+       "key": "text:open day",
+       "role": "text",
+       "text": "open day",
+       "edsText": "open day",
+       "byPosition": false,
+       "origin": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22
+       },
+       "eds": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/14/300",
+        "eds": "12/14/300"
+       }
+      },
+      {
+       "key": "text:03 jan",
+       "role": "text",
+       "text": "03 jan",
+       "edsText": "03 jan",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 51,
+        "w": 54,
+        "h": 24
+       },
+       "eds": {
+        "x": 37,
+        "y": 51,
+        "w": 54,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:9am",
+       "role": "text",
+       "text": "9am",
+       "edsText": "9am",
+       "byPosition": false,
+       "origin": {
+        "x": 96,
+        "y": 53,
+        "w": 46,
+        "h": 22
+       },
+       "eds": {
+        "x": 96,
+        "y": 53,
+        "w": 46,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/300",
+        "eds": "18/22/300"
+       }
+      },
+      {
+       "key": "link:doubletree by hilton trieste piazza dell",
+       "role": "link",
+       "text": "doubletree by hilton trieste piazza della repubblica 1 – 341",
+       "edsText": "doubletree by hilton trieste piazza della repubblica 1 – 341",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 94,
+        "w": 562,
+        "h": 26
+       },
+       "eds": {
+        "x": 24,
+        "y": 94,
+        "w": 562,
+        "h": 26,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15
+       },
+       "eds": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/400",
+        "eds": "14/26/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2790,
+       "w": 1100,
+       "h": 141
+      },
+      "eds": {
+       "x": 730,
+       "y": 2790,
+       "w": 1100,
+       "h": 141
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.upcoming_sec__chke._sec1 > div.js_eventList_container.upcoming_rec-container > div.cc_events_item"
+     },
+     "eds": {
+      "path": "div.recruitment-events-group.is-green > div.recruitment-events-list > div.recruitment-events-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.bLorh__carousel_slide.bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141,
+        "sel": "div.recruitment-events-slide",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/300",
+        "eds": "16/19/300"
+       }
+      },
+      {
+       "key": "text:bratislava, slovakia",
+       "role": "text",
+       "text": "bratislava, slovakia",
+       "edsText": "bratislava, slovakia",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/300",
+        "eds": "14/17/300"
+       }
+      },
+      {
+       "key": "text:open day",
+       "role": "text",
+       "text": "open day",
+       "edsText": "open day",
+       "byPosition": false,
+       "origin": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22
+       },
+       "eds": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/14/300",
+        "eds": "12/14/300"
+       }
+      },
+      {
+       "key": "text:03 jan",
+       "role": "text",
+       "text": "03 jan",
+       "edsText": "03 jan",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 51,
+        "w": 54,
+        "h": 24
+       },
+       "eds": {
+        "x": 37,
+        "y": 51,
+        "w": 54,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:9am",
+       "role": "text",
+       "text": "9am",
+       "edsText": "9am",
+       "byPosition": false,
+       "origin": {
+        "x": 96,
+        "y": 53,
+        "w": 46,
+        "h": 22
+       },
+       "eds": {
+        "x": 96,
+        "y": 53,
+        "w": 46,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/300",
+        "eds": "18/22/300"
+       }
+      },
+      {
+       "key": "link:crowne plaza bratislava, an ihg hotel ho",
+       "role": "link",
+       "text": "crowne plaza bratislava, an ihg hotel hodžovo námestie 2, 81",
+       "edsText": "crowne plaza bratislava, an ihg hotel hodžovo námestie 2, 81",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 94,
+        "w": 604,
+        "h": 26
+       },
+       "eds": {
+        "x": 24,
+        "y": 94,
+        "w": 604,
+        "h": 26,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15
+       },
+       "eds": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/400",
+        "eds": "14/26/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2947,
+       "w": 1100,
+       "h": 141
+      },
+      "eds": {
+       "x": 730,
+       "y": 2947,
+       "w": 1100,
+       "h": 141
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.upcoming_sec__chke._sec1 > div.js_eventList_container.upcoming_rec-container > div.cc_events_item"
+     },
+     "eds": {
+      "path": "div.recruitment-events-group.is-green > div.recruitment-events-list > div.recruitment-events-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.bLorh__carousel_slide.bg-white#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 141,
+        "sel": "div.recruitment-events-slide",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/300",
+        "eds": "16/19/300"
+       }
+      },
+      {
+       "key": "text:cairns, australia",
+       "role": "text",
+       "text": "cairns, australia",
+       "edsText": "cairns, australia",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 21,
+        "w": 987,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/300",
+        "eds": "14/17/300"
+       }
+      },
+      {
+       "key": "text:open day",
+       "role": "text",
+       "text": "open day",
+       "edsText": "open day",
+       "byPosition": false,
+       "origin": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22
+       },
+       "eds": {
+        "x": 1002,
+        "y": 21,
+        "w": 74,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/14/300",
+        "eds": "12/14/300"
+       }
+      },
+      {
+       "key": "text:05 jan",
+       "role": "text",
+       "text": "05 jan",
+       "edsText": "05 jan",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 51,
+        "w": 54,
+        "h": 24
+       },
+       "eds": {
+        "x": 37,
+        "y": 51,
+        "w": 54,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:9am",
+       "role": "text",
+       "text": "9am",
+       "edsText": "9am",
+       "byPosition": false,
+       "origin": {
+        "x": 96,
+        "y": 53,
+        "w": 46,
+        "h": 22
+       },
+       "eds": {
+        "x": 96,
+        "y": 53,
+        "w": 46,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/300",
+        "eds": "18/22/300"
+       }
+      },
+      {
+       "key": "link:pullman cairns international, 17 abbott ",
+       "role": "link",
+       "text": "pullman cairns international, 17 abbott st, cairns city qld ",
+       "edsText": "pullman cairns international, 17 abbott st, cairns city qld ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 94,
+        "w": 523,
+        "h": 26
+       },
+       "eds": {
+        "x": 24,
+        "y": 94,
+        "w": 523,
+        "h": 26,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/26/300",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15
+       },
+       "eds": {
+        "x": 24,
+        "y": 100,
+        "w": 12,
+        "h": 15,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/400",
+        "eds": "14/26/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 3104,
+       "w": 1100,
+       "h": 141
+      },
+      "eds": {
+       "x": 730,
+       "y": 3104,
+       "w": 1100,
+       "h": 141
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".carousel__item_HxkZF=.cc-train__item, .card-carousel:not(.portrait) .card-carousel-item",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.slick-slide"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:cabin crew training process",
+       "role": "image",
+       "text": "cabin crew training process",
+       "edsText": "cabin crew training process",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "text:step 1",
+       "role": "text",
+       "text": "step 1",
+       "edsText": "step 1",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18
+       },
+       "eds": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/18/300",
+        "eds": "10/18/300"
+       }
+      },
+      {
+       "key": "heading:induction experience",
+       "role": "heading",
+       "text": "induction experience",
+       "edsText": "induction experience",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 24,
+        "sel": "h3#induction-experience",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:3 days",
+       "role": "text",
+       "text": "3 days",
+       "edsText": "3 days",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 282,
+        "w": 286,
+        "h": 21
+       },
+       "eds": {
+        "x": 24,
+        "y": 282,
+        "w": 286,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/21/400",
+        "eds": "12/21/400"
+       }
+      },
+      {
+       "key": "text:duration:",
+       "role": "text",
+       "text": "duration:",
+       "edsText": "duration:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 284,
+        "w": 55,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 284,
+        "w": 55,
+        "h": 17,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/21/300",
+        "eds": "12/21/300"
+       }
+      },
+      {
+       "key": "text:as a new joiner we welcome you to your n",
+       "role": "text",
+       "text": "as a new joiner we welcome you to your new home, dubai and t",
+       "edsText": "as a new joiner we welcome you to your new home, dubai and t",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 324,
+        "w": 275,
+        "h": 159
+       },
+       "eds": {
+        "x": 24,
+        "y": 320,
+        "w": 286,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -4,
+       "dw": 11,
+       "dh": 9,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/28/300",
+        "eds": "14/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 21128,
+       "w": 334,
+       "h": 564
+      },
+      "eds": {
+       "x": 730,
+       "y": 21132,
+       "w": 334,
+       "h": 564
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 6,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.slick-slide"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:cabin crew training process",
+       "role": "image",
+       "text": "cabin crew training process",
+       "edsText": "cabin crew training process",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "text:step 2",
+       "role": "text",
+       "text": "step 2",
+       "edsText": "step 2",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18
+       },
+       "eds": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/18/300",
+        "eds": "10/18/300"
+       }
+      },
+      {
+       "key": "heading:safety and emergency (sep)",
+       "role": "heading",
+       "text": "safety and emergency (sep)",
+       "edsText": "safety and emergency (sep)",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 48,
+        "sel": "h3#safety-and-emergency-sep",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:13 days",
+       "role": "text",
+       "text": "13 days",
+       "edsText": "13 days",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 307,
+        "w": 286,
+        "h": 21
+       },
+       "eds": {
+        "x": 24,
+        "y": 307,
+        "w": 286,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/21/400",
+        "eds": "12/21/400"
+       }
+      },
+      {
+       "key": "text:duration:",
+       "role": "text",
+       "text": "duration:",
+       "edsText": "duration:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 309,
+        "w": 55,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 309,
+        "w": 55,
+        "h": 17,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/21/300",
+        "eds": "12/21/300"
+       }
+      },
+      {
+       "key": "text:safety is one of our top priorities, and",
+       "role": "text",
+       "text": "safety is one of our top priorities, and your training will ",
+       "edsText": "safety is one of our top priorities, and your training will ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 344,
+        "w": 286,
+        "h": 196
+       },
+       "eds": {
+        "x": 24,
+        "y": 344,
+        "w": 286,
+        "h": 196,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/28/300",
+        "eds": "14/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1084,
+       "y": 21128,
+       "w": 334,
+       "h": 564
+      },
+      "eds": {
+       "x": 1084,
+       "y": 21132,
+       "w": 334,
+       "h": 564
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.slick-slide"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:cabin crew training process",
+       "role": "image",
+       "text": "cabin crew training process",
+       "edsText": "cabin crew training process",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "text:step 3",
+       "role": "text",
+       "text": "step 3",
+       "edsText": "step 3",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18
+       },
+       "eds": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/18/300",
+        "eds": "10/18/300"
+       }
+      },
+      {
+       "key": "heading:group medical training (gmt)",
+       "role": "heading",
+       "text": "group medical training (gmt)",
+       "edsText": "group medical training (gmt)",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 48,
+        "sel": "h3#group-medical-training-gmt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:5 days",
+       "role": "text",
+       "text": "5 days",
+       "edsText": "5 days",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 307,
+        "w": 286,
+        "h": 21
+       },
+       "eds": {
+        "x": 24,
+        "y": 307,
+        "w": 286,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/21/400",
+        "eds": "12/21/400"
+       }
+      },
+      {
+       "key": "text:duration:",
+       "role": "text",
+       "text": "duration:",
+       "edsText": "duration:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 309,
+        "w": 55,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 309,
+        "w": 55,
+        "h": 17,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/21/300",
+        "eds": "12/21/300"
+       }
+      },
+      {
+       "key": "text:we at emirates believe in being prepared",
+       "role": "text",
+       "text": "we at emirates believe in being prepared for any situation. ",
+       "edsText": "we at emirates believe in being prepared for any situation. ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 348,
+        "w": 278,
+        "h": 159
+       },
+       "eds": {
+        "x": 24,
+        "y": 344,
+        "w": 286,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -4,
+       "dw": 8,
+       "dh": 9,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/28/300",
+        "eds": "14/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1439,
+       "y": 21128,
+       "w": 334,
+       "h": 564
+      },
+      "eds": {
+       "x": 1439,
+       "y": 21132,
+       "w": 334,
+       "h": 564
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 6,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.slick-slide"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:cabin crew training process",
+       "role": "image",
+       "text": "cabin crew training process",
+       "edsText": "cabin crew training process",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "text:step 4",
+       "role": "text",
+       "text": "step 4",
+       "edsText": "step 4",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18
+       },
+       "eds": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/18/300",
+        "eds": "10/18/300"
+       }
+      },
+      {
+       "key": "heading:security training",
+       "role": "heading",
+       "text": "security training",
+       "edsText": "security training",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 24,
+        "sel": "h3#security-training",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:2 days",
+       "role": "text",
+       "text": "2 days",
+       "edsText": "2 days",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 282,
+        "w": 286,
+        "h": 21
+       },
+       "eds": {
+        "x": 24,
+        "y": 282,
+        "w": 286,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/21/400",
+        "eds": "12/21/400"
+       }
+      },
+      {
+       "key": "text:duration:",
+       "role": "text",
+       "text": "duration:",
+       "edsText": "duration:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 284,
+        "w": 55,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 284,
+        "w": 55,
+        "h": 17,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/21/300",
+        "eds": "12/21/300"
+       }
+      },
+      {
+       "key": "text:we don’t compromise on security, that’s ",
+       "role": "text",
+       "text": "we don’t compromise on security, that’s why your training in",
+       "edsText": "we don’t compromise on security, that’s why your training in",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 320,
+        "w": 286,
+        "h": 196
+       },
+       "eds": {
+        "x": 24,
+        "y": 320,
+        "w": 286,
+        "h": 196,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/28/300",
+        "eds": "14/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1793,
+       "y": 21128,
+       "w": 334,
+       "h": 564
+      },
+      "eds": {
+       "x": 1793,
+       "y": 21132,
+       "w": 334,
+       "h": 564
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.slick-slide"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:cabin crew training process",
+       "role": "image",
+       "text": "cabin crew training process",
+       "edsText": "cabin crew training process",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "text:step 5",
+       "role": "text",
+       "text": "step 5",
+       "edsText": "step 5",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18
+       },
+       "eds": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/18/300",
+        "eds": "10/18/300"
+       }
+      },
+      {
+       "key": "heading:emirates hospitality experience",
+       "role": "heading",
+       "text": "emirates hospitality experience",
+       "edsText": "emirates hospitality experience",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 48,
+        "sel": "h3#emirates-hospitality-experience",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:2 days",
+       "role": "text",
+       "text": "2 days",
+       "edsText": "2 days",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 307,
+        "w": 286,
+        "h": 21
+       },
+       "eds": {
+        "x": 24,
+        "y": 307,
+        "w": 286,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/21/400",
+        "eds": "12/21/400"
+       }
+      },
+      {
+       "key": "text:duration:",
+       "role": "text",
+       "text": "duration:",
+       "edsText": "duration:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 309,
+        "w": 55,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 309,
+        "w": 55,
+        "h": 17,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/21/300",
+        "eds": "12/21/300"
+       }
+      },
+      {
+       "key": "text:hospitality is our passion at emirates, ",
+       "role": "text",
+       "text": "hospitality is our passion at emirates, during your training",
+       "edsText": "hospitality is our passion at emirates, during your training",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 348,
+        "w": 284,
+        "h": 159
+       },
+       "eds": {
+        "x": 24,
+        "y": 344,
+        "w": 286,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -4,
+       "dw": 2,
+       "dh": 9,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/28/300",
+        "eds": "14/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 2148,
+       "y": 21128,
+       "w": 334,
+       "h": 564
+      },
+      "eds": {
+       "x": 2148,
+       "y": 21132,
+       "w": 334,
+       "h": 564
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 6,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.slick-slide"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:cabin crew training process",
+       "role": "image",
+       "text": "cabin crew training process",
+       "edsText": "cabin crew training process",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 334,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "text:step 6",
+       "role": "text",
+       "text": "step 6",
+       "edsText": "step 6",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18
+       },
+       "eds": {
+        "x": 24,
+        "y": 210,
+        "w": 286,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "10/18/300",
+        "eds": "10/18/300"
+       }
+      },
+      {
+       "key": "heading:uniform learning experience",
+       "role": "heading",
+       "text": "uniform learning experience",
+       "edsText": "uniform learning experience",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 248,
+        "w": 286,
+        "h": 48,
+        "sel": "h3#uniform-learning-experience",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:1 day",
+       "role": "text",
+       "text": "1 day",
+       "edsText": "1 day",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 307,
+        "w": 286,
+        "h": 21
+       },
+       "eds": {
+        "x": 24,
+        "y": 307,
+        "w": 286,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/21/400",
+        "eds": "12/21/400"
+       }
+      },
+      {
+       "key": "text:duration:",
+       "role": "text",
+       "text": "duration:",
+       "edsText": "duration:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 309,
+        "w": 55,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 309,
+        "w": 55,
+        "h": 17,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/21/300",
+        "eds": "12/21/300"
+       }
+      },
+      {
+       "key": "text:you’re in the final stretch of training ",
+       "role": "text",
+       "text": "you’re in the final stretch of training and it’s time for yo",
+       "edsText": "you’re in the final stretch of training and it’s time for yo",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 348,
+        "w": 279,
+        "h": 159
+       },
+       "eds": {
+        "x": 24,
+        "y": 344,
+        "w": 286,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -4,
+       "dw": 7,
+       "dh": 9,
+       "off": true,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/28/300",
+        "eds": "14/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 2502,
+       "y": 21128,
+       "w": 334,
+       "h": 564
+      },
+      "eds": {
+       "x": 2502,
+       "y": 21132,
+       "w": 334,
+       "h": 564
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 6,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grow_carrers_carousel_item_sh=.cc-grow__item, .card-carousel.portrait .card-carousel-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.grow_carrers_carousel_item_sh.relative"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "image:grow your career at emirates",
+       "role": "image",
+       "text": "grow your career at emirates",
+       "edsText": "grow your career at emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "heading:economy class",
+       "role": "heading",
+       "text": "economy class",
+       "edsText": "economy class",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24,
+        "sel": "h3#economy-class",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:crew provide a personalised service and ",
+       "role": "text",
+       "text": "crew provide a personalised service and emirates hospitality",
+       "edsText": "crew provide a personalised service and emirates hospitality",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110
+       },
+       "eds": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 733,
+       "y": 22774,
+       "w": 302,
+       "h": 620
+      },
+      "eds": {
+       "x": 733,
+       "y": 22778,
+       "w": 302,
+       "h": 620
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.grow_carrers_carousel_item_sh.relative"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "image:grow your career at emirates",
+       "role": "image",
+       "text": "grow your career at emirates",
+       "edsText": "grow your career at emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "heading:business class",
+       "role": "heading",
+       "text": "business class",
+       "edsText": "business class",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24,
+        "sel": "h3#business-class",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:crew create signature moments, and recog",
+       "role": "text",
+       "text": "crew create signature moments, and recognise opportunities w",
+       "edsText": "crew create signature moments, and recognise opportunities w",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110
+       },
+       "eds": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1049,
+       "y": 22774,
+       "w": 302,
+       "h": 620
+      },
+      "eds": {
+       "x": 1049,
+       "y": 22778,
+       "w": 302,
+       "h": 620
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.grow_carrers_carousel_item_sh.relative"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "image:grow your career at emirates",
+       "role": "image",
+       "text": "grow your career at emirates",
+       "edsText": "grow your career at emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "heading:first class",
+       "role": "heading",
+       "text": "first class",
+       "edsText": "first class",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24,
+        "sel": "h3#first-class",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:crew set the benchmark high by creating ",
+       "role": "text",
+       "text": "crew set the benchmark high by creating experiences that mak",
+       "edsText": "crew set the benchmark high by creating experiences that mak",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110
+       },
+       "eds": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1365,
+       "y": 22774,
+       "w": 302,
+       "h": 620
+      },
+      "eds": {
+       "x": 1365,
+       "y": 22778,
+       "w": 302,
+       "h": 620
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.grow_carrers_carousel_item_sh.relative"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "image:grow your career at emirates",
+       "role": "image",
+       "text": "grow your career at emirates",
+       "edsText": "grow your career at emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "heading:cabin supervisor",
+       "role": "heading",
+       "text": "cabin supervisor",
+       "edsText": "cabin supervisor",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24,
+        "sel": "h3#cabin-supervisor",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:leads and manages, they focus on service",
+       "role": "text",
+       "text": "leads and manages, they focus on service excellence and prod",
+       "edsText": "leads and manages, they focus on service excellence and prod",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110
+       },
+       "eds": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1681,
+       "y": 22774,
+       "w": 302,
+       "h": 620
+      },
+      "eds": {
+       "x": 1681,
+       "y": 22778,
+       "w": 302,
+       "h": 620
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.grow_carrers_carousel_item_sh.relative"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "image:grow your career at emirates",
+       "role": "image",
+       "text": "grow your career at emirates",
+       "edsText": "grow your career at emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 446,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "heading:purser",
+       "role": "heading",
+       "text": "purser",
+       "edsText": "purser",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 466,
+        "w": 302,
+        "h": 24,
+        "sel": "h3#purser",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "22/24/400",
+        "eds": "22/24/400"
+       }
+      },
+      {
+       "key": "text:our on-board leaders promote the emirate",
+       "role": "text",
+       "text": "our on-board leaders promote the emirates brand and play a k",
+       "edsText": "our on-board leaders promote the emirates brand and play a k",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110
+       },
+       "eds": {
+        "x": 0,
+        "y": 510,
+        "w": 277,
+        "h": 110,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1997,
+       "y": 22774,
+       "w": 302,
+       "h": 620
+      },
+      "eds": {
+       "x": 1997,
+       "y": 22778,
+       "w": 302,
+       "h": 620
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".pay_benefits_comp .accordion__item_gCLJ=.cc-pay__item, .faq-accordion.benefits .faq-accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:starting salary & flying pay",
+       "role": "button",
+       "text": "starting salary & flying pay",
+       "edsText": "starting salary & flying pay",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.faq-accordion-head",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 1100,
+       "h": 59,
+       "absY": 22056,
+       "hidden": false,
+       "fs": 14,
+       "lh": 0,
+       "fw": "300",
+       "color": "rgb(51, 51, 51)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "relative",
+       "key": "box:div.faq-accordion-head#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1074,
+       "y": 23,
+       "w": 10,
+       "h": 14,
+       "absY": 22078,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 22052,
+       "w": 1100,
+       "h": 59
+      },
+      "eds": {
+       "x": 730,
+       "y": 22056,
+       "w": 1100,
+       "h": 59
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:concessional travel",
+       "role": "button",
+       "text": "concessional travel",
+       "edsText": "concessional travel",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.faq-accordion-head",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 1100,
+       "h": 59,
+       "absY": 22131,
+       "hidden": false,
+       "fs": 14,
+       "lh": 0,
+       "fw": "300",
+       "color": "rgb(51, 51, 51)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "relative",
+       "key": "box:div.faq-accordion-head#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1074,
+       "y": 23,
+       "w": 10,
+       "h": 14,
+       "absY": 22153,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 22127,
+       "w": 1100,
+       "h": 59
+      },
+      "eds": {
+       "x": 730,
+       "y": 22131,
+       "w": 1100,
+       "h": 59
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:accommodation",
+       "role": "button",
+       "text": "accommodation",
+       "edsText": "accommodation",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.faq-accordion-head",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 1100,
+       "h": 59,
+       "absY": 22206,
+       "hidden": false,
+       "fs": 14,
+       "lh": 0,
+       "fw": "300",
+       "color": "rgb(51, 51, 51)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "relative",
+       "key": "box:div.faq-accordion-head#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1074,
+       "y": 23,
+       "w": 10,
+       "h": 14,
+       "absY": 22228,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 22202,
+       "w": 1100,
+       "h": 59
+      },
+      "eds": {
+       "x": 730,
+       "y": 22206,
+       "w": 1100,
+       "h": 59
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.container > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:transport",
+       "role": "button",
+       "text": "transport",
+       "edsText": "transport",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.faq-accordion-head",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 1100,
+       "h": 59,
+       "absY": 22281,
+       "hidden": false,
+       "fs": 14,
+       "lh": 0,
+       "fw": "300",
+       "color": "rgb(51, 51, 51)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "relative",
+       "key": "box:div.faq-accordion-head#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1074,
+       "y": 23,
+       "w": 10,
+       "h": 14,
+       "absY": 22303,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 22277,
+       "w": 1100,
+       "h": 59
+      },
+      "eds": {
+       "x": 730,
+       "y": 22281,
+       "w": 1100,
+       "h": 59
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.container > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:leave & leave travel",
+       "role": "button",
+       "text": "leave & leave travel",
+       "edsText": "leave & leave travel",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.faq-accordion-head",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 1100,
+       "h": 59,
+       "absY": 22356,
+       "hidden": false,
+       "fs": 14,
+       "lh": 0,
+       "fw": "300",
+       "color": "rgb(51, 51, 51)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "relative",
+       "key": "box:div.faq-accordion-head#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1074,
+       "y": 23,
+       "w": 10,
+       "h": 14,
+       "absY": 22378,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 22352,
+       "w": 1100,
+       "h": 59
+      },
+      "eds": {
+       "x": 730,
+       "y": 22356,
+       "w": 1100,
+       "h": 59
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.container > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:medical and insurance",
+       "role": "button",
+       "text": "medical and insurance",
+       "edsText": "medical and insurance",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 59,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 16,
+        "y": 22,
+        "w": 16,
+        "h": 16,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "18/27/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.faq-accordion-head",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 1100,
+       "h": 59,
+       "absY": 22431,
+       "hidden": false,
+       "fs": 14,
+       "lh": 0,
+       "fw": "300",
+       "color": "rgb(51, 51, 51)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "relative",
+       "key": "box:div.faq-accordion-head#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1074,
+       "y": 23,
+       "w": 10,
+       "h": 14,
+       "absY": 22453,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 22427,
+       "w": 1100,
+       "h": 59
+      },
+      "eds": {
+       "x": 730,
+       "y": 22431,
+       "w": 1100,
+       "h": 59
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".other_faq__HxkZF .js_tabs_content_gCLJ:not(.hidden) .accordion__item_gCLJ=.cc-faq__pane:not([hidden]) .cc-faq__item, .faq-accordion:not(.benefits) .faq-accordion-list:not([hidden]) .faq-accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "aside#Cabin_crew_Recruitment > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:what id should i bring if i don’t have a",
+       "role": "button",
+       "text": "what id should i bring if i don’t have a passport yet?",
+       "edsText": "what id should i bring if i don’t have a passport yet?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "16/0/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1086,
+       "y": 34,
+       "w": 14,
+       "h": 18,
+       "absY": 24595,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 24558,
+       "w": 1100,
+       "h": 87
+      },
+      "eds": {
+       "x": 730,
+       "y": 24561,
+       "w": 1100,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "aside#Cabin_crew_Recruitment > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:can i attend my assessment day online?",
+       "role": "button",
+       "text": "can i attend my assessment day online?",
+       "edsText": "can i attend my assessment day online?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "16/0/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1086,
+       "y": 34,
+       "w": 14,
+       "h": 18,
+       "absY": 24682,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 24645,
+       "w": 1100,
+       "h": 87
+      },
+      "eds": {
+       "x": 730,
+       "y": 24648,
+       "w": 1100,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "aside#Cabin_crew_Recruitment > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:what should i expect on the assessment d",
+       "role": "button",
+       "text": "what should i expect on the assessment day?",
+       "edsText": "what should i expect on the assessment day?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "16/0/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1086,
+       "y": 34,
+       "w": 14,
+       "h": 18,
+       "absY": 24769,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 24732,
+       "w": 1100,
+       "h": 87
+      },
+      "eds": {
+       "x": 730,
+       "y": 24735,
+       "w": 1100,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "aside#Cabin_crew_Recruitment > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:can i reschedule if i can't attend an as",
+       "role": "button",
+       "text": "can i reschedule if i can't attend an assessment day i was i",
+       "edsText": "can i reschedule if i can't attend an assessment day i was i",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "16/0/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1086,
+       "y": 34,
+       "w": 14,
+       "h": 18,
+       "absY": 24856,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 24819,
+       "w": 1100,
+       "h": 87
+      },
+      "eds": {
+       "x": 730,
+       "y": 24822,
+       "w": 1100,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "aside#Cabin_crew_Recruitment > div.accordion__container_gCLJ > div.accordion__item_gCLJ"
+     },
+     "eds": {
+      "path": "div.faq-accordion-body > div.faq-accordion-list > div.faq-accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:if i can’t attend an assessment day in m",
+       "role": "button",
+       "text": "if i can’t attend an assessment day in my country, can i joi",
+       "edsText": "if i can’t attend an assessment day in my country, can i joi",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 86,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/300",
+        "eds": "16/0/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.faq-accordion-toggle",
+       "text": "",
+       "boxed": false,
+       "x": 1086,
+       "y": 34,
+       "w": 14,
+       "h": 18,
+       "absY": 24943,
+       "hidden": false,
+       "fs": 16,
+       "lh": 16,
+       "fw": "300",
+       "color": "rgb(215, 25, 33)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.faq-accordion-toggle#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 24906,
+       "w": 1100,
+       "h": 87
+      },
+      "eds": {
+       "x": 730,
+       "y": 24909,
+       "w": 1100,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 28,
+  "within": 117,
+  "off": 4,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 4
+ }
+}

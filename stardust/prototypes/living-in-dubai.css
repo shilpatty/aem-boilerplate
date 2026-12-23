@@ -1,0 +1,189 @@
+/* Living in Dubai (destination archetype) — page modules on top of canon.css.
+   Values lifted from main.css (css-rules.mjs) and measured with source-spec.mjs. */
+
+/* ---------- intro hero + scroll-driven image collage (home_top_bjx / h-gallery) ---------- */
+.ld-top { padding-bottom: 0; text-align: center; letter-spacing: .5px; }
+@media (min-width: 992px) { .ld-top { overflow: hidden; } }
+.ld-top-title { font-size: 40px; line-height: 1.4; margin: 16px 0 10px; color: var(--primary-444); }
+.ld-sub { font-family: var(--open-sans); font-weight: 500; font-size: 14px; line-height: 28px; letter-spacing: 8px; margin: 0; }
+.ld-para { max-width: 480px; margin: 16px auto 0; }
+.ld-para p { font-size: 16px; }
+.ld-gallery { margin-top: 50px; }
+.ld-gal { position: relative; height: 570px; }
+.ld-gal-overlay { height: 100%; }
+.ld-video { position: relative; height: 100%; color: #fff; }
+.ld-video-media { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.ld-video-media img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: center 10%; }
+.ld-video-media::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(0, 0, 0, .4); pointer-events: none; visibility: hidden; } /* measured: no darkening below 992px */
+.ld-video-content { position: absolute; inset: 0; z-index: 2; }
+.ld-video iframe { position: absolute; inset: 0; z-index: 3; width: 100%; height: 100%; border: 0; }
+.btn-play { position: absolute; left: 50%; top: calc(50% - 5px); width: 69px; height: 69px; padding: 0; border: 0; border-radius: 100px;
+  transform: translate(-50%, -50%); background: transparent url("assets/img/play-circle.svg") center / contain no-repeat; transition: .15s ease-in; }
+@media (min-width: 992px) { .btn-play:hover { box-shadow: 0 2px 32px 0 rgba(0, 0, 0, .25); } }
+.ld-gal-inner { display: none; }
+@media (max-width: 991px) {
+  .ld-top-text { padding-left: 45px; padding-right: 45px; }
+  .ld-top-title { font-size: 24px; }
+  .ld-sub { font-size: 10px; letter-spacing: 4px; line-height: 26px; color: var(--primary-666); font-weight: 700; }
+  .ld-gallery { margin-top: 30px; }
+}
+@media (min-width: 992px) {
+  .ld-gallery { margin-left: -8%; margin-right: -8%; }
+  .ld-pin { position: relative; margin-top: -100px; height: 200vh; }
+  .ld-gal { position: absolute; top: 0; left: 0; width: 100%; height: 100vh; padding-top: 100px; }
+  .ld-gal.is-pinned { position: fixed; }
+  .ld-gal.is-after { top: 100vh; }
+  .ld-gal-overlay { position: absolute; inset: 0; z-index: 2; clip-path: inset(100px 34.27% 21% round 8px); }
+  .ld-video-media::before { opacity: .25; visibility: visible; }
+  .ld-video-content { opacity: 0; transform: translateY(75px); }
+  .ld-gal-inner { position: relative; display: grid; grid-gap: 32px; grid-template-columns: 1fr 1fr 2fr 1fr 1fr; }
+  .ld-gal-inner img { width: 100%; height: auto; border-radius: 8px; }
+  .ld-gal-inner img + img { margin-top: 32px; }
+  .ld-gal-col.-outer { margin-top: 62px; }
+}
+@media (min-width: 992px) and (max-width: 1200px) { .ld-gal-overlay { clip-path: inset(100px 34.27% 39% round 8px); } }
+@media (min-width: 992px) and (max-height: 700px) { .ld-gal-overlay { clip-path: inset(100px 34.27% 12% round 8px); } }
+
+/* ---------- "What to expect in Dubai" tabs (tabbed-stories-comp) ---------- */
+.ld-tabs-sec { letter-spacing: .5px; }
+.ld-h2-large { font-size: 40px; line-height: 1.2; margin: 0; text-align: center; color: var(--primary-444); }
+.ld-h2-large p { line-height: 28px; }
+.ld-tabs { position: relative; margin-top: 30px; white-space: nowrap; text-align: center; color: #333; font-weight: 300; }
+.ld-tab { padding: 16px; border: 0; border-bottom: 1px solid transparent; background: transparent; font-family: var(--open-sans); font-weight: 300;
+  font-size: 14px; line-height: normal; letter-spacing: 1px; color: inherit; transition: .3s; }
+.ld-tab + .ld-tab { margin-left: 12px; }
+.ld-tab.active { color: var(--primary-blue); border-bottom-color: var(--primary-blue); }
+.ld-tabs-line { display: block; position: relative; height: 1px; margin-top: -1px; background: #edecec; pointer-events: none; }
+.ld-tab-panel { color: #333; animation: fadeEffect 1s; }
+.ld-tab-panel[hidden] { display: none; }
+@keyframes fadeEffect { from { opacity: 0; } to { opacity: 1; } }
+.ld-tab-row.container { max-width: 960px; display: flex; align-items: center; margin-top: 80px; }
+.ld-tab-media { max-width: 392px; align-self: center; border-radius: 8px; overflow: hidden; }
+.ld-tab-media img { width: 100%; height: auto; }
+.ld-tab-col { max-width: 450px; margin-left: 9%; }
+.ld-tab-col::after { content: ""; display: block; height: 10px; }
+.ld-tab-title { font-size: 24px; line-height: 1.1; margin: 0; color: #333; }
+.ld-tab-text { margin-top: 16px; font-size: 16px; line-height: 28px; }
+@media (max-width: 991px) {
+  .ld-tabs { margin-top: 20px; overflow: auto; scrollbar-width: none; }
+  .ld-tabs::-webkit-scrollbar { display: none; }
+  .ld-h2-large { font-size: 24px; }
+  .ld-h2-large p { line-height: 26px; }
+  .ld-tab-row.container { flex-direction: column; margin-top: 40px; }
+  .ld-tab-col { order: -1; margin-left: 0; max-width: none; }
+  .ld-tab-title { font-size: 16px; }
+  .ld-tab-media { margin-top: 22px; }
+}
+@media (max-width: 767px) { .ld-tab-text { font-size: 14px; line-height: 26px; } }
+
+/* ---------- "Things to do" experience carousel (exp-carousel-comp) ---------- */
+.ld-exp { overflow: hidden; }
+.ld-exp-h2 { font-size: 24px; line-height: 39px; margin: 0 0 10px; color: var(--primary-444); }
+.ld-exp-all { font-size: 16px; line-height: 1.57; }
+.ld-seeall { font-family: var(--open-sans); font-weight: 300; font-size: 14px; color: #333; }
+.ld-seeall .icon { font-size: 8px; color: var(--primary-red); }
+.ld-exp-all--bottom { display: none; }
+.ld-exp-carousel { margin-top: 30px; overflow: hidden; }
+.ld-exp-track { display: flex; margin-left: calc((100% - 1130px) / 2 + 15px); transition: transform .5s ease; }
+.ld-exp-item { position: relative; flex: none; width: 519px; margin-right: 16px; line-height: 1.57; }
+.ld-exp-link { position: absolute; inset: 0; z-index: 3; }
+.ld-exp-item figure { position: relative; overflow: hidden; border-radius: 8px; opacity: .4; transition: .3s linear; }
+.ld-exp-item figure::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 50%; pointer-events: none; opacity: 0; transition: .3s linear;
+  background: linear-gradient(to bottom, rgba(37, 141, 200, 0) 0%, rgb(0, 0, 0) 100%); }
+.ld-exp-item img { width: 100%; height: auto; }
+.ld-exp-item figcaption { position: absolute; left: 0; bottom: 0; z-index: 2; width: 89%; max-width: 325px; padding: 23px; color: #fff; line-height: 24px; opacity: 0; transition: 1s linear; }
+.ld-exp-item.is-current figure, .ld-exp-item.is-current figure::after, .ld-exp-item.is-current figcaption { opacity: 1; transition: 1s linear; }
+.ld-exp-item h3 { font-family: Emirates-Bold; font-weight: 600; font-size: 8px; line-height: 1.1; margin: 0; }
+.ld-exp-text { margin-top: 10px; font-size: 18px; font-weight: 400; }
+.ld-exp-text p { margin: 0 0 10px; }
+.ld-exp-cntl.carousel-controls { position: relative; padding: 8px 0 16px; }
+.ld-exp-cntl .carousel-progress { visibility: hidden; }
+.ld-exp-cntl .arrow { position: absolute; top: -190px; width: 40px; height: 40px; }
+.ld-exp-cntl .arrow-left { left: -7px; }
+.ld-exp-cntl .arrow-right { right: 35px; }
+.ld-exp-cntl .arrow[disabled] { opacity: 0; }
+@media (min-width: 992px) and (max-width: 1199px) {
+  .ld-exp-track { margin-left: calc((100% - 970px) / 2 + 15px); }
+  .ld-exp-item { width: 440px; }
+  .ld-exp-cntl .arrow { top: -167.5px; }
+}
+@media (max-width: 991px) {
+  .ld-exp-h2 { text-align: center; line-height: 26px; }
+  .ld-exp-all--top { display: none; }
+  .ld-exp-all--bottom { display: block; margin-top: 20px; text-align: center; font-size: 14px; }
+  .ld-exp-all--bottom .ld-seeall { color: var(--primary-444); }
+  .ld-exp-track { margin-left: calc((100% - 750px) / 2 + 15px); }
+  .ld-exp-item { width: 313px; }
+  .ld-exp-item figcaption { padding: 15px; }
+  .ld-exp-cntl.carousel-controls { margin-top: 25px; padding: 32px 0 0; }
+  .ld-exp-cntl .carousel-progress { visibility: visible; }
+}
+@media (max-width: 767px) { .ld-exp-track { margin-left: 15px; } .ld-exp-cntl .carousel-progress { margin: 0; } }
+
+/* ---------- initiatives & achievements gallery carousel (gallery_carousel_comp) ---------- */
+.ld-gc { padding: 110px 0; letter-spacing: .5px; }
+.ld-gc h2 { font-size: 40px; line-height: normal; margin: 0 0 20px; color: var(--primary-444); }
+.ld-gc-sub { font-size: 16px; line-height: 24px; color: #333; }
+.ld-gc-controls { display: flex; margin-top: 25px; }
+.ld-gc-nav { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%;
+  background: var(--gray-f9f9f9); color: var(--primary-666); font-size: 12px; }
+.ld-gc-nav + .ld-gc-nav { margin-left: 12px; }
+.ld-gc-nav[disabled] { opacity: .5; cursor: not-allowed; }
+.ld-gc-nav:not([disabled]):hover { background: var(--gray-ebebeb); }
+.ld-gc-viewport { overflow: hidden; }
+.ld-gc-track { display: flex; gap: 32px; transition: transform .3s ease; }
+.ld-gc-item { flex: none; width: 450px; display: flex; flex-direction: column; justify-content: space-between; }
+.ld-gc-item img { display: inline; vertical-align: middle; width: 450px; height: 450px; object-fit: cover; border-radius: 25px; } /* inline image on a middle-aligned line, as on live */
+.ld-gc-cap { margin: 28px 60px 0 0; }
+.ld-gc-cap h3 { font-size: 20px; line-height: 1.2; margin: 0 0 16px; color: var(--primary-444); }
+.ld-gc-desc { font-size: 14px; line-height: 1.81; color: var(--primary-444); }
+.ld-gc-action { margin-top: 42px; }
+.find-out-more { font-family: var(--open-sans); font-weight: 300; font-size: 14px; letter-spacing: .5px; color: var(--primary-red); }
+@media (min-width: 992px) {
+  .ld-gc-row { display: flex; align-items: center; margin: 0 -15px; }
+  .ld-gc-left { width: 41.6667%; padding: 0 100px 0 15px; }
+  .ld-gc-right { width: 58.3333%; padding: 0 15px 0 0; }
+  .ld-gc-viewport { width: calc(100vw - (100vw - 970px) / 2 - 15px - 970px * 5 / 12); }
+}
+@media (min-width: 1200px) {
+  .ld-gc-left, .ld-gc-right { width: 50%; }
+  .ld-gc-viewport { width: 50vw; }
+}
+@media (max-width: 991px) {
+  .ld-gc { padding: 40px 0; text-align: center; }
+  .ld-gc .container { width: auto; padding-left: 0; padding-right: 0; }
+  .ld-gc-left { max-width: 750px; margin: 0 auto; padding: 0 34px; }
+  .ld-gc h2 { font-size: 24px; margin-bottom: 16px; }
+  .ld-gc-sub { font-size: 14px; }
+  .ld-gc-controls { display: none; }
+  .ld-gc-viewport { margin-top: 32px; }
+  .ld-gc-track { gap: 16px; padding-left: calc(50% - 159px); }
+  .ld-gc-item { width: 318px; }
+  .ld-gc-item img { width: 318px; height: 318px; }
+  .ld-gc-cap { margin: 28px 22px 0; }
+  .ld-gc-action { margin-top: 16px; }
+}
+
+/* ---------- Emirates Platinum Programme card carousel (carousel__comp_rmh) ---------- */
+.ld-plat { letter-spacing: .5px; font-size: 14px; }
+.ld-plat-intro { width: 75%; font-size: 16px; line-height: 28px; }
+.ld-plat-carousel { margin-top: 34px; overflow: hidden; } /* 24px + the intro p margin (not collapsed on live: p sits in its own row) */
+.ld-plat-track { display: flex; transition: transform .5s ease; }
+.ld-plat-card { flex: none; width: 334px; margin: 20px 10px; background: #fff; border-radius: 8px; line-height: 1.4; color: var(--primary-666); }
+.ld-plat-card:first-child { margin-left: 0; }
+.ld-plat-card img { width: 100%; height: 185px; object-fit: cover; object-position: 50% 0%; border-radius: 8px 8px 0 0; }
+.ld-plat-card figcaption { padding: 24px; line-height: 1.79; }
+.ld-plat-card h3 { font-size: 18px; line-height: 1.57; margin: 0 0 10px; color: #333; }
+.ld-plat-text p { margin: 0; }
+@media (min-width: 992px) {
+  .ld-plat-carousel { margin-bottom: 32px; }
+  .ld-plat-controls.carousel-controls { padding-bottom: 16px; }
+}
+@media (max-width: 991px) { .ld-plat-intro { width: auto; line-height: 26px; } }
+@media (max-width: 767px) {
+  .ld-plat-carousel { margin-left: -15px; margin-right: -15px; }
+  .ld-plat-card { width: 271px; margin: 20px 0 20px 15px; }
+  .ld-plat-card:first-child { margin-left: 15px; }
+  .ld-plat-card:last-child { margin-right: 15px; }
+  .ld-plat-card figcaption { padding: 16px; }
+}

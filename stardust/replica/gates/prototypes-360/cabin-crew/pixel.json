@@ -1,0 +1,806 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/cabin-crew/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/cabin-crew/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 27776,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 1285,
+  "pct": 0.01,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/cabin-crew/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 0
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 0
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 0
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 0
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 0
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 0
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 0
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 0
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 0
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 0
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 0
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 0
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 0
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 0
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 0
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 0
+    },
+    {
+      "y0": 15000,
+      "y1": 15500,
+      "pct": 0
+    },
+    {
+      "y0": 15500,
+      "y1": 16000,
+      "pct": 0
+    },
+    {
+      "y0": 16000,
+      "y1": 16500,
+      "pct": 0
+    },
+    {
+      "y0": 16500,
+      "y1": 17000,
+      "pct": 0
+    },
+    {
+      "y0": 17000,
+      "y1": 17500,
+      "pct": 0
+    },
+    {
+      "y0": 17500,
+      "y1": 18000,
+      "pct": 0
+    },
+    {
+      "y0": 18000,
+      "y1": 18500,
+      "pct": 0
+    },
+    {
+      "y0": 18500,
+      "y1": 19000,
+      "pct": 0
+    },
+    {
+      "y0": 19000,
+      "y1": 19500,
+      "pct": 0
+    },
+    {
+      "y0": 19500,
+      "y1": 20000,
+      "pct": 0
+    },
+    {
+      "y0": 20000,
+      "y1": 20500,
+      "pct": 0
+    },
+    {
+      "y0": 20500,
+      "y1": 21000,
+      "pct": 0
+    },
+    {
+      "y0": 21000,
+      "y1": 21500,
+      "pct": 0
+    },
+    {
+      "y0": 21500,
+      "y1": 22000,
+      "pct": 0
+    },
+    {
+      "y0": 22000,
+      "y1": 22500,
+      "pct": 0
+    },
+    {
+      "y0": 22500,
+      "y1": 23000,
+      "pct": 0
+    },
+    {
+      "y0": 23000,
+      "y1": 23500,
+      "pct": 0
+    },
+    {
+      "y0": 23500,
+      "y1": 24000,
+      "pct": 0
+    },
+    {
+      "y0": 24000,
+      "y1": 24500,
+      "pct": 0
+    },
+    {
+      "y0": 24500,
+      "y1": 25000,
+      "pct": 0
+    },
+    {
+      "y0": 25000,
+      "y1": 25500,
+      "pct": 0
+    },
+    {
+      "y0": 25500,
+      "y1": 26000,
+      "pct": 0
+    },
+    {
+      "y0": 26000,
+      "y1": 26500,
+      "pct": 0
+    },
+    {
+      "y0": 26500,
+      "y1": 27000,
+      "pct": 0.4
+    },
+    {
+      "y0": 27000,
+      "y1": 27500,
+      "pct": 0
+    },
+    {
+      "y0": 27500,
+      "y1": 27776,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.01,
+    "differingPixels": 1285,
+    "compared": {
+      "width": 360,
+      "height": 27776,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 15000,
+        "y1": 15500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 15500,
+        "y1": 16000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 16000,
+        "y1": 16500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 16500,
+        "y1": 17000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 17000,
+        "y1": 17500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 17500,
+        "y1": 18000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 18000,
+        "y1": 18500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 18500,
+        "y1": 19000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 19000,
+        "y1": 19500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 19500,
+        "y1": 20000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 20000,
+        "y1": 20500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 20500,
+        "y1": 21000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 21000,
+        "y1": 21500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 21500,
+        "y1": 22000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 22000,
+        "y1": 22500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 22500,
+        "y1": 23000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 23000,
+        "y1": 23500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 23500,
+        "y1": 24000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 24000,
+        "y1": 24500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 24500,
+        "y1": 25000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 25000,
+        "y1": 25500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 25500,
+        "y1": 26000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 26000,
+        "y1": 26500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 26500,
+        "y1": 27000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 27000,
+        "y1": 27500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 27500,
+        "y1": 27776,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.01,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8793/cabin-crew-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8793/cabin-crew-proposed.html",
+      "source": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "ad928d38c26b14b5",
+      "options": "c8f49ca1c9aa3ffb",
+      "reference": "8f3b5dc2c46a9fc8",
+      "archetype": "7fe37eae32263f8e",
+      "captures": "3d740e232736fe82",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "2d0bef92cc7d644a",
+      "page content": "f15df29a63bc5e3b"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 8,
+          "offPage": 34,
+          "textNodes": 712,
+          "controls": 134,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cc-train__viewport",
+            "path": "li.cc-train__item > figure > figcaption > span.cc-train__step",
+            "text": "step 2",
+            "cutMin": 17,
+            "cutMax": 17
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cc-train__viewport",
+            "path": "li.cc-train__item > figure > figcaption > h3.cc-train__h",
+            "text": "safety and emergency (sep)",
+            "cutMin": 153,
+            "cutMax": 153
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cc-train__viewport",
+            "path": "figure > figcaption > span.cc-train__dur > abbr",
+            "text": "duration:",
+            "cutMin": 12,
+            "cutMax": 12
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cc-train__viewport",
+            "path": "li.cc-train__item > figure > figcaption > p",
+            "text": "safety is one of our top priorities, and your training will ",
+            "cutMin": 194,
+            "cutMax": 194
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cc-grow__viewport",
+            "path": "li.cc-grow__item > figure > figcaption > h3.cc-grow__h",
+            "text": "business class",
+            "cutMin": 117,
+            "cutMax": 117
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cc-grow__viewport",
+            "path": "figure > figcaption > div.cc-grow__desc > p",
+            "text": "crew create signature moments, and recognise opportunities w",
+            "cutMin": 247,
+            "cutMax": 247
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cc-faq__tabs",
+            "path": "section#faq_comp > div.cc-faq__tabs > div.container > button.cc-faq__tab",
+            "text": "cabin crew onboarding",
+            "cutMin": 88,
+            "cutMax": 88
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cc-faq__tabs",
+            "path": "section#faq_comp > div.cc-faq__tabs > div.container > button.cc-faq__tab",
+            "text": "cabin crew onboarding",
+            "cutMin": 72,
+            "cutMax": 72
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 21,
+          "within": 83,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T16:30:46.483Z"
+  }
+}

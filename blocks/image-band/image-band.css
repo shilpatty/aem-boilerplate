@@ -1,0 +1,47 @@
+/* image-band — lifted from stardust/prototypes/canon.css (.image-band); mobile-first. */
+.image-band {
+  overflow: hidden;
+}
+
+.image-band-figure {
+  position: relative;
+  height: 189px;
+}
+
+.image-band-figure :is(.media-all, .media-desktop, .media-mobile, p, picture) {
+  margin: 0;
+}
+
+.image-band-figure img {
+  position: absolute;
+  inset: 0;
+  left: -15px;
+  width: calc(100% + 30px);
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0%;
+}
+
+.image-band-figure .media-desktop {
+  display: none;
+}
+
+@media (width >= 992px) {
+  .image-band-figure {
+    height: 397px;
+  }
+
+  .image-band-figure img {
+    left: 0;
+    width: 100%;
+  }
+
+  .image-band-figure .media-desktop {
+    display: block;
+  }
+
+  .image-band-figure .media-mobile {
+    display: none;
+  }
+}

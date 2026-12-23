@@ -1,0 +1,2715 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-22T21:02:17.245Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/airline-airport-operations-360/live-snapshot.json",
+   "capturedAt": "2026-12-22T15:25:16.567Z",
+   "contentHash": "sha256:ad5e1bbb245f4ff3c4f3a1300d14e395ed5e3ad9a3150d669476e89b8114404f"
+  }
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+  "at": "2026-12-22T15:25:16.567Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3475,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.global-nav > div.logo > a",
+    "x": 15,
+    "y": -56,
+    "w": 79,
+    "h": 40,
+    "n": 9,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary__nav_HxkZF.flex > aside.open-sans-regular > button.btn__nav_HxkZF.flex",
+    "x": 15,
+    "y": 100,
+    "w": 212,
+    "h": 26,
+    "n": 61,
+    "text": "airline & airport operations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary__nav_HxkZF.flex > aside.flex.items-center > a.btn.btn__rounded",
+    "x": 270,
+    "y": 95,
+    "w": 75,
+    "h": 36,
+    "n": 70,
+    "text": "apply",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.content-before > picture > img.responsive-img.radius-8",
+    "x": 0,
+    "y": 154,
+    "w": 360,
+    "h": 264,
+    "n": 80,
+    "text": "operational careers",
+    "file": "airportops-w375x275"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div._col2.cc-header__content > div.cc-header__content-body > p.cc-header__title-sub",
+    "x": 15,
+    "y": 450,
+    "w": 330,
+    "h": 26,
+    "n": 83,
+    "text": "OPERATIONAL CAREERS"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div._col2.cc-header__content > div.cc-header__content-body > h1.open-sans-medium.cc-header__title-main",
+    "x": 15,
+    "y": 490,
+    "w": 330,
+    "h": 122,
+    "n": 84,
+    "level": 1,
+    "text": "join our team of operations professionals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cc-header__content-body > h1.open-sans-medium.cc-header__title-main > span",
+    "x": 15,
+    "y": 487,
+    "w": 272,
+    "h": 128,
+    "n": 85,
+    "text": "Join our team of operations professionals"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cc-header__content-body > div.cc-header__action > a.btn.btn-primary",
+    "x": 15,
+    "y": 649,
+    "w": 330,
+    "h": 44,
+    "n": 87,
+    "text": "see all vacancies",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section#our_vacancies_comp > picture.discover-roles-bg > img.responsive-img.h-full",
+    "x": -68,
+    "y": 704,
+    "w": 428,
+    "h": 322,
+    "n": 92,
+    "text": "explore opportunities",
+    "file": "It-image-world-mobile"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#DiscoverRolesHead > div.col-sm-12 > h2.open-sans-regular.h2__HxkZF",
+    "x": 15,
+    "y": 763,
+    "w": 330,
+    "h": 26,
+    "n": 96,
+    "level": 2,
+    "text": "explore opportunities"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#DiscoverRolesHead > div.col-sm-12 > p._subheading",
+    "x": 15,
+    "y": 805,
+    "w": 330,
+    "h": 198,
+    "n": 97,
+    "text": "Find your role in the world's largest international airline and busiest airport."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#slick-slide10 > div.image-overlay > img",
+    "x": 15,
+    "y": 1033,
+    "w": 175,
+    "h": 217,
+    "n": 146,
+    "text": "explore opportunities",
+    "file": "442-x-664"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-track > div#slick-slide10 > span",
+    "x": 15,
+    "y": 1131,
+    "w": 175,
+    "h": 22,
+    "n": 147,
+    "text": "Group Security"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#slick-slide11 > div.image-overlay > img",
+    "x": 206,
+    "y": 1033,
+    "w": 175,
+    "h": 217,
+    "n": 150,
+    "text": "explore opportunities",
+    "file": "03-w442x664"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-track > div#slick-slide11 > span",
+    "x": 206,
+    "y": 1108,
+    "w": 175,
+    "h": 66,
+    "n": 151,
+    "text": "Ground Handling Services"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li.slick-active > button#slick-slide-control10",
+    "x": 130,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "n": 175,
+    "text": "1 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button#slick-slide-control11",
+    "x": 147,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "n": 177,
+    "text": "2 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button#slick-slide-control12",
+    "x": 163,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "n": 179,
+    "text": "3 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button#slick-slide-control13",
+    "x": 180,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "n": 181,
+    "text": "4 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button#slick-slide-control14",
+    "x": 197,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "n": 183,
+    "text": "5 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button#slick-slide-control15",
+    "x": 213,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "n": 185,
+    "text": "6 of 4"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.media_container__dlts.zindex--1 > picture > img.responsive-img.h-full",
+    "x": 0,
+    "y": 1324,
+    "w": 360,
+    "h": 509,
+    "n": 224,
+    "text": "airline & airport operations video testimonial",
+    "file": "375x644px_2_mobile_global-network"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content__dlts > div.quote__dlts.open-sans-regular > p",
+    "x": 26,
+    "y": 1701,
+    "w": 309,
+    "h": 72,
+    "n": 229,
+    "text": "We're looking for professionals who are as passionate for service excellence as "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content__dlts > div.name__dlts.helvetica-neue-medium > p",
+    "x": 26,
+    "y": 1783,
+    "w": 309,
+    "h": 15,
+    "n": 231,
+    "text": "dnata's Global Network"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content__dlts > div.absolute.zindex-2 > button.btn_play__HxkZF._s2",
+    "x": 146,
+    "y": 1539,
+    "w": 69,
+    "h": 69,
+    "n": 234,
+    "text": ""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.ivc_row > div.col-md-6.ivc_col1 > h2.open-sans-regular.h2__HxkZF",
+    "x": 15,
+    "y": 1868,
+    "w": 330,
+    "h": 26,
+    "n": 239,
+    "level": 2,
+    "text": "our people"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-md-6.ivc_col1 > div.open-sans-light.content-block-text > p.ivc_mt-24",
+    "x": 15,
+    "y": 1910,
+    "w": 330,
+    "h": 78,
+    "n": 241,
+    "text": "Get first-hand insights on working with us. Hear from our team and see where you"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.content-before > picture > img.responsive-img.radius-8",
+    "x": 0,
+    "y": 2020,
+    "w": 360,
+    "h": 225,
+    "n": 248,
+    "text": "our people",
+    "file": "541x338px_2_desktop-mobile_our-people"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure > div.relative.content-before > button.btn_play__HxkZF",
+    "x": 158,
+    "y": 2110,
+    "w": 45,
+    "h": 45,
+    "n": 250,
+    "text": ""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > h2.h1__gCLJ._large",
+    "x": 15,
+    "y": 2315,
+    "w": 330,
+    "h": 24,
+    "n": 255,
+    "level": 2,
+    "text": "ready to join our team?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-sm-12.text-center > h2.h1__gCLJ._large > strong",
+    "x": 155,
+    "y": 2315,
+    "w": 132,
+    "h": 24,
+    "n": 256,
+    "text": "join our team?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > p",
+    "x": 15,
+    "y": 2347,
+    "w": 330,
+    "h": 48,
+    "n": 257,
+    "text": "Take the first step towards an exciting and rewarding career with us."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-sm-12.text-center > a.btn.btn-primary",
+    "x": 15,
+    "y": 2427,
+    "w": 330,
+    "h": 40,
+    "n": 258,
+    "text": "see all vacancies",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2543,
+    "w": 196,
+    "h": 14,
+    "n": 266,
+    "text": "airline & airport operations",
+    "href": "/airline-airport-operations/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2579,
+    "w": 79,
+    "h": 14,
+    "n": 268,
+    "text": "cabin crew",
+    "href": "/cabin-crew/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2615,
+    "w": 83,
+    "h": 14,
+    "n": 270,
+    "text": "commercial",
+    "href": "/commercial/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2651,
+    "w": 71,
+    "h": 14,
+    "n": 272,
+    "text": "corporate",
+    "href": "/corporate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2687,
+    "w": 129,
+    "h": 14,
+    "n": 274,
+    "text": "customer services",
+    "href": "/customer-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2723,
+    "w": 83,
+    "h": 14,
+    "n": 276,
+    "text": "engineering",
+    "href": "/engineering/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2759,
+    "w": 167,
+    "h": 14,
+    "n": 278,
+    "text": "information technology",
+    "href": "/information-technology/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2795,
+    "w": 39,
+    "h": 14,
+    "n": 280,
+    "text": "pilots",
+    "href": "/pilots/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.gtm_footer_links",
+    "x": 15,
+    "y": 2831,
+    "w": 99,
+    "h": 14,
+    "n": 282,
+    "text": "uae nationals",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 2898,
+    "w": 112,
+    "h": 14,
+    "n": 289,
+    "text": "working with us",
+    "href": "/working-with-us/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 2934,
+    "w": 103,
+    "h": 14,
+    "n": 291,
+    "text": "living in dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 2970,
+    "w": 125,
+    "h": 14,
+    "n": 293,
+    "text": "all open positions",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 3002,
+    "w": 121,
+    "h": 18,
+    "n": 298,
+    "text": "emirates.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 3038,
+    "w": 100,
+    "h": 18,
+    "n": 301,
+    "text": "dnata.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 3074,
+    "w": 119,
+    "h": 18,
+    "n": 304,
+    "text": "media centre",
+    "href": "/media-centre/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 3114,
+    "w": 36,
+    "h": 14,
+    "n": 307,
+    "text": "faqs",
+    "href": "/help-and-support/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 3181,
+    "w": 153,
+    "h": 14,
+    "n": 311,
+    "text": "terms and conditions",
+    "href": "/terms-and-conditions/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 3217,
+    "w": 95,
+    "h": 14,
+    "n": 313,
+    "text": "privacy policy",
+    "href": "/privacy-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 3253,
+    "w": 92,
+    "h": 14,
+    "n": 315,
+    "text": "cookie policy",
+    "href": "/cookie-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.main > a.gtm_footer_links",
+    "x": 15,
+    "y": 3289,
+    "w": 130,
+    "h": 14,
+    "n": 317,
+    "text": "recruitment fraud",
+    "href": "/recruitment-fraud/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 15,
+    "y": 3325,
+    "w": 38,
+    "h": 38,
+    "n": 320,
+    "text": "facebook",
+    "href": "/Emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 68,
+    "y": 3325,
+    "w": 38,
+    "h": 38,
+    "n": 324,
+    "text": "twitter",
+    "href": "/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 121,
+    "y": 3325,
+    "w": 38,
+    "h": 38,
+    "n": 328,
+    "text": "linkedin",
+    "href": "/company/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.social > li > a",
+    "x": 174,
+    "y": 3325,
+    "w": 38,
+    "h": 38,
+    "n": 332,
+    "text": "instagram",
+    "href": "/emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-sm-6 > div.logo.footer__logo > a",
+    "x": 15,
+    "y": 3398,
+    "w": 78,
+    "h": 40,
+    "n": 338,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-sm-6 > div.logo.footer__logo > span.copyrights",
+    "x": 118,
+    "y": 3398,
+    "w": 172,
+    "h": 42,
+    "n": 340,
+    "text": "© 2026 The Emirates Group."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 5,
+    "textNodes": 44,
+    "controls": 38,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations/",
+  "at": "2026-12-22T21:02:17.142Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3475,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.logo > p > a",
+    "x": 15,
+    "y": 16,
+    "w": 79,
+    "h": 40,
+    "text": "emirates group careers",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > a > img.logo-mark",
+    "x": 15,
+    "y": 16,
+    "w": 79,
+    "h": 40,
+    "text": "",
+    "file": "egc-logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > nav.global-nav > button.collapse-button",
+    "x": 315,
+    "y": 18,
+    "w": 30,
+    "h": 26,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > nav.global-nav > button.collapse-button",
+    "x": 315,
+    "y": 18,
+    "w": 30,
+    "h": 26,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-nav-title > div.secondary-nav-label > p",
+    "x": 15,
+    "y": 100,
+    "w": 182,
+    "h": 26,
+    "text": "Airline & Airport Operations"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-nav-bar > div.secondary-nav-title > button.secondary-nav-toggle",
+    "x": 213,
+    "y": 106,
+    "w": 14,
+    "h": 14,
+    "text": "show page sections"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-nav-bar > div.secondary-nav-title > button.secondary-nav-toggle",
+    "x": 213,
+    "y": 106,
+    "w": 14,
+    "h": 14,
+    "label": "show page sections",
+    "value": "show page sections",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-nav-apply > p > a",
+    "x": 270,
+    "y": 95,
+    "w": 75,
+    "h": 36,
+    "text": "apply",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 154,
+    "w": 360,
+    "h": 264,
+    "text": "operational careers",
+    "file": "media_10a1a59fda601f75d95d3d1b94efc52ed6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.career-header-content > div.career-header-eyebrow > p",
+    "x": 15,
+    "y": 450,
+    "w": 330,
+    "h": 26,
+    "text": "OPERATIONAL CAREERS"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.career-header-content > div.career-header-title > h1#join-our-team-of-operations-professionals",
+    "x": 15,
+    "y": 490,
+    "w": 330,
+    "h": 122,
+    "level": 1,
+    "text": "join our team of operations professionals"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.career-header-action > p.button-wrapper > a.button.primary",
+    "x": 15,
+    "y": 649,
+    "w": 330,
+    "h": 44,
+    "text": "see all vacancies",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": -68,
+    "y": 704,
+    "w": 428,
+    "h": 322,
+    "text": "explore opportunities",
+    "file": "media_16ea9d1cb9f017f972bc495e17770a5403"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.role-explorer-head > div.role-explorer-title > h2#explore-opportunities",
+    "x": 15,
+    "y": 763,
+    "w": 330,
+    "h": 26,
+    "level": 2,
+    "text": "explore opportunities"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.role-explorer-head > div.role-explorer-intro > p",
+    "x": 15,
+    "y": 805,
+    "w": 330,
+    "h": 198,
+    "text": "Find your role in the world's largest international airline and busiest airport."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.role-explorer-cards > div.role-explorer-cards-track > div.role-explorer-card",
+    "x": 15,
+    "y": 1033,
+    "w": 175,
+    "h": 217,
+    "text": "group security"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.role-explorer-card-media > picture > img",
+    "x": 15,
+    "y": 1033,
+    "w": 175,
+    "h": 217,
+    "text": "explore opportunities",
+    "file": "media_12d718ecf3a97eef9871404b1294014c83"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.role-explorer-cards > div.role-explorer-cards-track > div.role-explorer-card",
+    "x": 206,
+    "y": 1033,
+    "w": 175,
+    "h": 217,
+    "text": "ground handling services"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.role-explorer-card-media > picture > img",
+    "x": 206,
+    "y": 1033,
+    "w": 175,
+    "h": 217,
+    "text": "explore opportunities",
+    "file": "media_1f81aa5bfc7917ab66b606a7141b73da70"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.carousel-progress > li.active > button",
+    "x": 130,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "text": "1 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.carousel-progress > li > button",
+    "x": 147,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "text": "2 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.carousel-progress > li > button",
+    "x": 163,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "text": "3 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.carousel-progress > li > button",
+    "x": 180,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "text": "4 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.carousel-progress > li > button",
+    "x": 197,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "text": "5 of 4"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.carousel-progress > li > button",
+    "x": 213,
+    "y": 1282,
+    "w": 17,
+    "h": 5,
+    "text": "6 of 4"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 1324,
+    "w": 360,
+    "h": 509,
+    "text": "airline & airport operations video testimonial",
+    "file": "media_11b6234b2baa681f9ca38f7583fa9633a3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-feature-content > div.video-feature-quote > p",
+    "x": 26,
+    "y": 1701,
+    "w": 309,
+    "h": 72,
+    "text": "We're looking for professionals who are as passionate for service excellence as "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-feature-content > div.video-feature-name > p",
+    "x": 26,
+    "y": 1783,
+    "w": 309,
+    "h": 15,
+    "text": "dnata's Global Network"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-feature-play > p > a",
+    "x": 146,
+    "y": 1539,
+    "w": 69,
+    "h": 69,
+    "text": "https://www.youtube.com/watch?v=6mkkfccxrz0",
+    "href": "/watch"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-split-text > div.video-split-title > h2#our-people",
+    "x": 15,
+    "y": 1868,
+    "w": 330,
+    "h": 26,
+    "level": 2,
+    "text": "our people"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-split-text > div.video-split-body > p",
+    "x": 15,
+    "y": 1910,
+    "w": 330,
+    "h": 78,
+    "text": "Get first-hand insights on working with us. Hear from our team and see where you"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 2020,
+    "w": 360,
+    "h": 225,
+    "text": "our people",
+    "file": "media_1061b0911cb30a3339cf7130047b99e827"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-split-play > p > a",
+    "x": 158,
+    "y": 2110,
+    "w": 45,
+    "h": 45,
+    "text": "https://www.youtube.com/watch?v=t0wyu1fn8bo",
+    "href": "/watch"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joinus-cta-band-inner > div.joinus-cta-band-title > h2#ready-to-join-our-team",
+    "x": 15,
+    "y": 2315,
+    "w": 330,
+    "h": 24,
+    "level": 2,
+    "text": "ready to join our team?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joinus-cta-band-title > h2#ready-to-join-our-team > strong",
+    "x": 157,
+    "y": 2315,
+    "w": 128,
+    "h": 24,
+    "text": "join our team?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joinus-cta-band-inner > div.joinus-cta-band-text > p",
+    "x": 15,
+    "y": 2347,
+    "w": 330,
+    "h": 48,
+    "text": "Take the first step towards an exciting and rewarding career with us."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joinus-cta-band-actions > p.button-wrapper > a.button.primary",
+    "x": 15,
+    "y": 2427,
+    "w": 330,
+    "h": 40,
+    "text": "see all vacancies",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2543,
+    "w": 196,
+    "h": 14,
+    "text": "airline & airport operations",
+    "href": "/airline-airport-operations/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2579,
+    "w": 79,
+    "h": 14,
+    "text": "cabin crew",
+    "href": "/cabin-crew/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2615,
+    "w": 83,
+    "h": 14,
+    "text": "commercial",
+    "href": "/commercial/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2651,
+    "w": 71,
+    "h": 14,
+    "text": "corporate",
+    "href": "/corporate/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2687,
+    "w": 129,
+    "h": 14,
+    "text": "customer services",
+    "href": "/customer-services/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2723,
+    "w": 83,
+    "h": 14,
+    "text": "engineering",
+    "href": "/engineering/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2759,
+    "w": 167,
+    "h": 14,
+    "text": "information technology",
+    "href": "/information-technology/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2795,
+    "w": 39,
+    "h": 14,
+    "text": "pilots",
+    "href": "/pilots/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2831,
+    "w": 99,
+    "h": 14,
+    "text": "uae nationals",
+    "href": "/uae-nationals/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2898,
+    "w": 112,
+    "h": 14,
+    "text": "working with us",
+    "href": "/working-with-us/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2934,
+    "w": 103,
+    "h": 14,
+    "text": "living in dubai",
+    "href": "/living-in-dubai/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 2970,
+    "w": 125,
+    "h": 14,
+    "text": "all open positions",
+    "href": "/search-and-apply/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.ext",
+    "x": 15,
+    "y": 3002,
+    "w": 121,
+    "h": 18,
+    "text": "emirates.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.ext",
+    "x": 15,
+    "y": 3038,
+    "w": 100,
+    "h": 18,
+    "text": "dnata.com",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.ext",
+    "x": 15,
+    "y": 3074,
+    "w": 119,
+    "h": 18,
+    "text": "media centre",
+    "href": "/media-centre/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 3114,
+    "w": 36,
+    "h": 14,
+    "text": "faqs",
+    "href": "/help-and-support/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 3181,
+    "w": 153,
+    "h": 14,
+    "text": "terms and conditions",
+    "href": "/terms-and-conditions/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 3217,
+    "w": 95,
+    "h": 14,
+    "text": "privacy policy",
+    "href": "/privacy-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 3253,
+    "w": 92,
+    "h": 14,
+    "text": "cookie policy",
+    "href": "/cookie-policy/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 3289,
+    "w": 130,
+    "h": 14,
+    "text": "recruitment fraud",
+    "href": "/recruitment-fraud/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 3325,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/Emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 68,
+    "y": 3325,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 121,
+    "y": 3325,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/company/emirates"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 174,
+    "y": 3325,
+    "w": 38,
+    "h": 38,
+    "text": "",
+    "href": "/emirates/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-mark > p > a",
+    "x": 15,
+    "y": 3398,
+    "w": 78,
+    "h": 39,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-egc-logo > img",
+    "x": 15,
+    "y": 3398,
+    "w": 78,
+    "h": 39,
+    "text": "",
+    "file": "egc-logo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > div.copyrights > p",
+    "x": 118,
+    "y": 3398,
+    "w": 172,
+    "h": 42,
+    "text": "© 2026 The Emirates Group."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 10,
+    "textNodes": 44,
+    "controls": 46,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.role-explorer-cards-track",
+     "path": "div.role-explorer-listing > div.role-explorer-cards > div.role-explorer-cards-track > div.role-explorer-card",
+     "text": "ground handling services",
+     "cutMin": 21,
+     "cutMax": 21
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 21,
+     "path": "div.role-explorer-listing > div.role-explorer-cards > div.role-explorer-cards-track > div.role-explorer-card",
+     "text": "ground handling services",
+     "clipper": "div.role-explorer-cards-track",
+     "rect": {
+      "l": 206,
+      "t": 1033,
+      "r": 381,
+      "b": 1250,
+      "w": 175,
+      "h": 217
+     },
+     "clip": {
+      "l": 15,
+      "t": 1033,
+      "r": 360,
+      "b": 1250,
+      "w": 345,
+      "h": 217
+     }
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "join our team of operations professionals",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "explore opportunities",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 7,
+    "text": 5,
+    "image": 3
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 8,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "our people",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "ready to join our team?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"airline & airport operations\" in band \"(top)\" (origin y 100) not on the served page",
+   "band": 0,
+   "n": 1,
+   "text": "airline & airport operations"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"show page sections\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "show page sections"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"group security\" served in band \"explore opportunities\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "group security"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"ground handling services\" served in band \"explore opportunities\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "ground handling services"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.youtube.com/watch?v=6mkkfccxrz0\" served in band \"explore opportunities\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "https://www.youtube.com/watch?v=6mkkfccxrz0"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"https://www.youtube.com/watch?v=t0wyu1fn8bo\" served in band \"our people\", no origin link or button",
+   "band": 3,
+   "n": 1,
+   "text": "https://www.youtube.com/watch?v=t0wyu1fn8bo"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 5,
+  "missingButtons": 1,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 15,
+    "y": 103,
+    "w": 182,
+    "h": 19
+   },
+   {
+    "x": 285,
+    "y": 102,
+    "w": 44,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 456,
+    "w": 190,
+    "h": 14
+   },
+   {
+    "x": 15,
+    "y": 487,
+    "w": 272,
+    "h": 46
+   },
+   {
+    "x": 15,
+    "y": 528,
+    "w": 183,
+    "h": 46
+   },
+   {
+    "x": 15,
+    "y": 569,
+    "w": 226,
+    "h": 46
+   },
+   {
+    "x": 114,
+    "y": 660,
+    "w": 132,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 765,
+    "w": 172,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 806,
+    "w": 248,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 828,
+    "w": 280,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 850,
+    "w": 325,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 872,
+    "w": 310,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 894,
+    "w": 322,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 916,
+    "w": 270,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 938,
+    "w": 238,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 960,
+    "w": 315,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 982,
+    "w": 221,
+    "h": 19
+   },
+   {
+    "x": 43,
+    "y": 1131,
+    "w": 118,
+    "h": 22
+   },
+   {
+    "x": 263,
+    "y": 1108,
+    "w": 60,
+    "h": 22
+   },
+   {
+    "x": 258,
+    "y": 1131,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 261,
+    "y": 1153,
+    "w": 65,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1702,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1726,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1750,
+    "w": 162,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1783,
+    "w": 197,
+    "h": 14
+   },
+   {
+    "x": 15,
+    "y": 1870,
+    "w": 84,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1913,
+    "w": 297,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 1939,
+    "w": 319,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 1965,
+    "w": 228,
+    "h": 19
+   },
+   {
+    "x": 73,
+    "y": 2315,
+    "w": 82,
+    "h": 24
+   },
+   {
+    "x": 155,
+    "y": 2315,
+    "w": 132,
+    "h": 24
+   },
+   {
+    "x": 31,
+    "y": 2349,
+    "w": 297,
+    "h": 19
+   },
+   {
+    "x": 91,
+    "y": 2373,
+    "w": 178,
+    "h": 19
+   },
+   {
+    "x": 114,
+    "y": 2436,
+    "w": 132,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2540,
+    "w": 196,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2576,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2612,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2648,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2684,
+    "w": 129,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2720,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2756,
+    "w": 167,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2792,
+    "w": 39,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2828,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2895,
+    "w": 112,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2931,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2967,
+    "w": 125,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3003,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3039,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3075,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3111,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3178,
+    "w": 153,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3214,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3250,
+    "w": 92,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3286,
+    "w": 130,
+    "h": 19
+   },
+   {
+    "x": 118,
+    "y": 3400,
+    "w": 172,
+    "h": 17
+   },
+   {
+    "x": 118,
+    "y": 3421,
+    "w": 115,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 15,
+    "y": 103,
+    "w": 182,
+    "h": 19
+   },
+   {
+    "x": 285,
+    "y": 102,
+    "w": 44,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 456,
+    "w": 190,
+    "h": 14
+   },
+   {
+    "x": 15,
+    "y": 487,
+    "w": 272,
+    "h": 46
+   },
+   {
+    "x": 15,
+    "y": 528,
+    "w": 183,
+    "h": 46
+   },
+   {
+    "x": 15,
+    "y": 569,
+    "w": 226,
+    "h": 46
+   },
+   {
+    "x": 114,
+    "y": 660,
+    "w": 132,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 765,
+    "w": 172,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 806,
+    "w": 248,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 828,
+    "w": 280,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 850,
+    "w": 325,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 872,
+    "w": 310,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 894,
+    "w": 322,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 916,
+    "w": 270,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 938,
+    "w": 238,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 960,
+    "w": 315,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 982,
+    "w": 221,
+    "h": 19
+   },
+   {
+    "x": 43,
+    "y": 1131,
+    "w": 118,
+    "h": 22
+   },
+   {
+    "x": 263,
+    "y": 1108,
+    "w": 60,
+    "h": 22
+   },
+   {
+    "x": 258,
+    "y": 1131,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 261,
+    "y": 1153,
+    "w": 65,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1702,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1726,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1750,
+    "w": 162,
+    "h": 22
+   },
+   {
+    "x": 26,
+    "y": 1783,
+    "w": 197,
+    "h": 14
+   },
+   {
+    "x": 15,
+    "y": 1870,
+    "w": 84,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1913,
+    "w": 297,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 1939,
+    "w": 319,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 1965,
+    "w": 228,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 2315,
+    "w": 82,
+    "h": 24
+   },
+   {
+    "x": 157,
+    "y": 2315,
+    "w": 128,
+    "h": 24
+   },
+   {
+    "x": 31,
+    "y": 2349,
+    "w": 297,
+    "h": 19
+   },
+   {
+    "x": 91,
+    "y": 2373,
+    "w": 178,
+    "h": 19
+   },
+   {
+    "x": 114,
+    "y": 2436,
+    "w": 132,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2540,
+    "w": 196,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2576,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2612,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2648,
+    "w": 71,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2684,
+    "w": 129,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2720,
+    "w": 83,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2756,
+    "w": 167,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2792,
+    "w": 39,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2828,
+    "w": 99,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2895,
+    "w": 112,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2931,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 2967,
+    "w": 125,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3003,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3039,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3075,
+    "w": 94,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3111,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3178,
+    "w": 153,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3214,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3250,
+    "w": 92,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 3286,
+    "w": 130,
+    "h": 19
+   },
+   {
+    "x": 118,
+    "y": 3400,
+    "w": 172,
+    "h": 17
+   },
+   {
+    "x": 118,
+    "y": 3421,
+    "w": 115,
+    "h": 17
+   }
+  ]
+ }
+}

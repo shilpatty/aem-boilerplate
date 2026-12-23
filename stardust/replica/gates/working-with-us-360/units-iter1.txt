@@ -1,0 +1,89 @@
+origin: the live snapshot stardust/replica/gates/working-with-us-360/live-snapshot.json (frozen 2026-12-22T15:02:50.345Z) — no live navigation
+unit-geometry @ 360px, tol 4px — https://www.emiratesgroupcareers.com/working-with-us/ vs http://localhost:8791/working-with-us-proposed.html
+unit 1 of wwu-focus-tiles (required) .hm_tiles_item=.wwu-tile: origin 15,1756 165×202 vs served 15,1756 165×226 → Δx 0 Δy 0 Δw 0 Δh +24  ✗ unit size; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "the future of work - our core values" | 64,0 38×38 | 64,0 38×38 | 0 | 0 | 0 | 0 | ✓ |
+| heading "safety & wellbeing" | 20,65 125×55 | 20,65 125×55 | 0 | 0 | 0 | 0 | ✓ |
+| text "we look out for each other’s health " | 23,122 120×67 | 23,122 120×67 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of wwu-focus-tiles (required) .hm_tiles_item=.wwu-tile: origin 180,1756 165×226 vs served 180,1756 165×226 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "the future of work - our core values" | 64,0 38×38 | 64,0 38×38 | 0 | 0 | 0 | 0 | ✓ |
+| heading "diversity & belonging" | 20,65 125×55 | 20,65 125×55 | 0 | 0 | 0 | 0 | ✓ |
+| text "we respect our differences and focus" | 34,122 98×91 | 34,122 98×91 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of wwu-focus-tiles (required) .hm_tiles_item=.wwu-tile: origin 345,1756 165×226 vs served 345,1756 165×226 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "the future of work - our core values" | 64,0 38×38 | 64,0 38×38 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| heading "heading:h3.text-16.mt-10#1" | 20,65 125×55 | 20,65 125×55 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "we offer lifestyle benefits and cele" | 31,122 104×91 | 31,122 104×91 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+unit 1 of wwu-benefit-tabs (required) .tabs_list__vifd > a.js_btn_tabs_vifd=.wwu-tab: origin 15,2145 330×40 vs served 15,2145 330×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of wwu-benefit-tabs (required) .tabs_list__vifd > a.js_btn_tabs_vifd=.wwu-tab: origin 15,2184 330×40 vs served 15,2184 330×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of wwu-benefit-tabs (required) .tabs_list__vifd > a.js_btn_tabs_vifd=.wwu-tab: origin 15,2224 330×40 vs served 15,2224 330×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 4 of wwu-benefit-tabs (required) .tabs_list__vifd > a.js_btn_tabs_vifd=.wwu-tab: origin 15,2264 330×40 vs served 15,2264 330×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 5 of wwu-benefit-tabs (required) .tabs_list__vifd > a.js_btn_tabs_vifd=.wwu-tab: origin 15,2303 330×40 vs served 15,2303 330×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 6 of wwu-benefit-tabs (required) .tabs_list__vifd > a.js_btn_tabs_vifd=.wwu-tab: origin 15,2343 330×40 vs served 15,2343 330×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 7 of wwu-benefit-tabs (required) .tabs_list__vifd > a.js_btn_tabs_vifd=.wwu-tab: origin 15,2382 330×40 vs served 15,2382 330×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 1 of wwu-gallery-slides (required) .gallery_carousel__item=.wwu-slide: origin 21,3255 318×553 vs served 21,3255 318×553 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 4 within 4px, 1 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "6. culture and diversity" | 0,0 318×318 | 0,0 318×318 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 0,148 318×19 | 0,0 318×318 | 0 | -148 | 0 | +299 | ✗ |
+| text "we speak your language" | 22,346 274×17 | 22,346 274×17 | 0 | 0 | 0 | 0 | ✓ |
+| heading "a warm welcome everywhere you go" | 22,371 274×48 | 22,371 274×48 | 0 | 0 | 0 | 0 | ✓ |
+| text "our multicultural cabin crew come fr" | 24,438 269×70 | 24,438 269×70 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of wwu-gallery-slides (required) .gallery_carousel__item=.wwu-slide: origin 355,3255 318×553 vs served 355,3255 318×553 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 4 within 4px, 1 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "6. culture and diversity" | 0,0 318×318 | 0,0 318×318 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:picture#1" | 0,148 318×19 | 0,0 318×318 | 0 | -148 | 0 | +299 | ✗ |
+| text "you’ll see more of the world with us" | 22,346 274×34 | 22,346 274×34 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| heading "heading:h3.title.text-20#1" | 22,388 274×48 | 22,388 274×48 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "emirates is the world’s largest inte" | 31,455 257×70 | 31,455 257×70 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+unit 1 of wwu-initiative-cards (required) .carousel__item_HxkZF=.wwu-card: origin 15,4002 300×415 vs served 15,4002 300×415 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 16,16 268×160 | 16,16 268×160 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.responsive-img.ls-is-cache" | 16,16 268×160 | 16,16 268×160 | 0 | 0 | 0 | 0 | ✓ |
+| heading "the emirates airline foundation" | 16,200 268×44 | 16,200 268×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "as an organisation dedicated to tran" | 16,255 263×85 | 16,255 263×85 | 0 | 0 | 0 | 0 | ✓ |
+| link "find out more" | 16,366 111×25 | 16,366 111×25 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of wwu-initiative-cards (required) .carousel__item_HxkZF=.wwu-card: origin 330,4002 300×415 vs served 330,4002 300×415 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 16,16 268×160 | 16,16 268×160 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:img.responsive-img.ls-is-cache" | 16,16 268×160 | 16,16 268×160 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| heading "dnata4good" | 16,200 268×22 | 16,200 268×22 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "our employee giving and engagement i" | 16,233 256×85 | 16,233 256×85 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| link "find out more" | 16,366 111×25 | 16,366 111×25 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+unit 1 of wwu-brand-cards (required) .awards_item_hm figure=.wwu-brand figure: origin 16,4624 231×349 vs served 16,4624 231×349 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "emirates" | 26,-7 180×211 | 26,-7 180×211 | 0 | 0 | 0 | 0 | ✓ |
+| heading "emirates" | 24,205 183×20 | 24,205 183×20 | 0 | 0 | 0 | 0 | ✓ |
+| text "emirates is one of the world’s faste" | 24,235 183×66 | 24,235 183×66 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.wwu-brand__link#1" | — | 0,0 231×349 | | | | | 🟡 extra |
+unit 2 of wwu-brand-cards (required) .awards_item_hm figure=.wwu-brand figure: origin 264,4624 231×349 vs served 264,4624 231×349 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "dnata" | 26,30 180×136 | 26,30 180×136 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| heading "dnata" | 24,205 183×20 | 24,205 183×20 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "dnata is one of the world’s largest " | 24,235 183×66 | 24,235 183×66 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| link "link:a.wwu-brand__link#1" | — | 0,0 231×349 | | | | | 🟡 extra |
+Units: 16 compared; elements within 33, off 2, hidden 0, missing 0 → FAIL
+json → stardust/replica/gates/working-with-us-360/units-iter1.json

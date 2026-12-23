@@ -1,0 +1,88 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "social-feed",
+  "title": "Social feed",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".social-feed-head",
+      "description": "575px centred heading (18px, 32px from 992px) + intro"
+    },
+    {
+      "part": "track",
+      "selector": ".social-feed-track",
+      "description": "flex track of posts, translate .5s per arrow click"
+    },
+    {
+      "part": "post",
+      "selector": ".social-feed-post",
+      "description": "white r8 bordered card 285.8px (341.8px from 768px): profile line, 350px image, 4-line clamped caption; the post link covers the card"
+    },
+    {
+      "part": "profile",
+      "selector": ".social-feed-profile",
+      "description": "avatar + name + followers (authored once, copied onto every post)"
+    },
+    {
+      "part": "play",
+      "selector": ".social-feed-play",
+      "description": "decorative play glyph on /reel/ posts"
+    },
+    {
+      "part": "controls",
+      "selector": ".social-feed-controls",
+      "description": "arrows (992px and up) + one progress segment per post"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "intro",
+      "type": "text"
+    },
+    {
+      "name": "profile",
+      "type": "list",
+      "of": [
+        {
+          "name": "avatar",
+          "type": "image"
+        },
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "followers",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "posts",
+      "type": "list",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "caption",
+          "type": "text"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1172 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/living-in-dubai-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/living-in-dubai-1440/live-snapshot.json (frozen 2026-12-22T14:55:03.566Z) — no live navigation; proto-full.png = stardust/replica/gates/living-in-dubai-1440/baseline.png
+
+build red flags (advisory): 
+  • CONTENT GAP: source 33 headings / 9 content-boxes / main 5777px vs build 27 / 8 / 5777px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+  • HEADING FACE ×4: "Emirates-Bold" → "Open Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • IMAGE DID NOT LOAD: mind-and-body.png rendered 334x185 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: services.png rendered 334x185 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: shopping.png rendered 334x185 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5777,
+  "textLen": 3197,
+  "images": [
+   {
+    "src": "img4.jpg",
+    "natural": "2800x1400",
+    "rendered": "1670x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dune-dashing-520x740px.jpg",
+    "natural": "520x740",
+    "rendered": "257x366",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "img2.jpg",
+    "natural": "520x520",
+    "rendered": "257x257",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "img3.jpg",
+    "natural": "520x520",
+    "rendered": "257x257",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "img5.jpg",
+    "natural": "520x266",
+    "rendered": "257x131",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "img6.jpg",
+    "natural": "520x648",
+    "rendered": "257x320",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "burj-al-arab-520x740px.jpg",
+    "natural": "520x740",
+    "rendered": "257x366",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lifestyle.jpg",
+    "natural": "453x672",
+    "rendered": "392x582",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "03-w520x323-1.jpg",
+    "natural": "520x323",
+    "rendered": "519x322",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "02-w520x323-1.jpg",
+    "natural": "520x323",
+    "rendered": "519x322",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "05-w520x323-1.jpg",
+    "natural": "520x323",
+    "rendered": "519x322",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "04-w520x323-1.jpg",
+    "natural": "520x323",
+    "rendered": "519x322",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-5.jpg",
+    "natural": "600x600",
+    "rendered": "450x450",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-7.jpg",
+    "natural": "600x600",
+    "rendered": "450x450",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-6.jpg",
+    "natural": "600x600",
+    "rendered": "450x450",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "automobile.png",
+    "natural": "332x211",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "education-and-learning.png",
+    "natural": "332x221",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fashion.png",
+    "natural": "331x220",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "food-and-drink.png",
+    "natural": "333x246",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leisure.png",
+    "natural": "331x223",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "ACwAAAAAAQABAAACADs=",
+    "natural": "0x0",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "emirates-logo-badge.png",
+    "natural": "90x60",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=a6ff15df-7054-4b24-b25b-fee8173c4362&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=27&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=a6ff15df-7054-4b24-b25b-fee8173c4362&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=27&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=bbace03d-25c8-4840-9afd-281c8ec70092&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=30&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=bbace03d-25c8-4840-9afd-281c8ec70092&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=30&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=716b1076-c257-4792-b625-d0f54a2ba0e6&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=8&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=716b1076-c257-4792-b625-d0f54a2ba0e6&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=8&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=105643af-2149-4e7f-9a7a-081ca0de79bc&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=10009&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=105643af-2149-4e7f-9a7a-081ca0de79bc&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=10009&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=be966776-8a43-417e-93ee-56572ad83b1a&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=10014&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=be966776-8a43-417e-93ee-56572ad83b1a&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=10014&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=d430aa7c-aa56-492a-a321-2ce3f08634ae&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=10017&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%26900%264%2624%261440%26900%260%26na%261&eci=2&event_id=d430aa7c-aa56-492a-a321-2ce3f08634ae&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f3f3895-815c-499f-849d-c64c8c3481d4&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2Fliving-in-dubai%2F&tw_engaged_ms=10017&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Welcome to your new home",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What to expect in Dubai",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lifestyle",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "School",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Health Care",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "History",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Exploring Dubai",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Culture",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Things to do in your new home ci",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "EXPERIENCE",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "8px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DISCOVER",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "8px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LEARN",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "8px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "EXPLORE",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "8px",
+    "family": "Emirates-Bold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Initiatives and \n               ",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "2026 is the \"Year of Family\"",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The world’s business hub",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dubai Tourism",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Emirates Platinum Programme",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Automotive",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Education & Learning",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fashion",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Food & drink",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Leisure",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mind & body",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Services",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shopping",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Join us in Dubai",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Always Active",
+    "color": "rgb(215, 25, 33)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "text-center",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "container",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "slick-track",
+    "width": 20000,
+    "left": 170
+   },
+   {
+    "sel": "row",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "row",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "slick-track",
+    "width": 2824,
+    "left": 170
+   },
+   {
+    "sel": "col-sm-12",
+    "width": 1100,
+    "left": 170
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5777,
+  "textLen": 3189,
+  "images": [
+   {
+    "src": "img4.jpg",
+    "natural": "2800x1400",
+    "rendered": "1670x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dune-dashing-520x740px.jpg",
+    "natural": "520x740",
+    "rendered": "257x366",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "img2.jpg",
+    "natural": "520x520",
+    "rendered": "257x257",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "img3.jpg",
+    "natural": "520x520",
+    "rendered": "257x257",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "img5.jpg",
+    "natural": "520x266",
+    "rendered": "257x131",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "img6.jpg",
+    "natural": "520x648",
+    "rendered": "257x320",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "burj-al-arab-520x740px.jpg",
+    "natural": "520x740",
+    "rendered": "257x366",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lifestyle.jpg",
+    "natural": "453x672",
+    "rendered": "392x582",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "schools.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "healthcare.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "history.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "exploring-dxb.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "culture.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "03-w520x323-1.jpg",
+    "natural": "520x323",
+    "rendered": "519x322",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "02-w520x323-1.jpg",
+    "natural": "520x323",
+    "rendered": "519x322",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "05-w520x323-1.jpg",
+    "natural": "520x323",
+    "rendered": "519x322",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "04-w520x323-1.jpg",
+    "natural": "520x323",
+    "rendered": "519x322",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-5.jpg",
+    "natural": "600x600",
+    "rendered": "450x450",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-7.jpg",
+    "natural": "600x600",
+    "rendered": "450x450",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trax-4436-6.jpg",
+    "natural": "600x600",
+    "rendered": "450x450",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "automobile.png",
+    "natural": "332x211",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "education-and-learning.png",
+    "natural": "332x221",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fashion.png",
+    "natural": "331x220",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "food-and-drink.png",
+    "natural": "333x246",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leisure.png",
+    "natural": "331x223",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mind-and-body.png",
+    "natural": "0x0",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "services.png",
+    "natural": "0x0",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "shopping.png",
+    "natural": "0x0",
+    "rendered": "334x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Welcome to your new home",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What to expect in Dubai",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lifestyle",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "School",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Health Care",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "History",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Exploring Dubai",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Culture",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Things to do in your new home ci",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "EXPERIENCE",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "8px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DISCOVER",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "8px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LEARN",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "8px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "EXPLORE",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "8px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Initiatives and  achievements",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "2026 is the \"Year of Family\"",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The world’s business hub",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dubai Tourism",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Emirates Platinum Programme",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Automotive",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Education & Learning",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fashion",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Food & drink",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Leisure",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mind & body",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Services",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shopping",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Join us in Dubai",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "light",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "container",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "ld-exp-track",
+    "width": 1270,
+    "left": 170
+   },
+   {
+    "sel": "ld-gc-row",
+    "width": 1130,
+    "left": 155
+   },
+   {
+    "sel": "ld-plat-track",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "container",
+    "width": 1130,
+    "left": 155
+   }
+  ]
+ }
+}

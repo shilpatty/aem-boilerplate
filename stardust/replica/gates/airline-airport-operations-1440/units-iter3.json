@@ -1,0 +1,209 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-22T15:32:58.474Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+  "at": "2026-12-22T15:21:31.947Z",
+  "docH": 3508
+ },
+ "eds": {
+  "url": "http://localhost:8791/airline-airport-operations-proposed.html",
+  "at": "2026-12-22T15:32:58.398Z",
+  "docH": 3508
+ },
+ "results": [
+  {
+   "sel": "#job-chapters .roles-text=.ao-chip",
+   "family": "aao-role-chips",
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide00"
+     },
+     "eds": {
+      "path": "div.ao-chips > div.ao-chips__track > button.ao-chip"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 184,
+       "y": 1042,
+       "w": 252,
+       "h": 80
+      },
+      "eds": {
+       "x": 184,
+       "y": 1042,
+       "w": 252,
+       "h": 80
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide01"
+     },
+     "eds": {
+      "path": "div.ao-chips > div.ao-chips__track > button.ao-chip"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 468,
+       "y": 1002,
+       "w": 359,
+       "h": 80
+      },
+      "eds": {
+       "x": 468,
+       "y": 1002,
+       "w": 359,
+       "h": 80
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide02"
+     },
+     "eds": {
+      "path": "div.ao-chips > div.ao-chips__track > button.ao-chip"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 860,
+       "y": 1042,
+       "w": 394,
+       "h": 80
+      },
+      "eds": {
+       "x": 860,
+       "y": 1042,
+       "w": 394,
+       "h": 80
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide03"
+     },
+     "eds": {
+      "path": "div.ao-chips > div.ao-chips__track > button.ao-chip"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1286,
+       "y": 1002,
+       "w": 274,
+       "h": 80
+      },
+      "eds": {
+       "x": 1286,
+       "y": 1002,
+       "w": 274,
+       "h": 80
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#job-chapters-mobile .roles-image=.ao-card",
+   "family": "aao-role-cards",
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [],
+   "error": "no visible unit on the origin side (7 / 7 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

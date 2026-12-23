@@ -1,0 +1,350 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/index/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/index/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5538,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 32099,
+  "pct": 1.63,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/index/diff.png",
+  "masks": [
+    {
+      "yA": 3452,
+      "h": 76,
+      "yB": 3452
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 7.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.1
+    },
+    {
+      "y0": 5500,
+      "y1": 5538,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.56,
+    "differingPixels": 10979,
+    "compared": {
+      "width": 360,
+      "height": 5465,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1092,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2425,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 4306,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4490,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 5538,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 5,
+    "insertedRows": 2,
+    "deletedRows": 3,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.5,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.5,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 5500,
+        "y1": 5539,
+        "pct": 2.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-360/index/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 5,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.06%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8793/index-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8793/index-proposed.html",
+      "source": "https://www.emiratesgroupcareers.com/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "a9df584dde826e1f",
+      "options": "c8f49ca1c9aa3ffb",
+      "reference": "11a94caec598e883",
+      "archetype": "76f4382caf2448a3",
+      "captures": "4096c17f8eb4133d",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "527e2fa005f16e5a",
+      "page content": "ba224b56696e90a8"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 11,
+          "offPage": 106,
+          "textNodes": 173,
+          "controls": 48,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.roles-viewport",
+            "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+            "text": "cabin crew",
+            "cutMin": 264,
+            "cutMax": 264
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.roles-viewport",
+            "path": "div.roles-viewport > div.roles-grid > div.roles-slide > a",
+            "text": "cabin crew",
+            "cutMin": 21,
+            "cutMax": 106
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.card-carousel",
+            "path": "article.event-card > figure > figcaption > h3",
+            "text": "pilots",
+            "cutMin": 16,
+            "cutMax": 16
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.card-carousel",
+            "path": "article.event-card > figure > figcaption > p",
+            "text": "find out what it means to fly with emirates, get to know our",
+            "cutMin": 201,
+            "cutMax": 201
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.card-carousel",
+            "path": "figure > figcaption > p > a.btn-find",
+            "text": "view events",
+            "cutMin": 217,
+            "cutMax": 217
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.marquee",
+            "path": "div.country > figure > figcaption > span.title",
+            "text": "united states of america",
+            "cutMin": 149,
+            "cutMax": 149
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.clamp",
+            "path": "article.insta-post > figure > figcaption.light > div.clamp",
+            "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.clamp",
+            "path": "article.insta-post > figure > figcaption.light > div.clamp",
+            "text": "welcome onboard, @allblacks 🖤✈️ from the scrum to the skies",
+            "cutMin": 207,
+            "cutMax": 207
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 25,
+          "within": 36,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T16:29:23.878Z"
+  }
+}

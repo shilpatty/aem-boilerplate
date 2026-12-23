@@ -1,0 +1,132 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-22T16:26:08.681Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/working-with-us-1440/live-snapshot.json",
+  "capturedAt": "2026-12-22T14:57:26.306Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 3,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 18,
+   "textNodes": 106,
+   "controls": 56,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 3,
+    "clipper": "p",
+    "path": "article.wwu-brand > figure > figcaption > p",
+    "text": "emirates is one of the world’s fastest growing airlines. bas",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-tabs.light",
+    "path": "section#employee_benefits_home > div.container > div.wwu-tabs.light > a.wwu-tab",
+    "text": "end of service benefits",
+    "cutMin": 77,
+    "cutMax": 77
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-tabs.light",
+    "path": "section#employee_benefits_home > div.container > div.wwu-tabs.light > a.wwu-tab",
+    "text": "end of service benefits",
+    "cutMin": 61,
+    "cutMax": 61
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-gallery__viewport",
+    "path": "div.wwu-gallery__track > div.wwu-slide > figcaption > div.wwu-slide__pre",
+    "text": "you’ll see more of the world with us",
+    "cutMin": 147,
+    "cutMax": 147
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-gallery__viewport",
+    "path": "div.wwu-gallery__track > div.wwu-slide > figcaption > h3",
+    "text": "connecting people and places",
+    "cutMin": 55,
+    "cutMax": 55
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-gallery__viewport",
+    "path": "div.wwu-slide > figcaption > div.wwu-slide__desc.light > span",
+    "text": "emirates is the world’s largest international airline, flyin",
+    "cutMin": 143,
+    "cutMax": 143
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-brands__viewport",
+    "path": "div.wwu-brands__track > article.wwu-brand > figure > a.wwu-brand__link",
+    "text": "emirates flight training academy",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "figcaption",
+    "path": "article.wwu-brand > figure > figcaption > h3",
+    "text": "emirates flight training academy",
+    "cutMin": 60,
+    "cutMax": 60
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "p",
+    "path": "article.wwu-brand > figure > figcaption > p",
+    "text": "the new world class facility providing ab initio flight trai",
+    "cutMin": 39,
+    "cutMax": 39
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 22,
+   "within": 53,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

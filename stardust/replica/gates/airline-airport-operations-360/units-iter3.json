@@ -1,0 +1,255 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-22T15:33:45.935Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+  "at": "2026-12-22T15:25:16.567Z",
+  "docH": 3475
+ },
+ "eds": {
+  "url": "http://localhost:8791/airline-airport-operations-proposed.html",
+  "at": "2026-12-22T15:33:45.827Z",
+  "docH": 3475
+ },
+ "results": [
+  {
+   "sel": "#job-chapters .roles-text=.ao-chip",
+   "family": "aao-role-chips",
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [],
+   "error": "no visible unit on the origin side (7 / 7 DOM matches)"
+  },
+  {
+   "sel": "#job-chapters-mobile .roles-image=.ao-card",
+   "family": "aao-role-cards",
+   "required": false,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide10"
+     },
+     "eds": {
+      "path": "div.ao-cards > div.ao-cards__track > div.ao-card"
+     },
+     "rows": [
+      {
+       "key": "image:explore opportunities",
+       "role": "image",
+       "text": "explore opportunities",
+       "edsText": "explore opportunities",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 217
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 217,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "text:group security",
+       "role": "text",
+       "text": "group security",
+       "edsText": "group security",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 97,
+        "w": 175,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 97,
+        "w": 175,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1033,
+       "w": 175,
+       "h": 217
+      },
+      "eds": {
+       "x": 15,
+       "y": 1033,
+       "w": 175,
+       "h": 217
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > div#slick-slide11"
+     },
+     "eds": {
+      "path": "div.ao-cards > div.ao-cards__track > div.ao-card"
+     },
+     "rows": [
+      {
+       "key": "image:explore opportunities",
+       "role": "image",
+       "text": "explore opportunities",
+       "edsText": "explore opportunities",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 217
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 175,
+        "h": 217,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "14/26/300"
+       }
+      },
+      {
+       "key": "text:ground handling services",
+       "role": "text",
+       "text": "ground handling services",
+       "edsText": "ground handling services",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 75,
+        "w": 175,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 75,
+        "w": 175,
+        "h": 66,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 206,
+       "y": 1033,
+       "w": 175,
+       "h": 217
+      },
+      "eds": {
+       "x": 206,
+       "y": 1033,
+       "w": 175,
+       "h": 217
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 4,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}
