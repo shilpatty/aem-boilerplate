@@ -1,0 +1,7 @@
+{
+  "cabin-crew": {
+    "verdict": "PASS",
+    "reason": "units: the only off rows are training-card body texts the source wraps in an inline <span> inside its <p> (Induction, GMT): the source measures the inline span box, the build the block <p> (DA drops the bare span) - same text, same line count, offsets 3-4px top / 7-9px height; every other unit row (events 109, training 7, grow 5, pay 6, FAQ 5) is on position. Pixel, height, clip, content all pass unwaived.",
+    "waives": ["units"]
+  }
+}

@@ -1,0 +1,618 @@
+/* role-explorer — lifted from stardust/prototypes/airline-airport-operations.css (.ao-roles*, .ao-chip*,
+   .ao-card*, .ao-explore*) + canon.css carousel controls; source discover-roles / container-role-exploration */
+
+/* stylelint-disable no-descending-specificity -- cascade order mirrors the prototype */
+
+main > .section.role-explorer-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.role-explorer {
+  letter-spacing: 0.5px;
+}
+
+/* background map, positioned against the section */
+.role-explorer-bg {
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: -24px;
+  width: 100%;
+  text-align: right;
+}
+
+.role-explorer-bg :is(p, picture) {
+  margin: 0;
+}
+
+.role-explorer-bg img {
+  float: right;
+  max-width: none;
+  object-fit: none;
+  width: 428px;
+  height: 322px;
+}
+
+.role-explorer-bg .media-mobile {
+  display: block;
+}
+
+.role-explorer-title :is(h1, h2, h3) {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--primary-333);
+}
+
+.role-explorer-intro p {
+  max-width: 518px;
+  font-size: 14px;
+  line-height: 1.57;
+  letter-spacing: 0.5px;
+  margin: 6px 0 30px;
+}
+
+/* listing spans the viewport like the live section-wide slider */
+.role-explorer-listing {
+  position: relative;
+  z-index: 4;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  transition: all 1s ease;
+  padding: 0;
+}
+
+.section.is-open .role-explorer-listing {
+  opacity: 0;
+  z-index: 0;
+}
+
+.role-explorer-chips {
+  overflow: hidden;
+  margin-bottom: 80px;
+  padding: 1%;
+  text-align: center;
+}
+
+.role-explorer-chips-track {
+  display: flex;
+  align-items: flex-start;
+  margin-left: calc((100vw - var(--container)) / 2 + 15px);
+  transition: transform 0.5s ease;
+}
+
+.role-explorer-chip,
+.role-explorer-pill {
+  display: flex;
+  width: max-content;
+  margin: 0 32px 0 0;
+  padding: 26px 24px 26px 32px;
+  border: 0;
+  border-radius: 50px;
+  background-color: #fff;
+  box-shadow: 0 4px 20px 0 rgb(96 96 96 / 20%);
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0.5px;
+  color: var(--primary-444);
+  text-align: center;
+}
+
+.role-explorer-chip {
+  flex: none;
+  cursor: pointer;
+  transition: all 1s ease;
+}
+
+.role-explorer-chip.is-odd {
+  margin-top: 40px;
+}
+
+.role-explorer-chip:hover {
+  box-shadow: 0 4px 20px 0 rgb(96 96 96 / 30%);
+}
+
+.role-explorer-chip.is-hidden-pill {
+  visibility: hidden;
+}
+
+.role-explorer-chip-label :is(p, h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+.role-explorer-chip > span,
+.role-explorer-pill > span {
+  display: flex;
+  text-align: right;
+}
+
+.role-explorer-chip .icon,
+.role-explorer-pill .icon {
+  display: block;
+  width: 50px;
+  margin-top: 5px;
+  font-size: 17px;
+  line-height: 23px;
+  color: #888;
+}
+
+.role-explorer-chip:hover .icon {
+  color: #d71920;
+}
+
+/* carousel controls (canon bLorh__carousel_controls) */
+.role-explorer .carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 32px;
+}
+
+.role-explorer .carousel-controls .arrow {
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0.5px solid rgb(235 235 235 / 75%);
+  border-radius: 100px;
+  background: #fff;
+  font-size: 14px;
+  display: none;
+}
+
+.role-explorer .carousel-controls .arrow-right {
+  order: 1;
+}
+
+.role-explorer .carousel-controls .arrow[disabled] {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.role-explorer .carousel-progress {
+  display: flex;
+  min-width: 100px;
+  height: 5px;
+  margin: 0 20px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50px;
+  list-style: none;
+  pointer-events: none;
+}
+
+.role-explorer .carousel-progress li {
+  flex: 1 1 0;
+  background: #e7e7e7;
+}
+
+.role-explorer .carousel-progress li.active {
+  background: #d0cece;
+}
+
+.role-explorer .carousel-progress button {
+  display: block;
+  width: 100%;
+  height: 5px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.role-explorer-chips-controls {
+  padding-bottom: 16px;
+}
+
+.role-explorer-cards,
+.role-explorer .role-explorer-cards-controls {
+  display: none;
+}
+
+/* role panel (container-role-exploration) */
+.role-explorer-explore {
+  position: relative;
+  min-height: 2px;
+}
+
+.role-explorer-pill {
+  margin: 0 32px 56px 0;
+  cursor: pointer;
+}
+
+.role-explorer-pill .icon {
+  line-height: 1;
+  color: #d71920;
+}
+
+.role-explorer-row {
+  display: flex;
+}
+
+.role-explorer-media {
+  flex: 0 0 33.3333%;
+  padding-right: 15px;
+}
+
+.role-explorer-media :is(p, picture) {
+  margin: 0;
+}
+
+.role-explorer-media img {
+  width: 282px;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.role-explorer-body {
+  flex: 1 1 auto;
+  flex-direction: column;
+  justify-content: center;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  display: block;
+  width: 100%;
+  max-height: 95vh;
+  overflow-y: auto;
+  padding: 22px 16px 21px;
+  border-radius: 8px 8px 0 0;
+  background: #fff;
+  box-shadow: 0 4px 100px 0 rgb(96 96 96 / 10%);
+}
+
+.role-explorer-close,
+.role-explorer-panel-title,
+.role-explorer-name {
+  display: none;
+}
+
+.role-explorer-panel-title :is(h1, h2, h3) {
+  margin: 0 0 10px;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+.role-explorer-desc p {
+  max-width: 772px;
+  margin: 0 16px 0 0;
+  font-size: 14px;
+  line-height: 1.71;
+  color: var(--primary-444);
+}
+
+.role-explorer-jobs:empty {
+  display: none;
+}
+
+.role-explorer-jobs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+  font-size: 14px;
+  line-height: 1.57;
+}
+
+.role-explorer-job {
+  width: 240px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: var(--box-shadow-regular);
+}
+
+.role-explorer-job strong {
+  display: block;
+  font-weight: 400;
+  color: var(--primary-333);
+}
+
+.role-explorer-all {
+  margin-top: 24px;
+}
+
+.role-explorer-all p {
+  margin: 0;
+}
+
+.role-explorer-all a:any-link {
+  font-size: 14px;
+  color: var(--primary-444);
+  transition: 0.4s ease-in-out;
+}
+
+.role-explorer-all a:any-link::after {
+  content: "\f14a";
+  margin-left: 4px;
+  font-family: iconography, sans-serif;
+  font-size: 8px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .role-explorer-all a:any-link:hover,
+  .role-explorer-all a:any-link:focus {
+    color: var(--primary-red);
+  }
+}
+
+/* ---- below 992px (base): role cards + bottom-sheet panel ---- */
+
+.role-explorer-bg .media-desktop {
+  display: none;
+}
+
+.role-explorer-chips,
+.role-explorer .role-explorer-chips-controls {
+  display: none;
+}
+
+.role-explorer-cards {
+  display: block;
+  padding-left: 15px;
+}
+
+.role-explorer .role-explorer-cards-controls {
+  display: flex;
+}
+
+.role-explorer-cards-track {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.role-explorer-cards-track::-webkit-scrollbar {
+  display: none;
+}
+
+.role-explorer-card {
+  position: relative;
+  display: flex;
+  flex: none;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 16px 0 0;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(0 0 0 / 40%);
+  scroll-snap-align: start;
+  cursor: pointer;
+}
+
+.role-explorer-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 10px;
+  background: rgb(0 0 0 / 40%);
+}
+
+.role-explorer-card-media :is(p, picture) {
+  margin: 0;
+}
+
+.role-explorer-card img {
+  width: 175px;
+  height: 217px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.role-explorer-card-label {
+  position: absolute;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  padding: 0 20px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.38;
+  letter-spacing: 0.5px;
+  text-align: center;
+  color: #fff;
+}
+
+.role-explorer-pill,
+.role-explorer-media {
+  display: none;
+}
+
+.role-explorer-panel:not([hidden]) {
+  position: fixed;
+  z-index: 99;
+  inset: 1px 0 0;
+  background-color: rgb(0 0 0 / 40%);
+  backdrop-filter: blur(6px);
+  animation: role-explorer-fade-in 0.5s;
+}
+
+.role-explorer-panel:not([hidden]) .role-explorer-body {
+  animation: role-explorer-slide-up 1s;
+}
+
+.role-explorer-close {
+  display: block;
+  float: right;
+  margin: -10px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 30px;
+  line-height: 1;
+  color: #333;
+}
+
+.role-explorer-panel-title {
+  display: block;
+  padding: 0 35px 0 10px;
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 5px;
+  text-align: center;
+  color: var(--primary-666);
+  text-transform: uppercase;
+}
+
+.role-explorer-name {
+  display: block;
+  padding: 0 35px 0 10px;
+  font-family: var(--open-sans);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  letter-spacing: 0.08px;
+  text-align: center;
+  color: var(--primary-444);
+}
+
+@media (width >= 768px) {
+  .role-explorer .carousel-progress {
+    min-width: 170px;
+  }
+}
+
+@media (width >= 992px) {
+  .role-explorer-explore {
+    top: -270px;
+    height: 0;
+    min-height: 0;
+    opacity: 0;
+    transition: all 0.5s ease;
+  }
+
+  .section.is-open .role-explorer-explore {
+    height: 300px;
+    opacity: 1;
+  }
+
+  .role-explorer-bg img {
+    width: 1400px;
+    height: 658px;
+  }
+
+  .role-explorer-bg .media-desktop {
+    display: block;
+  }
+
+  .role-explorer-bg .media-mobile {
+    display: none;
+  }
+
+  .role-explorer-title :is(h1, h2, h3) {
+    font-size: 24px;
+    line-height: 39px;
+    color: var(--primary-444);
+  }
+
+  .role-explorer-intro p {
+    margin: 6px 0 0;
+  }
+
+  .role-explorer-listing {
+    padding: 50px 0 0;
+  }
+
+  .role-explorer-chips {
+    display: block;
+  }
+
+  .role-explorer .role-explorer-chips-controls {
+    display: flex;
+  }
+
+  .role-explorer .carousel-controls {
+    padding-top: 8px;
+  }
+
+  .role-explorer .carousel-controls .arrow {
+    display: flex;
+  }
+
+  .role-explorer-cards,
+  .role-explorer .role-explorer-cards-controls {
+    display: none;
+  }
+
+  .role-explorer-pill {
+    display: flex;
+  }
+
+  .role-explorer-media {
+    display: block;
+  }
+
+  .role-explorer-panel:not([hidden]) {
+    position: static;
+    z-index: auto;
+    inset: auto;
+    background-color: transparent;
+    backdrop-filter: none;
+    animation: none;
+  }
+
+  .role-explorer-panel:not([hidden]) .role-explorer-body {
+    animation: none;
+  }
+
+  .role-explorer-body {
+    position: static;
+    display: flex;
+    width: auto;
+    max-height: none;
+    overflow: visible;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .role-explorer-close,
+  .role-explorer-panel-title,
+  .role-explorer-name {
+    display: none;
+  }
+
+}
+
+@media (width >= 1200px) {
+  .role-explorer-body {
+    margin-left: -5%;
+  }
+}
+
+body.role-explorer-scroll-lock {
+  overflow: hidden;
+}
+
+@keyframes role-explorer-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes role-explorer-slide-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .role-explorer-panel,
+  .role-explorer-body {
+    animation: none !important;
+  }
+}

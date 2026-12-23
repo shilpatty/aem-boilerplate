@@ -1,0 +1,21 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "faq-accordion",
+  "title": "Faq accordion",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "items",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

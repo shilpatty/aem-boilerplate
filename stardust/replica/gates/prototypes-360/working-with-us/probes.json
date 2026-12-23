@@ -1,0 +1,102 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-22T16:29:03.329Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/working-with-us-360/live-snapshot.json",
+  "capturedAt": "2026-12-22T15:02:50.345Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 2,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 38,
+   "textNodes": 98,
+   "controls": 47,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 2,
+    "clipper": "p",
+    "path": "article.wwu-brand > figure > figcaption > p",
+    "text": "emirates is one of the world’s fastest growing airlines. bas",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-init__viewport",
+    "path": "article.wwu-card > figure > figcaption > h5",
+    "text": "dnata4good",
+    "cutMin": 92,
+    "cutMax": 92
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-init__viewport",
+    "path": "figure > figcaption > p.light > span",
+    "text": "our employee giving and engagement initiative empowers our p",
+    "cutMin": 242,
+    "cutMax": 242
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-init__viewport",
+    "path": "figure > figcaption > div.wwu-card__action > a.link-more",
+    "text": "find out more",
+    "cutMin": 97,
+    "cutMax": 97
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.wwu-init__viewport",
+    "path": "figure > figcaption > div.wwu-card__action > a.link-more",
+    "text": "find out more",
+    "cutMin": 89,
+    "cutMax": 89
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "section.section.wwu-brands",
+    "path": "div.wwu-brands__track > article.wwu-brand > figure > a.wwu-brand__link",
+    "text": "dnata",
+    "cutMin": 135,
+    "cutMax": 135
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 16,
+   "within": 35,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

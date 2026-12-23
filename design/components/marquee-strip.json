@@ -1,0 +1,56 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "marquee-strip",
+  "title": "Marquee strip",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".marquee-strip-head",
+      "description": "module-capped heading; bold part regular weight"
+    },
+    {
+      "part": "track",
+      "selector": ".marquee-strip-track",
+      "description": "full-width strip, two copies scrolling 60s linear loop once in view; hover pauses"
+    },
+    {
+      "part": "item",
+      "selector": ".marquee-strip-item",
+      "description": "card: r8 thumb 64px (80px), title 20px (28px), count pill; the title link covers the card"
+    },
+    {
+      "part": "count",
+      "selector": ".marquee-strip-count",
+      "description": "grey pill top-right of the title"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        },
+        {
+          "name": "count",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

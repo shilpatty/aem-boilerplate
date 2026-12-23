@@ -1,0 +1,8 @@
+measure  http://localhost:8793/cabin-crew-proposed.html
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight  27776
+  html
+       x     0  y      0  w   360  h 27776  vis  "Emirates Group Careers Cabin Crew Apply…"
+      display: block

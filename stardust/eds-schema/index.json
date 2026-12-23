@@ -1,0 +1,1141 @@
+{
+ "source": "http://127.0.0.1:8791/index-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "home-top",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Discover a world of opportunities"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "BUILD YOUR FUTURE WITH US"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Join the Emirates Group and experience a collaborative, multicultural environment that encourages your growth"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Find your next move"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "DIV.container",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "events",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "upcoming recruitment events"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Take part in our"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Cabin crew"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "We travel the world to find the best candidates. Get a chance to meet our recruitment team when we visit a city near you."
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "View events",
+     "href": "/cabin-crew/#upcoming_events_comp"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Pilots"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Find out what it means to fly with Emirates, get to know our team and take the next step in your aviation journey with us."
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "View events",
+     "href": "https://www.emiratesgroupcareers.com/pilots/#upcoming_events_comp"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.event-card",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "uae",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Opportunities for UAE Nationals"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We’re committed to growing our UAE National community, offering talented individuals various opportunities for professional development. We encourage you to achieve your full potential through guided plans and on the job trainings. We’ve also introduced several graduate programmes that will give you wider options for growth in new career paths."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Find out more",
+     "href": "/uae-nationals/"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ivc-col",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "numbers",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "The Emirates Group in numbers."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "The world's largest international airline"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "120,000+"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "0"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": ","
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "0"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "0"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "0"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "+"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "TOTAL EMPLOYEES"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Talented and dedicated workforce joining us from over 170 nations from around the world"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "45+"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "+"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "GROUP BRANDS"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "With over 45 brands, the Group operates across key sectors including aviation, retail, hospitality, and education"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "170+"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "0"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "+"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "NATIONALITIES"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Our team bring their expertise and diverse experiences together to deliver the best products and services for our global customer base"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.num-item",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 9
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "image-band",
+   "items": [],
+   "imgCount": 1,
+   "editableTexts": 0,
+   "repeats": [],
+   "note": "prototype div.image-band between #numbers and .roles (not a <section>, so section-schema skipped it); added so EDS section order lines up"
+  },
+  {
+   "section": "roles",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Explore available roles"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Airline & Airport Operations",
+     "href": "/search-and-apply/?jobcategory=Airline -- Airport Operations"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Corporate",
+     "href": "/search-and-apply/?jobcategory=Corporate"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Information Technology",
+     "href": "/search-and-apply/?jobcategory=Information Technology"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Cabin Crew",
+     "href": "/search-and-apply/?jobcategory=Cabin Crew"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Customer Services",
+     "href": "/search-and-apply/?jobcategory=Customer Services"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Pilots",
+     "href": "/search-and-apply/?jobcategory=Pilots"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Commercial",
+     "href": "/search-and-apply/?jobcategory=Commercial"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Engineering",
+     "href": "/search-and-apply/?jobcategory=Engineering"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "UAE Nationals",
+     "href": "/search-and-apply/?jobcategory=UAE Nationals"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.roles-slide",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 3,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "countries",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Work with us"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "around the world"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "United Arab Emirates",
+     "href": "/search-and-apply/?location=United Arab Emirates"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "United Arab Emirates"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "80"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "United States of America",
+     "href": "/search-and-apply/?location=United States of America"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "United States of America"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "4"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "India",
+     "href": "/search-and-apply/?location=India"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "India"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "3"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "United Kingdom of Great Britain and Northern Ireland",
+     "href": "/search-and-apply/?location=United Kingdom of Great Britain and Northern Ireland"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "United Kingdom of Great Britain and Northern Ireland"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "3"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "Australia",
+     "href": "/search-and-apply/?location=Australia"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Australia"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "2"
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "China",
+     "href": "/search-and-apply/?location=China"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "China"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "2"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "Iraq",
+     "href": "/search-and-apply/?location=Iraq"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Iraq"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "2"
+    },
+    {
+     "role": "cta",
+     "order": 23,
+     "text": "Kenya",
+     "href": "/search-and-apply/?location=Kenya"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Kenya"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "2"
+    },
+    {
+     "role": "cta",
+     "order": 26,
+     "text": "Finland",
+     "href": "/search-and-apply/?location=Finland"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Finland"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 29,
+     "text": "Greece",
+     "href": "/search-and-apply/?location=Greece"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Greece"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 32,
+     "text": "Hong Kong",
+     "href": "/search-and-apply/?location=Hong Kong"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Hong Kong"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 35,
+     "text": "Japan",
+     "href": "/search-and-apply/?location=Japan"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Japan"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 38,
+     "text": "New Zealand",
+     "href": "/search-and-apply/?location=New Zealand"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "New Zealand"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 41,
+     "text": "Singapore",
+     "href": "/search-and-apply/?location=Singapore"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Singapore"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 44,
+     "text": "United Arab Emirates",
+     "href": "/search-and-apply/?location=United Arab Emirates"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "United Arab Emirates"
+    },
+    {
+     "role": "body",
+     "order": 46,
+     "text": "80"
+    },
+    {
+     "role": "cta",
+     "order": 47,
+     "text": "United States of America",
+     "href": "/search-and-apply/?location=United States of America"
+    },
+    {
+     "role": "body",
+     "order": 48,
+     "text": "United States of America"
+    },
+    {
+     "role": "body",
+     "order": 49,
+     "text": "4"
+    },
+    {
+     "role": "cta",
+     "order": 50,
+     "text": "India",
+     "href": "/search-and-apply/?location=India"
+    },
+    {
+     "role": "body",
+     "order": 51,
+     "text": "India"
+    },
+    {
+     "role": "body",
+     "order": 52,
+     "text": "3"
+    },
+    {
+     "role": "cta",
+     "order": 53,
+     "text": "United Kingdom of Great Britain and Northern Ireland",
+     "href": "/search-and-apply/?location=United Kingdom of Great Britain and Northern Ireland"
+    },
+    {
+     "role": "body",
+     "order": 54,
+     "text": "United Kingdom of Great Britain and Northern Ireland"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "3"
+    },
+    {
+     "role": "cta",
+     "order": 56,
+     "text": "Australia",
+     "href": "/search-and-apply/?location=Australia"
+    },
+    {
+     "role": "body",
+     "order": 57,
+     "text": "Australia"
+    },
+    {
+     "role": "body",
+     "order": 58,
+     "text": "2"
+    },
+    {
+     "role": "cta",
+     "order": 59,
+     "text": "China",
+     "href": "/search-and-apply/?location=China"
+    },
+    {
+     "role": "body",
+     "order": 60,
+     "text": "China"
+    },
+    {
+     "role": "body",
+     "order": 61,
+     "text": "2"
+    },
+    {
+     "role": "cta",
+     "order": 62,
+     "text": "Iraq",
+     "href": "/search-and-apply/?location=Iraq"
+    },
+    {
+     "role": "body",
+     "order": 63,
+     "text": "Iraq"
+    },
+    {
+     "role": "body",
+     "order": 64,
+     "text": "2"
+    },
+    {
+     "role": "cta",
+     "order": 65,
+     "text": "Kenya",
+     "href": "/search-and-apply/?location=Kenya"
+    },
+    {
+     "role": "body",
+     "order": 66,
+     "text": "Kenya"
+    },
+    {
+     "role": "body",
+     "order": 67,
+     "text": "2"
+    },
+    {
+     "role": "cta",
+     "order": 68,
+     "text": "Finland",
+     "href": "/search-and-apply/?location=Finland"
+    },
+    {
+     "role": "body",
+     "order": 69,
+     "text": "Finland"
+    },
+    {
+     "role": "body",
+     "order": 70,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 71,
+     "text": "Greece",
+     "href": "/search-and-apply/?location=Greece"
+    },
+    {
+     "role": "body",
+     "order": 72,
+     "text": "Greece"
+    },
+    {
+     "role": "body",
+     "order": 73,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 74,
+     "text": "Hong Kong",
+     "href": "/search-and-apply/?location=Hong Kong"
+    },
+    {
+     "role": "body",
+     "order": 75,
+     "text": "Hong Kong"
+    },
+    {
+     "role": "body",
+     "order": 76,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 77,
+     "text": "Japan",
+     "href": "/search-and-apply/?location=Japan"
+    },
+    {
+     "role": "body",
+     "order": 78,
+     "text": "Japan"
+    },
+    {
+     "role": "body",
+     "order": 79,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 80,
+     "text": "New Zealand",
+     "href": "/search-and-apply/?location=New Zealand"
+    },
+    {
+     "role": "body",
+     "order": 81,
+     "text": "New Zealand"
+    },
+    {
+     "role": "body",
+     "order": 82,
+     "text": "1"
+    },
+    {
+     "role": "cta",
+     "order": 83,
+     "text": "Singapore",
+     "href": "/search-and-apply/?location=Singapore"
+    },
+    {
+     "role": "body",
+     "order": 84,
+     "text": "Singapore"
+    },
+    {
+     "role": "body",
+     "order": 85,
+     "text": "1"
+    }
+   ],
+   "imgCount": 28,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.marquee-inner",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 14,
+      "imgs": 14,
+      "textRuns": 42
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.country",
+     "count": 14,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.country",
+     "count": 14,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "insta",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Life at"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Whether facing customers or delivering behind the scenes, our people contribute to our unique story every day"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Three aircraft. One flypast. Split-second precision. ✈️⏱️ For the first time ever, Emirates conducted a flyby with the A380, the 777, and the A350 in formation. So how do you ensure you fly past a crowd, only a few hundred feet in the air, at the exact second they're supposed to? #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Welcome onboard, @allblacks 🖤✈️ From the scrum to the skies, the journey begins in 2028. Kia ora and game on! 🏉 #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Cabin Crew, prepare for departure. #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Each flight is a team effort, and everyone plays their part. Happy International Civil Aviation Day! 🤝 ✈️ #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Today's forecast: 100% chance of stunning views from our A350. ✈️☁️ #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "We were raised to think big. Our heritage is no exception. 🇦🇪✨ Happy Eid Al Etihad from all of us at Emirates. #UAENationalDay #EidAlEtihad #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "They said \"fly the flag.\" We took that literally. ✈️🇦🇪 #Emirates #FlyBetter @DXB"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Taking the @dubai7s to new heights with another spectacular A380 flyover. 🏉✈️ #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "From nose to tail. Get up close and person with our Boeing 777. 🛫 #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Two things can be right at the same time. 😌 #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Striking a pre-flight pose. 📸 #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "TIME’s inaugural World’s Best Airlines 2027 list is out, and we’re sitting at the top. 🏆 🥇 World’s Best Airline 🥇 Best Value 🥇 Business Travel Thank you to the travellers for choosing us. This one’s for you. 🤍 #Emirates #FlyBetter @TIME"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Here we go again. 🎮 You're taking leave tomorrow to fly somewhere... right? #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Your email might be down, but the skies are always open. ✉️✈️ #Emirates #FlyBetter"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "Emirates"
+    },
+    {
+     "role": "body",
+     "order": 46,
+     "text": "9,187,656 followers"
+    },
+    {
+     "role": "body",
+     "order": 47,
+     "text": "Our Cabin Crew are trained for way more than you think! 😉 Which surprised you the most? #Emirates #FlyBetter"
+    }
+   ],
+   "imgCount": 30,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.insta-post",
+     "count": 15,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 4,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "joinus",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Join our talent"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "community"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Take the first step toward an exciting and rewarding career with us."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "View all vacancies",
+     "href": "/search-and-apply/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

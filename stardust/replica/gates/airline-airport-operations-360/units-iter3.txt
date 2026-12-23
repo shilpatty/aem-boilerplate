@@ -1,0 +1,15 @@
+origin: the live snapshot stardust/replica/gates/airline-airport-operations-360/live-snapshot.json (frozen 2026-12-22T15:25:16.567Z) — no live navigation
+unit-geometry @ 360px, tol 4px — https://www.emiratesgroupcareers.com/airline-airport-operations/ vs http://localhost:8791/airline-airport-operations-proposed.html
+#job-chapters .roles-text=.ao-chip: no visible unit on the origin side (7 / 7 DOM matches)
+unit 1 of aao-role-cards (advisory) #job-chapters-mobile .roles-image=.ao-card: origin 15,1033 175×217 vs served 15,1033 175×217 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "explore opportunities" | 0,0 175×217 | 0,0 175×217 | 0 | 0 | 0 | 0 | ✓ |
+| text "group security" | 0,97 175×22 | 0,97 175×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of aao-role-cards (advisory) #job-chapters-mobile .roles-image=.ao-card: origin 206,1033 175×217 vs served 206,1033 175×217 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "explore opportunities" | 0,0 175×217 | 0,0 175×217 | 0 | 0 | 0 | 0 | ✓ |
+| text "ground handling services" | 0,75 175×66 | 0,75 175×66 | 0 | 0 | 0 | 0 | ✓ |
+Units: 2 compared; elements within 4, off 0, hidden 0, missing 0; 1 selector error(s) → FAIL
+json → stardust/replica/gates/airline-airport-operations-360/units-iter3.json

@@ -1,0 +1,316 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/living-in-dubai/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/living-in-dubai/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6299,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 10518,
+  "pct": 0.12,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/living-in-dubai/diff.png",
+  "masks": [
+    {
+      "yA": 1772,
+      "h": 36,
+      "yB": 1772
+    }
+  ],
+  "maskedRows": 36,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6299,
+      "pct": 0.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.11,
+    "differingPixels": 9958,
+    "compared": {
+      "width": 1440,
+      "height": 6264,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 5742,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6117,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 2,
+    "insertedRows": 1,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6299,
+        "pct": 0.3,
+        "unaligned": 0.1
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-1440/living-in-dubai/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8793/living-in-dubai-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8793/living-in-dubai-proposed.html",
+      "source": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "0927cf09a2a681b5",
+      "options": "8c831c41e5234bf5",
+      "reference": "9d36740e4e417508",
+      "archetype": "cbd7f2c7cc282501",
+      "captures": "ad3ab477e158199f",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "cef4f43720394a89",
+      "page content": "981b94a182b317ff"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 15,
+          "textNodes": 80,
+          "controls": 52,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ld-exp-carousel",
+            "path": "div.ld-exp-carousel > div.ld-exp-track > article.ld-exp-item > a.ld-exp-link",
+            "text": "set off on a cultural adventure",
+            "cutMin": 319,
+            "cutMax": 319
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ld-gc-viewport",
+            "path": "div.ld-gc-item > div > div.ld-gc-cap > h3.regular",
+            "text": "the world’s business hub",
+            "cutMin": 9,
+            "cutMax": 9
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ld-gc-viewport",
+            "path": "div > div.ld-gc-cap > div.ld-gc-desc.light > span",
+            "text": "launched in 2023, the dubai economic agenda (d33) sets a bol",
+            "cutMin": 152,
+            "cutMax": 152
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ld-plat-carousel",
+            "path": "article.ld-plat-card > figure > figcaption > h3",
+            "text": "food & drink",
+            "cutMin": 100,
+            "cutMax": 100
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ld-plat-carousel",
+            "path": "figure > figcaption > div.ld-plat-text > p",
+            "text": "choose from hundreds of partners for breakfast, brunch, lunc",
+            "cutMin": 254,
+            "cutMax": 254
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 11,
+          "within": 30,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T16:26:33.365Z"
+  }
+}

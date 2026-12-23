@@ -1,0 +1,3413 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-22T20:28:10.384Z",
+  "tol": 4,
+  "n": 9,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/",
+  "at": "2026-12-22T20:14:11.114Z",
+  "docH": 5968
+ },
+ "eds": {
+  "url": "https://main--e64d9d43--aemcoder.aem.live/",
+  "at": "2026-12-22T20:28:10.288Z",
+  "docH": 5968
+ },
+ "results": [
+  {
+   "sel": ".carousel__item_HxkZF=.event-card, .card-carousel.events .card-carousel-item",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.relative"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 338,
+        "h": 211
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 338,
+        "h": 211,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:take part in our upcoming recruitment ev",
+       "role": "image",
+       "text": "take part in our upcoming recruitment events",
+       "edsText": "take part in our upcoming recruitment events",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 338,
+        "h": 211
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 338,
+        "h": 211,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "heading:cabin crew",
+       "role": "heading",
+       "text": "cabin crew",
+       "edsText": "cabin crew",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 235,
+        "w": 290,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 235,
+        "w": 290,
+        "h": 28,
+        "sel": "h3#cabin-crew",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/28/400",
+        "eds": "18/28/400"
+       }
+      },
+      {
+       "key": "text:we travel the world to find the best can",
+       "role": "text",
+       "text": "we travel the world to find the best candidates. get a chanc",
+       "edsText": "we travel the world to find the best candidates. get a chanc",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 274,
+        "w": 290,
+        "h": 100
+       },
+       "eds": {
+        "x": 24,
+        "y": 274,
+        "w": 290,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      },
+      {
+       "key": "link:view events",
+       "role": "link",
+       "text": "view events",
+       "edsText": "view events",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 393,
+        "w": 338,
+        "h": 50
+       },
+       "eds": {
+        "x": 0,
+        "y": 393,
+        "w": 338,
+        "h": 50,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/46/300",
+        "eds": "14/46/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 1219,
+       "w": 338,
+       "h": 443
+      },
+      "eds": {
+       "x": 730,
+       "y": 1219,
+       "w": 338,
+       "h": 443
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.relative"
+     },
+     "eds": {
+      "path": "div.card-carousel-viewport > ul.card-carousel-track > li.card-carousel-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 338,
+        "h": 211
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 338,
+        "h": 211,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:take part in our upcoming recruitment ev",
+       "role": "image",
+       "text": "take part in our upcoming recruitment events",
+       "edsText": "take part in our upcoming recruitment events",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 338,
+        "h": 211
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 338,
+        "h": 211,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "heading:pilots",
+       "role": "heading",
+       "text": "pilots",
+       "edsText": "pilots",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 235,
+        "w": 290,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 235,
+        "w": 290,
+        "h": 28,
+        "sel": "h3#pilots",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/28/400",
+        "eds": "18/28/400"
+       }
+      },
+      {
+       "key": "text:find out what it means to fly with emira",
+       "role": "text",
+       "text": "find out what it means to fly with emirates, get to know our",
+       "edsText": "find out what it means to fly with emirates, get to know our",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 274,
+        "w": 290,
+        "h": 100
+       },
+       "eds": {
+        "x": 24,
+        "y": 274,
+        "w": 290,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      },
+      {
+       "key": "link:view events",
+       "role": "link",
+       "text": "view events",
+       "edsText": "view events",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 393,
+        "w": 338,
+        "h": 50
+       },
+       "eds": {
+        "x": 0,
+        "y": 393,
+        "w": 338,
+        "h": 50,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/46/300",
+        "eds": "14/46/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1088,
+       "y": 1219,
+       "w": 338,
+       "h": 443
+      },
+      "eds": {
+       "x": 1088,
+       "y": 1219,
+       "w": 338,
+       "h": 443
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".stacked_cat_slide > a=.roles-slide > a, .link-tiles li > a",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 3481,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 730,
+       "y": 3481,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 3562,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 730,
+       "y": 3562,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 3643,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 730,
+       "y": 3643,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1103,
+       "y": 3481,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 1103,
+       "y": 3481,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1103,
+       "y": 3562,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 1103,
+       "y": 3562,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1103,
+       "y": 3643,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 1103,
+       "y": 3643,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1475,
+       "y": 3481,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 1475,
+       "y": 3481,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1475,
+       "y": 3562,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 1475,
+       "y": 3562,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div.text-14.stacked_cat_sh > aside.stacked_cat_slide.grid > a.bg-white.flex"
+     },
+     "eds": {
+      "path": "ul > li > a"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1475,
+       "y": 3643,
+       "w": 355,
+       "h": 63
+      },
+      "eds": {
+       "x": 1475,
+       "y": 3643,
+       "w": 355,
+       "h": 63
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".h_insta_post=.insta-post, .social-feed-post",
+   "family": null,
+   "required": true,
+   "originMatches": 15,
+   "edsMatches": 15,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.h_insta_post.relative"
+     },
+     "eds": {
+      "path": "div.social-feed-viewport > ul.social-feed-track > li.social-feed-post"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:emirates",
+       "role": "image",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:9,188,031 followers",
+       "role": "text",
+       "text": "9,188,031 followers",
+       "edsText": "9,187,656 followers",
+       "byPosition": true,
+       "origin": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15
+       },
+       "eds": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/300",
+        "eds": "11/15/300"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:three aircraft. one flypast. split-secon",
+       "role": "image",
+       "text": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+       "edsText": "three aircraft. one flypast. split-second precision. ✈️⏱️ fo",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "button:button.btn_play__HxkZF.radius-100#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 133,
+        "y": 203,
+        "w": 69,
+        "h": 69
+       },
+       "eds": {
+        "x": 136,
+        "y": 203,
+        "w": 69,
+        "h": 69,
+        "sel": "button.social-feed-play",
+        "role": "button"
+       },
+       "dx": 3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 4346,
+       "w": 335,
+       "h": 536
+      },
+      "eds": {
+       "x": 14,
+       "y": 4346,
+       "w": 342,
+       "h": 536
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 7,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 4,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.h_insta_post.relative"
+     },
+     "eds": {
+      "path": "div.social-feed-viewport > ul.social-feed-track > li.social-feed-post"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:emirates",
+       "role": "image",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:9,188,031 followers",
+       "role": "text",
+       "text": "9,188,031 followers",
+       "edsText": "9,187,656 followers",
+       "byPosition": true,
+       "origin": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15
+       },
+       "eds": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/300",
+        "eds": "11/15/300"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:welcome onboard, @allblacks 🖤✈️ from th",
+       "role": "image",
+       "text": "welcome onboard, @allblacks 🖤✈️ from the scrum to the skies",
+       "edsText": "welcome onboard, @allblacks 🖤✈️ from the scrum to the skies",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 378,
+       "y": 4346,
+       "w": 335,
+       "h": 517
+      },
+      "eds": {
+       "x": 385,
+       "y": 4346,
+       "w": 342,
+       "h": 517
+      },
+      "dx": 7,
+      "dy": 0,
+      "dw": 7,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.h_insta_post.relative"
+     },
+     "eds": {
+      "path": "div.social-feed-viewport > ul.social-feed-track > li.social-feed-post"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:emirates",
+       "role": "image",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:9,188,031 followers",
+       "role": "text",
+       "text": "9,188,031 followers",
+       "edsText": "9,187,656 followers",
+       "byPosition": true,
+       "origin": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15
+       },
+       "eds": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/300",
+        "eds": "11/15/300"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:cabin crew, prepare for departure. #emir",
+       "role": "image",
+       "text": "cabin crew, prepare for departure. #emirates #flybetter",
+       "edsText": "cabin crew, prepare for departure. #emirates #flybetter",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "button:button.btn_play__HxkZF.radius-100#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 133,
+        "y": 203,
+        "w": 69,
+        "h": 69
+       },
+       "eds": {
+        "x": 136,
+        "y": 203,
+        "w": 69,
+        "h": 69,
+        "sel": "button.social-feed-play",
+        "role": "button"
+       },
+       "dx": 3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 742,
+       "y": 4346,
+       "w": 335,
+       "h": 497
+      },
+      "eds": {
+       "x": 756,
+       "y": 4346,
+       "w": 342,
+       "h": 497
+      },
+      "dx": 14,
+      "dy": 0,
+      "dw": 7,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 4,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.h_insta_post.relative"
+     },
+     "eds": {
+      "path": "div.social-feed-viewport > ul.social-feed-track > li.social-feed-post"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:emirates",
+       "role": "image",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:9,188,031 followers",
+       "role": "text",
+       "text": "9,188,031 followers",
+       "edsText": "9,187,656 followers",
+       "byPosition": true,
+       "origin": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15
+       },
+       "eds": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/300",
+        "eds": "11/15/300"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:each flight is a team effort, and everyo",
+       "role": "image",
+       "text": "each flight is a team effort, and everyone plays their part.",
+       "edsText": "each flight is a team effort, and everyone plays their part.",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1106,
+       "y": 4346,
+       "w": 335,
+       "h": 517
+      },
+      "eds": {
+       "x": 1126,
+       "y": 4346,
+       "w": 342,
+       "h": 517
+      },
+      "dx": 20,
+      "dy": 0,
+      "dw": 7,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.h_insta_post.relative"
+     },
+     "eds": {
+      "path": "div.social-feed-viewport > ul.social-feed-track > li.social-feed-post"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:emirates",
+       "role": "image",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:9,188,031 followers",
+       "role": "text",
+       "text": "9,188,031 followers",
+       "edsText": "9,187,656 followers",
+       "byPosition": true,
+       "origin": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15
+       },
+       "eds": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/300",
+        "eds": "11/15/300"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:today's forecast: 100% chance of stunnin",
+       "role": "image",
+       "text": "today's forecast: 100% chance of stunning views from our a35",
+       "edsText": "today's forecast: 100% chance of stunning views from our a35",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1470,
+       "y": 4346,
+       "w": 335,
+       "h": 517
+      },
+      "eds": {
+       "x": 1497,
+       "y": 4346,
+       "w": 342,
+       "h": 497
+      },
+      "dx": 27,
+      "dy": 0,
+      "dw": 7,
+      "dh": -20
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.h_insta_post.relative"
+     },
+     "eds": {
+      "path": "div.social-feed-viewport > ul.social-feed-track > li.social-feed-post"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:emirates",
+       "role": "image",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:9,188,031 followers",
+       "role": "text",
+       "text": "9,188,031 followers",
+       "edsText": "9,187,656 followers",
+       "byPosition": true,
+       "origin": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15
+       },
+       "eds": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/300",
+        "eds": "11/15/300"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:we were raised to think big. our heritag",
+       "role": "image",
+       "text": "we were raised to think big. our heritage is no exception. \ud83c",
+       "edsText": "we were raised to think big. our heritage is no exception. \ud83c",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "button:button.btn_play__HxkZF.radius-100#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 133,
+        "y": 203,
+        "w": 69,
+        "h": 69
+       },
+       "eds": {
+        "x": 136,
+        "y": 203,
+        "w": 69,
+        "h": 69,
+        "sel": "button.social-feed-play",
+        "role": "button"
+       },
+       "dx": 3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1834,
+       "y": 4346,
+       "w": 335,
+       "h": 536
+      },
+      "eds": {
+       "x": 1867,
+       "y": 4346,
+       "w": 342,
+       "h": 536
+      },
+      "dx": 33,
+      "dy": 0,
+      "dw": 7,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 4,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.h_insta_post.relative"
+     },
+     "eds": {
+      "path": "div.social-feed-viewport > ul.social-feed-track > li.social-feed-post"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:emirates",
+       "role": "image",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34
+       },
+       "eds": {
+        "x": 15,
+        "y": 19,
+        "w": 34,
+        "h": 34,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:9,188,031 followers",
+       "role": "text",
+       "text": "9,188,031 followers",
+       "edsText": "9,187,656 followers",
+       "byPosition": true,
+       "origin": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15
+       },
+       "eds": {
+        "x": 59,
+        "y": 36,
+        "w": 97,
+        "h": 15,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/300",
+        "eds": "11/15/300"
+       }
+      },
+      {
+       "key": "image:picture#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "image:they said \"fly the flag.\" we took that l",
+       "role": "image",
+       "text": "they said \"fly the flag.\" we took that literally. ✈️🇦🇪 #em",
+       "edsText": "they said \"fly the flag.\" we took that literally. ✈️🇦🇪 #em",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 67,
+        "w": 333,
+        "h": 350
+       },
+       "eds": {
+        "x": 1,
+        "y": 67,
+        "w": 340,
+        "h": 350,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 7,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "button:button.btn_play__HxkZF.radius-100#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 133,
+        "y": 203,
+        "w": 69,
+        "h": 69
+       },
+       "eds": {
+        "x": 136,
+        "y": 203,
+        "w": 69,
+        "h": 69,
+        "sel": "button.social-feed-play",
+        "role": "button"
+       },
+       "dx": 3,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 2198,
+       "y": 4346,
+       "w": 335,
+       "h": 497
+      },
+      "eds": {
+       "x": 2238,
+       "y": 4346,
+       "w": 342,
+       "h": 497
+      },
+      "dx": 40,
+      "dy": 0,
+      "dw": 7,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 4,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": "body > footer nav li=.site-footer nav li, .site-footer .footer-links li",
+   "family": null,
+   "required": true,
+   "originMatches": 22,
+   "edsMatches": 20,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:airline & airport operations",
+       "role": "link",
+       "text": "airline & airport operations",
+       "edsText": "airline & airport operations",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 196,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 196,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5404,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5404,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:cabin crew",
+       "role": "link",
+       "text": "cabin crew",
+       "edsText": "cabin crew",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 79,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 79,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5442,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5442,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:commercial",
+       "role": "link",
+       "text": "commercial",
+       "edsText": "commercial",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 83,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 83,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5480,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5480,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:corporate",
+       "role": "link",
+       "text": "corporate",
+       "edsText": "corporate",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 71,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 71,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5518,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5518,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:customer services",
+       "role": "link",
+       "text": "customer services",
+       "edsText": "customer services",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 129,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 129,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5556,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5556,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:engineering",
+       "role": "link",
+       "text": "engineering",
+       "edsText": "engineering",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 83,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 83,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5594,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5594,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:information technology",
+       "role": "link",
+       "text": "information technology",
+       "edsText": "information technology",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 167,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 167,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5632,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5632,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:pilots",
+       "role": "link",
+       "text": "pilots",
+       "edsText": "pilots",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 39,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 39,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5670,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5670,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "nav > ul > li"
+     },
+     "eds": {
+      "path": "div.footer-links > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:uae nationals",
+       "role": "link",
+       "text": "uae nationals",
+       "edsText": "uae nationals",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 8,
+        "w": 99,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 9,
+        "w": 99,
+        "h": 14,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/300",
+        "eds": "14/14/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 5708,
+       "w": 367,
+       "h": 38
+      },
+      "eds": {
+       "x": 730,
+       "y": 5708,
+       "w": 367,
+       "h": 38
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".hm_num_item .h_num_typ=.num-item .typ, .stats-counter-label",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "section.hm_num.lg:grid > aside.hm_num_item.cell-1 > div.text-10.h_num_typ"
+     },
+     "eds": {
+      "path": "div.stats-counter-grid > div.stats-counter-item > div.stats-counter-label"
+     },
+     "rows": [
+      {
+       "key": "text:total employees",
+       "role": "text",
+       "text": "total employees",
+       "edsText": "total employees",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 7,
+        "w": 151,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 7,
+        "w": 151,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/28/700",
+        "eds": "10/28/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2729,
+       "w": 308,
+       "h": 28
+      },
+      "eds": {
+       "x": 730,
+       "y": 2729,
+       "w": 308,
+       "h": 28
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "section.hm_num.lg:grid > aside.hm_num_item.cell-2 > div.text-10.h_num_typ"
+     },
+     "eds": {
+      "path": "div.stats-counter-grid > div.stats-counter-item > div.stats-counter-label"
+     },
+     "rows": [
+      {
+       "key": "text:group brands",
+       "role": "text",
+       "text": "group brands",
+       "edsText": "group brands",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 7,
+        "w": 126,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 7,
+        "w": 126,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/28/700",
+        "eds": "10/28/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1126,
+       "y": 2729,
+       "w": 308,
+       "h": 28
+      },
+      "eds": {
+       "x": 1126,
+       "y": 2729,
+       "w": 308,
+       "h": 28
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "section.hm_num.lg:grid > aside.hm_num_item.cell-3 > div.text-10.h_num_typ"
+     },
+     "eds": {
+      "path": "div.stats-counter-grid > div.stats-counter-item > div.stats-counter-label"
+     },
+     "rows": [
+      {
+       "key": "text:nationalities",
+       "role": "text",
+       "text": "nationalities",
+       "edsText": "nationalities",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 7,
+        "w": 126,
+        "h": 14
+       },
+       "eds": {
+        "x": 0,
+        "y": 7,
+        "w": 126,
+        "h": 14,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/28/700",
+        "eds": "10/28/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1522,
+       "y": 2729,
+       "w": 308,
+       "h": 28
+      },
+      "eds": {
+       "x": 1522,
+       "y": 2729,
+       "w": 308,
+       "h": 28
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".hm_num_item .h_num_cont=.num-item .cont, .stats-counter-text",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "section.hm_num.lg:grid > aside.hm_num_item.cell-1 > div.text-14.h_num_cont"
+     },
+     "eds": {
+      "path": "div.stats-counter-grid > div.stats-counter-item > div.stats-counter-text"
+     },
+     "rows": [
+      {
+       "key": "text:talented and dedicated workforce joining",
+       "role": "text",
+       "text": "talented and dedicated workforce joining us from over 170 na",
+       "edsText": "talented and dedicated workforce joining us from over 170 na",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 1,
+        "w": 308,
+        "h": 41
+       },
+       "eds": {
+        "x": 0,
+        "y": 1,
+        "w": 308,
+        "h": 41,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2773,
+       "w": 308,
+       "h": 44
+      },
+      "eds": {
+       "x": 730,
+       "y": 2773,
+       "w": 308,
+       "h": 44
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "section.hm_num.lg:grid > aside.hm_num_item.cell-2 > div.text-14.h_num_cont"
+     },
+     "eds": {
+      "path": "div.stats-counter-grid > div.stats-counter-item > div.stats-counter-text"
+     },
+     "rows": [
+      {
+       "key": "text:with over 45 brands, the group operates ",
+       "role": "text",
+       "text": "with over 45 brands, the group operates across key sectors i",
+       "edsText": "with over 45 brands, the group operates across key sectors i",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 1,
+        "w": 291,
+        "h": 63
+       },
+       "eds": {
+        "x": 0,
+        "y": 1,
+        "w": 291,
+        "h": 63,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1126,
+       "y": 2773,
+       "w": 308,
+       "h": 66
+      },
+      "eds": {
+       "x": 1126,
+       "y": 2773,
+       "w": 308,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "section.hm_num.lg:grid > aside.hm_num_item.cell-3 > div.text-14.h_num_cont"
+     },
+     "eds": {
+      "path": "div.stats-counter-grid > div.stats-counter-item > div.stats-counter-text"
+     },
+     "rows": [
+      {
+       "key": "text:our team bring their expertise and diver",
+       "role": "text",
+       "text": "our team bring their expertise and diverse experiences toget",
+       "edsText": "our team bring their expertise and diverse experiences toget",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 1,
+        "w": 289,
+        "h": 85
+       },
+       "eds": {
+        "x": 0,
+        "y": 1,
+        "w": 289,
+        "h": 85,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1522,
+       "y": 2773,
+       "w": 308,
+       "h": 88
+      },
+      "eds": {
+       "x": 1522,
+       "y": 2773,
+       "w": 308,
+       "h": 88
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 33,
+  "within": 50,
+  "off": 14,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 14
+ }
+}

@@ -1,0 +1,233 @@
+{
+  "live": "stardust/replica/motion/working-with-us-live.json",
+  "build": "stardust/replica/motion/working-with-us-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 14,
+  "counts": {
+    "behaviors": 30,
+    "parity": 11,
+    "missing": 12,
+    "extra": 1,
+    "tolerance": 1,
+    "dead": 5,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "parity",
+      "note": "Δheight 0px, restore at y≤200, 200ms",
+      "line": "motion header scroll-morph: parity (Δheight 0px, restore at y≤200, 200ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".tabs_list__vifd > a:nth-child(2) → .wwu-tab:nth-child(2)",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .tabs_list__vifd > a:nth-child(2) → .wwu-tab:nth-child(2): dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".gallery_carousel_nav.arrow_right → .wwu-gallery__arrow--next",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .gallery_carousel_nav.arrow_right → .wwu-gallery__arrow--next: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".js_groupbrand_controls .arrow_right → .wwu-brands-controls .arrow-right",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .js_groupbrand_controls .arrow_right → .wwu-brands-controls .arrow-right: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".tc_controls__vifd .arrow_right → .wwu-tabs__arrow--right",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .tc_controls__vifd .arrow_right → .wwu-tabs__arrow--right: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".awards_item_hm figure > a → .wwu-brand__link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .awards_item_hm figure > a → .wwu-brand__link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".carousel__item_HxkZF .content-action-linkz a → .wwu-card .link-more",
+      "state": "tolerance",
+      "deltas": [
+        "build lacks span.color",
+        "build adds i.color"
+      ],
+      "note": "live changes self.color, span.color; 400ms; paired by order",
+      "line": "motion hover .carousel__item_HxkZF .content-action-linkz a → .wwu-card .link-more: build lacks span.color; build adds i.color (live changes self.color, span.color; 400ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".btn__primary → .btn-mast",
+      "state": "parity",
+      "note": "self.boxShadow; 200ms; paired by order",
+      "line": "motion hover .btn__primary → .btn-mast: parity (self.boxShadow; 200ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".gallery_carousel_nav → .wwu-gallery__arrow",
+      "state": "parity",
+      "note": "self.background; n/a; paired by order",
+      "line": "motion hover .gallery_carousel_nav → .wwu-gallery__arrow: parity (self.background; n/a; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".btn_play__HxkZF → .wwu-video__btn",
+      "state": "parity",
+      "note": "self.boxShadow; 150ms; paired by order",
+      "line": "motion hover .btn_play__HxkZF → .wwu-video__btn: parity (self.boxShadow; 150ms; paired by order)"
+    },
+    {
+      "cls": "entrance",
+      "name": "fadeIn",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance fadeIn: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "wwuFade",
+      "state": "extra",
+      "note": "fired on 1 element(s) on build, never on live",
+      "line": "motion entrance wwuFade: EXTRA on build (fired on 1 element(s) on build, never on live)"
+    },
+    {
+      "cls": "transition",
+      "name": "box-shadow",
+      "state": "parity",
+      "note": "9 event(s) on live, 8 on build, 200ms",
+      "line": "motion transition box-shadow: parity (9 event(s) on live, 8 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "10 event(s) on live, 2 on build, 400ms",
+      "line": "motion transition color: parity (10 event(s) on live, 2 on build, 400ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "outline-width",
+      "state": "missing",
+      "note": "4 event(s) on live, 400ms",
+      "line": "motion transition outline-width: MISSING on build (4 event(s) on live, 400ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "13 event(s) on live, 13 on build, 750ms",
+      "line": "motion transition transform: parity (13 event(s) on live, 13 on build, 750ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "width",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 750ms",
+      "line": "motion transition width: parity (1 event(s) on live, 1 on build, 750ms)"
+    },
+    {
+      "cls": "class",
+      "name": "active",
+      "state": "parity",
+      "note": "added 1× on live, 2× on build",
+      "line": "motion class active: parity (added 1× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hidden",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class hidden: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloaded",
+      "state": "missing",
+      "note": "trigger class added 20× on live, never on build",
+      "line": "motion class lazyloaded: MISSING on build (trigger class added 20× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloading",
+      "state": "missing",
+      "note": "trigger class added 19× on live, never on build",
+      "line": "motion class lazyloading: MISSING on build (trigger class added 19× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ls-is-cached",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class ls-is-cached: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "open-sans-regular",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class open-sans-regular: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "out",
+      "state": "parity",
+      "note": "added 4× on live, 4× on build",
+      "line": "motion class out: parity (added 4× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-active",
+      "state": "missing",
+      "note": "trigger class added 6× on live, never on build",
+      "line": "motion class slick-active: MISSING on build (trigger class added 6× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-current",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class slick-current: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "sticky",
+      "state": "parity",
+      "note": "added 6× on live, 6× on build",
+      "line": "motion class sticky: parity (added 6× on live, 6× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-active",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class swiper-slide-active: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-next",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class swiper-slide-next: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "swiper-slide-prev",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class swiper-slide-prev: MISSING on build (trigger class added 2× on live, never on build)"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+
+Content diff @ 1440px (profile "generic", roots: #main, header, footer)
+source side: the live snapshot stardust/replica/gates/working-with-us-1440/live-snapshot.json (frozen 2026-12-22T14:57:26.306Z) — no live navigation
+root "#main"
+  source: 93 text nodes — 37 headings, 5 eyebrows, 11 CTAs, 40 body; 37 img
+  build: 92 text nodes — 36 headings, 5 eyebrows, 11 CTAs, 40 body; 36 img
+  editable texts (outermost h*/p/ul/ol): source 66 / build 65
+  attributes (placeholder/aria-label/title): source 7 / build 19; icons: source 10 / build 22
+root "header"
+  source: 15 text nodes — 0 headings, 0 eyebrows, 15 CTAs, 0 body; 0 img
+  build: 15 text nodes — 0 headings, 0 eyebrows, 15 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 1; icons: source 2 / build 2
+root "footer"
+  source: 22 text nodes — 0 headings, 0 eyebrows, 20 CTAs, 2 body; 0 img
+  build: 22 text nodes — 0 headings, 0 eyebrows, 20 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 7 / build 10; icons: source 8 / build 8
+
+Findings: 34 (1 structural 🔴)
+Tiers: looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 33
+  🔴 MISSING HEADING [#main]: source heading "Discover Emirates" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🟡 MISSING BODY [#main]: source body "Group Brands"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#main]: build body "×" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [#main]: build has 65 outermost editable element(s) vs 66 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Close" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Play video: Hear about some of our benefits from" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Emirates" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="dnata" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Emirates SkyCargo" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="marhaba" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Emirates Flight Training Academy" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="dnata Travel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Emirates Aviation University" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <a> aria-label="Arabian Adventures" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main]: build <button> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [#main]: source image data:image/gif… (1×1) at "discover emirates group brands" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "cash benefits" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "medical insurance" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "concessional travel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "emirates platinum card" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "dnata travel discounts" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "annual leave" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 0×0) at "end of service benefits" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F149 (iconography, 0×0) at "button#1" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 34×34) at "button#2" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F149 (iconography, 12×14) at "previous slide" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 12×14) at "next slide" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F149 (iconography, 14×16) at "previous" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main]: build icon-font glyph U+F14A (iconography, 14×16) at "next" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Menu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Careers" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="About" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [footer]: build <nav> aria-label="Group" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

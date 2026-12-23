@@ -1,0 +1,82 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-22T16:35:06.985Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.emiratesgroupcareers.com"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "OneTrust",
+   "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+   "attrs": {
+    "data-domain-script": "d630075f-06de-4392-8b27-b557e2a29842"
+   },
+   "groups": "OnetrustActiveGroups",
+   "event": "OneTrustGroupsUpdated",
+   "viaTagManager": false,
+   "enabled": false
+  },
+  "model": "owner-decision",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": {
+   "pages": 0,
+   "of": 5,
+   "libraries": [
+    "tags/www.googletagmanager.com-gtm-GTM-NWV7B4T.js"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "google-tag-manager",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-NWV7B4T",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads",
+  "analytics: session replay",
+  "RUM: Dynatrace",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "dataLayer"
+ ],
+ "tagNotes": {
+  "Google Tag Manager": {
+   "rules": [],
+   "dataElements": [],
+   "notes": [
+    {
+     "text": "The OneTrust CMP is injected by GTM through the OneTrust CMP community template (\"OT.CMP >\"): it builds https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=<Domain> and sets Google Consent Mode defaults (denied) before the CMP updates them. consent.cmp therefore stays disabled on the site; GTM carries the CMP.",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-NWV7B4T.js — template block containing \"OT.CMP >\" and \"/scripttemplates/otSDKStub.js?did=\""
+    },
+    {
+     "text": "Rendered source pages load otSDKStub.js?did=d630075f-06de-4392-8b27-b557e2a29842&data-document-language=true (the domain id used by the GTM template).",
+     "from": "stardust/current/pages/index.html — <script src=\"https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=…\">"
+    }
+   ]
+  }
+ },
+ "rewrite": {
+  "library": null,
+  "rules": [],
+  "dataElements": [],
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

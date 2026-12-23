@@ -1,0 +1,76 @@
+/* joinus-cta-band — lifted from stardust/prototypes/canon.css (.joinus, .btn-primary), source joinus__comp */
+
+.joinus-cta-band {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.joinus-cta-band-title :is(h1, h2, h3) {
+  margin: 0 0 8px;
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 18px;
+  line-height: normal;
+}
+
+.joinus-cta-band-title strong {
+  font-family: var(--open-sans);
+  font-weight: 400;
+}
+
+.joinus-cta-band-text p {
+  max-width: 570px;
+  margin: 0 auto 10px;
+  line-height: 1.71;
+}
+
+.joinus-cta-band-actions p {
+  max-width: 570px;
+  margin: 0 auto;
+  line-height: 1.71;
+}
+
+.joinus-cta-band-actions a:any-link {
+  display: inline-block;
+  width: 100%;
+  max-width: 425px;
+  min-width: 276px;
+  height: 40px;
+  margin-top: 22px;
+  padding: 0 30px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--primary-red);
+  color: #fff;
+  font-family: var(--open-sans);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 40px;
+  white-space: nowrap;
+  transition: all 0.2s ease-out;
+}
+
+.joinus-cta-band-actions a:any-link:hover {
+  box-shadow: 0 4px 20px 2px rgb(0 0 0 / 30%);
+}
+
+@media (width >= 768px) {
+  .joinus-cta-band-actions a:any-link {
+    width: auto;
+    max-width: none;
+  }
+}
+
+@media (width >= 992px) {
+  .joinus-cta-band-title :is(h1, h2, h3) {
+    margin-bottom: 16px;
+    font-size: 40px;
+    line-height: 1.2;
+  }
+}
+
+/* button-only band (working-with-us "See all our brands", .wwu-joinus .btn-primary) */
+.joinus-cta-band-inner:not(:has(.joinus-cta-band-title, .joinus-cta-band-text)) .joinus-cta-band-actions a:any-link {
+  margin-top: 32px;
+}

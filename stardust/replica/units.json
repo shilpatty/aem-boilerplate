@@ -1,0 +1,254 @@
+{
+  "event-cards": {
+    "origin": ".carousel__item_HxkZF",
+    "build": ".event-card, .card-carousel.events .card-carousel-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "role-links": {
+    "origin": ".stacked_cat_slide > a",
+    "build": ".roles-slide > a, .link-tiles li > a",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "insta-posts": {
+    "origin": ".h_insta_post",
+    "build": ".insta-post, .social-feed-post",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "footer-links": {
+    "origin": "body > footer nav li",
+    "build": ".site-footer nav li, .site-footer .footer-links li",
+    "n": 9,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "number-labels": {
+    "origin": ".hm_num_item .h_num_typ",
+    "build": ".num-item .typ, .stats-counter-label",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "number-texts": {
+    "origin": ".hm_num_item .h_num_cont",
+    "build": ".num-item .cont, .stats-counter-text",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "wwu-focus-tiles": {
+    "origin": ".hm_tiles_item",
+    "build": ".wwu-tile, .icon-tiles-item",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "working-with-us"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "wwu-benefit-tabs": {
+    "origin": ".tabs_list__vifd > a.js_btn_tabs_vifd",
+    "build": ".wwu-tab, .benefit-tabs-tab",
+    "n": 7,
+    "required": true,
+    "pages": [
+      "working-with-us"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "wwu-gallery-slides": {
+    "origin": ".gallery_carousel__item",
+    "build": ".wwu-slide, .gallery-carousel-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "working-with-us"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "wwu-initiative-cards": {
+    "origin": ".carousel__item_HxkZF",
+    "build": ".wwu-card, .card-carousel.duo .card-carousel-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "working-with-us"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "wwu-brand-cards": {
+    "origin": ".awards_item_hm figure",
+    "build": ".wwu-brand figure, .card-carousel.brands .card-carousel-item figure",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "working-with-us"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "ld-tabs": {
+    "origin": ".btn__tabs_gCLJ",
+    "build": ".ld-tab, .story-tabs-tab",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "living-in-dubai"
+    ],
+    "templates": [
+      "destination"
+    ]
+  },
+  "ld-exp-items": {
+    "origin": ".exp_img_item",
+    "build": ".ld-exp-item, .card-carousel.spotlight .card-carousel-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "living-in-dubai"
+    ],
+    "templates": [
+      "destination"
+    ]
+  },
+  "ld-gallery-items": {
+    "origin": ".gallery_carousel__item",
+    "build": ".ld-gc-item, .gallery-carousel-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "living-in-dubai"
+    ],
+    "templates": [
+      "destination"
+    ]
+  },
+  "ld-platinum-cards": {
+    "origin": ".carousel__item_HxkZF",
+    "build": ".ld-plat-card, .card-carousel.compact .card-carousel-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "living-in-dubai"
+    ],
+    "templates": [
+      "destination"
+    ]
+  },
+  "aao-roles": {
+    "origin": "#job-chapters .roles-text, #job-chapters-mobile .roles-image",
+    "build": ".ao-chip, .ao-card, .role-explorer-chip, .role-explorer-card",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "airline-airport-operations"
+    ],
+    "templates": [
+      "program"
+    ]
+  },
+  "cc-events": {
+    "origin": ".upcoming_rec-container .cc_events_item",
+    "build": ".cc-event, .recruitment-events-card",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "cabin-crew"
+    ],
+    "templates": [
+      "recruitment"
+    ]
+  },
+  "cc-training": {
+    "origin": ".carousel__item_HxkZF",
+    "build": ".cc-train__item, .card-carousel:not(.portrait) .card-carousel-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "cabin-crew"
+    ],
+    "templates": [
+      "recruitment"
+    ]
+  },
+  "cc-grow": {
+    "origin": ".grow_carrers_carousel_item_sh",
+    "build": ".cc-grow__item, .card-carousel.portrait .card-carousel-item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "cabin-crew"
+    ],
+    "templates": [
+      "recruitment"
+    ]
+  },
+  "cc-pay": {
+    "origin": ".pay_benefits_comp .accordion__item_gCLJ",
+    "build": ".cc-pay__item, .faq-accordion.benefits .faq-accordion-item",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "cabin-crew"
+    ],
+    "templates": [
+      "recruitment"
+    ]
+  },
+  "cc-faq": {
+    "origin": ".other_faq__HxkZF .js_tabs_content_gCLJ:not(.hidden) .accordion__item_gCLJ",
+    "build": ".cc-faq__pane:not([hidden]) .cc-faq__item, .faq-accordion:not(.benefits) .faq-accordion-list:not([hidden]) .faq-accordion-item",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "cabin-crew"
+    ],
+    "templates": [
+      "recruitment"
+    ]
+  }
+}

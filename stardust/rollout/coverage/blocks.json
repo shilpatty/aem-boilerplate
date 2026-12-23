@@ -1,0 +1,207 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-22T16:34:33.123Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-22T16:34:33.123Z",
+  "blocks": [
+    {
+      "id": "card-carousel",
+      "label": "card-carousel",
+      "kind": "module",
+      "signature": "module:card-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "cabin-crew",
+        "index",
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "usedByPages": [
+        "cabin-crew",
+        "index",
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "card-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "career-header",
+      "label": "career-header",
+      "kind": "module",
+      "signature": "module:career-header",
+      "source": null,
+      "usedByTemplates": [
+        "airline-airport-operations",
+        "cabin-crew"
+      ],
+      "usedByPages": [
+        "airline-airport-operations",
+        "cabin-crew"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "career-header",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "faq-accordion",
+      "label": "faq-accordion",
+      "kind": "module",
+      "signature": "module:faq-accordion",
+      "source": null,
+      "usedByTemplates": [
+        "airline-airport-operations",
+        "cabin-crew",
+        "index",
+        "working-with-us"
+      ],
+      "usedByPages": [
+        "airline-airport-operations",
+        "cabin-crew",
+        "index",
+        "working-with-us"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "faq-accordion",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "gallery-carousel",
+      "label": "gallery-carousel",
+      "kind": "module",
+      "signature": "module:gallery-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "usedByPages": [
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "gallery-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "intro-hero",
+      "label": "intro-hero",
+      "kind": "module",
+      "signature": "module:intro-hero",
+      "source": null,
+      "usedByTemplates": [
+        "index",
+        "living-in-dubai"
+      ],
+      "usedByPages": [
+        "index",
+        "living-in-dubai"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "intro-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "joinus-cta-band",
+      "label": "joinus-cta-band",
+      "kind": "module",
+      "signature": "module:joinus-cta-band",
+      "source": null,
+      "usedByTemplates": [
+        "airline-airport-operations",
+        "cabin-crew",
+        "index",
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "usedByPages": [
+        "airline-airport-operations",
+        "cabin-crew",
+        "index",
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "instanceCount": 5,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "joinus-cta-band",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "secondary-nav",
+      "label": "secondary-nav",
+      "kind": "module",
+      "signature": "module:secondary-nav",
+      "source": null,
+      "usedByTemplates": [
+        "airline-airport-operations",
+        "cabin-crew"
+      ],
+      "usedByPages": [
+        "airline-airport-operations",
+        "cabin-crew"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "secondary-nav",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "video-feature",
+      "label": "video-feature",
+      "kind": "module",
+      "signature": "module:video-feature",
+      "source": null,
+      "usedByTemplates": [
+        "airline-airport-operations",
+        "cabin-crew",
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "usedByPages": [
+        "airline-airport-operations",
+        "cabin-crew",
+        "living-in-dubai",
+        "working-with-us"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "video-feature",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "gallery-carousel",
+  "title": "Gallery carousel",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "subline",
+      "type": "text"
+    },
+    {
+      "name": "slides",
+      "type": "list",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "text",
+          "type": "text"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "even",
+      "class": "even"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".gallery-carousel-heading",
+      "description": "authored h2 40px light (24px below 992px); strong = regular part"
+    },
+    {
+      "part": "sub",
+      "selector": ".gallery-carousel-sub",
+      "description": "authored subline paragraph(s)"
+    },
+    {
+      "part": "controls",
+      "selector": ".gallery-carousel-controls",
+      "description": "34px grey round prev/next arrows (992px and up)"
+    },
+    {
+      "part": "track",
+      "selector": ".gallery-carousel-track",
+      "description": "flex track, gap 32px (16px), translate .3s, one slide per step"
+    },
+    {
+      "part": "slide",
+      "selector": ".gallery-carousel-item",
+      "description": "450px (318px) column: square r25 image, caption, link"
+    },
+    {
+      "part": "title",
+      "selector": ".gallery-carousel-title",
+      "description": "authored h3 20px"
+    },
+    {
+      "part": "desc",
+      "selector": ".gallery-carousel-desc",
+      "description": "authored light 14px text (inline run)"
+    },
+    {
+      "part": "action",
+      "selector": ".gallery-carousel-action",
+      "description": "authored link paragraph, red text link"
+    },
+    {
+      "part": "pre",
+      "selector": ".gallery-carousel-pre",
+      "description": "authored paragraph(s) before the title: 12px 500 uppercase, 4px tracking"
+    }
+  ]
+}

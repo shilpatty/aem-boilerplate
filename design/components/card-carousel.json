@@ -1,0 +1,126 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "card-carousel",
+  "title": "Card carousel",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "portrait",
+      "class": "portrait"
+    },
+    {
+      "name": "events",
+      "class": "events"
+    },
+    {
+      "name": "spotlight",
+      "class": "spotlight"
+    },
+    {
+      "name": "compact",
+      "class": "compact"
+    },
+    {
+      "name": "duo",
+      "class": "duo"
+    },
+    {
+      "name": "brands",
+      "class": "brands"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".card-carousel-heading",
+      "description": "authored h2 module heading"
+    },
+    {
+      "part": "intro",
+      "selector": ".card-carousel-intro",
+      "description": "authored light intro paragraphs"
+    },
+    {
+      "part": "track",
+      "selector": ".card-carousel-track",
+      "description": "flex track, translate .5s"
+    },
+    {
+      "part": "card",
+      "selector": ".card-carousel-item",
+      "description": "default: white r8 card 334px; portrait: 302px image card"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".card-carousel-eyebrow",
+      "description": "optional 10px tracked label above the title"
+    },
+    {
+      "part": "title",
+      "selector": ".card-carousel-title",
+      "description": "authored h3 22px (18px below 992px)"
+    },
+    {
+      "part": "meta",
+      "selector": ".card-carousel-meta",
+      "description": "optional paragraph led by italic label (light grey)"
+    },
+    {
+      "part": "controls",
+      "selector": ".carousel-controls",
+      "description": "arrows (992px and up) + segmented progress"
+    },
+    {
+      "part": "card-link",
+      "selector": ".card-carousel-link",
+      "description": "spotlight: overlay anchor over the card (URL of the card's link paragraph, unwrapped into the text)"
+    },
+    {
+      "part": "banner",
+      "selector": ".card-carousel-banner",
+      "description": "brands: head image, full-bleed 397px with a 40% shade and the heading over it from 992px (189px r8 768-991px; hidden below 768px)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "intro",
+      "type": "text"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "image-mobile",
+          "type": "image"
+        },
+        {
+          "name": "eyebrow",
+          "type": "text"
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "meta",
+          "type": "text"
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        }
+      ]
+    }
+  ]
+}

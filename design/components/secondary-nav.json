@@ -1,0 +1,57 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "secondary-nav",
+  "title": "Secondary nav",
+  "properties": [
+    {
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "anchors",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".secondary-nav-bar",
+      "description": "flex bar 82/58px; the section .secondary-nav-container is sticky (top 0), .is-stuck once the header scrolled away, .scrollup under a fixed header"
+    },
+    {
+      "part": "label",
+      "selector": ".secondary-nav-label",
+      "description": "authored page label (mobile: toggles the link panel; .secondary-nav-current shows the active link)"
+    },
+    {
+      "part": "toggle",
+      "selector": ".secondary-nav-toggle",
+      "description": "chevron-only button below 992px"
+    },
+    {
+      "part": "links",
+      "selector": ".secondary-nav-links ul",
+      "description": "authored in-page #anchor list; targets = Section Metadata anchor"
+    },
+    {
+      "part": "link",
+      "selector": ".secondary-nav-links a",
+      "repeats": true
+    },
+    {
+      "part": "apply",
+      "selector": ".secondary-nav-apply a",
+      "description": "authored CTA; white outline, red once stuck"
+    }
+  ]
+}

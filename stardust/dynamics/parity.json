@@ -1,0 +1,257 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics",
+    "writtenAt": "2026-12-22T20:32:20.689513Z"
+  },
+  "method": "chrome/modal/marquee rebuilt native in blocks; Instagram strip static snapshot; videos as YouTube links; jobs search interim (targets source host); martech scaffolded all-off",
+  "features": [
+    {
+      "id": "chrome-menu",
+      "feature": "header Careers menu + mobile menu",
+      "class": "M",
+      "pages": 5,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "header contract chrome-compare at C0 (1440 0 deltas, 360 1 justified); 15 header links on every page",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "header nav a",
+          "min": 15
+        },
+        {
+          "type": "dom-count",
+          "path": "/working-with-us/",
+          "selector": "header nav a",
+          "min": 15
+        },
+        {
+          "type": "dom-count",
+          "path": "/living-in-dubai/",
+          "selector": "header nav a",
+          "min": 15
+        },
+        {
+          "type": "dom-count",
+          "path": "/airline-airport-operations/",
+          "selector": "header nav a",
+          "min": 15
+        },
+        {
+          "type": "dom-count",
+          "path": "/cabin-crew/",
+          "selector": "header nav a",
+          "min": 15
+        }
+      ]
+    },
+    {
+      "id": "m-modal-trigger-js-trigger-modal-rmh",
+      "feature": "recruitment-event \"Find out more\" modal",
+      "class": "M",
+      "pages": 1,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "cabin-crew: click opens role=dialog modal 1440px, heading \"Recruitment Day Process\", Escape closes (aem.page replay 2026-12-22 20:40Z after aria-modal fix)",
+      "checks": [
+        {
+          "type": "click-dialog",
+          "path": "/cabin-crew/",
+          "trigger": ".recruitment-events [aria-haspopup=\"dialog\"]"
+        }
+      ],
+      "environmentLimit": "aem.live CDN held the pre-fix block script (max-age 7200) at D2 time; replay re-run before the report"
+    },
+    {
+      "id": "home-job-search",
+      "feature": "hero job search -> /search-and-apply/?title=",
+      "class": "S/A",
+      "pages": 1,
+      "disposition": "rebuild-native (box) + data-fed (typeahead)",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "owner": "where the job-search app and /api/v1/jobs are served from on the new origin (the GET form targets the source host until then)",
+      "verifiedBy": "search form with 1 input renders on /",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "form.intro-hero-search input",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "a-first-party-api-get-api-v1-jobs",
+      "feature": "jobs API (typeahead)",
+      "class": "A",
+      "pages": 1,
+      "disposition": "data-fed",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "owner": "merged into home-job-search",
+      "checks": []
+    },
+    {
+      "id": "v-video-youtube",
+      "feature": "YouTube videos behind the video bands",
+      "class": "V",
+      "pages": 4,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "YouTube watch links carried with their public ids (1-2 per page)",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/working-with-us/",
+          "selector": "main a[href*=\"youtube.com/watch\"]",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/living-in-dubai/",
+          "selector": "main a[href*=\"youtube.com/watch\"]",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/airline-airport-operations/",
+          "selector": "main a[href*=\"youtube.com/watch\"]",
+          "min": 2
+        },
+        {
+          "type": "dom-count",
+          "path": "/cabin-crew/",
+          "selector": "main a[href*=\"youtube.com/watch\"]",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "home-instagram-feed",
+      "feature": "Life at Emirates Instagram strip",
+      "class": "V/T",
+      "pages": 1,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "done",
+      "snapshot": "2026-12-22",
+      "verifiedBy": "30 rehosted images in .social-feed",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": ".social-feed img",
+          "min": 30
+        }
+      ]
+    },
+    {
+      "id": "countries-marquee",
+      "feature": "Work with us around the world scrolling strip",
+      "class": "L",
+      "pages": 1,
+      "disposition": "client-only",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "28 marquee items (14 cards duplicated for the loop)",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": ".marquee-strip li, .marquee-strip [class*=item]",
+          "min": 28
+        }
+      ]
+    },
+    {
+      "id": "martech-stack",
+      "feature": "GTM-NWV7B4T + OneTrust + Dynatrace",
+      "class": "T",
+      "pages": 5,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "owner": "enable the martech contract parts (GTM container, OneTrust CMP, Dynatrace) in stardust/martech-contract.json once production hosts are confirmed",
+      "verifiedBy": "all parts disabled: no tag host requested on any page",
+      "checks": [
+        {
+          "type": "martech",
+          "path": "/",
+          "mode": "gate",
+          "forbiddenHosts": [
+            "www.googletagmanager.com",
+            "cdn.cookielaw.org",
+            "js-cdn.dynatrace.com"
+          ]
+        },
+        {
+          "type": "martech",
+          "path": "/working-with-us/",
+          "mode": "gate",
+          "forbiddenHosts": [
+            "www.googletagmanager.com",
+            "cdn.cookielaw.org",
+            "js-cdn.dynatrace.com"
+          ]
+        },
+        {
+          "type": "martech",
+          "path": "/living-in-dubai/",
+          "mode": "gate",
+          "forbiddenHosts": [
+            "www.googletagmanager.com",
+            "cdn.cookielaw.org",
+            "js-cdn.dynatrace.com"
+          ]
+        },
+        {
+          "type": "martech",
+          "path": "/airline-airport-operations/",
+          "mode": "gate",
+          "forbiddenHosts": [
+            "www.googletagmanager.com",
+            "cdn.cookielaw.org",
+            "js-cdn.dynatrace.com"
+          ]
+        },
+        {
+          "type": "martech",
+          "path": "/cabin-crew/",
+          "mode": "gate",
+          "forbiddenHosts": [
+            "www.googletagmanager.com",
+            "cdn.cookielaw.org",
+            "js-cdn.dynatrace.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-page-errors",
+      "feature": "no uncaught exceptions",
+      "class": "-",
+      "pages": 5,
+      "disposition": "-",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "0 uncaught exceptions",
+      "checks": [
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/",
+            "/working-with-us/",
+            "/living-in-dubai/",
+            "/airline-airport-operations/",
+            "/cabin-crew/"
+          ]
+        }
+      ]
+    }
+  ]
+}

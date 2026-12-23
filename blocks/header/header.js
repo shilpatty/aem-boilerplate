@@ -1,199 +1,204 @@
+/**
+ * header — site chrome (logo, menu + Careers panel, Login, hamburger, scroll state) from /nav.
+ * Contract: design/components/header.json
+ */
 import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
 
-// media query match that indicates mobile/tablet width
-const isDesktop = window.matchMedia('(min-width: 900px)');
+// source breakpoint: the desktop menu starts at 992px
+const isDesktop = window.matchMedia('(width >= 992px)');
 
-function closeOnEscape(e) {
-  if (e.code === 'Escape') {
-    const nav = document.getElementById('nav');
-    const navSections = nav.querySelector('.nav-sections');
-    if (!navSections) return;
-    const navSectionExpanded = navSections.querySelector('[aria-expanded="true"]');
-    if (navSectionExpanded && isDesktop.matches) {
-      // eslint-disable-next-line no-use-before-define
-      toggleAllNavSections(navSections);
-      navSectionExpanded.focus();
-    } else if (!isDesktop.matches) {
-      // eslint-disable-next-line no-use-before-define
-      toggleMenu(nav, navSections);
-      nav.querySelector('button').focus();
-    }
-  }
+function el(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, v));
+  node.append(...children);
+  return node;
 }
 
-function closeOnFocusLost(e) {
-  const nav = e.currentTarget;
-  if (!nav.contains(e.relatedTarget)) {
-    const navSections = nav.querySelector('.nav-sections');
-    if (!navSections) return;
-    const navSectionExpanded = navSections.querySelector('[aria-expanded="true"]');
-    if (navSectionExpanded && isDesktop.matches) {
-      // eslint-disable-next-line no-use-before-define
-      toggleAllNavSections(navSections, false);
-    } else if (!isDesktop.matches) {
-      // eslint-disable-next-line no-use-before-define
-      toggleMenu(nav, navSections, false);
-    }
-  }
-}
-
-function openOnKeydown(e) {
-  const focused = document.activeElement;
-  const isNavDrop = focused.className === 'nav-drop';
-  if (isNavDrop && (e.code === 'Enter' || e.code === 'Space')) {
-    const dropExpanded = focused.getAttribute('aria-expanded') === 'true';
-    // eslint-disable-next-line no-use-before-define
-    toggleAllNavSections(focused.closest('.nav-sections'));
-    focused.setAttribute('aria-expanded', dropExpanded ? 'false' : 'true');
-  }
-}
-
-function focusNavSection() {
-  document.activeElement.addEventListener('keydown', openOnKeydown);
+/** the authored children of a fragment section (default content), in order */
+function sectionContent(section) {
+  if (!section) return [];
+  const wrapper = section.querySelector('.default-content-wrapper') || section;
+  return [...wrapper.children];
 }
 
 /**
- * Toggles all nav sections
- * @param {Element} sections The container element
- * @param {Boolean} expanded Whether the element should be expanded or collapsed
+ * Normalizes the delivered list shape (#98): `<li><p><a></p>` → `<li><a>`; a submenu trigger
+ * (`<li>Careers<ul>` or `<li><p>Careers</p><ul>`) moves into a focusable wrapper.
+ * @param {HTMLUListElement} list the authored top-level list
+ * @returns {Array<{trigger: Element, panel: Element}>} the submenu controls
  */
-function toggleAllNavSections(sections, expanded = false) {
-  if (!sections) return;
-  const items = sections.querySelectorAll('.nav-sections .default-content-wrapper > ul > li');
-  const allItems = items.length ? items : sections.querySelectorAll('.nav-sections ul > li');
-  allItems.forEach((section) => {
-    section.setAttribute('aria-expanded', expanded);
+function decorateMenu(list) {
+  const menus = [];
+  [...list.children].forEach((li, i) => {
+    const sub = li.querySelector(':scope > ul');
+    if (!sub) {
+      const p = li.querySelector(':scope > p');
+      if (p && p.querySelector('a')) p.replaceWith(...p.childNodes);
+      return;
+    }
+    const id = `nav-menu-${i}`;
+    const trigger = el('a', {
+      href: '#',
+      class: 'menu-trigger',
+      role: 'button',
+      'aria-expanded': 'false',
+      'aria-controls': id,
+    });
+    // move every node before the sub-list (the authored label) into the trigger
+    while (li.firstChild && li.firstChild !== sub) {
+      const node = li.firstChild;
+      // formatting whitespace around the authored label would render as a gap
+      if (node.nodeType === Node.TEXT_NODE && !node.textContent.trim()) node.remove();
+      else if (node.tagName === 'P') {
+        // the label's text nodes move into the trigger anchor (source: <a>Careers<i>)
+        trigger.append(...node.childNodes);
+        node.remove();
+      } else trigger.append(node);
+    }
+    trigger.append(el('i', { class: 'icon icon-chevron-down', 'aria-hidden': 'true' }));
+    sub.querySelectorAll(':scope > li > p').forEach((p) => {
+      if (p.querySelector('a')) p.replaceWith(...p.childNodes);
+    });
+    const panel = el('div', { class: 'sub-menu', id });
+    li.prepend(trigger);
+    panel.append(sub);
+    li.append(panel);
+    li.classList.add('has-sub');
+    menus.push({ trigger, panel });
   });
+  return menus;
 }
 
-/**
- * Toggles the entire nav
- * @param {Element} nav The container element
- * @param {Element} navSections The nav sections within the container element
- * @param {*} forceExpanded Optional param to force nav expand behavior when not null
- */
-function toggleMenu(nav, navSections, forceExpanded = null) {
-  const expanded = forceExpanded !== null ? !forceExpanded : nav.getAttribute('aria-expanded') === 'true';
-  const button = nav.querySelector('.nav-hamburger button');
-  document.body.style.overflowY = (expanded || isDesktop.matches) ? '' : 'hidden';
-  nav.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-  toggleAllNavSections(navSections, expanded || isDesktop.matches ? 'false' : 'true');
-  button.setAttribute('aria-label', expanded ? 'Open navigation' : 'Close navigation');
-  // enable nav dropdown keyboard accessibility
-  if (navSections) {
-    const navDrops = navSections.querySelectorAll('.nav-drop');
-    if (isDesktop.matches) {
-      navDrops.forEach((drop) => {
-        if (!drop.hasAttribute('tabindex')) {
-          drop.setAttribute('tabindex', 0);
-          drop.addEventListener('focus', focusNavSection);
-        }
-      });
+function setMenu({ trigger, panel }, open) {
+  panel.classList.toggle('active', open);
+  trigger.classList.toggle('active', open);
+  trigger.setAttribute('aria-expanded', String(open));
+}
+
+/** Live header state machine (source scripts.js): flag on scroll, check every 150 ms in rAF. */
+function watchScroll(header) {
+  let scrolled = false;
+  let lastY = 0;
+  const check = () => {
+    const y = window.scrollY;
+    if (y < lastY && y > 300) {
+      header.classList.remove('out');
+      header.classList.add('sticky');
+    } else if (y > 300) {
+      header.classList.add('out');
     } else {
-      navDrops.forEach((drop) => {
-        drop.removeAttribute('tabindex');
-        drop.removeEventListener('focus', focusNavSection);
-      });
+      header.classList.remove('sticky', 'out');
     }
-  }
-
-  // enable menu collapse on escape keypress
-  if (!expanded || isDesktop.matches) {
-    // collapse menu on escape press
-    window.addEventListener('keydown', closeOnEscape);
-    // collapse menu on focus lost
-    nav.addEventListener('focusout', closeOnFocusLost);
-  } else {
-    window.removeEventListener('keydown', closeOnEscape);
-    nav.removeEventListener('focusout', closeOnFocusLost);
-  }
+    lastY = y;
+    scrolled = false;
+  };
+  setInterval(() => {
+    if (scrolled) requestAnimationFrame(check);
+  }, 150);
+  window.addEventListener('scroll', () => {
+    scrolled = true;
+  }, { passive: true });
 }
 
 /**
- * loads and decorates the header, mainly the nav
+ * loads and decorates the header
  * @param {Element} block The header block element
  */
 export default async function decorate(block) {
-  // load nav as fragment
+  if (block.querySelector('.site-header')) return;
   const navMeta = getMetadata('nav');
   const navPath = navMeta ? new URL(navMeta, window.location).pathname : '/nav';
   const fragment = await loadFragment(navPath);
+  if (!fragment) return;
+  const [brandSec, menuSec, toolsSec] = [...fragment.querySelectorAll(':scope > .section')]
+    .filter((s) => s.querySelector('.default-content-wrapper'));
 
-  // decorate nav DOM
+  const logo = el('div', { class: 'logo' });
+  logo.append(...sectionContent(brandSec));
+  const home = logo.querySelector('a');
+  if (home) {
+    const label = el('span', { class: 'visually-hidden' });
+    [...home.childNodes]
+      .filter((n) => n.nodeType === Node.TEXT_NODE)
+      .forEach((n) => label.append(n));
+    home.append(label);
+    home.prepend(el('img', {
+      class: 'logo-mark',
+      src: `${window.hlx.codeBasePath}/icons/egc-logo.svg`,
+      alt: '',
+      width: '91',
+      height: '46',
+    }));
+  }
+
+  const burger = el(
+    'button',
+    {
+      class: 'collapse-button',
+      type: 'button',
+      'aria-label': 'Menu',
+      'aria-expanded': 'false',
+      'aria-controls': 'nav-wrapper',
+    },
+    el('span'),
+    el('span'),
+    el('span'),
+  );
+
+  const menu = el('div', { class: 'nav-menu' });
+  const menuNodes = sectionContent(menuSec);
+  menu.append(...menuNodes);
+  const list = menuNodes.find((n) => n.tagName === 'UL');
+  const menus = list ? decorateMenu(list) : [];
+
+  const tools = el('div', { class: 'nav-tools' });
+  tools.append(...sectionContent(toolsSec));
+
+  const wrapper = el('div', { class: 'nav-wrapper', id: 'nav-wrapper' }, menu, tools);
+  const nav = el('nav', { class: 'global-nav' }, logo, burger, wrapper);
+  const header = el('div', { class: 'site-header' }, el('div', { class: 'container' }, nav));
+
   block.textContent = '';
-  const nav = document.createElement('nav');
-  nav.id = 'nav';
-  while (fragment.firstElementChild) nav.append(fragment.firstElementChild);
+  block.append(header);
 
-  const classes = ['brand', 'sections', 'tools'];
-  const sections = [...nav.children].filter((child) => child.tagName === 'DIV');
-  classes.forEach((c, i) => {
-    const section = sections[i];
-    if (section) section.classList.add(`nav-${c}`);
+  // Careers panel: click / Enter / Space toggles; outside click and Escape close
+  menus.forEach((m) => {
+    const toggle = (e) => {
+      e.preventDefault();
+      const open = !m.panel.classList.contains('active');
+      menus.forEach((o) => setMenu(o, false));
+      setMenu(m, open);
+    };
+    m.trigger.addEventListener('click', toggle);
+    m.trigger.addEventListener('keydown', (e) => {
+      if (e.key === ' ' || e.key === 'Enter') toggle(e);
+    });
+  });
+  document.addEventListener('click', (e) => {
+    menus.forEach((m) => {
+      if (!m.trigger.parentElement.contains(e.target)) setMenu(m, false);
+    });
   });
 
-  const navBrand = nav.querySelector('.nav-brand');
-  const brandLink = navBrand.querySelector('.button');
-  if (brandLink) {
-    brandLink.className = '';
-    brandLink.closest('.button-container').className = '';
-  }
+  const setMobile = (open) => {
+    wrapper.classList.toggle('active', open);
+    burger.classList.toggle('active', open);
+    burger.setAttribute('aria-expanded', String(open));
+  };
+  burger.addEventListener('click', () => setMobile(!wrapper.classList.contains('active')));
+  window.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const open = menus.find((m) => m.panel.classList.contains('active'));
+    if (open) {
+      setMenu(open, false);
+      open.trigger.focus();
+    } else if (wrapper.classList.contains('active')) {
+      setMobile(false);
+      burger.focus();
+    }
+  });
+  isDesktop.addEventListener('change', () => setMobile(false));
 
-  // build the search form in the tools area (form controls live in JS)
-  const navTools = nav.querySelector('.nav-tools');
-  if (navTools) {
-    const search = document.createElement('form');
-    search.className = 'nav-search';
-    search.setAttribute('role', 'search');
-    search.action = '/search';
-    search.innerHTML = `<input type="search" name="q" aria-label="Search"
-        placeholder="What would you like to do today?">
-      <button type="submit" aria-label="Search">
-        <span class="nav-search-icon"></span>
-      </button>`;
-    navTools.prepend(search);
-  }
-
-  const navSections = nav.querySelector('.nav-sections');
-  if (navSections) {
-    // Remove button classes from nav-sections links
-    navSections.querySelectorAll('.button').forEach((button) => {
-      button.className = '';
-      const buttonContainer = button.closest('.button-container');
-      if (buttonContainer) buttonContainer.className = '';
-    });
-
-    // Find nav items - support both with and without default-content-wrapper
-    const navItems = navSections.querySelectorAll(':scope .default-content-wrapper > ul > li');
-    const items = navItems.length ? navItems : navSections.querySelectorAll(':scope ul > li');
-    items.forEach((navSection) => {
-      if (navSection.querySelector('ul')) navSection.classList.add('nav-drop');
-      navSection.addEventListener('click', () => {
-        if (isDesktop.matches) {
-          const expanded = navSection.getAttribute('aria-expanded') === 'true';
-          toggleAllNavSections(navSections);
-          navSection.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        }
-      });
-    });
-  }
-
-  // hamburger for mobile
-  const hamburger = document.createElement('div');
-  hamburger.classList.add('nav-hamburger');
-  hamburger.innerHTML = `<button type="button" aria-controls="nav" aria-label="Open navigation">
-      <span class="nav-hamburger-icon"></span>
-    </button>`;
-  hamburger.addEventListener('click', () => toggleMenu(nav, navSections));
-  nav.prepend(hamburger);
-  nav.setAttribute('aria-expanded', 'false');
-  // prevent mobile nav behavior on window resize
-  toggleMenu(nav, navSections, isDesktop.matches);
-  isDesktop.addEventListener('change', () => toggleMenu(nav, navSections, isDesktop.matches));
-
-  const navWrapper = document.createElement('div');
-  navWrapper.className = 'nav-wrapper';
-  navWrapper.append(nav);
-  block.append(navWrapper);
+  watchScroll(header);
 }

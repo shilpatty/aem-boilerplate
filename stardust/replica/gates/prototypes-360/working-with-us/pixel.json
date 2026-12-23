@@ -1,0 +1,313 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/working-with-us/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/working-with-us/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6164,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 337,
+  "pct": 0.02,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/working-with-us/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6164,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.02,
+    "differingPixels": 337,
+    "compared": {
+      "width": 360,
+      "height": 6164,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6164,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.02,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8793/working-with-us-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8793/working-with-us-proposed.html",
+      "source": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "c052c413db8773f2",
+      "options": "c8f49ca1c9aa3ffb",
+      "reference": "cc68a16e0635576c",
+      "archetype": "2b85ebfd6d50c486",
+      "captures": "8359ec4c1528c48b",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "9ee3c8bc4e7763e1",
+      "page content": "8ccc08fe9e5fdadd"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 2,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 38,
+          "textNodes": 98,
+          "controls": 47,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 2,
+            "clipper": "p",
+            "path": "article.wwu-brand > figure > figcaption > p",
+            "text": "emirates is one of the world’s fastest growing airlines. bas",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-init__viewport",
+            "path": "article.wwu-card > figure > figcaption > h5",
+            "text": "dnata4good",
+            "cutMin": 92,
+            "cutMax": 92
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-init__viewport",
+            "path": "figure > figcaption > p.light > span",
+            "text": "our employee giving and engagement initiative empowers our p",
+            "cutMin": 242,
+            "cutMax": 242
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-init__viewport",
+            "path": "figure > figcaption > div.wwu-card__action > a.link-more",
+            "text": "find out more",
+            "cutMin": 97,
+            "cutMax": 97
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.wwu-init__viewport",
+            "path": "figure > figcaption > div.wwu-card__action > a.link-more",
+            "text": "find out more",
+            "cutMin": 89,
+            "cutMax": 89
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section.section.wwu-brands",
+            "path": "div.wwu-brands__track > article.wwu-brand > figure > a.wwu-brand__link",
+            "text": "dnata",
+            "cutMin": 135,
+            "cutMax": 135
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 16,
+          "within": 35,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T16:29:05.613Z"
+  }
+}

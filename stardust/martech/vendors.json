@@ -1,0 +1,33 @@
+{
+ "pages": 5,
+ "vendors": [
+  {
+   "host": "dok.js-cdn.dynatrace.com",
+   "pages": 5,
+   "firstParty": false,
+   "role": "RUM: Dynatrace",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "www.emiratesgroupcareers.com",
+   "pages": 5,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "ajax.googleapis.com",
+   "pages": 5,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {
+  "dataLayer": 5
+ },
+ "cspHosts": []
+}

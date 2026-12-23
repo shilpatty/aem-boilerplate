@@ -1,0 +1,657 @@
+/* recruitment-events — lifted from stardust/prototypes/cabin-crew.css (.cc-events*, .cc-select*,
+   .cc-event*, .cc-btn, .cc-modal*, .cc-steps); source bLorh__recruitment_section +
+   upcoming_rec-container + modal__content_rmh. Mobile-first (prototype max-width rules inverted). */
+
+/* stylelint-disable no-descending-specificity -- cascade order mirrors the prototype */
+
+.recruitment-events {
+  position: relative;
+  padding: 32px 0;
+  background: #fff;
+  letter-spacing: 0.5px;
+}
+
+.recruitment-events-inner {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* intro */
+.recruitment-events-title :is(h1, h2, h3) {
+  margin: 0 0 16px;
+  font-size: 24px;
+  line-height: 26px;
+  color: var(--primary-333);
+}
+
+.recruitment-events-text p {
+  margin: 22px 0;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.88;
+  letter-spacing: 0.5px;
+}
+
+.recruitment-events-more p {
+  margin: 0;
+}
+
+.recruitment-events-more a:any-link {
+  display: inline-block;
+  max-width: 320px;
+  font-family: var(--open-sans-light);
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--primary-444);
+}
+
+.recruitment-events-more .icon {
+  display: inline;
+  margin-left: 4px;
+  vertical-align: -3px;
+}
+
+/* banner */
+.recruitment-events-banner {
+  position: relative;
+  height: 103px;
+  margin-top: 30px;
+  overflow: hidden;
+}
+
+.recruitment-events-banner :is(p, picture) {
+  margin: 0;
+}
+
+.recruitment-events-banner img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 0%;
+}
+
+.recruitment-events-banner .media-desktop {
+  display: none;
+}
+
+.recruitment-events-body {
+  padding-bottom: 32px;
+  background: var(--gray-f9f9f9);
+}
+
+/* location filter */
+.recruitment-events-filter {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.recruitment-events-select {
+  position: relative;
+  width: 100%;
+  max-width: 518px;
+  height: 67px;
+  border: 0.5px solid #a6a6a6;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--primary-444);
+}
+
+.recruitment-events-select:focus-within {
+  outline: 1px solid rgb(68 68 68 / 30%);
+}
+
+.recruitment-events-label {
+  position: absolute;
+  z-index: 2;
+  left: 16px;
+  top: 12px;
+  pointer-events: none;
+}
+
+.recruitment-events-label p {
+  margin: 0;
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.recruitment-events-pin {
+  position: absolute;
+  z-index: 1;
+  left: 16px;
+  top: 35px;
+  font-size: 18px;
+  color: #a7a7a7;
+  pointer-events: none;
+}
+
+.recruitment-events-value {
+  display: block;
+  margin-top: 30px;
+  padding-left: 40px;
+  overflow: hidden;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 28px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.recruitment-events .recruitment-events-arrow {
+  position: absolute;
+  top: 0;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  font-size: 10px;
+  pointer-events: none;
+  transition: transform 0.2s;
+}
+
+.recruitment-events-native {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  font-size: 14px;
+  opacity: 0;
+  cursor: pointer;
+  appearance: none;
+}
+
+.recruitment-events-locations {
+  display: none;
+}
+
+/* event groups: head (label + message), CTA, list — the CTA follows the list below 992px */
+.recruitment-events-group {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  padding-bottom: 16px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.recruitment-events-group[hidden] {
+  display: none;
+}
+
+.recruitment-events-group + .recruitment-events-group {
+  margin-top: 36px;
+}
+
+.recruitment-events-head {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.recruitment-events-label-type p {
+  margin: 0;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.is-green .recruitment-events-label-type p {
+  color: #15700e;
+}
+
+.is-blue .recruitment-events-label-type p {
+  color: #043bac;
+}
+
+.recruitment-events-msg {
+  margin-top: 13px;
+  line-height: 1.83;
+}
+
+.recruitment-events-msg p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: inherit;
+}
+
+.recruitment-events-list {
+  width: 100%;
+  margin-top: 24px;
+}
+
+.recruitment-events-cta {
+  display: none;
+  margin-left: auto;
+}
+
+.recruitment-events-cta-md {
+  width: 100%;
+  text-align: center;
+}
+
+.recruitment-events :is(.recruitment-events-cta, .recruitment-events-cta-md) p {
+  margin: 0;
+}
+
+.recruitment-events :is(.recruitment-events-cta, .recruitment-events-cta-md) a:any-link {
+  display: inline-block;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  height: 44px;
+  margin-top: 27px;
+  padding: 0 30px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--primary-red);
+  color: #fff;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 44px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  white-space: nowrap;
+  transition: all 0.2s ease-out;
+}
+
+.recruitment-events :is(.recruitment-events-cta, .recruitment-events-cta-md) a:any-link:hover {
+  box-shadow: 0 4px 20px 2px rgb(0 0 0 / 30%);
+  color: #fff;
+}
+
+/* event cards */
+.recruitment-events-card {
+  margin-bottom: 16px;
+}
+
+.recruitment-events-card:last-child {
+  margin-bottom: 0;
+}
+
+.recruitment-events-card[hidden] {
+  display: none;
+}
+
+.recruitment-events-slide {
+  position: relative;
+  height: 100%;
+  padding: 21px 24px;
+  border-radius: 8px;
+  background: #fff;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease-in;
+}
+
+.recruitment-events-slide p {
+  margin: 0;
+  line-height: inherit;
+}
+
+.recruitment-events-card-head {
+  position: relative;
+}
+
+.recruitment-events-country {
+  margin-right: 65px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 14px;
+  color: var(--primary-666);
+}
+
+.recruitment-events-date {
+  margin-top: 15px;
+  padding-left: 11px;
+  border-left: 2px solid #043bac;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 18px;
+  color: #043bac;
+}
+
+.is-green .recruitment-events-date {
+  border-left-color: #15700e;
+  color: #15700e;
+}
+
+.recruitment-events-day,
+.recruitment-events-day p,
+.recruitment-events-time {
+  display: inline;
+}
+
+.recruitment-events-time p {
+  display: inline-block;
+  margin-left: 0.26em;
+  padding-left: 8px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+}
+
+.recruitment-events-tag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin-top: -2px;
+}
+
+/* the stripped label copy carries the pill (its box is the live tag's box) */
+.recruitment-events .recruitment-events-tag p {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 100px;
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  color: #043bac;
+  background-color: rgb(4 59 172 / 10%);
+}
+
+.is-green .recruitment-events-tag p {
+  color: #15700e;
+  background-color: rgb(21 112 14 / 10%);
+}
+
+.recruitment-events-details {
+  display: flex;
+  margin-top: 20px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 1.83;
+  color: var(--primary-666);
+}
+
+.recruitment-events-details a:any-link {
+  position: relative;
+  z-index: 1;
+  color: var(--primary-666);
+  text-decoration: underline;
+  text-decoration-color: #ccc;
+  overflow-wrap: anywhere;
+}
+
+.recruitment-events-details.is-pin a:any-link {
+  display: inline-block;
+  padding-left: 22px;
+  color: var(--primary-444);
+}
+
+.recruitment-events-pin-icon {
+  position: absolute;
+  left: 0;
+  top: 6px;
+}
+
+.recruitment-events-none {
+  text-align: center;
+}
+
+.recruitment-events-none[hidden] {
+  display: none;
+}
+
+/* recruitment day dialog */
+.recruitment-events-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1043;
+  display: flex;
+  color: var(--primary-666);
+  line-height: 1.57;
+}
+
+.recruitment-events-modal[hidden] {
+  display: none;
+}
+
+.recruitment-events-backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0 0 0 / 50%);
+  backdrop-filter: blur(10px);
+  animation: recruitment-events-fade 0.2s both;
+}
+
+.recruitment-events-box {
+  position: relative;
+  width: 100%;
+  max-width: 962px;
+  min-height: 50vh;
+  max-height: 75vh;
+  margin: auto auto 0;
+  padding: 50px 16px;
+  overflow: hidden auto;
+  border: 0.5px solid #f1f1f1;
+  border-radius: 8px 8px 0 0;
+  background: #fff;
+  box-shadow: 0 0 30px 0 rgb(68 68 68 / 10%);
+  animation: recruitment-events-fade 0.2s both;
+}
+
+.recruitment-events-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 2;
+  padding: 24px;
+  border: 0;
+  background: transparent;
+  color: var(--primary-444);
+  font-size: 12px;
+}
+
+.recruitment-events-dialog-title :is(h1, h2, h3, h4) {
+  margin: 0 0 6px;
+  font-size: 19px;
+  text-align: center;
+  color: var(--primary-444);
+}
+
+.recruitment-events-steps {
+  margin-top: 24px;
+  font-family: var(--open-sans);
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.recruitment-events-steps ul {
+  margin: 0 0 20px 25px;
+  list-style: disc;
+  line-height: 25px;
+}
+
+.recruitment-events-steps :is(p, strong) {
+  font-weight: 400;
+}
+
+@keyframes recruitment-events-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (width >= 768px) {
+  .recruitment-events-inner {
+    width: 750px;
+  }
+
+  .recruitment-events-more a:any-link {
+    display: inline-flex;
+    align-items: center;
+    max-width: none;
+  }
+
+  .recruitment-events-more .icon {
+    display: inline-flex;
+    height: 14px;
+    margin-left: 10px;
+    vertical-align: baseline;
+  }
+
+  .recruitment-events-banner {
+    height: 397px;
+  }
+
+  .recruitment-events-banner .media-desktop {
+    display: block;
+    height: 100%;
+  }
+
+  .recruitment-events-banner .media-mobile {
+    display: none;
+  }
+
+  .recruitment-events-select {
+    width: 518px;
+  }
+
+  .recruitment-events-value {
+    font-size: 16px;
+  }
+
+  .recruitment-events-group {
+    padding-bottom: 0;
+  }
+
+  .recruitment-events-group + .recruitment-events-group {
+    margin-top: 73px;
+  }
+
+  .recruitment-events-msg {
+    line-height: 1.57;
+  }
+
+  .recruitment-events :is(.recruitment-events-cta, .recruitment-events-cta-md) a:any-link {
+    height: 48px;
+    line-height: 48px;
+  }
+}
+
+@media (width >= 992px) {
+  .recruitment-events {
+    padding: 56px 0 0;
+  }
+
+  .recruitment-events-inner {
+    width: 970px;
+  }
+
+  .recruitment-events-intro-col {
+    padding-right: 100px;
+  }
+
+  .recruitment-events-title :is(h1, h2, h3) {
+    font-size: 28px;
+    line-height: 39px;
+    color: var(--primary-444);
+  }
+
+  .recruitment-events-more a:any-link:hover {
+    color: var(--primary-red);
+  }
+
+  .recruitment-events-body {
+    padding-bottom: 56px;
+  }
+
+  .recruitment-events-filter {
+    margin: 0;
+    transform: translateY(-50%);
+  }
+
+  .recruitment-events-select {
+    border: 1px solid transparent;
+    box-shadow: 0 0 30px 0 rgb(68 68 68 / 10%);
+  }
+
+  .recruitment-events-msg p {
+    padding-right: 16px;
+  }
+
+  .recruitment-events-list {
+    margin-top: 33px;
+  }
+
+  .recruitment-events-head {
+    flex: 1 1 0;
+  }
+
+  .recruitment-events-cta {
+    display: block;
+    flex: 0 0 auto;
+  }
+
+  .recruitment-events-cta-md {
+    display: none;
+  }
+
+  .recruitment-events .recruitment-events-cta a:any-link {
+    width: auto;
+    margin-top: 15px;
+    padding: 0 63.5px;
+  }
+
+  .recruitment-events-slide:hover {
+    box-shadow: 0 2px 32px 0 rgb(0 0 0 / 7.5%);
+  }
+
+  .recruitment-events-tag {
+    margin-top: 0;
+  }
+
+  .recruitment-events .recruitment-events-tag p {
+    font-size: 12px;
+  }
+
+  .recruitment-events-details,
+  .recruitment-events-details.is-pin a:any-link {
+    font-size: 14px;
+  }
+
+  .recruitment-events-box {
+    height: 800px;
+    max-height: 86vh;
+    margin: 7vh auto 0;
+    padding: 50px;
+    border-radius: 8px;
+  }
+
+  .recruitment-events-close {
+    font-size: inherit;
+  }
+
+  .recruitment-events-dialog-title :is(h1, h2, h3, h4) {
+    font-size: 32px;
+  }
+
+  .recruitment-events-steps {
+    margin-top: 30px;
+  }
+}
+
+@media (width >= 1200px) {
+  .recruitment-events-inner {
+    width: 1130px;
+  }
+}

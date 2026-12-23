@@ -1,0 +1,175 @@
+/* icon-tiles — lifted from stardust/prototypes/working-with-us.css (.wwu-focus*, .wwu-tile*) and
+   canon .carousel-controls / .carousel-progress; source hm_tiles. Mobile-first. */
+
+.icon-tiles {
+  display: flow-root;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.icon-tiles-head {
+  display: flow-root;
+  width: calc(90% - 3px);
+  max-width: 545px;
+  margin: 0 auto;
+}
+
+.icon-tiles-heading :is(h2, h3) {
+  margin: 0;
+  padding-bottom: 25px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 24px;
+  line-height: normal;
+  color: var(--primary-444);
+}
+
+.icon-tiles-heading :is(strong, b) {
+  font-weight: 400;
+}
+
+.icon-tiles-intro p {
+  margin: 0 0 10px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+}
+
+.icon-tiles-body {
+  margin-top: 30px;
+}
+
+.icon-tiles-viewport {
+  overflow: hidden;
+}
+
+.icon-tiles-track {
+  display: flex;
+  align-items: flex-start;
+  line-height: 24px;
+  touch-action: pan-y;
+  transition: transform 0.3s ease;
+}
+
+.icon-tiles-item {
+  flex: 0 0 50%;
+  padding: 0 20px;
+}
+
+.icon-tiles-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+
+  /* the live icon line: the 38/48px box on the text baseline plus the strut's descent */
+  margin-bottom: 7px;
+  vertical-align: top;
+}
+
+.icon-tiles-icon :is(p, picture) {
+  display: contents;
+  margin: 0;
+}
+
+.icon-tiles-icon img {
+  width: 38px;
+  height: 38px;
+}
+
+.icon-tiles-title :is(h3, h4) {
+  margin: 20px 0 0;
+  padding-bottom: 20px;
+  font-family: Emirates-Bold, var(--open-sans);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.1;
+  color: var(--primary-444);
+}
+
+.icon-tiles-text {
+  padding-bottom: 10px;
+  font-family: var(--open-sans-light);
+  color: var(--primary-666);
+}
+
+/* inline run, as the source's <span> inside its paragraph (the paragraph's 10px margin is the
+   wrapper's padding) */
+.icon-tiles-text p {
+  display: inline;
+  margin: 0;
+}
+
+.icon-tiles .carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 32px;
+}
+
+.icon-tiles .carousel-progress {
+  display: flex;
+  min-width: 100px;
+  height: 5px;
+  margin: 0 20px;
+  padding: 0;
+  border-radius: 50px;
+  overflow: hidden;
+  list-style: none;
+}
+
+.icon-tiles .carousel-progress li {
+  flex: 1 1 0;
+  background: #e7e7e7;
+}
+
+.icon-tiles .carousel-progress li.active {
+  background: #d0cece;
+}
+
+@media (width >= 768px) {
+  .icon-tiles .carousel-progress {
+    min-width: 170px;
+  }
+}
+
+@media (width >= 992px) {
+  .icon-tiles-head {
+    width: auto;
+    padding-bottom: 25px;
+  }
+
+  .icon-tiles-heading :is(h2, h3) {
+    font-size: 32px;
+  }
+
+  .icon-tiles-track {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 140px;
+    transform: none;
+  }
+
+  .icon-tiles-item {
+    padding: 0;
+  }
+
+  .icon-tiles-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 2px;
+  }
+
+  .icon-tiles-icon img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .icon-tiles-title :is(h3, h4) {
+    padding-bottom: 25px;
+  }
+
+  .icon-tiles .carousel-controls {
+    display: none;
+  }
+}

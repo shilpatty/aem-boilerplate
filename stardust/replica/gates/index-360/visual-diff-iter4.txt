@@ -1,0 +1,1426 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-iter4/
+source side: the live snapshot stardust/replica/gates/index-360/live-snapshot.json (frozen 2026-12-22T14:20:30.968Z) — no live navigation; proto-full.png = stardust/replica/gates/index-360/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4493,
+  "textLen": 5010,
+  "images": [
+   {
+    "src": "01-w856x378.jpg",
+    "natural": "856x378",
+    "rendered": "360x159",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "01-w768x480.jpg",
+    "natural": "768x480",
+    "rendered": "266x166",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "02-w768x480.jpg",
+    "natural": "768x480",
+    "rendered": "266x166",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uae-national-m.jpg",
+    "natural": "792x792",
+    "rendered": "330x330",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "diversity-group_428x189_i_mobile.jpg",
+    "natural": "428x189",
+    "rendered": "390x189",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uae.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic-w80x80.jpg",
+    "natural": "80x80",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "india.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uk-callout.jpg",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "austrralia.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "china.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iraq.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "kenya.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "finland.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "greece.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic-w80x80.jpg",
+    "natural": "80x80",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "japan.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-zealand.png",
+    "natural": "120x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "singapore.png",
+    "natural": "121x121",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uae.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic-w80x80.jpg",
+    "natural": "80x80",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "india.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uk-callout.jpg",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "austrralia.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "china.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iraq.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "kenya.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "finland.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "greece.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic-w80x80.jpg",
+    "natural": "80x80",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "japan.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-zealand.png",
+    "natural": "120x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "singapore.png",
+    "natural": "121x121",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "958697796_18670191145020769_6438636903240152589_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3qixsUWXLbYQ7kNvwGYyfmI&_nc_oc=Adqn28wnEyO5CrSpLWlTr0BkM_MjRVF191TX9EsfIfSZZe7IVDr6-vz5v-_qzaR4sIM&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=bKKTy5G39UwFkp8qfyUjUQ&_nc_tpa=Q5bMBQKHNF5_dAw7vAXvkdeIwGn-4boCxYV13fceXPea9WZwxRp96DWsuEuqke-n0FtrsCRUV6zuloXj7g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQV7V3II-urEL_ygObN6SZcP428fAW_kFGMONVt3__VwVQ&oe=6B307244",
+    "natural": "1080x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "946735220_18665710135020769_1825017685024257334_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=B_0BtuJWFpsQ7kNvwE1zFym&_nc_oc=Adquvrg37CZ1HTdfLiUdTz-Q0M-yQHv1OpUWrYWsEYQ_8uZDnIBx6DQ0_biJvkYJnt0&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=zZFhjs37IsRzcbwmp59K4w&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVj3gBWDr_IYdt6gOzGmlINAGJGNJ3ytmaFD9P20BPY3g&oe=6B306DD8",
+    "natural": "2224x2960",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "947928465_18665549053020769_3678056667521443938_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=E3uLTGchS3AQ7kNvwFW2g_g&_nc_oc=AdqjZKreaBw5gPvGa0iD0Gv4LQDQj8Eia3I4ET4-oSzPisalSbht4i8GMjsu0KHRLt8&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=gCAPyKzjIhyTxX9nK6gwMw&_nc_tpa=Q5bMBQLtnrehUybynlvTdBtq8WitWtILzSW7bzTvB5qJXrE4AN6_XHd8P8ns3Y3uXCIyy0uGrxn797OC2A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWunZrephCVwkJhs-AWwBCd1Yzu_Osb3SME-IoFj8D40g&oe=6B306B3E",
+    "natural": "1080x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "948102285_18665298460020769_1033834999437912243_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Eg_N6hnpiQIQ7kNvwFxiYqg&_nc_oc=AdpPLvLCJR3abGjbaMdy0PCQx3UYxjMdnyJ1rosBsw1830Aa9-v9ruxg2Zky9zTPamM&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=4OOmrDeMMO_VDi_IO7kZZA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVomZc8uBygXm9pBQi2i4L9LOj77hGdvnVcqamESISN5g&oe=6B3072BC",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "943653704_18664520590020769_3154224512358891476_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VGnt1cdIQWQQ7kNvwFr45Wg&_nc_oc=Adrga_NcrYS2mvKbuMpj8_oWN27uUpdQW0k29q3qisIN7C4--UGDfLlJf64uqpeY-OE&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=s3l3szEfYGon07UvQGEI_A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXf3sdnCqvjkQ_ScOcbtRmSvqjWq24gYcD-n_b2g3NWjA&oe=6B303D36",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "939047432_1509934324332905_2181211346203930687_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4rKQmRoEvwUQ7kNvwHs4zKz&_nc_oc=Adrjjzlx51Jq1ggs3HY7WoXbupL2L4xBp4bqn7KLubx7XdO50jPFGfcXa7HE-LGLExc&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=KYk6Iq6xQYHrfrv7DWLbLg&_nc_tpa=Q5bMBQLcwdSxarEXwp97gnrZsqsJ3z_u-Pq4yEzgK7L5w2C18o9piHBTwlOhNro677m5n8WPZ5aV2n4ecw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQX8MAnR1Cm1Fc5UgHm2veLjOVslqzbFMntR7CuD69tQhQ&oe=6B305EB5",
+    "natural": "1080x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "940136554_18663682462020769_2079287317861634698_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=IktOpZREsgsQ7kNvwH6TqMs&_nc_oc=Ado_dOQAcxOZrkDY8yDWO4YGQBL2Uzmh3L9eypuZSzfoS3-59uvLE5RTWNlscCV4BE4&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=AmkAc7X-tDey_u1ZhWaa0Q&_nc_tpa=Q5bMBQJDvo3_wxIwMqd-gScmo_xDlm8N5o5krvbrYeerjohw_igJLyOZj9KGKMrJELs16dnEBZFY4yw2iQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUWxkgwjb5rtqWZTgu-3d6R7uuwVg-Why7CJv7W60ERew&oe=6B307175",
+    "natural": "1080x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "935723489_2238989380023201_3458320680095863219_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8dsgeNifGTMQ7kNvwHw9Ixy&_nc_oc=AdrgWS_p3Jo4uepJDfIewUeM9yZ5R2IOBPCRySDM5eOTiII29c1OCSMI47hRW9vbrUU&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=nrvPqv1xk9jadOAFCP3V-g&_nc_tpa=Q5bMBQJB4NO_NnCl5RNGxP2E7LP11C5PuuXqImBSGtyz-Qwc_aVDSPYiLQeTshoeTMLA7OS27DesfdU6Tg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQULNb28_uOM248Oo8AmQvyMu_YI8TWKg4wvZ9pMbHh9VA&oe=6B304878",
+    "natural": "1215x2160",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "936371690_18662559865020769_4278587080425002250_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Xj__4XutnngQ7kNvwGhL2s1&_nc_oc=AdrJ4DIyYwK3Xf6YtWVOgguNLzSOlxAxtUDBE9UKmYmI_Iy8C5IMDOcUvUEguQcc3T0&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=ENtLwdtjk7gsVKokw0cGxw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXzNzz6JJIN53PeMlDeQ5Ow0xJncMhw8li6ffbJUC_yng&oe=6B306923",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "928382146_18661996606020769_9206376883529587903_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=f5F9F2OMBeUQ7kNvwELJwAH&_nc_oc=Adr_O4OEwaUUo3pxAESQtvI8MwNqh_6w5-T8C0AN7onvgwaMI4WmmWOwpn-l_zWKVnQ&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=luuc272wlLrRU2ih8NxZ0A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW8dbAoaVx9P317frtflP7sCLFTEHxJ2hY0zr4qFaSN2Q&oe=6B3058B3",
+    "natural": "1440x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "926685214_18661723597020769_5122151641209420245_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QZa-_D6NyzUQ7kNvwFcGVsm&_nc_oc=AdqcgLG5HUH67XiLbxZi35c2OtjNMRMib2G0ReJLKCbHUT3UE7MdMf2bi47lnhsCTDs&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=vTc50n342_ZyLKBBKGlvYg&_nc_tpa=Q5bMBQL-7MXu_0ne000V0-9soxnwBmaAruGq24FxMVliIOT0oi-zCnM5RhO2AEfe9hK3yz23uDQCPDXGcg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXuc8GEaD-04Oy69J5iaYAVt4T9TeTLjn6vvtmtPX_j-A&oe=6B304612",
+    "natural": "2160x3840",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "913535423_18660133612020769_3851590231685697875_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hIPgBRCvC2sQ7kNvwGdVISu&_nc_oc=Adr8tr2gIPcKmYsFJuu1jEMnpnKdVI0aoilxX_s85kyujDEa0jcz7UvPN0cAjhz6zEg&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=AjJvzDSGWqQFdfvekG7UPw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWj4ghvkLSX7ax5wBx4EF4vxL8VQHzlBQsCyfhBU7yImQ&oe=6B3054A6",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "910784470_18659809048020769_6737040075932660697_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vcSBslfE9zsQ7kNvwFXSggq&_nc_oc=AdqYO8SO2JQpDtwh6op5GmZ_TJCykIwwMoPtEHOxze3qB3f6yu0XddiDfnRy7_vzARE&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=99MJ5RVdu4W9waToudNtaA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVfvhfLBur-BbIKCp0xuTkLjQrV8ePxTjmtGHe33BjBpg&oe=6B30494E",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "902559285_18657946513020769_7204111210757523698_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=EshCvervLEMQ7kNvwFjgiV9&_nc_oc=Adq23IaeeKQvHnyHTS2BVHyoRC2zlB68f4STsNwp-VJW_F1Dd5mXAEZQlxGTRibssnY&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=GN5nuoy8Jj1_TmXywydW7w&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXjPFpT4pJUIcTtWiXvkERCNcApW_Xs_eYjaPq9SNUsvg&oe=6B3072A1",
+    "natural": "1440x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "274302029_677310773422320_7417261505438316328_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=OcJba0y4Xk8Q7kNvwEPfye7&_nc_oc=Adr10IMLeUzZoHqAr4PXtYLGiep2zLpwqy0Z3YPGKT7a8_sr47tGjgcbEH0TbC2dHEI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQW6FVbt_ko3z6J_adEvGPGOZ-j8FmNVmpxbAq1UFlDRGA&oe=6B3068BC",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "902251530_18657660589020769_7749567276044615235_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=P_BYjDikGnIQ7kNvwEmOGdI&_nc_oc=Adr1T3x7RHuFyebV5H415ps0jbxuaxVedr0YwWlJ7AQ7ZFsVojGDytoEPOIzEO9amyA&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&edm=AIZKd-4EAAAA&_nc_gid=JYHVmBYGzBZWjj5AkNaHlw&_nc_tpa=Q5bMBQJDou5c1gbVnVh0zTx8aI0r3Egkyy8LMBeFv7BdLvmotFD2IN_XLV6hxN2g_cg-xK2AaNgalspUgw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUF5DqgNKvAediUzcgwohTO_P_UIOmrZGtrnFcsKXaHmg&oe=6B3058D4",
+    "natural": "2304x4096",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "emirates-logo-badge.png",
+    "natural": "90x60",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=5b71a859-69fa-49c5-82fb-94b9c41d9961&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=22&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=5b71a859-69fa-49c5-82fb-94b9c41d9961&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=22&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=9a1d69f7-7487-49b6-a8ff-21876974e59f&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=27&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=9a1d69f7-7487-49b6-a8ff-21876974e59f&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=27&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=aec5b987-d0de-493e-a1c2-1b5f4923bfc3&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=13&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=aec5b987-d0de-493e-a1c2-1b5f4923bfc3&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=13&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=3052026e-1dd5-4abb-9eeb-80b9a313d10c&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=10003&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=3052026e-1dd5-4abb-9eeb-80b9a313d10c&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=10003&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o6r1q&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=3d6abbe0-5cde-4b47-80ed-a413e4164273&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=10007&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=3d6abbe0-5cde-4b47-80ed-a413e4164273&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=10007&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o7wng&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=996d37f7-8998-4389-8b5c-e39a982856fb&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=10010&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%26900%264%2624%26360%26900%260%26na%261&eci=2&event_id=996d37f7-8998-4389-8b5c-e39a982856fb&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f993825-68ad-40d5-96d1-94c9ef903cb8&tw_document_href=https%3A%2F%2Fwww.emiratesgroupcareers.com%2F&tw_engaged_ms=10010&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1797947460900-152044936&twpid=tw.1797947460900.593048766783595496&txn_id=o8y2t&type=javascript&version=2.4.15",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Discover a world of opportunitie",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Take part in our upcoming recrui",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cabin crew",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Pilots",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Opportunities for UAE Nationals",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore available roles",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Work with us around the world",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Life at Emirates",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Join our talent community",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Always Active",
+    "color": "rgb(215, 25, 33)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "mx-auto",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "carousel__item_HxkZF",
+    "width": 266,
+    "left": 15
+   },
+   {
+    "sel": "carousel__item_HxkZF",
+    "width": 266,
+    "left": 296
+   },
+   {
+    "sel": "open-sans-light",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "open-sans-light",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "hm_num_item",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "hm_num_item",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "hm_num_item",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "open-sans-light",
+    "width": 294,
+    "left": 33
+   },
+   {
+    "sel": "text-center",
+    "width": 294,
+    "left": 33
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4493,
+  "textLen": 4880,
+  "images": [
+   {
+    "src": "01-w856x378.jpg",
+    "natural": "856x378",
+    "rendered": "360x159",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "01-w768x480.jpg",
+    "natural": "768x480",
+    "rendered": "266x166",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "02-w768x480.jpg",
+    "natural": "768x480",
+    "rendered": "266x166",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uae-national-m.jpg",
+    "natural": "792x792",
+    "rendered": "330x330",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "diversity-group_428x189_i_mobile.jpg",
+    "natural": "428x189",
+    "rendered": "390x189",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uae.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic-w80x80.jpg",
+    "natural": "80x80",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "india.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uk-callout.jpg",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "austrralia.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "china.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iraq.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "kenya.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "finland.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "greece.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic-w80x80.jpg",
+    "natural": "80x80",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "japan.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-zealand.png",
+    "natural": "120x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "singapore.png",
+    "natural": "121x121",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uae.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic-w80x80.jpg",
+    "natural": "80x80",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "india.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "uk-callout.jpg",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "austrralia.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "china.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "iraq.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "kenya.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "finland.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "greece.png",
+    "natural": "320x320",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic-w80x80.jpg",
+    "natural": "80x80",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "japan.png",
+    "natural": "121x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-zealand.png",
+    "natural": "120x120",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "singapore.png",
+    "natural": "121x121",
+    "rendered": "64x64",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-1.jpg",
+    "natural": "1080x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-2.jpg",
+    "natural": "2224x2960",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-3.jpg",
+    "natural": "1080x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-4.jpg",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-5.jpg",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-6.jpg",
+    "natural": "1080x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-7.jpg",
+    "natural": "1080x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-8.jpg",
+    "natural": "1215x2160",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-9.jpg",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-10.jpg",
+    "natural": "1440x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-11.jpg",
+    "natural": "2160x3840",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-12.jpg",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-13.jpg",
+    "natural": "1080x1440",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-14.jpg",
+    "natural": "1440x1920",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "avatar.jpg",
+    "natural": "1000x1000",
+    "rendered": "34x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "post-15.jpg",
+    "natural": "2304x4096",
+    "rendered": "284x350",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Discover a world of opportunitie",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Take part in our upcoming recrui",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cabin crew",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Pilots",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Opportunities for UAE Nationals",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "16px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore available roles",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Work with us around the world",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Life at Emirates",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans Light",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Join our talent community",
+    "color": "rgb(68, 68, 68)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "para",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "event-card",
+    "width": 266,
+    "left": 15
+   },
+   {
+    "sel": "event-card",
+    "width": 266,
+    "left": 296
+   },
+   {
+    "sel": "content-block-text",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "lead",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "num-item",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "num-item",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "num-item",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "light",
+    "width": 294,
+    "left": 33
+   },
+   {
+    "sel": "intro",
+    "width": 294,
+    "left": 33
+   }
+  ]
+ }
+}

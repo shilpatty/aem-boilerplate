@@ -1,0 +1,2702 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-22T14:59:18.298Z",
+  "tol": 4,
+  "n": 7,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+  "at": "2026-12-22T14:57:26.306Z",
+  "docH": 6971
+ },
+ "eds": {
+  "url": "http://localhost:8791/working-with-us-proposed.html",
+  "at": "2026-12-22T14:59:18.209Z",
+  "docH": 6971
+ },
+ "results": [
+  {
+   "sel": ".hm_tiles_item=.wwu-tile",
+   "family": "wwu-focus-tiles",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.mt-30 > section.hm_tiles.lg:grid > aside.hm_tiles_item"
+     },
+     "eds": {
+      "path": "div.wwu-tiles-viewport > div.wwu-tiles > div.wwu-tile"
+     },
+     "rows": [
+      {
+       "key": "image:the future of work - our core values",
+       "role": "image",
+       "text": "the future of work - our core values",
+       "edsText": "the future of work - our core values",
+       "byPosition": false,
+       "origin": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      },
+      {
+       "key": "heading:safety & wellbeing",
+       "role": "heading",
+       "text": "safety & wellbeing",
+       "edsText": "safety & wellbeing",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/600",
+        "eds": "16/18/600"
+       }
+      },
+      {
+       "key": "text:we look out for each other’s health and ",
+       "role": "text",
+       "text": "we look out for each other’s health and wellbeing",
+       "edsText": "we look out for each other’s health and wellbeing",
+       "byPosition": false,
+       "origin": {
+        "x": 11,
+        "y": 114,
+        "w": 251,
+        "h": 46
+       },
+       "eds": {
+        "x": 0,
+        "y": 113,
+        "w": 273,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -11,
+       "dy": -1,
+       "dw": 22,
+       "dh": 2,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 170,
+       "y": 2014,
+       "w": 273,
+       "h": 171
+      },
+      "eds": {
+       "x": 170,
+       "y": 2014,
+       "w": 273,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.mt-30 > section.hm_tiles.lg:grid > aside.hm_tiles_item"
+     },
+     "eds": {
+      "path": "div.wwu-tiles-viewport > div.wwu-tiles > div.wwu-tile"
+     },
+     "rows": [
+      {
+       "key": "image:the future of work - our core values",
+       "role": "image",
+       "text": "the future of work - our core values",
+       "edsText": "the future of work - our core values",
+       "byPosition": false,
+       "origin": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      },
+      {
+       "key": "heading:diversity & belonging",
+       "role": "heading",
+       "text": "diversity & belonging",
+       "edsText": "diversity & belonging",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/600",
+        "eds": "16/18/600"
+       }
+      },
+      {
+       "key": "text:we respect our differences and focus on ",
+       "role": "text",
+       "text": "we respect our differences and focus on what unites us",
+       "edsText": "we respect our differences and focus on what unites us",
+       "byPosition": false,
+       "origin": {
+        "x": 2,
+        "y": 114,
+        "w": 269,
+        "h": 46
+       },
+       "eds": {
+        "x": 0,
+        "y": 113,
+        "w": 273,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -2,
+       "dy": -1,
+       "dw": 4,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 583,
+       "y": 2014,
+       "w": 273,
+       "h": 171
+      },
+      "eds": {
+       "x": 583,
+       "y": 2014,
+       "w": 273,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.mt-30 > section.hm_tiles.lg:grid > aside.hm_tiles_item"
+     },
+     "eds": {
+      "path": "div.wwu-tiles-viewport > div.wwu-tiles > div.wwu-tile"
+     },
+     "rows": [
+      {
+       "key": "image:the future of work - our core values",
+       "role": "image",
+       "text": "the future of work - our core values",
+       "edsText": "the future of work - our core values",
+       "byPosition": false,
+       "origin": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      },
+      {
+       "key": "heading:reward & recognition",
+       "role": "heading",
+       "text": "reward & recognition",
+       "edsText": "reward & recognition",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/600",
+        "eds": "16/18/600"
+       }
+      },
+      {
+       "key": "text:we offer lifestyle benefits and celebrat",
+       "role": "text",
+       "text": "we offer lifestyle benefits and celebrate our achievers",
+       "edsText": "we offer lifestyle benefits and celebrate our achievers",
+       "byPosition": false,
+       "origin": {
+        "x": 31,
+        "y": 114,
+        "w": 212,
+        "h": 46
+       },
+       "eds": {
+        "x": 0,
+        "y": 113,
+        "w": 273,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -31,
+       "dy": -1,
+       "dw": 61,
+       "dh": 2,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 997,
+       "y": 2014,
+       "w": 273,
+       "h": 171
+      },
+      "eds": {
+       "x": 997,
+       "y": 2014,
+       "w": 273,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.container.mt-30 > section.hm_tiles.lg:grid > aside.hm_tiles_item"
+     },
+     "eds": {
+      "path": "div.wwu-tiles-viewport > div.wwu-tiles > div.wwu-tile"
+     },
+     "rows": [
+      {
+       "key": "image:the future of work - our core values",
+       "role": "image",
+       "text": "the future of work - our core values",
+       "edsText": "the future of work - our core values",
+       "byPosition": false,
+       "origin": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      },
+      {
+       "key": "heading:community responsibility",
+       "role": "heading",
+       "text": "community responsibility",
+       "edsText": "community responsibility",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/600",
+        "eds": "16/18/600"
+       }
+      },
+      {
+       "key": "text:we add value and strengthen communities ",
+       "role": "text",
+       "text": "we add value and strengthen communities we are part of",
+       "edsText": "we add value and strengthen communities we are part of",
+       "byPosition": false,
+       "origin": {
+        "x": 31,
+        "y": 114,
+        "w": 211,
+        "h": 46
+       },
+       "eds": {
+        "x": 0,
+        "y": 113,
+        "w": 273,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -31,
+       "dy": -1,
+       "dw": 62,
+       "dh": 2,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 170,
+       "y": 2225,
+       "w": 273,
+       "h": 171
+      },
+      "eds": {
+       "x": 170,
+       "y": 2225,
+       "w": 273,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.container.mt-30 > section.hm_tiles.lg:grid > aside.hm_tiles_item"
+     },
+     "eds": {
+      "path": "div.wwu-tiles-viewport > div.wwu-tiles > div.wwu-tile"
+     },
+     "rows": [
+      {
+       "key": "image:the future of work - our core values",
+       "role": "image",
+       "text": "the future of work - our core values",
+       "edsText": "the future of work - our core values",
+       "byPosition": false,
+       "origin": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      },
+      {
+       "key": "heading:environment",
+       "role": "heading",
+       "text": "environment",
+       "edsText": "environment",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/600",
+        "eds": "16/18/600"
+       }
+      },
+      {
+       "key": "text:our sustainable practices ensure a green",
+       "role": "text",
+       "text": "our sustainable practices ensure a greener future",
+       "edsText": "our sustainable practices ensure a greener future",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 114,
+        "w": 249,
+        "h": 46
+       },
+       "eds": {
+        "x": 0,
+        "y": 113,
+        "w": 273,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -12,
+       "dy": -1,
+       "dw": 24,
+       "dh": 2,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 583,
+       "y": 2225,
+       "w": 273,
+       "h": 171
+      },
+      "eds": {
+       "x": 583,
+       "y": 2225,
+       "w": 273,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.container.mt-30 > section.hm_tiles.lg:grid > aside.hm_tiles_item"
+     },
+     "eds": {
+      "path": "div.wwu-tiles-viewport > div.wwu-tiles > div.wwu-tile"
+     },
+     "rows": [
+      {
+       "key": "image:the future of work - our core values",
+       "role": "image",
+       "text": "the future of work - our core values",
+       "edsText": "the future of work - our core values",
+       "byPosition": false,
+       "origin": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 117,
+        "y": 4,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      },
+      {
+       "key": "heading:development & career",
+       "role": "heading",
+       "text": "development & career",
+       "edsText": "development & career",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 70,
+        "w": 273,
+        "h": 43,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/600",
+        "eds": "16/18/600"
+       }
+      },
+      {
+       "key": "text:we see your potential and give you ways ",
+       "role": "text",
+       "text": "we see your potential and give you ways to achieve it",
+       "edsText": "we see your potential and give you ways to achieve it",
+       "byPosition": false,
+       "origin": {
+        "x": 11,
+        "y": 114,
+        "w": 251,
+        "h": 46
+       },
+       "eds": {
+        "x": 0,
+        "y": 113,
+        "w": 273,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": -11,
+       "dy": -1,
+       "dw": 22,
+       "dh": 2,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/300",
+        "eds": "16/24/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 997,
+       "y": 2225,
+       "w": 273,
+       "h": 171
+      },
+      "eds": {
+       "x": 997,
+       "y": 2225,
+       "w": 273,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".tabs_list__vifd > a.js_btn_tabs_vifd=.wwu-tab",
+   "family": "wwu-benefit-tabs",
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.mt-30.flex > a.radius-8.flex"
+     },
+     "eds": {
+      "path": "div.container > div.wwu-tabs.light > a.wwu-tab.active"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 182,
+       "y": 2692,
+       "w": 127,
+       "h": 40
+      },
+      "eds": {
+       "x": 182,
+       "y": 2692,
+       "w": 127,
+       "h": 40
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.mt-30.flex > a.radius-8.flex"
+     },
+     "eds": {
+      "path": "div.container > div.wwu-tabs.light > a.wwu-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 314,
+       "y": 2692,
+       "w": 155,
+       "h": 40
+      },
+      "eds": {
+       "x": 314,
+       "y": 2692,
+       "w": 155,
+       "h": 40
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.mt-30.flex > a.radius-8.flex"
+     },
+     "eds": {
+      "path": "div.container > div.wwu-tabs.light > a.wwu-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 474,
+       "y": 2692,
+       "w": 165,
+       "h": 40
+      },
+      "eds": {
+       "x": 474,
+       "y": 2692,
+       "w": 165,
+       "h": 40
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.container > div.mt-30.flex > a.radius-8.flex"
+     },
+     "eds": {
+      "path": "div.container > div.wwu-tabs.light > a.wwu-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 644,
+       "y": 2692,
+       "w": 191,
+       "h": 40
+      },
+      "eds": {
+       "x": 644,
+       "y": 2692,
+       "w": 191,
+       "h": 40
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.container > div.mt-30.flex > a.radius-8.flex"
+     },
+     "eds": {
+      "path": "div.container > div.wwu-tabs.light > a.wwu-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 840,
+       "y": 2692,
+       "w": 186,
+       "h": 40
+      },
+      "eds": {
+       "x": 840,
+       "y": 2692,
+       "w": 186,
+       "h": 40
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.container > div.mt-30.flex > a.radius-8.flex"
+     },
+     "eds": {
+      "path": "div.container > div.wwu-tabs.light > a.wwu-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1031,
+       "y": 2692,
+       "w": 122,
+       "h": 40
+      },
+      "eds": {
+       "x": 1031,
+       "y": 2692,
+       "w": 122,
+       "h": 40
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.container > div.mt-30.flex > a.radius-8.flex"
+     },
+     "eds": {
+      "path": "div.container > div.wwu-tabs.light > a.wwu-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1158,
+       "y": 2692,
+       "w": 189,
+       "h": 40
+      },
+      "eds": {
+       "x": 1158,
+       "y": 2692,
+       "w": 189,
+       "h": 40
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".gallery_carousel__item=.wwu-slide",
+   "family": "wwu-gallery-slides",
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.swiper.js_gallery_carousel > div#swiper-wrapper-e51b38152cac96c8 > div.swiper-slide.gallery_carousel__item"
+     },
+     "eds": {
+      "path": "div.wwu-gallery__viewport > div.wwu-gallery__track > div.wwu-slide"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "6. culture and diversity",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 212,
+        "w": 450,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 450,
+        "h": 450,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -212,
+       "dw": 0,
+       "dh": 428,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:we speak your language",
+       "role": "text",
+       "text": "we speak your language",
+       "edsText": "we speak your language",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 478,
+        "w": 390,
+        "h": 17
+       },
+       "eds": {
+        "x": 0,
+        "y": 478,
+        "w": 390,
+        "h": 17,
+        "sel": "div.wwu-slide__pre",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/17/500",
+        "eds": "12/17/500"
+       }
+      },
+      {
+       "key": "heading:a warm welcome everywhere you go",
+       "role": "heading",
+       "text": "a warm welcome everywhere you go",
+       "edsText": "a warm welcome everywhere you go",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 503,
+        "w": 390,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 503,
+        "w": 390,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      },
+      {
+       "key": "text:our multicultural cabin crew come from o",
+       "role": "text",
+       "text": "our multicultural cabin crew come from over 140 countries ar",
+       "edsText": "our multicultural cabin crew come from over 140 countries ar",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 546,
+        "w": 385,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 546,
+        "w": 385,
+        "h": 44,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img._img",
+       "text": "6. culture and diversity",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 450,
+       "h": 450,
+       "absY": 3926,
+       "hidden": false,
+       "fs": 16,
+       "lh": 28,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "static",
+       "key": "image:6. culture and diversity"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 720,
+       "y": 3926,
+       "w": 450,
+       "h": 619
+      },
+      "eds": {
+       "x": 720,
+       "y": 3926,
+       "w": 450,
+       "h": 619
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.swiper.js_gallery_carousel > div#swiper-wrapper-e51b38152cac96c8 > div.swiper-slide.gallery_carousel__item"
+     },
+     "eds": {
+      "path": "div.wwu-gallery__viewport > div.wwu-gallery__track > div.wwu-slide"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "6. culture and diversity",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 212,
+        "w": 450,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 450,
+        "h": 450,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -212,
+       "dw": 0,
+       "dh": 428,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/28/300",
+        "eds": "16/28/300"
+       }
+      },
+      {
+       "key": "text:you’ll see more of the world with us",
+       "role": "text",
+       "text": "you’ll see more of the world with us",
+       "edsText": "you’ll see more of the world with us",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 478,
+        "w": 390,
+        "h": 17
+       },
+       "eds": {
+        "x": 0,
+        "y": 478,
+        "w": 390,
+        "h": 17,
+        "sel": "div.wwu-slide__pre",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/17/500",
+        "eds": "12/17/500"
+       }
+      },
+      {
+       "key": "heading:connecting people and places",
+       "role": "heading",
+       "text": "connecting people and places",
+       "edsText": "connecting people and places",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 503,
+        "w": 390,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 503,
+        "w": 390,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/24/400",
+        "eds": "20/24/400"
+       }
+      },
+      {
+       "key": "text:emirates is the world’s largest internat",
+       "role": "text",
+       "text": "emirates is the world’s largest international airline, flyin",
+       "edsText": "emirates is the world’s largest international airline, flyin",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 546,
+        "w": 381,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 546,
+        "w": 381,
+        "h": 44,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img._img",
+       "text": "6. culture and diversity",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 450,
+       "h": 450,
+       "absY": 3926,
+       "hidden": false,
+       "fs": 16,
+       "lh": 28,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "static",
+       "key": "image:6. culture and diversity"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1202,
+       "y": 3926,
+       "w": 450,
+       "h": 619
+      },
+      "eds": {
+       "x": 1202,
+       "y": 3926,
+       "w": 450,
+       "h": 619
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".carousel__item_HxkZF=.wwu-card",
+   "family": "wwu-initiative-cards",
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.hover:box-shadow"
+     },
+     "eds": {
+      "path": "div.wwu-init__viewport > div.wwu-init__track > article.wwu-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 185,
+        "h": 280
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 185,
+        "h": 280,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:img.responsive-img.ls-is-cached#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 185,
+        "h": 280
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 185,
+        "h": 280,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "heading:the emirates airline foundation",
+       "role": "heading",
+       "text": "the emirates airline foundation",
+       "edsText": "the emirates airline foundation",
+       "byPosition": false,
+       "origin": {
+        "x": 226,
+        "y": 62,
+        "w": 279,
+        "h": 44
+       },
+       "eds": {
+        "x": 226,
+        "y": 62,
+        "w": 279,
+        "h": 44,
+        "sel": "h5",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:as an organisation dedicated to transfor",
+       "role": "text",
+       "text": "as an organisation dedicated to transforming lives, we suppo",
+       "edsText": "as an organisation dedicated to transforming lives, we suppo",
+       "byPosition": false,
+       "origin": {
+        "x": 226,
+        "y": 116,
+        "w": 275,
+        "h": 85
+       },
+       "eds": {
+        "x": 226,
+        "y": 115,
+        "w": 279,
+        "h": 88,
+        "sel": "p.light",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 4,
+       "dh": 3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "link:find out more",
+       "role": "link",
+       "text": "find out more",
+       "edsText": "find out more",
+       "byPosition": false,
+       "origin": {
+        "x": 226,
+        "y": 225,
+        "w": 111,
+        "h": 25
+       },
+       "eds": {
+        "x": 226,
+        "y": 225,
+        "w": 111,
+        "h": 25,
+        "sel": "a.link-more",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 170,
+       "y": 4833,
+       "w": 531,
+       "h": 312
+      },
+      "eds": {
+       "x": 170,
+       "y": 4833,
+       "w": 531,
+       "h": 312
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-list.draggable > div.slick-track > aside.carousel__item_HxkZF.hover:box-shadow"
+     },
+     "eds": {
+      "path": "div.wwu-init__viewport > div.wwu-init__track > article.wwu-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 185,
+        "h": 280
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 185,
+        "h": 280,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "image:img.responsive-img.ls-is-cached#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 185,
+        "h": 280
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 185,
+        "h": 280,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/300",
+        "eds": "14/20/300"
+       }
+      },
+      {
+       "key": "heading:dnata4good",
+       "role": "heading",
+       "text": "dnata4good",
+       "edsText": "dnata4good",
+       "byPosition": false,
+       "origin": {
+        "x": 226,
+        "y": 73,
+        "w": 279,
+        "h": 22
+       },
+       "eds": {
+        "x": 226,
+        "y": 73,
+        "w": 279,
+        "h": 22,
+        "sel": "h5",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/400",
+        "eds": "18/22/400"
+       }
+      },
+      {
+       "key": "text:our employee giving and engagement initi",
+       "role": "text",
+       "text": "our employee giving and engagement initiative empowers our p",
+       "edsText": "our employee giving and engagement initiative empowers our p",
+       "byPosition": false,
+       "origin": {
+        "x": 226,
+        "y": 106,
+        "w": 256,
+        "h": 85
+       },
+       "eds": {
+        "x": 226,
+        "y": 105,
+        "w": 279,
+        "h": 88,
+        "sel": "p.light",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 23,
+       "dh": 3,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      },
+      {
+       "key": "link:find out more",
+       "role": "link",
+       "text": "find out more",
+       "edsText": "find out more",
+       "byPosition": false,
+       "origin": {
+        "x": 226,
+        "y": 214,
+        "w": 111,
+        "h": 25
+       },
+       "eds": {
+        "x": 226,
+        "y": 214,
+        "w": 111,
+        "h": 25,
+        "sel": "a.link-more",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/25/300",
+        "eds": "14/25/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 4833,
+       "w": 531,
+       "h": 312
+      },
+      "eds": {
+       "x": 725,
+       "y": 4833,
+       "w": 531,
+       "h": 312
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 4,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".awards_item_hm figure=.wwu-brand figure",
+   "family": "wwu-brand-cards",
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-track > aside.awards_item_hm.slick-slide > figure.radius-8.lh-157"
+     },
+     "eds": {
+      "path": "div.wwu-brands__track > article.wwu-brand > figure"
+     },
+     "rows": [
+      {
+       "key": "image:emirates",
+       "role": "image",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 39,
+        "y": -7,
+        "w": 180,
+        "h": 211
+       },
+       "eds": {
+        "x": 39,
+        "y": -7,
+        "w": 180,
+        "h": 211,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "16/25/300"
+       }
+      },
+      {
+       "key": "heading:emirates",
+       "role": "heading",
+       "text": "emirates",
+       "edsText": "emirates",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 20,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/20/400",
+        "eds": "18/20/400"
+       }
+      },
+      {
+       "key": "text:emirates is one of the world’s fastest g",
+       "role": "text",
+       "text": "emirates is one of the world’s fastest growing airlines. bas",
+       "edsText": "emirates is one of the world’s fastest growing airlines. bas",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 235,
+        "w": 210,
+        "h": 66
+       },
+       "eds": {
+        "x": 24,
+        "y": 235,
+        "w": 210,
+        "h": 66,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.wwu-brand__link",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 258,
+       "h": 357,
+       "absY": 5635,
+       "hidden": false,
+       "fs": 16,
+       "lh": 25,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.wwu-brand__link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 179,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "eds": {
+       "x": 179,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-track > aside.awards_item_hm.slick-slide > figure.radius-8.lh-157"
+     },
+     "eds": {
+      "path": "div.wwu-brands__track > article.wwu-brand > figure"
+     },
+     "rows": [
+      {
+       "key": "image:dnata",
+       "role": "image",
+       "text": "dnata",
+       "edsText": "dnata",
+       "byPosition": false,
+       "origin": {
+        "x": 39,
+        "y": 30,
+        "w": 180,
+        "h": 136
+       },
+       "eds": {
+        "x": 39,
+        "y": 30,
+        "w": 180,
+        "h": 136,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "16/25/300"
+       }
+      },
+      {
+       "key": "heading:dnata",
+       "role": "heading",
+       "text": "dnata",
+       "edsText": "dnata",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 20,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/20/400",
+        "eds": "18/20/400"
+       }
+      },
+      {
+       "key": "text:dnata is one of the world’s largest air ",
+       "role": "text",
+       "text": "dnata is one of the world’s largest air services providers, ",
+       "edsText": "dnata is one of the world’s largest air services providers, ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 235,
+        "w": 210,
+        "h": 66
+       },
+       "eds": {
+        "x": 24,
+        "y": 235,
+        "w": 210,
+        "h": 66,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.wwu-brand__link",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 258,
+       "h": 357,
+       "absY": 5635,
+       "hidden": false,
+       "fs": 16,
+       "lh": 25,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.wwu-brand__link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 454,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "eds": {
+       "x": 454,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-track > aside.awards_item_hm.slick-slide > figure.radius-8.lh-157"
+     },
+     "eds": {
+      "path": "div.wwu-brands__track > article.wwu-brand > figure"
+     },
+     "rows": [
+      {
+       "key": "image:emirates skycargo",
+       "role": "image",
+       "text": "emirates skycargo",
+       "edsText": "emirates skycargo",
+       "byPosition": false,
+       "origin": {
+        "x": 39,
+        "y": 16,
+        "w": 180,
+        "h": 165
+       },
+       "eds": {
+        "x": 39,
+        "y": 16,
+        "w": 180,
+        "h": 165,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "16/25/300"
+       }
+      },
+      {
+       "key": "heading:emirates skycargo",
+       "role": "heading",
+       "text": "emirates skycargo",
+       "edsText": "emirates skycargo",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 20,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/20/400",
+        "eds": "18/20/400"
+       }
+      },
+      {
+       "key": "text:operates a global logistics capability f",
+       "role": "text",
+       "text": "operates a global logistics capability from the world's larg",
+       "edsText": "operates a global logistics capability from the world's larg",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 235,
+        "w": 210,
+        "h": 66
+       },
+       "eds": {
+        "x": 24,
+        "y": 235,
+        "w": 210,
+        "h": 66,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.wwu-brand__link",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 258,
+       "h": 357,
+       "absY": 5635,
+       "hidden": false,
+       "fs": 16,
+       "lh": 25,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.wwu-brand__link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 729,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "eds": {
+       "x": 729,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.slick-track > aside.awards_item_hm.slick-slide > figure.radius-8.lh-157"
+     },
+     "eds": {
+      "path": "div.wwu-brands__track > article.wwu-brand > figure"
+     },
+     "rows": [
+      {
+       "key": "image:marhaba",
+       "role": "image",
+       "text": "marhaba",
+       "edsText": "marhaba",
+       "byPosition": false,
+       "origin": {
+        "x": 39,
+        "y": 37,
+        "w": 180,
+        "h": 123
+       },
+       "eds": {
+        "x": 39,
+        "y": 37,
+        "w": 180,
+        "h": 123,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "16/25/300"
+       }
+      },
+      {
+       "key": "heading:marhaba",
+       "role": "heading",
+       "text": "marhaba",
+       "edsText": "marhaba",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 20
+       },
+       "eds": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 20,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/20/400",
+        "eds": "18/20/400"
+       }
+      },
+      {
+       "key": "text:offers a range of meet & greet services ",
+       "role": "text",
+       "text": "offers a range of meet & greet services and lounges at airpo",
+       "edsText": "offers a range of meet & greet services and lounges at airpo",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 235,
+        "w": 210,
+        "h": 66
+       },
+       "eds": {
+        "x": 24,
+        "y": 235,
+        "w": 210,
+        "h": 66,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.wwu-brand__link",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 258,
+       "h": 357,
+       "absY": 5635,
+       "hidden": false,
+       "fs": 16,
+       "lh": 25,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.wwu-brand__link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1004,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "eds": {
+       "x": 1004,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.slick-track > aside.awards_item_hm.slick-slide > figure.radius-8.lh-157"
+     },
+     "eds": {
+      "path": "div.wwu-brands__track > article.wwu-brand > figure"
+     },
+     "rows": [
+      {
+       "key": "image:emirates flight training academy",
+       "role": "image",
+       "text": "emirates flight training academy",
+       "edsText": "emirates flight training academy",
+       "byPosition": false,
+       "origin": {
+        "x": 39,
+        "y": -7,
+        "w": 180,
+        "h": 211
+       },
+       "eds": {
+        "x": 39,
+        "y": -7,
+        "w": 180,
+        "h": 211,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/25/300",
+        "eds": "16/25/300"
+       }
+      },
+      {
+       "key": "heading:emirates flight training academy",
+       "role": "heading",
+       "text": "emirates flight training academy",
+       "edsText": "emirates flight training academy",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 40
+       },
+       "eds": {
+        "x": 24,
+        "y": 205,
+        "w": 210,
+        "h": 40,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "18/20/400",
+        "eds": "18/20/400"
+       }
+      },
+      {
+       "key": "text:the new world class facility providing a",
+       "role": "text",
+       "text": "the new world class facility providing ab initio flight trai",
+       "edsText": "the new world class facility providing ab initio flight trai",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 255,
+        "w": 210,
+        "h": 66
+       },
+       "eds": {
+        "x": 24,
+        "y": 255,
+        "w": 210,
+        "h": 66,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "14/22/300",
+        "eds": "14/22/300"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.wwu-brand__link",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 258,
+       "h": 357,
+       "absY": 5635,
+       "hidden": true,
+       "fs": 16,
+       "lh": 25,
+       "fw": "300",
+       "color": "rgb(68, 68, 68)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.wwu-brand__link#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1279,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "eds": {
+       "x": 1279,
+       "y": 5635,
+       "w": 258,
+       "h": 357
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 22,
+  "within": 43,
+  "off": 8,
+  "hidden": 0,
+  "missing": 2,
+  "errors": 0,
+  "requiredOff": 10
+ }
+}

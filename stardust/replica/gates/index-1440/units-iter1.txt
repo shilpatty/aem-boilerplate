@@ -1,0 +1,146 @@
+origin: the live snapshot stardust/replica/gates/index-1440/live-snapshot.json (frozen 2026-12-22T14:20:41.868Z) — no live navigation
+unit-geometry @ 1440px, tol 4px — https://www.emiratesgroupcareers.com/ vs http://localhost:8791/index-proposed.html
+unit 1 of event-cards (required) .carousel__item_HxkZF=.event-card: origin 170,1219 338×443 vs served 170,1219 338×443 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 4 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 338×211 | 0,0 338×211 | 0 | 0 | 0 | 0 | ✓ |
+| heading "cabin crew" | 24,235 290×28 | 24,235 290×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "we travel the world to find the best" | 24,274 290×100 | 24,274 290×100 | 0 | 0 | 0 | 0 | ✓ |
+| link "view events" | 0,393 338×50 | 0,393 338×50 | 0 | 0 | 0 | 0 | ✓ |
+| image "take part in our upcoming recruitmen" | 0,0 338×211 | — | | | | | ✗ missing |
+unit 2 of event-cards (required) .carousel__item_HxkZF=.event-card: origin 528,1219 338×443 vs served 528,1219 338×443 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 4 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 0,0 338×211 | 0,0 338×211 | 0 | 0 | 0 | 0 | ✓ |
+| heading "pilots" | 24,235 290×28 | 24,235 290×28 | 0 | 0 | 0 | 0 | ✓ |
+| text "find out what it means to fly with e" | 24,274 290×100 | 24,274 290×100 | 0 | 0 | 0 | 0 | ✓ |
+| link "view events" | 0,393 338×50 | 0,393 338×50 | 0 | 0 | 0 | 0 | ✓ |
+| image "take part in our upcoming recruitmen" | 0,0 338×211 | — | | | | | ✗ missing |
+unit 1 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 170,3481 355×63 vs served 170,3481 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 170,3562 355×63 vs served 170,3562 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 170,3643 355×63 vs served 170,3643 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 4 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 543,3481 355×63 vs served 543,3481 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 5 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 543,3562 355×63 vs served 543,3562 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 6 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 543,3643 355×63 vs served 543,3643 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 7 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 915,3481 355×63 vs served 915,3481 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 8 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 915,3562 355×63 vs served 915,3562 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 9 of role-links (required) .stacked_cat_slide > a=.roles-slide > a: origin 915,3643 355×63 vs served 915,3643 355×63 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 1 of number-facts (required) .hm_num_item=.num-item: origin 170,2647 308×214 vs served 170,2647 308×214 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 6 within 4px, 1 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text ", . - + 0 1 2 3 4 5 6 7 8 9" | 0,-240 28×672 | 0,-240 28×672 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "0" | 56,-9 28×65 | 56,-9 28×65 | 0 | 0 | 0 | 0 | ✓ |
+| text "," | 84,-9 12×65 | 84,-9 12×65 | 0 | 0 | 0 | 0 | ✓ |
+| text "+" | 180,-9 28×65 | 180,-9 28×65 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:p.divider#1" | 0,70 308×2 | 0,70 308×2 | 0 | 0 | 0 | 0 | ✓ |
+| text "total employees" | 0,89 151×14 | 0,82 308×28 | 0 | -7 | +157 | +14 | ✗ |
+| text "talented and dedicated workforce joi" | 0,127 308×41 | 0,126 308×44 | 0 | -1 | 0 | +3 | ✓ |
+unit 2 of number-facts (required) .hm_num_item=.num-item: origin 566,2647 308×214 vs served 566,2647 308×214 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 3 within 4px, 2 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text ", . - + 0 1 2 3 4 5 6 7 8 9" | 0,-384 28×672 | 0,-384 28×672 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "+" | 56,-9 28×65 | 56,-9 28×65 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:p.divider#1" | 0,70 308×2 | 0,70 308×2 | 0 | 0 | 0 | 0 | ✓ |
+| text "group brands" | 0,89 126×14 | 0,82 308×28 | 0 | -7 | +182 | +14 | ✗ |
+| text "with over 45 brands, the group opera" | 0,127 291×63 | 0,126 308×66 | 0 | -1 | +17 | +3 | ✗ |
+unit 3 of number-facts (required) .hm_num_item=.num-item: origin 962,2647 308×214 vs served 962,2647 308×214 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 4 within 4px, 2 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text ", . - + 0 1 2 3 4 5 6 7 8 9" | 0,-240 28×672 | 0,-240 28×672 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| text "0" | 56,-9 28×65 | 56,-9 28×65 | 0 | 0 | 0 | 0 | ✓ |
+| text "+" | 84,-9 28×65 | 84,-9 28×65 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:p.divider#1" | 0,70 308×2 | 0,70 308×2 | 0 | 0 | 0 | 0 | ✓ |
+| text "nationalities" | 0,89 126×14 | 0,82 308×28 | 0 | -7 | +182 | +14 | ✗ |
+| text "our team bring their expertise and d" | 0,127 289×85 | 0,126 308×88 | 0 | -1 | +19 | +3 | ✗ |
+unit 1 of insta-posts (required) .h_insta_post=.insta-post: origin 14,4346 342×536 vs served 14,4346 342×536 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 2 within 4px, 1 off, 0 hidden, 3 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 15,19 34×34 | 15,19 34×34 | 0 | 0 | 0 | 0 | ✓ |
+| image "emirates" | 15,19 34×34 | 1,67 340×350 | -14 | +48 | +306 | +316 | ✗ |
+| text "9,187,691 followers" ≈ "9,187,656 followers" (by position) | 59,36 97×15 | 59,36 97×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#2" | 1,67 340×350 | — | | | | | ✗ missing |
+| image "three aircraft. one flypast. split-s" | 1,67 340×350 | — | | | | | ✗ missing |
+| button "button:button.btn_play__HxkZF.radius" | 137,203 69×69 | — | | | | | ✗ missing |
+| box "box:span.play#1" | — | 136,203 69×69 | | | | | 🟡 extra |
+unit 2 of insta-posts (required) .h_insta_post=.insta-post: origin 385,4346 342×517 vs served 385,4346 342×517 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 15,19 34×34 | 15,19 34×34 | 0 | 0 | 0 | 0 | ✓ |
+| image "emirates" | 15,19 34×34 | 1,67 340×350 | -14 | +48 | +306 | +316 | ✗ |
+| text "9,187,691 followers" ≈ "9,187,656 followers" (by position) | 59,36 97×15 | 59,36 97×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#2" | 1,67 340×350 | — | | | | | ✗ missing |
+| image "welcome onboard, @allblacks 🖤✈️ fro" | 1,67 340×350 | — | | | | | ✗ missing |
+unit 3 of insta-posts (required) .h_insta_post=.insta-post: origin 756,4346 342×497 vs served 756,4346 342×497 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 2 within 4px, 1 off, 0 hidden, 3 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 15,19 34×34 | 15,19 34×34 | 0 | 0 | 0 | 0 | ✓ |
+| image "emirates" | 15,19 34×34 | 1,67 340×350 | -14 | +48 | +306 | +316 | ✗ |
+| text "9,187,691 followers" ≈ "9,187,656 followers" (by position) | 59,36 97×15 | 59,36 97×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#2" | 1,67 340×350 | — | | | | | ✗ missing |
+| image "cabin crew, prepare for departure. #" | 1,67 340×350 | — | | | | | ✗ missing |
+| button "button:button.btn_play__HxkZF.radius" | 137,203 69×69 | — | | | | | ✗ missing |
+| box "box:span.play#1" | — | 136,203 69×69 | | | | | 🟡 extra |
+unit 4 of insta-posts (required) .h_insta_post=.insta-post: origin 1127,4346 342×517 vs served 1126,4346 342×517 → Δx -1 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 15,19 34×34 | 15,19 34×34 | 0 | 0 | 0 | 0 | ✓ |
+| image "emirates" | 15,19 34×34 | 1,67 340×350 | -14 | +48 | +306 | +316 | ✗ |
+| text "9,187,691 followers" ≈ "9,187,656 followers" (by position) | 59,36 97×15 | 59,36 97×15 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#2" | 1,67 340×350 | — | | | | | ✗ missing |
+| image "each flight is a team effort, and ev" | 1,67 340×350 | — | | | | | ✗ missing |
+unit 1 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5404 367×38 vs served 170,5404 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "airline & airport operations" | 0,8 196×14 | 0,9 196×14 | 0 | +1 | 0 | 0 | ✓ |
+unit 2 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5442 367×38 vs served 170,5442 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "cabin crew" | 0,8 79×14 | 0,9 79×14 | 0 | +1 | 0 | 0 | ✓ |
+unit 3 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5480 367×38 vs served 170,5480 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "commercial" | 0,8 83×14 | 0,9 83×14 | 0 | +1 | 0 | 0 | ✓ |
+unit 4 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5518 367×38 vs served 170,5518 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "corporate" | 0,8 71×14 | 0,9 71×14 | 0 | +1 | 0 | 0 | ✓ |
+unit 5 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5556 367×38 vs served 170,5556 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "customer services" | 0,8 129×14 | 0,9 129×14 | 0 | +1 | 0 | 0 | ✓ |
+unit 6 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5594 367×38 vs served 170,5594 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "engineering" | 0,8 83×14 | 0,9 83×14 | 0 | +1 | 0 | 0 | ✓ |
+unit 7 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5632 367×38 vs served 170,5632 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "information technology" | 0,8 167×14 | 0,9 167×14 | 0 | +1 | 0 | 0 | ✓ |
+unit 8 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5670 367×38 vs served 170,5670 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "pilots" | 0,8 39×14 | 0,9 39×14 | 0 | +1 | 0 | 0 | ✓ |
+unit 9 of footer-links (required) body > footer nav li=.site-footer nav li: origin 170,5708 367×38 vs served 170,5708 367×38 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "uae nationals" | 0,8 99×14 | 0,9 99×14 | 0 | +1 | 0 | 0 | ✓ |
+Units: 27 compared; elements within 38, off 9, hidden 0, missing 12 → FAIL
+json → stardust/replica/gates/index-1440/units-iter1.json

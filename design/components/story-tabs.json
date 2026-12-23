@@ -1,0 +1,70 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "story-tabs",
+  "title": "Story tabs",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "heading",
+      "selector": ".story-tabs-head",
+      "description": "authored h2 40px light, 28px line (24/26 below 992px); strong = regular part"
+    },
+    {
+      "part": "tabs",
+      "selector": ".story-tabs-list",
+      "description": "centred row of authored #-link tabs, 14px, active = blue underline; scrolls below 992px"
+    },
+    {
+      "part": "line",
+      "selector": ".story-tabs-line",
+      "description": "full-bleed 1px #edecec rule under the tabs"
+    },
+    {
+      "part": "panel",
+      "selector": ".story-tabs-panel",
+      "description": "one per tab, fade 1s; image 392px r8 beside the column (stacked, text first, below 992px)"
+    },
+    {
+      "part": "title",
+      "selector": ".story-tabs-title",
+      "description": "authored h3 24px (16px below 992px)"
+    },
+    {
+      "part": "text",
+      "selector": ".story-tabs-text",
+      "description": "authored light paragraph(s) 16/28 (14/26 below 768px)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "tabs",
+      "type": "list",
+      "of": [
+        {
+          "name": "label",
+          "type": "link"
+        },
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "text",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

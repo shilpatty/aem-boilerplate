@@ -1,0 +1,291 @@
+/* benefit-tabs — lifted from stardust/prototypes/working-with-us.css (.wwu-benefits*, .wwu-tab*,
+   .wwu-panel*) and canon .h2-module / .light; source tabs_list__vifd / tc__vifd. Mobile-first. */
+
+.benefit-tabs {
+  display: flow-root;
+  letter-spacing: 0.5px;
+}
+
+.benefit-tabs-heading :is(h2, h3),
+.benefit-tabs-sheet-title :is(h2, h3) {
+  margin: 0 0 16px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--primary-333);
+}
+
+.benefit-tabs-intro {
+  display: none;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+}
+
+.benefit-tabs-intro p {
+  margin: 0 0 10px;
+}
+
+.benefit-tabs-strip {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  border-radius: 8px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.benefit-tabs-strip p {
+  margin: 0;
+}
+
+.benefit-tabs-strip a:any-link {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-radius: 8px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+  line-height: 1.4;
+  color: var(--primary-444);
+}
+
+/* the live tab's chevron glyph (decorative) */
+.benefit-tabs-strip a:any-link::after {
+  /* stylelint-disable-next-line font-family-no-missing-generic-family-keyword */
+  font-family: iconography !important;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--primary-red);
+  content: "\f14a";
+}
+
+.benefit-tabs-pill,
+.benefit-tabs-nav,
+.benefit-tabs-panels,
+.benefit-tabs-sheet-title,
+.benefit-tabs-close {
+  display: none;
+}
+
+.benefit-tabs-panels.open {
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  display: block;
+  padding: 32px 15px;
+  overflow: hidden auto;
+  background: #fff;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+}
+
+.benefit-tabs-panels.open .benefit-tabs-sheet-title {
+  display: block;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.benefit-tabs-panels.open .benefit-tabs-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  display: block;
+  padding: 5px;
+  border: 0;
+  background: none;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.benefit-tabs-panel {
+  display: flex;
+  flex-direction: column;
+  padding: 0 8px 0 16px;
+}
+
+.benefit-tabs-panel[hidden] {
+  display: none;
+}
+
+.benefit-tabs-media :is(p, picture) {
+  display: block;
+  margin: 0;
+}
+
+.benefit-tabs-media img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.benefit-tabs-text {
+  margin-top: 24px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.benefit-tabs-title :is(h3, h4) {
+  margin: 20px 0 10px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.1;
+  color: var(--primary-444);
+}
+
+.benefit-tabs-body p {
+  margin: 0 0 10px;
+}
+
+@media (width >= 992px) {
+  .benefit-tabs-heading :is(h2, h3) {
+    font-size: 24px;
+    line-height: 39px;
+    color: var(--primary-444);
+  }
+
+  .benefit-tabs-intro {
+    display: block;
+  }
+
+  .benefit-tabs-strip {
+    flex-direction: row;
+    padding: 16px 12px;
+    overflow: auto hidden;
+    white-space: nowrap;
+    background: var(--gray-f9f9f9);
+    scrollbar-width: none;
+  }
+
+  .benefit-tabs-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .benefit-tabs-item {
+    flex: 0 0 auto;
+  }
+
+  .benefit-tabs-item + .benefit-tabs-item {
+    margin-left: 5px;
+  }
+
+  .benefit-tabs-strip a:any-link {
+    display: block;
+    padding: 10px 16px;
+  }
+
+  .benefit-tabs-strip a:any-link::after {
+    content: none;
+  }
+
+  .benefit-tabs-strip a.active:any-link {
+    font-family: var(--open-sans);
+    font-weight: 400;
+  }
+
+  .benefit-tabs-pill {
+    position: absolute;
+    top: 16px;
+    left: 0;
+    z-index: 0;
+    display: block;
+    width: var(--pill-w, 117px);
+    height: 40px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 10px 1px rgb(0 0 0 / 8%);
+    transform: translateX(var(--pill-x, 18px));
+    transition: 0.75s;
+  }
+
+  .benefit-tabs-nav {
+    position: relative;
+    display: block;
+    height: 0;
+  }
+
+  .benefit-tabs-arrow {
+    position: absolute;
+    top: -72px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    width: 80px;
+    height: 72px;
+    padding: 0;
+    border: 0;
+    font-size: 14px;
+    color: var(--primary-444);
+  }
+
+  .benefit-tabs-arrow[hidden] {
+    display: none;
+  }
+
+  .benefit-tabs-arrow i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+  }
+
+  .benefit-tabs-arrow.arrow-right {
+    right: 0;
+    justify-content: flex-end;
+    padding-right: 22px;
+    border-radius: 0 8px 8px 0;
+    background-image: linear-gradient(90deg, rgb(138 138 138 / 0%) 0%, var(--gray-f9f9f9) 30%, var(--gray-f9f9f9) 100%);
+  }
+
+  .benefit-tabs-arrow.arrow-left {
+    left: 0;
+    justify-content: flex-start;
+    padding-left: 22px;
+    border-radius: 8px 0 0 8px;
+    background-image: linear-gradient(270deg, rgb(138 138 138 / 0%) 0%, var(--gray-f9f9f9) 30%, var(--gray-f9f9f9) 100%);
+  }
+
+  .benefit-tabs-panels {
+    display: block;
+    font-family: var(--open-sans-light);
+    font-weight: 300;
+  }
+
+  .benefit-tabs-panel {
+    flex-direction: row;
+    padding: 24px 0 0;
+    animation: benefit-tabs-fade 0.4s ease-in;
+  }
+
+  .benefit-tabs-media {
+    flex: 0 0 auto;
+    width: 35%;
+    max-width: 359px;
+  }
+
+  .benefit-tabs-text {
+    width: 65%;
+    margin: -6px 0 0 43px;
+    line-height: 28px;
+  }
+}
+
+@keyframes benefit-tabs-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

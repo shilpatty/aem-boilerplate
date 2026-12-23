@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-22T16:10:27.774Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-22T16:14:59.555Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-22T16:24:38.839Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3: pixel 0.01% (|dh| 0), content-diff 0 red / 0 nothing-lost, visual-diff 1 advisory (flush-left h2 mirrors live), clipped 0, overflow ok, units PASS (21 units, units-iter3.json), header/footer crop 0.00%, cap-probe PASS @2560; only chrome-parity vs the frozen live snapshot fails (header snapshot asymmetry + aria-label Menu) — at-rest parity: stardust/replica/gates/cabin-crew-chrome-rest/chrome-parity-360.json (1 delta, aria-label Menu, canon role parity)",
+          "at": "2026-12-22T16:24:45.129Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-22T18-01-58-209Z",
+          "at": "2026-12-22T18:05:07.297Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-22T18-10-56-323Z",
+          "at": "2026-12-22T18:12:50.441Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T18-43-42-296Z",
+          "at": "2026-12-22T18:45:56.420Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T19-12-36-183Z",
+          "at": "2026-12-22T19:14:49.466Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T20-01-42-517Z",
+          "at": "2026-12-22T20:04:18.699Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T20-08-44-726Z",
+          "at": "2026-12-22T20:10:37.225Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T20-22-59-041Z",
+          "at": "2026-12-22T20:25:59.398Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T20-49-27-290Z",
+          "at": "2026-12-22T20:52:45.417Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-22T21-01-24-220Z",
+          "at": "2026-12-22T21:04:26.653Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

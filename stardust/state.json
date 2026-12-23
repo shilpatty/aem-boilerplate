@@ -1,0 +1,427 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-22T16:34:00Z",
+    "stardustVersion": "1.1.3"
+  },
+  "site": {
+    "originUrl": "https://www.emiratesgroupcareers.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-22T13:52:22.361Z",
+    "pageCap": null,
+    "totalDiscovered": 5,
+    "crawled": 5
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-22T13:52:22.361Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://www.emiratesgroupcareers.com/",
+      "title": "Home | Emirates Group Careers",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T13:49:23.085Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-22T14:41:52Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-22T16:34:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": "stardust/migrated/index.html"
+    },
+    {
+      "slug": "working-with-us",
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "title": "Working With Us | Emirates Group Careers",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T13:49:24.657Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-22T15:14:43Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-22T16:34:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/working-with-us.json",
+      "prototypePath": "stardust/prototypes/working-with-us-proposed.html",
+      "migratedPath": "stardust/migrated/working-with-us/index.html"
+    },
+    {
+      "slug": "living-in-dubai",
+      "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "title": "Living In Dubai | Emirates Group Careers",
+      "type": "destination",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T13:49:26.254Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-22T15:09:34Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-22T16:34:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/living-in-dubai.json",
+      "prototypePath": "stardust/prototypes/living-in-dubai-proposed.html",
+      "migratedPath": "stardust/migrated/living-in-dubai/index.html"
+    },
+    {
+      "slug": "airline-airport-operations",
+      "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "title": "Airline & Airport Operations | Emirates Group Careers",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T13:49:34.028Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-22T15:38:14Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-22T16:34:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/airline-airport-operations.json",
+      "prototypePath": "stardust/prototypes/airline-airport-operations-proposed.html",
+      "migratedPath": "stardust/migrated/airline-airport-operations/index.html"
+    },
+    {
+      "slug": "cabin-crew",
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "title": "Cabin Crew | Emirates Group Careers",
+      "type": "recruitment",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T13:49:37.575Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-22T16:25:05Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-22T16:34:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/cabin-crew.json",
+      "prototypePath": "stardust/prototypes/cabin-crew-proposed.html",
+      "migratedPath": "stardust/migrated/cabin-crew/index.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-22T16:32:26Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/working-with-us/",
+        "outputPath": "working-with-us/index.html",
+        "slug": "working-with-us",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/living-in-dubai/",
+        "outputPath": "living-in-dubai/index.html",
+        "slug": "living-in-dubai",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/airline-airport-operations/",
+        "outputPath": "airline-airport-operations/index.html",
+        "slug": "airline-airport-operations",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/cabin-crew/",
+        "outputPath": "cabin-crew/index.html",
+        "slug": "cabin-crew",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 188,
+    "bundledAssets": [
+      "airline-airport-operations.css",
+      "airline-airport-operations.js",
+      "airline-airport-operations/02-w442x664.jpg",
+      "airline-airport-operations/03-w442x664.jpg",
+      "airline-airport-operations/1400x700px_2_desktop_global-network.jpg",
+      "airline-airport-operations/221x332_22704_mobile-2.jpg",
+      "airline-airport-operations/221x332px_2_mobile_support-services.jpg",
+      "airline-airport-operations/221x332px_6_mobile_support-services.jpg",
+      "airline-airport-operations/375x644px_2_mobile_global-network.jpg",
+      "airline-airport-operations/442-x-664.jpg",
+      "airline-airport-operations/442x664_ek-catering_mobile-4.jpg",
+      "airline-airport-operations/541x338px_1_desktop-mobile_our-people.jpg",
+      "airline-airport-operations/541x338px_2_desktop-mobile_our-people.jpg",
+      "airline-airport-operations/It-image-world-mobile.png",
+      "airline-airport-operations/It-image-world.png",
+      "airline-airport-operations/airportops-w375x275.jpg",
+      "airline-airport-operations/airportops-w600x375.jpg",
+      "cabin-crew.css",
+      "cabin-crew.js",
+      "cabin-crew/01-w634x375.jpg",
+      "cabin-crew/01-w750x346.jpg",
+      "cabin-crew/01-w800x1236.jpg",
+      "cabin-crew/02-w1200x750.jpg",
+      "cabin-crew/02-w634x375.jpg",
+      "cabin-crew/03-w634x375.jpg",
+      "cabin-crew/03-w750x470.jpg",
+      "cabin-crew/05-w634x375.jpg",
+      "cabin-crew/07-w634x375.jpg",
+      "cabin-crew/1400x397_recruitment-events.jpg",
+      "cabin-crew/216x361_mobile-sizes_accommodation.jpg",
+      "cabin-crew/216x361_mobile-sizes_concessional-travel.jpg",
+      "cabin-crew/216x361_mobile-sizes_leave-and-travel.jpg",
+      "cabin-crew/216x361_mobile-sizes_starting-salary.jpg",
+      "cabin-crew/332x185_group-medical-training.jpg",
+      "cabin-crew/332x185_induction-learning-experience.jpg",
+      "cabin-crew/332x185_safety-and-emergency.jpg",
+      "cabin-crew/332x185_service-learning-experience_rev_desktop.jpg",
+      "cabin-crew/332x185_uniform-learning-experience.jpg",
+      "cabin-crew/357x527_csv.jpg",
+      "cabin-crew/357x527_pur_desktop.jpg",
+      "cabin-crew/359x208-desktop_accomodation_rev.jpg",
+      "cabin-crew/359x208-desktop_concessional-travel-1.jpg",
+      "cabin-crew/359x208-desktop_leave-and-travel.jpg",
+      "cabin-crew/359x208-desktop_starting-salary.jpg",
+      "cabin-crew/375x103_recruitment-events.jpg",
+      "cabin-crew/664-x-370.jpg",
+      "cabin-crew/714x1054_image-3.jpg",
+      "cabin-crew/714x1054_image-4.jpg",
+      "cabin-crew/714x1054_image-7.jpg",
+      "cabin-crew/desktop-cabin-crew.jpg",
+      "cabin-crew/emirates-crew-541x338.jpg",
+      "cabin-crew/emirates-hospitaliy-experience-332x185px.jpg",
+      "cabin-crew/insurance_desktop.jpg",
+      "cabin-crew/insurance_mobile.jpg",
+      "cabin-crew/mobile-cabin-crew-female.jpg",
+      "cabin-crew/mobile-cabin-crew-male.jpg",
+      "cabin-crew/pay-icons.svg",
+      "cabin-crew/transport_desktop.jpg",
+      "cabin-crew/transport_mobile.jpg",
+      "cabin-crew/videooverlay_desktop.jpg",
+      "cabin-crew/videooverlay_mobile.jpg",
+      "canon.css",
+      "canon.js",
+      "career.css",
+      "career.js",
+      "favicon.png",
+      "fonts/emirates-bold.woff2",
+      "fonts/emirates-light.woff2",
+      "fonts/iconography.woff2",
+      "fonts/opensans-light.woff2",
+      "fonts/opensans-regular.woff",
+      "fonts/opensans-semibold.woff",
+      "img/01-w2800x1400.jpg",
+      "img/01-w768x480.jpg",
+      "img/01-w856x378.jpg",
+      "img/02-w768x480.jpg",
+      "img/austrralia.png",
+      "img/china.png",
+      "img/diversity-group_428x189_i_mobile.jpg",
+      "img/finland.png",
+      "img/generic-w80x80.jpg",
+      "img/greece.png",
+      "img/homepageimage-diversity-group_1400x395_i.jpg",
+      "img/india.png",
+      "img/iraq.png",
+      "img/japan.png",
+      "img/kenya.png",
+      "img/new-zealand.png",
+      "img/play-circle.svg",
+      "img/singapore.png",
+      "img/uae-national-d.jpg",
+      "img/uae-national-m.jpg",
+      "img/uae.png",
+      "img/uk-callout.jpg",
+      "index.css",
+      "index.js",
+      "insta/avatar.jpg",
+      "insta/post-1.jpg",
+      "insta/post-10.jpg",
+      "insta/post-11.jpg",
+      "insta/post-12.jpg",
+      "insta/post-13.jpg",
+      "insta/post-14.jpg",
+      "insta/post-15.jpg",
+      "insta/post-2.jpg",
+      "insta/post-3.jpg",
+      "insta/post-4.jpg",
+      "insta/post-5.jpg",
+      "insta/post-6.jpg",
+      "insta/post-7.jpg",
+      "insta/post-8.jpg",
+      "insta/post-9.jpg",
+      "living-in-dubai.css",
+      "living-in-dubai.js",
+      "living-in-dubai/02-w313x207-1.jpg",
+      "living-in-dubai/02-w520x323-1.jpg",
+      "living-in-dubai/03-w313x207-1.jpg",
+      "living-in-dubai/03-w520x323-1.jpg",
+      "living-in-dubai/04-w313x207-1.jpg",
+      "living-in-dubai/04-w520x323-1.jpg",
+      "living-in-dubai/05-w313x207-1.jpg",
+      "living-in-dubai/05-w520x323-1.jpg",
+      "living-in-dubai/automobile.png",
+      "living-in-dubai/burj-al-arab-520x740px.jpg",
+      "living-in-dubai/culture.jpg",
+      "living-in-dubai/dune-dashing-520x740px.jpg",
+      "living-in-dubai/education-and-learning.png",
+      "living-in-dubai/exploring-dxb.jpg",
+      "living-in-dubai/fashion.png",
+      "living-in-dubai/food-and-drink.png",
+      "living-in-dubai/healthcare.jpg",
+      "living-in-dubai/history.jpg",
+      "living-in-dubai/img2.jpg",
+      "living-in-dubai/img3.jpg",
+      "living-in-dubai/img4.jpg",
+      "living-in-dubai/img5.jpg",
+      "living-in-dubai/img6.jpg",
+      "living-in-dubai/leisure.png",
+      "living-in-dubai/lifestyle.jpg",
+      "living-in-dubai/mind-and-body.png",
+      "living-in-dubai/schools.jpg",
+      "living-in-dubai/services.png",
+      "living-in-dubai/shopping.png",
+      "living-in-dubai/trax-4436-5.jpg",
+      "living-in-dubai/trax-4436-6.jpg",
+      "living-in-dubai/trax-4436-7.jpg",
+      "working-with-us.css",
+      "working-with-us.js",
+      "working-with-us/01-1082x1676.jpg",
+      "working-with-us/01-686x1036.jpg",
+      "working-with-us/1400x395_20241_discover-group-brands.jpg",
+      "working-with-us/b2c_en-blue.png",
+      "working-with-us/benefits-desktop.jpg",
+      "working-with-us/benefits-mobile.jpg",
+      "working-with-us/bottom-2.png",
+      "working-with-us/dnata-travel.png",
+      "working-with-us/dnata.png",
+      "working-with-us/dnata4good-dektop.jpg",
+      "working-with-us/dnata4good-mobile.jpg",
+      "working-with-us/eksc_logo.png",
+      "working-with-us/emirates-aviation.png",
+      "working-with-us/emirates-flight-training-academy1.png",
+      "working-with-us/emirates.png",
+      "working-with-us/employeebenefits-362x204_annual-leave.jpg",
+      "working-with-us/employeebenefits-362x204_cash-benefits.jpg",
+      "working-with-us/employeebenefits-362x204_concessional-travel.jpg",
+      "working-with-us/employeebenefits-362x204_dnata-travel-discounts.jpg",
+      "working-with-us/employeebenefits-362x204_ek-platinum-card.jpg",
+      "working-with-us/employeebenefits-362x204_end-of-service-benefits.jpg",
+      "working-with-us/employeebenefits-362x204_medical-insurance.jpg",
+      "working-with-us/marhaba.png",
+      "working-with-us/masthead_226x378_emiratescrew.jpg",
+      "working-with-us/masthead_269x179_emiratesplayers.jpg",
+      "working-with-us/masthead_568x378px_burj-girl_desktop.jpg",
+      "working-with-us/ourcorevalues-environment.svg",
+      "working-with-us/ourcorevalues-excellence.svg",
+      "working-with-us/ourcorevalues-financial.svg",
+      "working-with-us/ourcorevalues-inclusivity.svg",
+      "working-with-us/ourcorevalues-people.svg",
+      "working-with-us/ourcorevalues-safety.svg",
+      "working-with-us/play-circle.svg",
+      "working-with-us/the-emirates-airline-foundation-desktop.jpg",
+      "working-with-us/the-emirates-airline-foundation-mobile.jpg",
+      "working-with-us/trax-4436-1.jpg",
+      "working-with-us/trax-4436-2.jpg",
+      "working-with-us/trax-4436-3.jpg",
+      "working-with-us/trax-4436-4.jpg",
+      "working-with-us/trax-4436-5.jpg"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 49
+      },
+      {
+        "slug": "working-with-us",
+        "file": "stardust/migrated/working-with-us/index.html",
+        "assetsBundled": 46
+      },
+      {
+        "slug": "living-in-dubai",
+        "file": "stardust/migrated/living-in-dubai/index.html",
+        "assetsBundled": 40
+      },
+      {
+        "slug": "airline-airport-operations",
+        "file": "stardust/migrated/airline-airport-operations/index.html",
+        "assetsBundled": 24
+      },
+      {
+        "slug": "cabin-crew",
+        "file": "stardust/migrated/cabin-crew/index.html",
+        "assetsBundled": 51
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-22T16:32:26Z",
+      "rendered": [
+        "index",
+        "working-with-us",
+        "living-in-dubai",
+        "airline-airport-operations",
+        "cabin-crew"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

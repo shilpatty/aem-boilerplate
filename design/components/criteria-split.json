@@ -1,0 +1,45 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "criteria-split",
+  "title": "Criteria split",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".criteria-split-title",
+      "description": "authored h2 28/39; above the image below 992px"
+    },
+    {
+      "part": "body",
+      "selector": ".criteria-split-body",
+      "description": "authored paragraphs (regular) + bullet lists (light)"
+    },
+    {
+      "part": "media",
+      "selector": ".criteria-split-media",
+      "description": "400px r8 portrait image; full-width art-directed image below 992px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "text",
+      "type": "richtext"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image"
+    }
+  ]
+}

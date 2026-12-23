@@ -1,0 +1,785 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-22T13:49:26.254Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "living-in-dubai",
+  "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-22T13:49:26.254Z",
+  "finalUrl": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+  "title": "Living In Dubai | Emirates Group Careers",
+  "description": "Discover the vibrant lifestyle of Dubai and learn more about the healthcare, culture, education and history of one of the most desirable places to live and work. Discover the vibrant lifestyle of Dubai and learn more about the healthcare, culture, education and history of one of the most desirable places to live and work.",
+  "og": {
+    "title": "Living In Dubai | Emirates Group Careers",
+    "description": "Discover the vibrant lifestyle of Dubai and learn more about the healthcare, culture, education and history of one of the most desirable places to live and work. Discover the vibrant lifestyle of Dubai and learn more about the healthcare, culture, education and history of one of the most desirable places to live and work.",
+    "image": "https://www.emiratesgroupcareers.com/images/og-linkedin.jpg",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Welcome to your new home"
+    },
+    {
+      "tag": "h2",
+      "text": "What to expect in Dubai"
+    },
+    {
+      "tag": "h3",
+      "text": "Lifestyle"
+    },
+    {
+      "tag": "h2",
+      "text": "Things to do in your new home city"
+    },
+    {
+      "tag": "h3",
+      "text": "EXPERIENCE"
+    },
+    {
+      "tag": "h2",
+      "text": "Initiatives and achievements"
+    },
+    {
+      "tag": "h3",
+      "text": "2026 is the \"Year of Family\""
+    },
+    {
+      "tag": "h3",
+      "text": "The world’s business hub"
+    },
+    {
+      "tag": "h3",
+      "text": "Dubai Tourism"
+    },
+    {
+      "tag": "h2",
+      "text": "Emirates Platinum Programme"
+    },
+    {
+      "tag": "h3",
+      "text": "Automotive"
+    },
+    {
+      "tag": "h3",
+      "text": "Education & Learning"
+    },
+    {
+      "tag": "h3",
+      "text": "Fashion"
+    },
+    {
+      "tag": "h2",
+      "text": "Join us in Dubai"
+    },
+    {
+      "tag": "h2",
+      "text": "We value your privacy"
+    }
+  ],
+  "body": [
+    "LIVING IN DUBAI",
+    "Calling the dynamic city of Dubai your home is just one of the many benefits of joining the Emirates Group.",
+    "What to expect in Dubai",
+    "Do what you enjoy most",
+    "Emirates Platinum is the official privilege programme for Emirates Group employees, offering access to discounts, special offers, vouchers, gift cards and leisure clubs – across both the UAE and abroad.",
+    "Car servicing, tyres & batteries, new car purchase or car rental.",
+    "Choose from nurseries, schools, universities or classes across the UAE.",
+    "Get discounts on jewellery, clothing, footwear, handbags and many more.",
+    "Take the first step toward an exciting and rewarding career with us."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Emirates Group Careers",
+      "href": "/"
+    },
+    {
+      "label": "Working with us",
+      "href": "/working-with-us/"
+    },
+    {
+      "label": "Living in Dubai",
+      "href": "/living-in-dubai/"
+    },
+    {
+      "label": "Careers",
+      "href": "#"
+    },
+    {
+      "label": "UAE Nationals",
+      "href": "/uae-nationals/"
+    },
+    {
+      "label": "Login",
+      "href": "https://emiratesjobs.avature.net/careersmarketplace/Login"
+    },
+    {
+      "label": "Lifestyle",
+      "href": null
+    },
+    {
+      "label": "School",
+      "href": null
+    },
+    {
+      "label": "Health Care",
+      "href": null
+    },
+    {
+      "label": "History",
+      "href": null
+    },
+    {
+      "label": "Exploring Dubai",
+      "href": null
+    },
+    {
+      "label": "Culture",
+      "href": null
+    },
+    {
+      "label": "See all",
+      "href": "https://www.emirates.com/ae/english/dubai/"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://uaeyearof.ae/en/2026"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.investindubai.gov.ae/en/why-dubai/d33-agenda"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.tripadvisor.com/TravelersChoice"
+    },
+    {
+      "label": "See all vacancies",
+      "href": "https://www.emiratesgroupcareers.com/search-and-apply/"
+    },
+    {
+      "label": "Airline & Airport Operations",
+      "href": "/airline-airport-operations/"
+    },
+    {
+      "label": "Cabin Crew",
+      "href": "/cabin-crew/"
+    },
+    {
+      "label": "Commercial",
+      "href": "/commercial/"
+    },
+    {
+      "label": "Corporate",
+      "href": "/corporate/"
+    },
+    {
+      "label": "Customer Services",
+      "href": "/customer-services/"
+    },
+    {
+      "label": "Engineering",
+      "href": "/engineering/"
+    },
+    {
+      "label": "Information Technology",
+      "href": "/information-technology/"
+    },
+    {
+      "label": "Pilots",
+      "href": "/pilots/"
+    },
+    {
+      "label": "UAE Nationals",
+      "href": "/uae-nationals/"
+    },
+    {
+      "label": "Working with us",
+      "href": "/working-with-us/"
+    },
+    {
+      "label": "Living in Dubai",
+      "href": "/living-in-dubai/"
+    },
+    {
+      "label": "All open positions",
+      "href": "/search-and-apply/#all"
+    },
+    {
+      "label": "Emirates.com",
+      "href": "http://emirates.com"
+    },
+    {
+      "label": "dnata.com",
+      "href": "http://dnata.com"
+    },
+    {
+      "label": "Media Centre",
+      "href": "https://www.theemiratesgroup.com/media-centre/"
+    },
+    {
+      "label": "FAQs",
+      "href": "/help-and-support/"
+    },
+    {
+      "label": "Terms and Conditions",
+      "href": "/terms-and-conditions/"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "/cookie-policy/"
+    },
+    {
+      "label": "Recruitment Fraud",
+      "href": "/recruitment-fraud/"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/Emirates/?fref=ts"
+    },
+    {
+      "label": "Twitter",
+      "href": "https://twitter.com/emirates"
+    },
+    {
+      "label": "Linkedin",
+      "href": "https://www.linkedin.com/company/emirates"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/emirates/?hl=en"
+    },
+    {
+      "label": "cookie policy",
+      "href": "https://www.emiratesgroupcareers.com/cookie-policy/"
+    },
+    {
+      "label": "Cookie preferences",
+      "href": null
+    },
+    {
+      "label": "Accept",
+      "href": null
+    }
+  ],
+  "links": [
+    "https://www.emiratesgroupcareers.com/",
+    "https://www.emiratesgroupcareers.com/working-with-us/",
+    "https://www.emiratesgroupcareers.com/living-in-dubai/",
+    "https://www.emiratesgroupcareers.com/living-in-dubai/#",
+    "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+    "https://www.emiratesgroupcareers.com/cabin-crew/",
+    "https://www.emiratesgroupcareers.com/commercial/",
+    "https://www.emiratesgroupcareers.com/corporate/",
+    "https://www.emiratesgroupcareers.com/customer-services/",
+    "https://www.emiratesgroupcareers.com/engineering/",
+    "https://www.emiratesgroupcareers.com/information-technology/",
+    "https://www.emiratesgroupcareers.com/pilots/",
+    "https://www.emiratesgroupcareers.com/search-and-apply/#all",
+    "https://www.emiratesgroupcareers.com/uae-nationals/",
+    "https://emiratesjobs.avature.net/careersmarketplace/Login",
+    "https://www.emirates.com/ae/english/dubai/",
+    "https://www.emirates.com/ae/english/dubai/explore/outdoor-and-adventure/",
+    "https://www.emirates.com/ae/english/dubai/explore/food-and-drinks/",
+    "https://www.emirates.com/ae/english/dubai/explore/culture/",
+    "https://www.emirates.com/ae/english/dubai/explore/entertainment/",
+    "https://uaeyearof.ae/en/2026",
+    "https://www.investindubai.gov.ae/en/why-dubai/d33-agenda",
+    "https://www.tripadvisor.com/TravelersChoice",
+    "https://www.emiratesgroupcareers.com/search-and-apply/",
+    "http://emirates.com/",
+    "http://dnata.com/",
+    "https://www.theemiratesgroup.com/media-centre/",
+    "https://www.emiratesgroupcareers.com/help-and-support/",
+    "https://www.emiratesgroupcareers.com/terms-and-conditions/",
+    "https://www.emiratesgroupcareers.com/privacy-policy/",
+    "https://www.emiratesgroupcareers.com/cookie-policy/",
+    "https://www.emiratesgroupcareers.com/recruitment-fraud/",
+    "https://www.facebook.com/Emirates/?fref=ts",
+    "https://twitter.com/emirates",
+    "https://www.linkedin.com/company/emirates",
+    "https://www.instagram.com/emirates/?hl=en",
+    "https://www.onetrust.com/solutions/consent-and-preferences/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/xuhegqx5/img4.jpg",
+        "alt": "Become A Part - TOP BANNER",
+        "w": 2800,
+        "h": 1400
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/m22l1db3/dune-dashing-520x740px.jpg",
+        "alt": "Become A Part - TOP BANNER",
+        "w": 520,
+        "h": 740
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/0zcd0xom/img2.jpg",
+        "alt": "Become A Part - TOP BANNER",
+        "w": 520,
+        "h": 520
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/kv5hz2ew/img3.jpg",
+        "alt": "Become A Part - TOP BANNER",
+        "w": 520,
+        "h": 520
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/rbvgkuc3/img5.jpg",
+        "alt": "Become A Part - TOP BANNER",
+        "w": 520,
+        "h": 266
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/43ihz2fh/img6.jpg",
+        "alt": "Become A Part - TOP BANNER",
+        "w": 520,
+        "h": 648
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/ts1m32ml/burj-al-arab-520x740px.jpg",
+        "alt": "Become A Part - TOP BANNER",
+        "w": 520,
+        "h": 740
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/fy1nz4g4/lifestyle.jpg",
+        "alt": "What to expect in Dubai",
+        "w": 453,
+        "h": 672
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/pb1jl5gx/03-w520x323-1.jpg",
+        "alt": "Things to do in your new home city",
+        "w": 520,
+        "h": 323
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/thanjge3/02-w520x323-1.jpg",
+        "alt": "Things to do in your new home city",
+        "w": 520,
+        "h": 323
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/30kbb2cb/05-w520x323-1.jpg",
+        "alt": "Things to do in your new home city",
+        "w": 520,
+        "h": 323
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/sgoopx12/04-w520x323-1.jpg",
+        "alt": "Things to do in your new home city",
+        "w": 520,
+        "h": 323
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/255lljoj/trax-4436-5.jpg",
+        "alt": "Initiatives and achievements",
+        "w": 600,
+        "h": 600
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/i3jn0xuo/trax-4436-7.jpg",
+        "alt": "Initiatives and achievements",
+        "w": 600,
+        "h": 600
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/2xfdobcv/trax-4436-6.jpg",
+        "alt": "Initiatives and achievements",
+        "w": 600,
+        "h": 600
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/oxjp0orw/automobile.png",
+        "alt": "Emirates Platinum Programme",
+        "w": 332,
+        "h": 211
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/uh3pwb40/education-and-learning.png",
+        "alt": "Emirates Platinum Programme",
+        "w": 332,
+        "h": 221
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/vmokk1hu/fashion.png",
+        "alt": "Emirates Platinum Programme",
+        "w": 331,
+        "h": 220
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/fe2n4vqp/food-and-drink.png",
+        "alt": "Emirates Platinum Programme",
+        "w": 333,
+        "h": 246
+      },
+      {
+        "src": "https://www.emiratesgroupcareers.com/media/swxl4ybv/leisure.png",
+        "alt": "Emirates Platinum Programme",
+        "w": 331,
+        "h": 223
+      },
+      {
+        "src": "https://cdn.cookielaw.org/logos/cec30227-6072-4eab-b097-3928aeec0bdb/1d19d71e-4053-4fe5-b644-0e6e81fa4720/eb97b85d-91d8-4e51-b6d1-120c10d88b8d/emirates-logo-badge.png",
+        "alt": "Company Logo",
+        "w": 90,
+        "h": 60
+      },
+      {
+        "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+        "alt": "Powered by Onetrust",
+        "w": 568,
+        "h": 53
+      }
+    ],
+    "allImgCount": 30,
+    "cssBackgrounds": [],
+    "modals": [
+      "We value your privacyWe use cookies to help our website function properly, for analytics, marketing and to personalise the content you see.By accepting, you agree to the use of all of these cookies.You can update your preferences by clicking the cookie preferences button or at any time by going to our cookie policy.Cookie preferences Accept",
+      "Customise your preferencesWe use several types of cookies to run our website, for analytics and to personalise the content you see, like showing you relevant ads and remembering you every time you visit. If you disable certain cookies, you may not be able to use some of the functions of our website or enjoy a personalised experience. You can choose the type of cookies we use here. cookie policyAllow AllYou can change your preferences at any time. For more information please see our cookie policy.Essential cookiesThese cookies are required to perform basic website functionality.Always ActiveThese cookies are essential for the operation of our Platforms. They include, for example, cookies which enable you to log into secure areas of our websites; progress or complete a booking; or make use of our other online services. These cookies also help us understand how users navigate and interact with our website, which means we can continue to improve the overall experience without identifying or targeting any individual user. Functional cookiesThese cookies allow us to personalise content for you and improve your experience. Functional cookiesThese cookies allow us to personalise content for you and improve your experience. These cookies are used to recognise a user when they return to our Platforms. This enables us to personalise content for you, greet you by name, provide your Skywards details if you are registered, remember your preferences (for example, your choice of language or region) and provide assistance where necessary. Marketing cookiesThese cookies are used to display ads that may be relevant to you. Marketing cookiesThese cookies are used to display ads that may be relevant to you. These cookies record your visit to our websites, the pages you have visited and actions you have taken. We will use this information to make our advertising displayed on other platforms (by third party advertising providers) more relevant to you. We may share this information with third parties for this purpose, for example, we may serve you a relevant advertisement based on your browsing history with our platforms. We also use third party cookies so we can personalise our advertisements to you and to help us analyse our customers' behaviour. Our third party advertising providers set anonymous cookies on other websites that we advertise on. If you receive one of those cookies, we may then use it to identify you as having visited that site if you later visit our Platforms. We then personalise our advertisements to you based on this information.Back ButtonCookie List Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label Save & continue"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--primary-blue": "#375aed",
+    "--primary-red": "#d71921",
+    "--secondary-red": "#c60c30",
+    "--primary-222": "#222",
+    "--primary-333": "#333",
+    "--primary-666": "#666",
+    "--primary-444": "#444",
+    "--gray-f9f9f9": "#f9f9f9",
+    "--gray-alpha": "rgba(96, 96, 96, 0.1)",
+    "--gray-ebebeb": "#ebebeb",
+    "--open-sans": "\"Open Sans\", Arial",
+    "--open-sans-light": "\"Open Sans Light\", \"Open Sans\", Arial",
+    "--space-xxxs": "0.25rem",
+    "--space-xxs": "0.5rem",
+    "--space-xs": "0.75rem",
+    "--space-s": "1rem",
+    "--space-m": "1.6rem",
+    "--space-l": "2rem",
+    "--space-xl": "2.5rem",
+    "--space-xxl": "3rem",
+    "--border-radius-regular": "0.8rem",
+    "--font-size-large": "1.8rem",
+    "--font-size-medium": "1.6rem",
+    "--font-size-regular": "1.4rem",
+    "--font-size-small": "1.2rem",
+    "--font-size-xsmall": "1rem",
+    "--font-size-xxs": ".8rem",
+    "--line-height-regular": "1.57",
+    "--line-height-medium": "1.22",
+    "--line-height-large": "1.88",
+    "--font-weight-light": "300",
+    "--font-weight-regular": "400",
+    "--font-weight-medium": "600",
+    "--font-weight-bold": "700",
+    "--box-shadow-regular": "0 4px 30px 0 rgba(96, 96, 96, 0.1)",
+    "--shadow-black-10": "rgba(0, 0, 0, 0.1)",
+    "--shadow-black-15": "rgba(0, 0, 0, 0.15)",
+    "--shadow-black-20": "rgba(0, 0, 0, 0.2)",
+    "--shadow-black-50": "rgba(0, 0, 0, 0.5)",
+    "--shadow-black-80": "rgba(0, 0, 0, 0.8)",
+    "--shadow-white-75": "rgba(255, 255, 255, 0.75)",
+    "--vh": "9px",
+    "--container-pos": "170px"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 15,
+    "mainTextLen": 5185,
+    "realImageCount": 22,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 6299
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "pagead2.googlesyndication.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "dl",
+          "dma",
+          "dma_cps",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://pagead2.googlesyndication.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/d630075f-06de-4392-8b27-b557e2a29842.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "geolocation.onetrust.com",
+        "path": "/cookieconsentpub/v1/geo/location",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_fv",
+          "_nsi",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dma_cps",
+          "dt",
+          "en",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "ibt",
+          "ir",
+          "ngs",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/d630075f-06de-4392-8b27-b557e2a29842/0195ad0f-9777-7984-9722-e064f8f011e4/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202607.1.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 3974,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otFlat.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 14433,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202607.1.0/assets/v2/otPcCenter.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202607.1.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "bf95260fvo.bf.dynatrace.com",
+        "path": "/bf",
+        "query": [
+          "app",
+          "bp",
+          "crc",
+          "en",
+          "end",
+          "flavor",
+          "modifiedSince",
+          "sn",
+          "svrid",
+          "type",
+          "vi"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 226,
+        "hits": 5,
+        "example": "https://bf95260fvo.bf.dynatrace.com/bf",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "www.googletagmanager.com",
+        "count": 3
+      },
+      {
+        "host": "dok.js-cdn.dynatrace.com",
+        "count": 2
+      },
+      {
+        "host": "www.youtube.com",
+        "count": 2
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "count": 2
+      },
+      {
+        "host": "ajax.googleapis.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 3,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 10,
+      "thirdPartyScriptHosts": 5,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/living-in-dubai.png",
+  "renderedHtml": "pages/living-in-dubai.html",
+  "slots": {
+    "hero": "section.home_top_bjx",
+    "video": "section.video_comp__dlts",
+    "expect-tabs": "section.bg-white.letter-spacing-05",
+    "things-to-do": "section.exp-carousel-comp",
+    "initiatives": "section.gallery_carousel_comp",
+    "platinum": "section.carousel__comp_rmh",
+    "cta-band": "section.joinus__comp_HxkZF"
+  }
+}

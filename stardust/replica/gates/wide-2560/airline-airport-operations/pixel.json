@@ -1,0 +1,225 @@
+{
+  "a": "stardust/replica/gates/wide-2560/airline-airport-operations/origin.png",
+  "b": "stardust/replica/gates/wide-2560/airline-airport-operations/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3531,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 8603,
+  "pct": 0.1,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/airline-airport-operations/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.3
+    },
+    {
+      "y0": 3500,
+      "y1": 3531,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.1,
+    "differingPixels": 8603,
+    "compared": {
+      "width": 2560,
+      "height": 3531,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 3500,
+        "y1": 3531,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.1,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations",
+    "key": {
+      "v": 3,
+      "build": "https://main--e64d9d43--aemcoder.aem.live/airline-airport-operations",
+      "source": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "423afa1445959a1e",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "4026a2833cb8310d",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "2043c9c2f93a427b",
+      "instruments": "5014c7b0f991df80",
+      "page content": "7b124a35f7c74e0a",
+      "shared code": "e8bc92e73c956b2c",
+      "block career-header": "f775cb981e708778",
+      "block faq-accordion": "7f55eb6e9942db54",
+      "block joinus-cta-band": "627dd11845fcbe91",
+      "block role-explorer": "75ad89c2d2229ef0",
+      "block secondary-nav": "c92412f7bfba6f54",
+      "block video-feature": "f7337b2bfc8319ee",
+      "block video-split": "a8f6b6e4721a0a83"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 2,
+          "textNodes": 51,
+          "controls": 53,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.role-explorer-chips",
+            "path": "div.role-explorer-listing > div.role-explorer-chips > div.role-explorer-chips-track > div.role-explorer-chip",
+            "text": "in-flight services support",
+            "cutMin": 170,
+            "cutMax": 170
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.role-explorer-chips",
+            "path": "div.role-explorer-chips-track > div.role-explorer-chip > div.role-explorer-chip-label > p",
+            "text": "in-flight services support",
+            "cutMin": 96,
+            "cutMax": 96
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 2,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-22T20:28:35.781Z"
+  }
+}

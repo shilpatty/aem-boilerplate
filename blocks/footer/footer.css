@@ -1,67 +1,188 @@
-footer {
-  background-color: #333;
-  color: #fff;
-  font-size: 12px;
+/* footer — lifted from canon.css (source: body > footer), mobile-first */
+.footer .site-footer {
   position: relative;
+  padding: 35px 0;
+  background: var(--gray-footer);
+  color: var(--primary-444);
+  font-family: var(--open-sans);
+  font-weight: 300;
+  letter-spacing: 0.5px;
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 20px 24px;
+.footer .container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
 }
 
-footer .footer p {
+.footer .footer-cols {
+  display: block;
+}
+
+.footer .footer-links li {
+  height: 36px;
+  padding-top: 6px;
+  line-height: 14px;
+}
+
+.footer .footer-links a:any-link {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 14px;
+}
+
+.footer .footer-links a.ext {
+  margin-top: -4px;
+}
+
+.footer .footer-links a:hover {
+  color: var(--primary-red);
+}
+
+.footer .external-icon {
+  position: relative;
+  top: 2px;
+  margin-left: 5px;
+  color: #909090;
+  font-size: 16px;
+}
+
+.footer .footer-links a:hover .external-icon {
+  color: inherit;
+}
+
+.footer .footer-divider hr {
+  margin: 10px 0 20px;
+  border: 0;
+  border-top: 0.5px solid rgb(144 144 144 / 50%);
+}
+
+.footer .social {
+  margin-top: 6px;
+}
+
+.footer .social ul {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  line-height: 14px;
+}
+
+.footer .social a:any-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  overflow: hidden;
+  border-radius: 100px;
+  background: #fff;
+  color: #666;
+  font-size: 0;
+  line-height: 0;
+}
+
+.footer .social svg {
+  width: 38px;
+  height: 38px;
+}
+
+.footer .footer-logo {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 35px;
+}
+
+.footer .footer-mark p,
+.footer .copyrights p {
   margin: 0;
 }
 
-/* hide the logo section - original footer has no logo */
-footer .footer .section:first-child {
-  display: none;
+.footer .footer-mark a:any-link {
+  display: block;
+  font-size: 0;
+  line-height: 0;
 }
 
-/* link rows - inline, small white text */
-footer .footer .section:nth-child(2) ul {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 8px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 24px;
+.footer .footer-mark .icon {
+  display: block;
+  width: 78px;
+  height: auto;
 }
 
-footer .footer .section:nth-child(2) ul:last-child {
-  margin-bottom: 0;
+.footer .footer-mark img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-footer .footer .section:nth-child(2) li {
-  padding: 0;
-}
-
-footer .footer .section:nth-child(2) a {
-  color: #fff;
-  text-decoration: none;
+.footer .copyrights {
+  margin-left: 25px;
   font-size: 12px;
-  line-height: 1.6;
+  line-height: 1.76;
 }
 
-footer .footer .section:nth-child(2) a:hover {
-  text-decoration: underline;
+/* second line of the legal text (source ._2nd_line): own line below 992px */
+.footer .copyrights em {
+  display: block;
+  font-style: normal;
 }
 
-/* copyright / charity text */
-footer .footer .section:last-child {
-  margin-top: 8px;
+@media (width >= 768px) {
+  .footer .site-footer {
+    padding: 50px 0;
+  }
+
+  .footer .container {
+    width: 750px;
+  }
+
+  .footer .footer-cols {
+    display: flex;
+  }
+
+  .footer .footer-col {
+    width: 33.3333%;
+  }
+
+  .footer .footer-links li {
+    height: 38px;
+    padding-top: 8px;
+  }
+
+  .footer .footer-divider {
+    display: none;
+  }
+
+  .footer .social {
+    margin-top: 80px;
+  }
 }
 
-footer .footer .section:last-child p {
-  color: rgb(255 255 255 / 80%);
-  font-size: 12px;
-  margin: 0 0 4px;
+@media (width >= 992px) {
+  .footer .container {
+    width: 970px;
+  }
+
+  .footer .footer-logo {
+    align-items: flex-end;
+  }
+
+  .footer .footer-mark .icon {
+    width: 112px;
+  }
+
+  .footer .copyrights {
+    margin-left: 35px;
+  }
+
+  .footer .copyrights em {
+    display: inline;
+  }
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 20px 32px;
+@media (width >= 1200px) {
+  .footer .container {
+    width: 1130px;
   }
 }

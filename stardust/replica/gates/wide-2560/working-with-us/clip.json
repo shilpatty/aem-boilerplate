@@ -1,0 +1,1382 @@
+{
+ "url": "https://main--e64d9d43--aemcoder.aem.live/working-with-us",
+ "at": "2026-12-22T20:29:01.646Z",
+ "width": 2560,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 6970,
+ "pageW": 2560,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 3,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 12,
+  "offPage": 9,
+  "textNodes": 106,
+  "controls": 56,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 77,
+   "path": "div.benefit-tabs.block > div.benefit-tabs-strip > p.benefit-tabs-item > a.benefit-tabs-tab",
+   "text": "end of service benefits",
+   "clipper": "div.benefit-tabs-strip",
+   "rect": {
+    "l": 1718,
+    "t": 2692,
+    "r": 1907,
+    "b": 2732,
+    "w": 189,
+    "h": 40
+   },
+   "clip": {
+    "l": 730,
+    "t": 2676,
+    "r": 1830,
+    "b": 2748,
+    "w": 1100,
+    "h": 72
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 61,
+   "path": "div.benefit-tabs.block > div.benefit-tabs-strip > p.benefit-tabs-item > a.benefit-tabs-tab",
+   "text": "end of service benefits",
+   "clipper": "div.benefit-tabs-strip",
+   "rect": {
+    "l": 1734,
+    "t": 2702,
+    "r": 1891,
+    "b": 2721,
+    "w": 157,
+    "h": 19
+   },
+   "clip": {
+    "l": 730,
+    "t": 2676,
+    "r": 1830,
+    "b": 2748,
+    "w": 1100,
+    "h": 72
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 52,
+   "path": "div > div.gallery-carousel-cap > div.gallery-carousel-desc > p",
+   "text": "emirates group is made up of 50 specialist brands, making us",
+   "clipper": "div.gallery-carousel-viewport",
+   "rect": {
+    "l": 2244,
+    "t": 4472,
+    "r": 2589,
+    "b": 4491,
+    "w": 345,
+    "h": 19
+   },
+   "clip": {
+    "l": 1280,
+    "t": 3926,
+    "r": 2560,
+    "b": 4545,
+    "w": 1280,
+    "h": 619
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 3,
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "emirates is one of the world’s fastest growing airlines. bas",
+   "clipper": "p",
+   "rect": {
+    "l": 763,
+    "t": 5871,
+    "r": 954,
+    "b": 5890,
+    "w": 191,
+    "h": 19
+   },
+   "clip": {
+    "l": 763,
+    "t": 5870,
+    "r": 973,
+    "b": 5936,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 6
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 2,
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "dnata is one of the world’s largest air services providers, ",
+   "clipper": "p",
+   "rect": {
+    "l": 1038,
+    "t": 5871,
+    "r": 1209,
+    "b": 5890,
+    "w": 172,
+    "h": 19
+   },
+   "clip": {
+    "l": 1038,
+    "t": 5870,
+    "r": 1248,
+    "b": 5936,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 6
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "operates a global logistics capability from the world's larg",
+   "clipper": "p",
+   "rect": {
+    "l": 1313,
+    "t": 5871,
+    "r": 1483,
+    "b": 5890,
+    "w": 170,
+    "h": 19
+   },
+   "clip": {
+    "l": 1313,
+    "t": 5870,
+    "r": 1523,
+    "b": 5936,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 4
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.card-carousel-track > li.card-carousel-item > figure > a.card-carousel-link",
+   "text": "emirates flight training academy",
+   "clipper": "div.card-carousel-viewport",
+   "rect": {
+    "l": 1839,
+    "t": 5635,
+    "r": 2097,
+    "b": 5992,
+    "w": 258,
+    "h": 357
+   },
+   "clip": {
+    "l": 730,
+    "t": 5610,
+    "r": 1830,
+    "b": 6017,
+    "w": 1100,
+    "h": 407
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "figure > figcaption > div.card-carousel-title > h3#emirates-flight-training-academy",
+   "text": "emirates flight training academy",
+   "clipper": "figcaption",
+   "rect": {
+    "l": 1863,
+    "t": 5837,
+    "r": 2060,
+    "b": 5861,
+    "w": 197,
+    "h": 24
+   },
+   "clip": {
+    "l": 1839,
+    "t": 5809,
+    "r": 2097,
+    "b": 5984,
+    "w": 258,
+    "h": 175
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "the new world class facility providing ab initio flight trai",
+   "clipper": "p",
+   "rect": {
+    "l": 1863,
+    "t": 5890,
+    "r": 2039,
+    "b": 5909,
+    "w": 176,
+    "h": 19
+   },
+   "clip": {
+    "l": 1863,
+    "t": 5889,
+    "r": 2073,
+    "b": 5955,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 3
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.card-carousel-track > li.card-carousel-item > figure > a.card-carousel-link",
+   "text": "dnata travel",
+   "clipper": "div.card-carousel-viewport",
+   "rect": {
+    "l": 2114,
+    "t": 5635,
+    "r": 2372,
+    "b": 5992,
+    "w": 258,
+    "h": 357
+   },
+   "clip": {
+    "l": 730,
+    "t": 5610,
+    "r": 1830,
+    "b": 6017,
+    "w": 1100,
+    "h": 407
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "figure > figcaption > div.card-carousel-title > h3#dnata-travel",
+   "text": "dnata travel",
+   "clipper": "figcaption",
+   "rect": {
+    "l": 2138,
+    "t": 5837,
+    "r": 2242,
+    "b": 5861,
+    "w": 104,
+    "h": 24
+   },
+   "clip": {
+    "l": 2114,
+    "t": 5809,
+    "r": 2372,
+    "b": 5984,
+    "w": 258,
+    "h": 175
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "multi-channel travel agency in the uae, ksa, bahrain, oman, ",
+   "clipper": "p",
+   "rect": {
+    "l": 2138,
+    "t": 5871,
+    "r": 2332,
+    "b": 5890,
+    "w": 195,
+    "h": 19
+   },
+   "clip": {
+    "l": 2138,
+    "t": 5870,
+    "r": 2348,
+    "b": 5936,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 3
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.card-carousel-track > li.card-carousel-item > figure > a.card-carousel-link",
+   "text": "emirates aviation university",
+   "clipper": "div.card-carousel-viewport",
+   "rect": {
+    "l": 2389,
+    "t": 5635,
+    "r": 2647,
+    "b": 5992,
+    "w": 258,
+    "h": 357
+   },
+   "clip": {
+    "l": 730,
+    "t": 5610,
+    "r": 1830,
+    "b": 6017,
+    "w": 1100,
+    "h": 407
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "figure > figcaption > div.card-carousel-title > h3#emirates-aviation-university",
+   "text": "emirates aviation university",
+   "clipper": "figcaption",
+   "rect": {
+    "l": 2413,
+    "t": 5837,
+    "r": 2559,
+    "b": 5861,
+    "w": 146,
+    "h": 24
+   },
+   "clip": {
+    "l": 2389,
+    "t": 5809,
+    "r": 2647,
+    "b": 5984,
+    "w": 258,
+    "h": 175
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 27,
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "one of the region’s leading educational institutes for aviat",
+   "clipper": "p",
+   "rect": {
+    "l": 2413,
+    "t": 5890,
+    "r": 2587,
+    "b": 5909,
+    "w": 175,
+    "h": 19
+   },
+   "clip": {
+    "l": 2413,
+    "t": 5889,
+    "r": 2623,
+    "b": 5955,
+    "w": 210,
+    "h": 66
+   },
+   "lines": 3
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 1118,
+   "y": 43,
+   "w": 127,
+   "h": 22
+  },
+  {
+   "x": 1273,
+   "y": 43,
+   "w": 117,
+   "h": 22
+  },
+  {
+   "x": 1419,
+   "y": 43,
+   "w": 61,
+   "h": 22
+  },
+  {
+   "x": 1526,
+   "y": 43,
+   "w": 112,
+   "h": 22
+  },
+  {
+   "x": 1733,
+   "y": 44,
+   "w": 43,
+   "h": 22
+  },
+  {
+   "x": 1152,
+   "y": 154,
+   "w": 257,
+   "h": 43
+  },
+  {
+   "x": 901,
+   "y": 209,
+   "w": 758,
+   "h": 22
+  },
+  {
+   "x": 1214,
+   "y": 262,
+   "w": 132,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1094,
+   "w": 316,
+   "h": 33
+  },
+  {
+   "x": 1335,
+   "y": 1157,
+   "w": 393,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1185,
+   "w": 397,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1213,
+   "w": 445,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1241,
+   "w": 444,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1269,
+   "w": 403,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1297,
+   "w": 425,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1325,
+   "w": 363,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1363,
+   "w": 308,
+   "h": 22
+  },
+  {
+   "x": 1335,
+   "y": 1391,
+   "w": 233,
+   "h": 22
+  },
+  {
+   "x": 1059,
+   "y": 1825,
+   "w": 269,
+   "h": 43
+  },
+  {
+   "x": 1329,
+   "y": 1825,
+   "w": 172,
+   "h": 43
+  },
+  {
+   "x": 1023,
+   "y": 1896,
+   "w": 514,
+   "h": 22
+  },
+  {
+   "x": 1120,
+   "y": 1924,
+   "w": 319,
+   "h": 22
+  },
+  {
+   "x": 803,
+   "y": 2083,
+   "w": 127,
+   "h": 19
+  },
+  {
+   "x": 741,
+   "y": 2128,
+   "w": 251,
+   "h": 22
+  },
+  {
+   "x": 817,
+   "y": 2152,
+   "w": 99,
+   "h": 22
+  },
+  {
+   "x": 1206,
+   "y": 2083,
+   "w": 147,
+   "h": 19
+  },
+  {
+   "x": 1146,
+   "y": 2128,
+   "w": 269,
+   "h": 22
+  },
+  {
+   "x": 1216,
+   "y": 2152,
+   "w": 127,
+   "h": 22
+  },
+  {
+   "x": 1620,
+   "y": 2083,
+   "w": 146,
+   "h": 19
+  },
+  {
+   "x": 1587,
+   "y": 2128,
+   "w": 212,
+   "h": 22
+  },
+  {
+   "x": 1609,
+   "y": 2152,
+   "w": 168,
+   "h": 22
+  },
+  {
+   "x": 779,
+   "y": 2294,
+   "w": 175,
+   "h": 19
+  },
+  {
+   "x": 761,
+   "y": 2338,
+   "w": 211,
+   "h": 22
+  },
+  {
+   "x": 768,
+   "y": 2362,
+   "w": 197,
+   "h": 22
+  },
+  {
+   "x": 1237,
+   "y": 2294,
+   "w": 87,
+   "h": 19
+  },
+  {
+   "x": 1155,
+   "y": 2338,
+   "w": 249,
+   "h": 22
+  },
+  {
+   "x": 1228,
+   "y": 2362,
+   "w": 105,
+   "h": 22
+  },
+  {
+   "x": 1618,
+   "y": 2294,
+   "w": 151,
+   "h": 19
+  },
+  {
+   "x": 1568,
+   "y": 2338,
+   "w": 251,
+   "h": 22
+  },
+  {
+   "x": 1631,
+   "y": 2362,
+   "w": 125,
+   "h": 22
+  },
+  {
+   "x": 730,
+   "y": 2538,
+   "w": 215,
+   "h": 33
+  },
+  {
+   "x": 730,
+   "y": 2593,
+   "w": 1066,
+   "h": 22
+  },
+  {
+   "x": 730,
+   "y": 2621,
+   "w": 728,
+   "h": 22
+  },
+  {
+   "x": 758,
+   "y": 2702,
+   "w": 95,
+   "h": 19
+  },
+  {
+   "x": 890,
+   "y": 2702,
+   "w": 123,
+   "h": 19
+  },
+  {
+   "x": 1050,
+   "y": 2702,
+   "w": 133,
+   "h": 19
+  },
+  {
+   "x": 1220,
+   "y": 2702,
+   "w": 159,
+   "h": 19
+  },
+  {
+   "x": 1416,
+   "y": 2702,
+   "w": 154,
+   "h": 19
+  },
+  {
+   "x": 1607,
+   "y": 2702,
+   "w": 90,
+   "h": 19
+  },
+  {
+   "x": 1734,
+   "y": 2702,
+   "w": 157,
+   "h": 19
+  },
+  {
+   "x": 1132,
+   "y": 2784,
+   "w": 95,
+   "h": 19
+  },
+  {
+   "x": 1132,
+   "y": 2815,
+   "w": 678,
+   "h": 19
+  },
+  {
+   "x": 1132,
+   "y": 2843,
+   "w": 684,
+   "h": 19
+  },
+  {
+   "x": 1132,
+   "y": 2871,
+   "w": 686,
+   "h": 19
+  },
+  {
+   "x": 1132,
+   "y": 2899,
+   "w": 392,
+   "h": 19
+  },
+  {
+   "x": 755,
+   "y": 3379,
+   "w": 502,
+   "h": 43
+  },
+  {
+   "x": 755,
+   "y": 3427,
+   "w": 313,
+   "h": 43
+  },
+  {
+   "x": 730,
+   "y": 4081,
+   "w": 219,
+   "h": 55
+  },
+  {
+   "x": 949,
+   "y": 4081,
+   "w": 81,
+   "h": 55
+  },
+  {
+   "x": 730,
+   "y": 4136,
+   "w": 153,
+   "h": 55
+  },
+  {
+   "x": 730,
+   "y": 4212,
+   "w": 426,
+   "h": 22
+  },
+  {
+   "x": 730,
+   "y": 4236,
+   "w": 415,
+   "h": 22
+  },
+  {
+   "x": 730,
+   "y": 4260,
+   "w": 432,
+   "h": 22
+  },
+  {
+   "x": 730,
+   "y": 4284,
+   "w": 417,
+   "h": 22
+  },
+  {
+   "x": 730,
+   "y": 4308,
+   "w": 302,
+   "h": 22
+  },
+  {
+   "x": 1280,
+   "y": 4403,
+   "w": 246,
+   "h": 17
+  },
+  {
+   "x": 1280,
+   "y": 4427,
+   "w": 358,
+   "h": 27
+  },
+  {
+   "x": 1280,
+   "y": 4472,
+   "w": 333,
+   "h": 19
+  },
+  {
+   "x": 1280,
+   "y": 4497,
+   "w": 385,
+   "h": 19
+  },
+  {
+   "x": 1762,
+   "y": 4403,
+   "w": 385,
+   "h": 17
+  },
+  {
+   "x": 1762,
+   "y": 4427,
+   "w": 293,
+   "h": 27
+  },
+  {
+   "x": 1762,
+   "y": 4472,
+   "w": 381,
+   "h": 19
+  },
+  {
+   "x": 1762,
+   "y": 4497,
+   "w": 164,
+   "h": 19
+  },
+  {
+   "x": 2244,
+   "y": 4403,
+   "w": 233,
+   "h": 17
+  },
+  {
+   "x": 2244,
+   "y": 4427,
+   "w": 288,
+   "h": 27
+  },
+  {
+   "x": 2244,
+   "y": 4472,
+   "w": 345,
+   "h": 19
+  },
+  {
+   "x": 2244,
+   "y": 4497,
+   "w": 368,
+   "h": 19
+  },
+  {
+   "x": 2244,
+   "y": 4522,
+   "w": 116,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 4702,
+   "w": 163,
+   "h": 33
+  },
+  {
+   "x": 730,
+   "y": 4763,
+   "w": 407,
+   "h": 22
+  },
+  {
+   "x": 956,
+   "y": 4892,
+   "w": 178,
+   "h": 24
+  },
+  {
+   "x": 956,
+   "y": 4914,
+   "w": 101,
+   "h": 24
+  },
+  {
+   "x": 956,
+   "y": 4949,
+   "w": 214,
+   "h": 19
+  },
+  {
+   "x": 956,
+   "y": 4971,
+   "w": 263,
+   "h": 19
+  },
+  {
+   "x": 956,
+   "y": 4993,
+   "w": 275,
+   "h": 19
+  },
+  {
+   "x": 956,
+   "y": 5015,
+   "w": 64,
+   "h": 19
+  },
+  {
+   "x": 956,
+   "y": 5061,
+   "w": 99,
+   "h": 19
+  },
+  {
+   "x": 1511,
+   "y": 4903,
+   "w": 106,
+   "h": 24
+  },
+  {
+   "x": 1511,
+   "y": 4938,
+   "w": 256,
+   "h": 19
+  },
+  {
+   "x": 1511,
+   "y": 4960,
+   "w": 228,
+   "h": 19
+  },
+  {
+   "x": 1511,
+   "y": 4982,
+   "w": 240,
+   "h": 19
+  },
+  {
+   "x": 1511,
+   "y": 5004,
+   "w": 39,
+   "h": 19
+  },
+  {
+   "x": 1511,
+   "y": 5050,
+   "w": 99,
+   "h": 19
+  },
+  {
+   "x": 983,
+   "y": 5520,
+   "w": 332,
+   "h": 55
+  },
+  {
+   "x": 1315,
+   "y": 5520,
+   "w": 262,
+   "h": 55
+  },
+  {
+   "x": 763,
+   "y": 5837,
+   "w": 74,
+   "h": 24
+  },
+  {
+   "x": 763,
+   "y": 5871,
+   "w": 191,
+   "h": 19
+  },
+  {
+   "x": 763,
+   "y": 5893,
+   "w": 198,
+   "h": 19
+  },
+  {
+   "x": 763,
+   "y": 5915,
+   "w": 181,
+   "h": 19
+  },
+  {
+   "x": 1038,
+   "y": 5837,
+   "w": 48,
+   "h": 24
+  },
+  {
+   "x": 1038,
+   "y": 5871,
+   "w": 172,
+   "h": 19
+  },
+  {
+   "x": 1038,
+   "y": 5893,
+   "w": 190,
+   "h": 19
+  },
+  {
+   "x": 1038,
+   "y": 5915,
+   "w": 210,
+   "h": 19
+  },
+  {
+   "x": 1038,
+   "y": 5915,
+   "w": 198,
+   "h": 19
+  },
+  {
+   "x": 1313,
+   "y": 5837,
+   "w": 156,
+   "h": 24
+  },
+  {
+   "x": 1313,
+   "y": 5871,
+   "w": 170,
+   "h": 19
+  },
+  {
+   "x": 1313,
+   "y": 5893,
+   "w": 173,
+   "h": 19
+  },
+  {
+   "x": 1313,
+   "y": 5915,
+   "w": 165,
+   "h": 19
+  },
+  {
+   "x": 1588,
+   "y": 5837,
+   "w": 76,
+   "h": 24
+  },
+  {
+   "x": 1588,
+   "y": 5871,
+   "w": 201,
+   "h": 19
+  },
+  {
+   "x": 1588,
+   "y": 5893,
+   "w": 207,
+   "h": 19
+  },
+  {
+   "x": 1588,
+   "y": 5915,
+   "w": 117,
+   "h": 19
+  },
+  {
+   "x": 1863,
+   "y": 5837,
+   "w": 197,
+   "h": 24
+  },
+  {
+   "x": 1863,
+   "y": 5857,
+   "w": 77,
+   "h": 24
+  },
+  {
+   "x": 1863,
+   "y": 5890,
+   "w": 176,
+   "h": 19
+  },
+  {
+   "x": 1863,
+   "y": 5912,
+   "w": 155,
+   "h": 19
+  },
+  {
+   "x": 1863,
+   "y": 5934,
+   "w": 54,
+   "h": 19
+  },
+  {
+   "x": 2138,
+   "y": 5837,
+   "w": 104,
+   "h": 24
+  },
+  {
+   "x": 2138,
+   "y": 5871,
+   "w": 195,
+   "h": 19
+  },
+  {
+   "x": 2138,
+   "y": 5893,
+   "w": 193,
+   "h": 19
+  },
+  {
+   "x": 2138,
+   "y": 5915,
+   "w": 179,
+   "h": 19
+  },
+  {
+   "x": 2413,
+   "y": 5837,
+   "w": 146,
+   "h": 24
+  },
+  {
+   "x": 2413,
+   "y": 5857,
+   "w": 84,
+   "h": 24
+  },
+  {
+   "x": 2413,
+   "y": 5890,
+   "w": 175,
+   "h": 19
+  },
+  {
+   "x": 2413,
+   "y": 5912,
+   "w": 163,
+   "h": 19
+  },
+  {
+   "x": 2413,
+   "y": 5934,
+   "w": 106,
+   "h": 19
+  },
+  {
+   "x": 1208,
+   "y": 6256,
+   "w": 144,
+   "h": 22
+  },
+  {
+   "x": 730,
+   "y": 6413,
+   "w": 196,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 6451,
+   "w": 79,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 6489,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 6527,
+   "w": 71,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 6565,
+   "w": 129,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 6603,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 6641,
+   "w": 167,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 6679,
+   "w": 39,
+   "h": 19
+  },
+  {
+   "x": 730,
+   "y": 6717,
+   "w": 99,
+   "h": 19
+  },
+  {
+   "x": 1097,
+   "y": 6413,
+   "w": 112,
+   "h": 19
+  },
+  {
+   "x": 1097,
+   "y": 6451,
+   "w": 103,
+   "h": 19
+  },
+  {
+   "x": 1097,
+   "y": 6489,
+   "w": 125,
+   "h": 19
+  },
+  {
+   "x": 1463,
+   "y": 6413,
+   "w": 95,
+   "h": 19
+  },
+  {
+   "x": 1463,
+   "y": 6451,
+   "w": 74,
+   "h": 19
+  },
+  {
+   "x": 1463,
+   "y": 6489,
+   "w": 94,
+   "h": 19
+  },
+  {
+   "x": 1463,
+   "y": 6527,
+   "w": 36,
+   "h": 19
+  },
+  {
+   "x": 1463,
+   "y": 6565,
+   "w": 153,
+   "h": 19
+  },
+  {
+   "x": 1463,
+   "y": 6603,
+   "w": 95,
+   "h": 19
+  },
+  {
+   "x": 1463,
+   "y": 6641,
+   "w": 92,
+   "h": 19
+  },
+  {
+   "x": 1463,
+   "y": 6679,
+   "w": 130,
+   "h": 19
+  },
+  {
+   "x": 877,
+   "y": 6901,
+   "w": 175,
+   "h": 17
+  },
+  {
+   "x": 1052,
+   "y": 6901,
+   "w": 115,
+   "h": 17
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 3,
+   "clipper": "p",
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "emirates is one of the world’s fastest growing airlines. bas",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.card-carousel-viewport",
+   "path": "ul.card-carousel-track > li.card-carousel-item > figure > a.card-carousel-link",
+   "text": "emirates flight training academy",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "p",
+   "path": "figure > figcaption > div.card-carousel-text > p",
+   "text": "the new world class facility providing ab initio flight trai",
+   "cutMin": 0,
+   "cutMax": 27
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.benefit-tabs-strip",
+   "path": "div.benefit-tabs.block > div.benefit-tabs-strip > p.benefit-tabs-item > a.benefit-tabs-tab",
+   "text": "end of service benefits",
+   "cutMin": 77,
+   "cutMax": 77
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.benefit-tabs-strip",
+   "path": "div.benefit-tabs.block > div.benefit-tabs-strip > p.benefit-tabs-item > a.benefit-tabs-tab",
+   "text": "end of service benefits",
+   "cutMin": 61,
+   "cutMax": 61
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.gallery-carousel-viewport",
+   "path": "div > div.gallery-carousel-cap > div.gallery-carousel-desc > p",
+   "text": "emirates group is made up of 50 specialist brands, making us",
+   "cutMin": 52,
+   "cutMax": 52
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "figcaption",
+   "path": "figure > figcaption > div.card-carousel-title > h3#emirates-flight-training-academy",
+   "text": "emirates flight training academy",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "figcaption",
+   "path": "figure > figcaption > div.card-carousel-title > h3#dnata-travel",
+   "text": "dnata travel",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "figcaption",
+   "path": "figure > figcaption > div.card-carousel-title > h3#emirates-aviation-university",
+   "text": "emirates aviation university",
+   "cutMin": 0,
+   "cutMax": 0
+  }
+ ],
+ "tier": "chrome"
+}

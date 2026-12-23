@@ -1,0 +1,45 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "career-header",
+  "title": "Career header",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".career-header-media",
+      "description": "600x375 r8 image (desktop) / full-bleed (mobile); second image = mobile art direction"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".career-header-eyebrow",
+      "description": "10px 700 letter-spacing 4px"
+    },
+    {
+      "part": "title",
+      "selector": ".career-header-title",
+      "description": "authored h1, 40/34px 600"
+    },
+    {
+      "part": "action",
+      "selector": ".career-header-action a",
+      "description": "red 48px button"
+    }
+  ]
+}

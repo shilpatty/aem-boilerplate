@@ -1,0 +1,122 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-22T16:30:38.765Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/cabin-crew-360/live-snapshot.json",
+  "capturedAt": "2026-12-22T16:06:42.785Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 8,
+   "offPage": 34,
+   "textNodes": 712,
+   "controls": 134,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cc-train__viewport",
+    "path": "li.cc-train__item > figure > figcaption > span.cc-train__step",
+    "text": "step 2",
+    "cutMin": 17,
+    "cutMax": 17
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cc-train__viewport",
+    "path": "li.cc-train__item > figure > figcaption > h3.cc-train__h",
+    "text": "safety and emergency (sep)",
+    "cutMin": 153,
+    "cutMax": 153
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cc-train__viewport",
+    "path": "figure > figcaption > span.cc-train__dur > abbr",
+    "text": "duration:",
+    "cutMin": 12,
+    "cutMax": 12
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cc-train__viewport",
+    "path": "li.cc-train__item > figure > figcaption > p",
+    "text": "safety is one of our top priorities, and your training will ",
+    "cutMin": 194,
+    "cutMax": 194
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cc-grow__viewport",
+    "path": "li.cc-grow__item > figure > figcaption > h3.cc-grow__h",
+    "text": "business class",
+    "cutMin": 117,
+    "cutMax": 117
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cc-grow__viewport",
+    "path": "figure > figcaption > div.cc-grow__desc > p",
+    "text": "crew create signature moments, and recognise opportunities w",
+    "cutMin": 247,
+    "cutMax": 247
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cc-faq__tabs",
+    "path": "section#faq_comp > div.cc-faq__tabs > div.container > button.cc-faq__tab",
+    "text": "cabin crew onboarding",
+    "cutMin": 88,
+    "cutMax": 88
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cc-faq__tabs",
+    "path": "section#faq_comp > div.cc-faq__tabs > div.container > button.cc-faq__tab",
+    "text": "cabin crew onboarding",
+    "cutMin": 72,
+    "cutMax": 72
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 21,
+   "within": 83,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

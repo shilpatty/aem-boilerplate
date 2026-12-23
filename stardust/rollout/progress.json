@@ -1,0 +1,262 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [],
+      "pages": 0,
+      "startedAt": "2026-12-22T16:35:33Z",
+      "blocks": 2,
+      "endedAt": "2026-12-22T17:00:30.943Z",
+      "gates": {
+        "360": {
+          "headerCrop": "98.43% similar",
+          "footerCrop": "99.88% similar",
+          "chrome": "1 (burger aria-label Menu, justified)"
+        },
+        "1440": {
+          "headerCrop": "99.46% similar",
+          "footerCrop": "99.60% similar",
+          "chrome": 0
+        },
+        "crop": "header/footer ≤ 1.6% diff",
+        "chrome": "0 / 1 justified"
+      },
+      "verdict": "foundation: nav/footer live, header+footer blocks, styles/tokens/fonts, lint clean, chrome check 1440 header 99.46% / footer 99.60%, 0 deltas / 360 header 98.43% / footer 99.88%, 1 delta (aria-label Menu)"
+    },
+    "archetype-airline-airport-operations": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "airline-airport-operations"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-22T17:00:41.066Z",
+      "blocks": 6,
+      "endedAt": "2026-12-22T17:26:17.285Z",
+      "gates": {
+        "360": {
+          "archetype": "1.98%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.23%",
+          "dh": 0
+        },
+        "crop": "header 0.00%/0.00%, footer 0.42%/0.03%",
+        "chrome": "0"
+      },
+      "verdict": "archetype-airline-airport-operations: pages 1/1 live, blocks 6, gate 1440 0.23% Δh 0 / 360 1.98% Δh 0, crop header 0.00%/0.00% footer 0.42%/0.03%, chrome 0, requests 1"
+    },
+    "cluster-airline-airport-operations": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "airline-airport-operations"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "startedAt": "2026-12-22T17:26:17.285Z",
+      "endedAt": "2026-12-22T17:26:17.285Z",
+      "verdict": "cluster-airline-airport-operations: no siblings in scope (archetype is the only page of its template)"
+    },
+    "archetype-cabin-crew": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "cabin-crew"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-22T17:27:30.977Z",
+      "blocks": 6,
+      "endedAt": "2026-12-22T18:20:09.611Z",
+      "gates": {
+        "360": {
+          "archetype": "0.12%",
+          "dh": 2
+        },
+        "1440": {
+          "archetype": "0.13%",
+          "dh": -4
+        },
+        "crop": "header 0.00%/0.00%, footer 0.06%/0.05%",
+        "chrome": "0",
+        "units": "training-card inline span wrap waived (overrides.json)"
+      },
+      "verdict": "archetype-cabin-crew: pages 1/1 live, blocks 5 new + 1 changed, gate 1440 0.13% Δh −4 / 360 0.12% Δh +2, crop header 0.00/0.00 footer 0.06/0.05, chrome 0, requests 0"
+    },
+    "cluster-cabin-crew": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "cabin-crew"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "startedAt": "2026-12-22T18:20:09.611Z",
+      "endedAt": "2026-12-22T18:20:09.611Z",
+      "verdict": "cluster-cabin-crew: no siblings in scope (archetype is the only page of its template)"
+    },
+    "archetype-index": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "index"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-22T18:20:17.693Z",
+      "blocks": 9,
+      "endedAt": "2026-12-22T18:50:47.549Z",
+      "gates": {
+        "360": {
+          "archetype": "0.64%",
+          "dh": 1
+        },
+        "1440": {
+          "archetype": "0.56%",
+          "dh": 0
+        },
+        "crop": "header 0.54%/1.57%, footer 0.40%/1.53% (vs gate baseline); vs fresh live stitch header 2.77%/10.53% — advisory, to review at C-final",
+        "chrome": "0"
+      },
+      "verdict": "archetype-index: pages 1/1 live, blocks 9 (6 new, 2 changed, 1 reused), gate 1440 0.56% Δh 0 / 360 0.64% Δh 1, crop header 0.54/1.57% footer 0.40/1.53%, chrome 0, requests 0"
+    },
+    "cluster-index": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "index"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "startedAt": "2026-12-22T18:50:47.549Z",
+      "endedAt": "2026-12-22T18:50:47.549Z",
+      "verdict": "cluster-index: no siblings in scope (archetype is the only page of its template)"
+    },
+    "archetype-living-in-dubai": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "living-in-dubai"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-22T18:50:47.549Z",
+      "blocks": 6,
+      "endedAt": "2026-12-22T19:24:40.919Z",
+      "gates": {
+        "360": {
+          "archetype": "0.10%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.38%",
+          "dh": 0
+        },
+        "crop": "header 0.54%/1.57% (fresh live stitch), footer 0.46%/0.03%",
+        "chrome": "0"
+      },
+      "verdict": "archetype-living-in-dubai: pages 1/1 live, blocks 6 (2 new + 4 reused, 2 with new variants), gate 1440 0.38% Δh 0 / 360 0.10% Δh 0, crop header 0.54%/1.57% footer 0.46%/0.03%, chrome 0, requests 0"
+    },
+    "cluster-living-in-dubai": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "living-in-dubai"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "startedAt": "2026-12-22T19:24:40.919Z",
+      "endedAt": "2026-12-22T19:24:40.919Z",
+      "verdict": "cluster-living-in-dubai: no siblings in scope (archetype is the only page of its template)"
+    },
+    "archetype-working-with-us": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "working-with-us"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-22T19:29:41.759Z",
+      "blocks": 8,
+      "endedAt": "2026-12-22T20:05:38.587Z",
+      "gates": {
+        "360": {
+          "archetype": "0.02%",
+          "dh": 0
+        },
+        "1440": {
+          "archetype": "0.06%",
+          "dh": 1
+        },
+        "crop": "header 0.00%/0.00% (fresh live stitch), footer 0.64%/0.03%",
+        "chrome": "0 (1440); 360: 1 justified (burger aria-label Menu)"
+      },
+      "verdict": "archetype-working-with-us: pages 1/1 live, blocks 8 (4 new + 4 reused, 3 with new variants), gate 1440 0.06% Δh 1 / 360 0.02% Δh 0, crop header 0.00%/0.00% footer 0.64%/0.03%, chrome 0, requests 0"
+    },
+    "cluster-working-with-us": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "working-with-us"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "startedAt": "2026-12-22T20:05:38.587Z",
+      "endedAt": "2026-12-22T20:05:38.587Z",
+      "verdict": "cluster-working-with-us: no siblings in scope (archetype is the only page of its template)"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 5,
+      "startedAt": "2026-12-22T20:19:35.949Z",
+      "gates": {
+        "1440": {
+          "pass": 4,
+          "overridePass": 1,
+          "fail": 0,
+          "error": 0,
+          "host": "main--e64d9d43--aemcoder.aem.live"
+        }
+      },
+      "verdict": "gate-all-1440: 5/5 delivered on the live host (4 PASS + cabin-crew documented units override); index 0.56%, living-in-dubai 0.39%, working-with-us 0.06%, cabin-crew 0.13%; pixel/height/clip/content failures 0",
+      "endedAt": "2026-12-22T20:22:50.996Z"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 5,
+      "startedAt": "2026-12-22T20:22:50.996Z",
+      "gates": {
+        "360": {
+          "pass": 4,
+          "overridePass": 1,
+          "fail": 0,
+          "error": 0,
+          "host": "main--e64d9d43--aemcoder.aem.live"
+        }
+      },
+      "verdict": "gate-all-360: 5/5 delivered on the live host (4 PASS + cabin-crew documented units override); airline-airport-operations 1.98%, index 0.64%, cabin-crew 0.12%, living-in-dubai 0.10%, working-with-us 0.02%; pixel/height/clip/content failures 0",
+      "endedAt": "2026-12-22T20:26:06.393Z"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 5,
+      "startedAt": "2026-12-22T20:26:15.007Z",
+      "gates": {
+        "2560": {
+          "pixelOnlyPass": 5,
+          "overThreshold": 0,
+          "heightOff": 0,
+          "host": "main--e64d9d43--aemcoder.aem.live"
+        }
+      },
+      "verdict": "gate-all-wide (2560, report, live host): wide 2560px: 0 page(s) over 10% or off in height; repeated-unit offsets on 3 pages logged as wide-width residuals, not a delivery criterion",
+      "endedAt": "2026-12-22T20:29:31.368Z"
+    }
+  }
+}

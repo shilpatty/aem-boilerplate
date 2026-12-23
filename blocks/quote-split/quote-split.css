@@ -1,0 +1,90 @@
+/* quote-split — lifted from stardust/prototypes/working-with-us.css (.wwu-chair*) and canon
+   .h2-module / .light; source ivc row (reversed). Mobile-first. */
+
+.quote-split {
+  display: flow-root;
+  letter-spacing: 0;
+}
+
+.quote-split-heading :is(h2, h3) {
+  margin: 0 0 16px;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--primary-333);
+}
+
+.quote-split-quote p,
+.quote-split-cite p {
+  margin: 0 0 10px;
+  font-family: var(--open-sans-light);
+  font-weight: 300;
+}
+
+.quote-split-quote p {
+  margin-top: 16px;
+}
+
+.quote-split-media {
+  margin-top: 32px;
+}
+
+.quote-split-media :is(p, picture) {
+  display: block;
+  margin: 0;
+}
+
+.quote-split-media img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.quote-split-media .media-desktop {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .quote-split-quote p {
+    margin-top: 24px;
+  }
+
+  .quote-split-media .media-desktop {
+    display: block;
+  }
+
+  .quote-split-media .media-mobile {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  .quote-split-heading :is(h2, h3) {
+    font-size: 24px;
+    line-height: 39px;
+    color: var(--primary-444);
+  }
+
+  .quote-split-row {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+  }
+
+  .quote-split-text {
+    width: 50%;
+    padding: 0 4.5% 0 5%;
+  }
+
+  .quote-split-media {
+    display: flex;
+    justify-content: flex-start;
+    width: 50%;
+    margin-top: 0;
+  }
+
+  .quote-split-media > div {
+    width: 100%;
+  }
+}

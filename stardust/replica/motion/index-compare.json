@@ -1,0 +1,211 @@
+{
+  "live": "stardust/replica/motion/index-live.json",
+  "build": "stardust/replica/motion/index-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 12,
+  "counts": {
+    "behaviors": 26,
+    "parity": 9,
+    "missing": 9,
+    "extra": 0,
+    "tolerance": 3,
+    "dead": 4,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "tolerance",
+      "deltas": [
+        "magnitude delta 50px > 8px [restore threshold: live y≤150, build y≤200]"
+      ],
+      "note": "Δheight 0px, restore at y≤150, 200ms",
+      "line": "motion header scroll-morph: magnitude delta 50px > 8px [restore threshold: live y≤150, build y≤200] (Δheight 0px, restore at y≤150, 200ms)"
+    },
+    {
+      "cls": "widget",
+      "name": ".js_insta_right → .insta-controls .arrow-right",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .js_insta_right → .insta-controls .arrow-right: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".js_insta_left → .insta-controls .arrow-left",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .js_insta_left → .insta-controls .arrow-left: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".stacked_cat_slide > a → .roles-slide > a",
+      "state": "parity",
+      "note": "self.boxShadow; 400ms; paired by order",
+      "line": "motion hover .stacked_cat_slide > a → .roles-slide > a: parity (self.boxShadow; 400ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".cgi_hm → .country",
+      "state": "missing",
+      "note": "no hover diff on build; live changes a.color, img.transform; 400ms",
+      "line": "motion hover .cgi_hm → .country: MISSING on build (no hover diff on build; live changes a.color, img.transform; 400ms)"
+    },
+    {
+      "cls": "hover",
+      "name": ".h_insta_post → .insta-post",
+      "state": "missing",
+      "note": "no hover diff on build; live changes a.color; n/a",
+      "line": "motion hover .h_insta_post → .insta-post: MISSING on build (no hover diff on build; live changes a.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".joinus__comp_HxkZF .btn__primary → .joinus .btn-primary",
+      "state": "parity",
+      "note": "self.boxShadow; 200ms; paired by order",
+      "line": "motion hover .joinus__comp_HxkZF .btn__primary → .joinus .btn-primary: parity (self.boxShadow; 200ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".btn__find_rmh → .btn-find",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .btn__find_rmh → .btn-find: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".ivc_col1 a → .ivc-col--text a",
+      "state": "tolerance",
+      "deltas": [
+        "build lacks span.color",
+        "build adds i.color"
+      ],
+      "note": "live changes self.color, span.color; 400ms; paired by order",
+      "line": "motion hover .ivc_col1 a → .ivc-col--text a: build lacks span.color; build adds i.color (live changes self.color, span.color; 400ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "footer nav a",
+      "state": "parity",
+      "note": "self.color; n/a",
+      "line": "motion hover footer nav a: parity (self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": "ul.global-menu > li > a → .global-menu > li > a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover ul.global-menu > li > a → .global-menu > li > a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "entrance",
+      "name": "marquee",
+      "state": "parity",
+      "note": "fired on 2 element(s)",
+      "line": "motion entrance marquee: parity (fired on 2 element(s))"
+    },
+    {
+      "cls": "transition",
+      "name": "box-shadow",
+      "state": "parity",
+      "note": "7 event(s) on live, 7 on build, 400ms",
+      "line": "motion transition box-shadow: parity (7 event(s) on live, 7 on build, 400ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 400ms",
+      "line": "motion transition color: parity (2 event(s) on live, 2 on build, 400ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "outline-width",
+      "state": "missing",
+      "note": "8 event(s) on live, 400ms",
+      "line": "motion transition outline-width: MISSING on build (8 event(s) on live, 400ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "tolerance",
+      "deltas": [
+        "timing delta 4500ms > 150ms [longest duration: live 5000ms, build 500ms]"
+      ],
+      "note": "24 event(s) on live, 18 on build",
+      "line": "motion transition transform: timing delta 4500ms > 150ms [longest duration: live 5000ms, build 500ms] (24 event(s) on live, 18 on build)"
+    },
+    {
+      "cls": "class",
+      "name": "active",
+      "state": "parity",
+      "note": "added 2× on live, 4× on build",
+      "line": "motion class active: parity (added 2× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloaded",
+      "state": "missing",
+      "note": "trigger class added 20× on live, never on build",
+      "line": "motion class lazyloaded: MISSING on build (trigger class added 20× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloading",
+      "state": "missing",
+      "note": "trigger class added 16× on live, never on build",
+      "line": "motion class lazyloading: MISSING on build (trigger class added 16× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ls-is-cached",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class ls-is-cached: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "out",
+      "state": "parity",
+      "note": "added 5× on live, 4× on build",
+      "line": "motion class out: parity (added 5× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-active",
+      "state": "missing",
+      "note": "trigger class added 10× on live, never on build",
+      "line": "motion class slick-active: MISSING on build (trigger class added 10× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-current",
+      "state": "missing",
+      "note": "trigger class added 3× on live, never on build",
+      "line": "motion class slick-current: MISSING on build (trigger class added 3× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "slick-disabled",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class slick-disabled: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "sticky",
+      "state": "parity",
+      "note": "added 4× on live, 4× on build",
+      "line": "motion class sticky: parity (added 4× on live, 4× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-counted",
+      "state": "advisory",
+      "note": "added 3× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-counted: extra on build — advisory (added 3× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

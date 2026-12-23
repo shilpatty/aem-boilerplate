@@ -1,0 +1,512 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-22T14:43:31.490Z",
+  "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+  "width": 360,
+  "main": "#main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 5265,
+  "scrollWidth": 360,
+  "root": "#main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Open Sans\", Arial",
+    "n": 46
+   },
+   {
+    "stack": "\"Open Sans Light\", \"Open Sans\", Arial",
+    "n": 7
+   },
+   {
+    "stack": "Emirates-Bold",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "Open Sans 400 normal",
+   "Open Sans 600 normal",
+   "Open Sans Light 300 normal",
+   "Emirates-Bold 600 normal",
+   "iconography normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/14 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 14,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 24,
+    "roles": {
+     "link": 24
+    },
+    "sample": "Airline & Airport Operations"
+   },
+   {
+    "key": "14/normal 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 3
+    },
+    "sample": "Lifestyle"
+   },
+   {
+    "key": "18/28.26 400 Open Sans",
+    "fontSize": 18,
+    "lineHeight": 28.26,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Automotive"
+   },
+   {
+    "key": "14/25.06 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 25.06,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Car servicing, tyres & batteries, new car purchase or car rental."
+   },
+   {
+    "key": "12/21.12 300 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 21.12,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "span": 2
+    },
+    "sample": "© 2026 The Emirates Group."
+   },
+   {
+    "key": "24/33.6 400 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 33.6,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Welcome to your new home"
+   },
+   {
+    "key": "24/26 300 Open Sans Light",
+    "fontSize": 24,
+    "lineHeight": 26,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "What to expect in Dubai"
+   },
+   {
+    "key": "24/26 400 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 26,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Things to do in your new home city"
+   },
+   {
+    "key": "24/normal 300 Open Sans Light",
+    "fontSize": 24,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Initiatives and achievements"
+   },
+   {
+    "key": "20/24 400 Open Sans",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "2026 is the \"Year of Family\""
+   },
+   {
+    "key": "18/24 400 Open Sans",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Do what you enjoy most"
+   },
+   {
+    "key": "18/normal 300 Open Sans",
+    "fontSize": 18,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Join us in Dubai"
+   },
+   {
+    "key": "16/26 300 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 26,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Calling the dynamic city of Dubai your home is just one of the many benefits of…"
+   },
+   {
+    "key": "16/17.6 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 17.6,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Lifestyle"
+   },
+   {
+    "key": "16/26 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 26,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Emirates Platinum Programme"
+   },
+   {
+    "key": "16/26 300 Open Sans Light",
+    "fontSize": 16,
+    "lineHeight": 26,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Emirates Platinum is the official privilege programme for Emirates Group employ…"
+   },
+   {
+    "key": "16/40 500 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 40,
+    "fontWeight": "500",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "See all vacancies"
+   },
+   {
+    "key": "14/26 400 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 26,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Emirates Group Careers"
+   },
+   {
+    "key": "14/26 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 26,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Ranked as one of the safest and most desirable places to live, Dubai is also a …"
+   },
+   {
+    "key": "14/21.98 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21.98,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "See all"
+   },
+   {
+    "key": "14/24 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 24,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Making life in Dubai even better"
+   },
+   {
+    "key": "14/25.34 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 25.34,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "As HH Sheikh Mohamed bin Zayed Al Nahyan once said, the future of the UAE begin…"
+   },
+   {
+    "key": "14/26 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 26,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Find out more"
+   },
+   {
+    "key": "14/23.94 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 23.94,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Take the first step toward an exciting and rewarding career with us."
+   },
+   {
+    "key": "10/26 700 Open Sans",
+    "fontSize": 10,
+    "lineHeight": 26,
+    "fontWeight": "700",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "LIVING IN DUBAI"
+   },
+   {
+    "key": "8/8.8 600 Emirates-Bold",
+    "fontSize": 8,
+    "lineHeight": 8.8,
+    "fontWeight": "600",
+    "fontFamily": "Emirates-Bold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "EXPERIENCE"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(68, 68, 68)",
+    "n": 33
+   },
+   {
+    "color": "rgb(51, 51, 51)",
+    "n": 8
+   },
+   {
+    "color": "rgb(102, 102, 102)",
+    "n": 7
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 3
+   },
+   {
+    "color": "rgb(215, 25, 33)",
+    "n": 1
+   },
+   {
+    "color": "rgb(51, 122, 183)",
+    "n": 1
+   },
+   {
+    "color": "rgb(55, 90, 237)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 15,
+   "right": 15,
+   "content": 330,
+   "leftCommon": {
+    "x": 15,
+    "n": 10
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":72,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Emirates Group Careers"},
+  {"i":1,"region":"main","y":72,"h":884,"background":"rgb(249, 249, 249)","paddingTop":35,"paddingBottom":0,"selectorHint":"section.content.home_top_bjx","firstText":"Welcome to your new home"},
+  {"i":2,"region":"main","y":956,"h":1007,"background":"rgb(255, 255, 255)","paddingTop":35,"paddingBottom":35,"selectorHint":"section.content.bg-white","firstText":"What to expect in Dubai"},
+  {"i":3,"region":"main","y":1963,"h":473,"background":"rgb(249, 249, 249)","paddingTop":35,"paddingBottom":35,"selectorHint":"section.content.helvetica-neue-regular","firstText":"Things to do in your new home city"},
+  {"i":4,"region":"main","y":2436,"h":925,"background":"rgb(255, 255, 255)","paddingTop":40,"paddingBottom":40,"selectorHint":"section.gallery_carousel_comp.js_gallery_carousel_comp","firstText":"Initiatives and achievements"},
+  {"i":5,"region":"main","y":3361,"h":709,"background":"rgb(249, 249, 249)","paddingTop":35,"paddingBottom":35,"selectorHint":"section.content.carousel__comp_rmh","firstText":"Emirates Platinum Programme"},
+  {"i":6,"region":"main","y":4070,"h":222,"background":"rgb(255, 255, 255)","paddingTop":35,"paddingBottom":35,"selectorHint":"section.content.joinus__comp_HxkZF","firstText":"Join us in Dubai"},
+  {"i":7,"region":"footer","y":4292,"h":973,"background":"rgb(242, 242, 242)","paddingTop":35,"paddingBottom":35,"selectorHint":"footer.helvetica-neue-light","firstText":"Airline & Airport Operations"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Emirates Group Careers","x":15,"y":16,"w":79,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":26,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(51, 122, 183)","lines":3,"href":"/"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":15,"y":16,"w":79,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Welcome to your new home","x":45,"y":123,"w":270,"h":67,"fontFamily":"Open Sans","fontSize":24,"lineHeight":33.6,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"LIVING IN DUBAI","x":45,"y":200,"w":270,"h":26,"fontFamily":"Open Sans","fontSize":10,"lineHeight":26,"fontWeight":"700","letterSpacing":4,"textTransform":"none","textAlign":"center","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Calling the dynamic city of Dubai your home is just one of the many benefits of…","x":45,"y":242,"w":270,"h":104,"fontFamily":"Open Sans","fontSize":16,"lineHeight":26,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":4},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Become A Part - TOP BANNER","x":0,"y":386,"w":360,"h":570,"fit":"cover","shape":{"pos":"50% 10%","clip":"inset(0%)","by":[360,570]},"natural":[2800,1400],"src":"https://www.emiratesgroupcareers.com/media/xuhegqx5/img4.jpg"},
+  {"section":1,"region":"main","kind":"image","tag":"button","role":"button","text":"","x":146,"y":632,"w":69,"h":69,"bg":true,"fit":"contain","src":"https://c.ekstatic.net/ecl/skywards/my-family/play-circle.svg"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"h2","text":"What to expect in Dubai","x":15,"y":991,"w":330,"h":26,"fontFamily":"Open Sans Light","fontSize":24,"lineHeight":26,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Lifestyle","x":15,"y":1047,"w":94,"h":52,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"300","letterSpacing":1,"textTransform":"none","textAlign":"center","color":"rgb(55, 90, 237)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"School","x":126,"y":1047,"w":81,"h":52,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"300","letterSpacing":1,"textTransform":"none","textAlign":"center","color":"rgb(51, 51, 51)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Health Care","x":223,"y":1047,"w":120,"h":52,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"300","letterSpacing":1,"textTransform":"none","textAlign":"center","color":"rgb(51, 51, 51)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"What to expect in Dubai","x":15,"y":1439,"w":330,"h":490,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[453,672],"src":"https://www.emiratesgroupcareers.com/media/fy1nz4g4/lifestyle.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Lifestyle","x":15,"y":1139,"w":330,"h":18,"fontFamily":"Open Sans","fontSize":16,"lineHeight":17.6,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Ranked as one of the safest and most desirable places to live, Dubai is also a …","x":15,"y":1173,"w":330,"h":234,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":26,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":9},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Things to do in your new home city","x":15,"y":1998,"w":330,"h":52,"fontFamily":"Open Sans","fontSize":24,"lineHeight":26,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Things to do in your new home city","x":15,"y":2090,"w":313,"h":207,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[313,207]},"natural":[313,207],"src":"https://www.emiratesgroupcareers.com/media/sx2pwbh3/03-w313x207-1.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"EXPERIENCE","x":30,"y":2230,"w":249,"h":9,"fontFamily":"Emirates-Bold","fontSize":8,"lineHeight":8.8,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Do what you enjoy most","x":30,"y":2248,"w":249,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Things to do in your new home city","x":344,"y":2090,"w":313,"h":207,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[313,207]},"natural":[313,207],"src":"https://www.emiratesgroupcareers.com/media/dikg0hpu/02-w313x207-1.jpg"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"See all","x":153,"y":2380,"w":54,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21.98,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":1,"href":"https://www.emirates.com/ae/english/dubai/"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Initiatives and achievements","x":34,"y":2476,"w":292,"h":66,"fontFamily":"Open Sans Light","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"div","role":null,"text":"Making life in Dubai even better","x":34,"y":2558,"w":292,"h":24,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":24,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(51, 51, 51)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"Initiatives and achievements","x":21,"y":2614,"w":318,"h":318,"fit":"cover","shape":{"pos":"50% 50%","r":"25px"},"natural":[600,600],"src":"https://www.emiratesgroupcareers.com/media/255lljoj/trax-4436-5.jpg"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"2026 is the \"Year of Family\"","x":43,"y":2960,"w":274,"h":24,"fontFamily":"Open Sans","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"As HH Sheikh Mohamed bin Zayed Al Nahyan once said, the future of the UAE begin…","x":44,"y":3003,"w":271,"h":272,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":25.34,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":11},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Find out more","x":131,"y":3298,"w":99,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":26,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(215, 25, 33)","lines":1,"href":"https://uaeyearof.ae/en/2026"},
+  {"section":4,"region":"main","kind":"image","tag":"picture","role":null,"text":"Initiatives and achievements","x":355,"y":2614,"w":318,"h":318,"fit":"cover","shape":{"pos":"50% 50%","r":"25px"},"natural":[600,600],"src":"https://www.emiratesgroupcareers.com/media/i3jn0xuo/trax-4436-7.jpg"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Emirates Platinum Programme","x":15,"y":3396,"w":330,"h":26,"fontFamily":"Open Sans","fontSize":16,"lineHeight":26,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Emirates Platinum is the official privilege programme for Emirates Group employ…","x":15,"y":3438,"w":330,"h":156,"fontFamily":"Open Sans Light","fontSize":16,"lineHeight":26,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":6},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":null,"text":"Emirates Platinum Programme","x":15,"y":3648,"w":271,"h":185,"fit":"cover","shape":{"pos":"50% 0%","r":"8px 8px 0px 0px"},"natural":[332,211],"src":"https://www.emiratesgroupcareers.com/media/oxjp0orw/automobile.png"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Automotive","x":31,"y":3849,"w":239,"h":28,"fontFamily":"Open Sans","fontSize":18,"lineHeight":28.26,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Car servicing, tyres & batteries, new car purchase or car rental.","x":31,"y":3887,"w":239,"h":50,"fontFamily":"Open Sans","fontSize":14,"lineHeight":25.06,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":null,"text":"Emirates Platinum Programme","x":301,"y":3648,"w":271,"h":185,"fit":"cover","shape":{"pos":"50% 0%","r":"8px 8px 0px 0px"},"natural":[332,221],"src":"https://www.emiratesgroupcareers.com/media/uh3pwb40/education-and-learning.png"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Education & Learning","x":317,"y":3849,"w":239,"h":28,"fontFamily":"Open Sans","fontSize":18,"lineHeight":28.26,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Choose from nurseries, schools, universities or classes across the UAE.","x":317,"y":3887,"w":239,"h":75,"fontFamily":"Open Sans","fontSize":14,"lineHeight":25.06,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":3},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Join us in Dubai","x":15,"y":4105,"w":330,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":"normal","fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Take the first step toward an exciting and rewarding career with us.","x":15,"y":4137,"w":330,"h":48,"fontFamily":"Open Sans","fontSize":14,"lineHeight":23.94,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"See all vacancies","x":15,"y":4217,"w":330,"h":40,"fontFamily":"Open Sans","fontSize":16,"lineHeight":40,"fontWeight":"500","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.emiratesgroupcareers.com/search-and-apply/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Airline & Airport Operations","x":15,"y":4333,"w":196,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/airline-airport-operations/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cabin Crew","x":15,"y":4369,"w":79,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/cabin-crew/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Commercial","x":15,"y":4405,"w":83,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/commercial/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Corporate","x":15,"y":4441,"w":71,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/corporate/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Customer Services","x":15,"y":4477,"w":129,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/customer-services/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Engineering","x":15,"y":4513,"w":83,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/engineering/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Information Technology","x":15,"y":4549,"w":167,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/information-technology/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Pilots","x":15,"y":4585,"w":39,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/pilots/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"UAE Nationals","x":15,"y":4621,"w":99,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/uae-nationals/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Working with us","x":15,"y":4688,"w":112,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/working-with-us/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Living in Dubai","x":15,"y":4724,"w":103,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/living-in-dubai/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"All open positions","x":15,"y":4760,"w":125,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/search-and-apply/#all"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Emirates.com","x":15,"y":4792,"w":121,"h":18,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"http://emirates.com"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"dnata.com","x":15,"y":4828,"w":100,"h":18,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"http://dnata.com"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Media Centre","x":15,"y":4864,"w":119,"h":18,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"https://www.theemiratesgroup.com/media-centre/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQs","x":15,"y":4904,"w":36,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/help-and-support/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms and Conditions","x":15,"y":4971,"w":153,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/terms-and-conditions/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":15,"y":5007,"w":95,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/privacy-policy/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Policy","x":15,"y":5043,"w":92,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/cookie-policy/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Recruitment Fraud","x":15,"y":5079,"w":130,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/recruitment-fraud/"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Facebook","x":15,"y":5115,"w":38,"h":38,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.facebook.com/Emirates/?fref=ts"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":15,"y":5115,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/Emirates/?fref=ts"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Twitter","x":68,"y":5115,"w":38,"h":38,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://twitter.com/emirates"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":68,"y":5115,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://twitter.com/emirates"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Linkedin","x":121,"y":5115,"w":38,"h":38,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.linkedin.com/company/emirates"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":121,"y":5115,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/emirates"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Instagram","x":174,"y":5115,"w":38,"h":38,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.instagram.com/emirates/?hl=en"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":174,"y":5115,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/emirates/?hl=en"},
+  {"section":7,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":15,"y":5188,"w":78,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/"},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":null,"text":"© 2026 The Emirates Group.","x":118,"y":5188,"w":172,"h":42,"fontFamily":"Open Sans","fontSize":12,"lineHeight":21.12,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":2},
+  {"section":7,"region":"footer","kind":"text","tag":"span","role":null,"text":"All Rights Reserved","x":118,"y":5209,"w":172,"h":21,"fontFamily":"Open Sans","fontSize":12,"lineHeight":21.12,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1}
+ ]
+}

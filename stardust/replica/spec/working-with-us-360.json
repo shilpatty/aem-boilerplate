@@ -1,0 +1,513 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-22T14:43:29.361Z",
+  "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+  "width": 360,
+  "main": "#main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 6164,
+  "scrollWidth": 360,
+  "root": "#main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Open Sans\", Arial",
+    "n": 45
+   },
+   {
+    "stack": "\"Open Sans Light\", \"Open Sans\", Arial",
+    "n": 21
+   },
+   {
+    "stack": "Emirates-Bold",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "Open Sans 400 normal",
+   "Open Sans 600 normal",
+   "Open Sans Light 300 normal",
+   "Emirates-Bold 600 normal",
+   "iconography normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/14 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 14,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 24,
+    "roles": {
+     "link": 24
+    },
+    "sample": "Airline & Airport Operations"
+   },
+   {
+    "key": "14/19.6 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 19.6,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "link": 7
+    },
+    "sample": "Cash Benefits"
+   },
+   {
+    "key": "16/26 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 26,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Message from our chairman"
+   },
+   {
+    "key": "14/26 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 26,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "\"Today, with over 170 nationalities we are truly a global organisation with tal…"
+   },
+   {
+    "key": "14/24 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 24,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 2,
+     "div": 1
+    },
+    "sample": "We look out for each other’s health and wellbeing"
+   },
+   {
+    "key": "24/normal 300 Open Sans Light",
+    "fontSize": 24,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "Our key employee focus areas."
+   },
+   {
+    "key": "18/21.96 400 Open Sans",
+    "fontSize": 18,
+    "lineHeight": 21.96,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h5": 2
+    },
+    "sample": "The Emirates Airline Foundation"
+   },
+   {
+    "key": "18/19.8 400 Open Sans",
+    "fontSize": 18,
+    "lineHeight": 19.8,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Emirates"
+   },
+   {
+    "key": "16/17.6 600 Emirates-Bold",
+    "fontSize": 16,
+    "lineHeight": 17.6,
+    "fontWeight": "600",
+    "fontFamily": "Emirates-Bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Safety & wellbeing"
+   },
+   {
+    "key": "14/21.98 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 21.98,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "As an organisation dedicated to transforming lives, we support some of the most…"
+   },
+   {
+    "key": "14/25.06 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 25.06,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Find out more"
+   },
+   {
+    "key": "14/21.98 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21.98,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Emirates is one of the world’s fastest growing airlines. Based in Dubai, Emirat…"
+   },
+   {
+    "key": "12/21.12 300 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 21.12,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "span": 2
+    },
+    "sample": "© 2026 The Emirates Group."
+   },
+   {
+    "key": "24/30 600 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 30,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Working with us"
+   },
+   {
+    "key": "24/36 300 Open Sans Light",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Discover Emirates"
+   },
+   {
+    "key": "24/36 400 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Group Brands"
+   },
+   {
+    "key": "20/24 400 Open Sans",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "A warm welcome everywhere you go"
+   },
+   {
+    "key": "16/26 300 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 26,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Discover what it's like to work with one of the fastest growing groups of compa…"
+   },
+   {
+    "key": "16/44 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 44,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "See all vacancies"
+   },
+   {
+    "key": "16/24 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Hear about some of our benefits from our employees"
+   },
+   {
+    "key": "16/40 500 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 40,
+    "fontWeight": "500",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "See all our brands"
+   },
+   {
+    "key": "14/26 400 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 26,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Emirates Group Careers"
+   },
+   {
+    "key": "14/25.34 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 25.34,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Our multicultural cabin crew come from over 140 countries around the world and …"
+   },
+   {
+    "key": "14/26.32 300 Open Sans Light",
+    "fontSize": 14,
+    "lineHeight": 26.32,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans Light",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "We believe in giving back, and we do so in many ways"
+   },
+   {
+    "key": "12/16.8 500 Open Sans uppercase",
+    "fontSize": 12,
+    "lineHeight": 16.8,
+    "fontWeight": "500",
+    "fontFamily": "Open Sans",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "We speak your language"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(68, 68, 68)",
+    "n": 46
+   },
+   {
+    "color": "rgb(102, 102, 102)",
+    "n": 10
+   },
+   {
+    "color": "rgb(51, 51, 51)",
+    "n": 8
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 3
+   },
+   {
+    "color": "rgb(51, 122, 183)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 15,
+   "right": 15,
+   "content": 330,
+   "leftCommon": {
+    "x": 15,
+    "n": 18
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":72,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Emirates Group Careers"},
+  {"i":1,"region":"main","y":72,"h":527,"background":"rgb(255, 255, 255)","paddingTop":40,"paddingBottom":40,"selectorHint":"section#cabin_crew_comp.masthead_em.comp_em","firstText":"Working with us"},
+  {"i":2,"region":"main","y":599,"h":912,"background":"rgb(255, 255, 255)","paddingTop":35,"paddingBottom":35,"selectorHint":"section.content.full-faq","firstText":"Message from our chairman"},
+  {"i":3,"region":"main","y":1512,"h":542,"background":"rgb(255, 255, 255)","paddingTop":35,"paddingBottom":35,"selectorHint":"section.content.bg-white","firstText":"Our key employee focus areas."},
+  {"i":4,"region":"main","y":2054,"h":403,"background":"rgb(255, 255, 255)","paddingTop":35,"paddingBottom":35,"selectorHint":"section#employee_benefits_home.content.bg-white","firstText":"Employee benefits"},
+  {"i":5,"region":"main","y":2457,"h":509,"background":"none","paddingTop":35,"paddingBottom":35,"selectorHint":"section.video_comp__dlts.text-white","firstText":"Hear about some of our benefits from our employees"},
+  {"i":6,"region":"main","y":2966,"h":882,"background":"rgb(255, 255, 255)","paddingTop":40,"paddingBottom":40,"selectorHint":"section#Daily_life.gallery_carousel_comp.js_gallery_carousel_comp","firstText":"Our culture and diversity"},
+  {"i":7,"region":"main","y":3848,"h":660,"background":"rgb(249, 249, 249)","paddingTop":35,"paddingBottom":35,"selectorHint":"section#Our_initiatives.content.carousel__comp_HxkZF","firstText":"Our initiatives"},
+  {"i":8,"region":"main","y":4508,"h":540,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":35,"selectorHint":"section.content.awards_hm_comp","firstText":"Discover Emirates"},
+  {"i":9,"region":"main","y":5048,"h":142,"background":"rgb(255, 255, 255)","paddingTop":35,"paddingBottom":35,"selectorHint":"section.content.joinus__comp_HxkZF","firstText":"See all our brands"},
+  {"i":10,"region":"footer","y":5190,"h":973,"background":"rgb(242, 242, 242)","paddingTop":35,"paddingBottom":35,"selectorHint":"footer.helvetica-neue-light","firstText":"Airline & Airport Operations"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Emirates Group Careers","x":15,"y":16,"w":79,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":26,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(51, 122, 183)","lines":3,"href":"/"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":15,"y":16,"w":79,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Working with us","x":15,"y":112,"w":330,"h":30,"fontFamily":"Open Sans","fontSize":24,"lineHeight":30,"fontWeight":"600","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Discover what it's like to work with one of the fastest growing groups of compa…","x":15,"y":152,"w":330,"h":78,"fontFamily":"Open Sans","fontSize":16,"lineHeight":26,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See all vacancies","x":84,"y":245,"w":192,"h":44,"fontFamily":"Open Sans","fontSize":16,"lineHeight":44,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/search-and-apply/"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"1. Working with us Masthead","x":0,"y":319,"w":360,"h":240,"fit":"cover","shape":{"pos":"50% 0%"},"natural":[568,378],"src":"https://www.emiratesgroupcareers.com/media/0p1dxfun/masthead_568x378px_burj-girl_desktop.jpg"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Message from our chairman","x":15,"y":634,"w":330,"h":26,"fontFamily":"Open Sans","fontSize":16,"lineHeight":26,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"\"Today, with over 170 nationalities we are truly a global organisation with tal…","x":15,"y":676,"w":330,"h":208,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":26,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"H.H. Sheikh Ahmed Bin Saeed Al-Maktoum, Chairman of the Emirates Group","x":15,"y":894,"w":330,"h":52,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":26,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"2. Message from our Chairman Emirates Group","x":15,"y":978,"w":330,"h":498,"fit":"fill","shape":{"pos":"50% 50%","r":"8px"},"natural":[686,1036],"src":"https://www.emiratesgroupcareers.com/media/tpjp0hxt/01-686x1036.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our key employee focus areas.","x":33,"y":1547,"w":294,"h":91,"fontFamily":"Open Sans Light","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Come and grow with us; be part of the Emirates Group, one of the most recognise…","x":33,"y":1638,"w":294,"h":78,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":26,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"The future of work - Our Core Values","x":79,"y":1756,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[47,47],"src":"https://www.emiratesgroupcareers.com/media/mk5iv4hy/ourcorevalues-safety.svg"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Safety & wellbeing","x":35,"y":1821,"w":125,"h":55,"fontFamily":"Emirates-Bold","fontSize":16,"lineHeight":17.6,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"We look out for each other’s health and wellbeing","x":35,"y":1876,"w":125,"h":72,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":24,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(102, 102, 102)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"The future of work - Our Core Values","x":244,"y":1756,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.emiratesgroupcareers.com/media/je0bwcnc/ourcorevalues-inclusivity.svg"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Diversity & belonging","x":200,"y":1821,"w":125,"h":55,"fontFamily":"Emirates-Bold","fontSize":16,"lineHeight":17.6,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"We respect our differences and focus on what unites us","x":200,"y":1876,"w":125,"h":96,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":24,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(102, 102, 102)","lines":4},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Employee benefits","x":15,"y":2089,"w":330,"h":26,"fontFamily":"Open Sans","fontSize":16,"lineHeight":26,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Cash Benefits","x":15,"y":2145,"w":330,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":19.6,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"#cash_benefits_home"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Medical Insurance","x":15,"y":2184,"w":330,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":19.6,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"#med_insurance_home"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Concessional Travel","x":15,"y":2224,"w":330,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":19.6,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"#concessional_travel_home"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Emirates Platinum Card","x":15,"y":2264,"w":330,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":19.6,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"#platinum_card_home"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"dnata Travel Discounts","x":15,"y":2303,"w":330,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":19.6,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"#dnata_travel_home"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Annual Leave","x":15,"y":2343,"w":330,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":19.6,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"#annual_leave_home"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"End Of Service Benefits","x":15,"y":2382,"w":330,"h":40,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":19.6,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"#eos_benefits_home"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":null,"text":"5. WWU Video Testimonial","x":15,"y":2457,"w":330,"h":509,"fit":"cover","shape":{"pos":"50% 10%","r":"8px","by":[330,19]},"natural":[94,161],"src":"https://www.emiratesgroupcareers.com/media/uxbkt2z1/benefits-mobile.jpg"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":null,"text":"5. WWU Video Testimonial","x":30,"y":2873,"w":45,"h":45,"fit":"fill","shape":{"pos":"50% 50%","r":"100px"},"natural":[1,1],"src":"data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":null,"text":"Hear about some of our benefits from our employees","x":55,"y":2873,"w":265,"h":48,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"button","role":"button","text":"","x":146,"y":2672,"w":69,"h":69,"bg":true,"fit":"contain","src":"https://c.ekstatic.net/ecl/skywards/my-family/play-circle.svg"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our culture and diversity","x":34,"y":3006,"w":292,"h":33,"fontFamily":"Open Sans Light","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":null,"text":"The Emirates Group is just like our home city, Dubai. It’s where people from ov…","x":34,"y":3055,"w":292,"h":168,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":24,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(51, 51, 51)","lines":7},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":null,"text":"6. Culture and diversity","x":21,"y":3255,"w":318,"h":318,"fit":"cover","shape":{"pos":"50% 50%","r":"25px"},"natural":[600,600],"src":"https://www.emiratesgroupcareers.com/media/nwhpiva3/trax-4436-1.jpg"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":null,"text":"We speak your language","x":43,"y":3601,"w":274,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":16.8,"fontWeight":"500","letterSpacing":4,"textTransform":"uppercase","textAlign":"center","color":"rgb(68, 68, 68)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"h3","role":"h3","text":"A warm welcome everywhere you go","x":43,"y":3626,"w":274,"h":48,"fontFamily":"Open Sans","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"span","role":null,"text":"Our multicultural cabin crew come from over 140 countries around the world and …","x":45,"y":3693,"w":269,"h":70,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":25.34,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":3},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":null,"text":"6. Culture and diversity","x":355,"y":3255,"w":318,"h":318,"fit":"cover","shape":{"pos":"50% 50%","r":"25px"},"natural":[600,600],"src":"https://www.emiratesgroupcareers.com/media/0oueromy/trax-4436-4.jpg"},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our initiatives","x":15,"y":3883,"w":330,"h":26,"fontFamily":"Open Sans","fontSize":16,"lineHeight":26,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"We believe in giving back, and we do so in many ways","x":15,"y":3925,"w":330,"h":53,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":26.32,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":2},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":31,"y":4018,"w":268,"h":160,"fit":"fill","shape":{"pos":"50% 50%","r":"8px"},"natural":[280,158],"src":"https://www.emiratesgroupcareers.com/media/pshgxwxf/the-emirates-airline-foundation-mobile.jpg"},
+  {"section":7,"region":"main","kind":"text","tag":"h5","role":"h5","text":"The Emirates Airline Foundation","x":31,"y":4202,"w":268,"h":44,"fontFamily":"Open Sans","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"As an organisation dedicated to transforming lives, we support some of the most…","x":31,"y":4255,"w":268,"h":88,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":21.98,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":4},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Find out more","x":31,"y":4367,"w":111,"h":25,"fontFamily":"Open Sans","fontSize":14,"lineHeight":25.06,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"https://www.emiratesairlinefoundation.org/"},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":346,"y":4018,"w":268,"h":160,"fit":"fill","shape":{"pos":"50% 50%","r":"8px"},"natural":[280,158],"src":"https://www.emiratesgroupcareers.com/media/ep1emmjg/dnata4good-mobile.jpg"},
+  {"section":7,"region":"main","kind":"text","tag":"h5","role":"h5","text":"dnata4good","x":346,"y":4202,"w":268,"h":22,"fontFamily":"Open Sans","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Our employee giving and engagement initiative empowers our people to support ca…","x":346,"y":4234,"w":268,"h":88,"fontFamily":"Open Sans Light","fontSize":14,"lineHeight":21.98,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":4},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Find out more","x":346,"y":4367,"w":111,"h":25,"fontFamily":"Open Sans","fontSize":14,"lineHeight":25.06,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"https://www.dnata.com/en/about/corporate-responsibility"},
+  {"section":8,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Discover Emirates","x":15,"y":4528,"w":330,"h":72,"fontFamily":"Open Sans Light","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":2},
+  {"section":8,"region":"main","kind":"text","tag":"span","role":"h2","text":"Group Brands","x":15,"y":4564,"w":330,"h":36,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(68, 68, 68)","lines":1},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":null,"text":"Emirates","x":41,"y":4617,"w":180,"h":211,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[400,469],"src":"https://www.emiratesgroupcareers.com/media/n03aanv0/emirates.png"},
+  {"section":8,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Emirates","x":40,"y":4829,"w":183,"h":20,"fontFamily":"Open Sans","fontSize":18,"lineHeight":19.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"Emirates is one of the world’s fastest growing airlines. Based in Dubai, Emirat…","x":40,"y":4859,"w":183,"h":66,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21.98,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":7},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":null,"text":"dnata","x":289,"y":4655,"w":180,"h":136,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[422,319],"src":"https://www.emiratesgroupcareers.com/media/h14phiky/dnata.png"},
+  {"section":8,"region":"main","kind":"text","tag":"h3","role":"h3","text":"dnata","x":288,"y":4829,"w":183,"h":20,"fontFamily":"Open Sans","fontSize":18,"lineHeight":19.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"dnata is one of the world’s largest air services providers, offering ground han…","x":288,"y":4859,"w":183,"h":66,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21.98,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":6},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"See all our brands","x":15,"y":5115,"w":330,"h":40,"fontFamily":"Open Sans","fontSize":16,"lineHeight":40,"fontWeight":"500","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.theemiratesgroup.com/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Airline & Airport Operations","x":15,"y":5231,"w":196,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/airline-airport-operations/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cabin Crew","x":15,"y":5267,"w":79,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/cabin-crew/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Commercial","x":15,"y":5303,"w":83,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/commercial/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Corporate","x":15,"y":5339,"w":71,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/corporate/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Customer Services","x":15,"y":5375,"w":129,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/customer-services/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Engineering","x":15,"y":5411,"w":83,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/engineering/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Information Technology","x":15,"y":5447,"w":167,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/information-technology/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Pilots","x":15,"y":5483,"w":39,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/pilots/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"UAE Nationals","x":15,"y":5519,"w":99,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/uae-nationals/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Working with us","x":15,"y":5586,"w":112,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/working-with-us/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Living in Dubai","x":15,"y":5622,"w":103,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/living-in-dubai/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"All open positions","x":15,"y":5658,"w":125,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/search-and-apply/#all"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Emirates.com","x":15,"y":5690,"w":121,"h":18,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"http://emirates.com"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"dnata.com","x":15,"y":5726,"w":100,"h":18,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"http://dnata.com"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Media Centre","x":15,"y":5762,"w":119,"h":18,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"https://www.theemiratesgroup.com/media-centre/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"FAQs","x":15,"y":5802,"w":36,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/help-and-support/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms and Conditions","x":15,"y":5869,"w":153,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/terms-and-conditions/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":15,"y":5905,"w":95,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/privacy-policy/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Policy","x":15,"y":5941,"w":92,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/cookie-policy/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Recruitment Fraud","x":15,"y":5977,"w":130,"h":14,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1,"href":"/recruitment-fraud/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Facebook","x":15,"y":6013,"w":38,"h":38,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.facebook.com/Emirates/?fref=ts"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":15,"y":6013,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.facebook.com/Emirates/?fref=ts"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Twitter","x":68,"y":6013,"w":38,"h":38,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://twitter.com/emirates"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":68,"y":6013,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://twitter.com/emirates"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Linkedin","x":121,"y":6013,"w":38,"h":38,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.linkedin.com/company/emirates"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":121,"y":6013,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.linkedin.com/company/emirates"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Instagram","x":174,"y":6013,"w":38,"h":38,"fontFamily":"Open Sans","fontSize":14,"lineHeight":14,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.instagram.com/emirates/?hl=en"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":174,"y":6013,"w":38,"h":38,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.instagram.com/emirates/?hl=en"},
+  {"section":10,"region":"footer","kind":"image","tag":"svg","role":"link","text":"","x":15,"y":6086,"w":78,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/"},
+  {"section":10,"region":"footer","kind":"text","tag":"span","role":null,"text":"© 2026 The Emirates Group.","x":118,"y":6086,"w":172,"h":42,"fontFamily":"Open Sans","fontSize":12,"lineHeight":21.12,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":2},
+  {"section":10,"region":"footer","kind":"text","tag":"span","role":null,"text":"All Rights Reserved","x":118,"y":6107,"w":172,"h":21,"fontFamily":"Open Sans","fontSize":12,"lineHeight":21.12,"fontWeight":"300","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(68, 68, 68)","lines":1}
+ ]
+}

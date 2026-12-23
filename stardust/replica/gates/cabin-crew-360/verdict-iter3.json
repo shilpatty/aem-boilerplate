@@ -1,0 +1,57 @@
+{
+  "round": "iter3",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/cabin-crew-360/diff-iter3.png",
+    "json": "stardust/replica/gates/cabin-crew-360/pixel-iter3.json",
+    "pct": 0.01,
+    "alignedPct": 0.01,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-22T16:07:17.376Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/cabin-crew-360/content-diff-iter3.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/cabin-crew-360/visual-diff-iter3.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/cabin-crew-360/chrome-parity-iter3.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/cabin-crew-360/clip-iter3.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/cabin-crew-360/units-iter3.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/cabin-crew-360/live-snapshot.json",
+    "capturedAt": "2026-12-22T16:06:42.785Z",
+    "contentHash": "sha256:d56ab2c4f587f20a5709322929ccfe1745de0fd1072f7f6efd857c66d6ce3087"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-22T16:24:38.786Z"
+}

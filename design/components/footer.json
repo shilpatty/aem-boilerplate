@@ -1,0 +1,94 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "band",
+      "selector": ".footer .site-footer",
+      "description": "grey #f2f2f2 band, 50px (35px mobile) padding"
+    },
+    {
+      "part": "column",
+      "selector": ".footer .footer-col",
+      "repeats": true,
+      "description": "one per /nav section before the last; 3 columns from 768px"
+    },
+    {
+      "part": "links",
+      "selector": ".footer .footer-links ul",
+      "repeats": true
+    },
+    {
+      "part": "divider",
+      "selector": ".footer .footer-divider",
+      "repeats": true,
+      "description": "mobile-only rule before column 2 and between lists of one column"
+    },
+    {
+      "part": "social",
+      "selector": ".footer .social ul",
+      "description": "list whose links are all social hosts; icons inlined from /icons/social-*.svg"
+    },
+    {
+      "part": "logo",
+      "selector": ".footer .footer-mark a",
+      "description": ":egc-logo: icon link"
+    },
+    {
+      "part": "legal",
+      "selector": ".footer .copyrights p",
+      "description": "em = second line (own line below 992px)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "columns",
+      "type": "list",
+      "required": true,
+      "part": "column",
+      "description": "one /footer section per column; lists of links; external hosts get the external icon",
+      "of": [
+        {
+          "name": "links",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "type": "list",
+      "part": "social",
+      "description": "facebook / twitter / linkedin / instagram links, in the last column section",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "logo-link",
+      "type": "link",
+      "part": "logo",
+      "description": "last section: :egc-logo: inside a link to /"
+    },
+    {
+      "name": "legal",
+      "type": "richtext",
+      "part": "legal",
+      "description": "last section: copyright paragraph, emphasis = second line"
+    }
+  ]
+}

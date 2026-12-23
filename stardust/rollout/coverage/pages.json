@@ -1,0 +1,246 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-22T16:34:18.909Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-22T21:04:32.128Z",
+  "pages": [
+    {
+      "slug": "airline-airport-operations",
+      "path": "/airline-airport-operations",
+      "title": "Airline &amp; Airport Operations | Emirates Group Careers",
+      "templateId": "airline-airport-operations",
+      "source": {
+        "migratedHtml": "stardust/migrated/airline-airport-operations/index.html",
+        "metaJson": "stardust/migrated/airline-airport-operations/_meta.json",
+        "sourceHash": "sha256:4dce255aac372ea0a1f37cd2bb6752b30f4356708dc9ddbeaf4f9dedf98bc32e",
+        "sourceUrl": "https://www.emiratesgroupcareers.com/airline-airport-operations/"
+      },
+      "blocks": [
+        "joinus-cta-band",
+        "video-feature",
+        "faq-accordion",
+        "career-header",
+        "secondary-nav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e64d9d43--aemcoder.aem.page/airline-airport-operations/",
+        "deployedAt": "2026-12-22T20:57:33.737Z",
+        "verifiedAt": "2026-12-22T21:04:32.128Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.98,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-22T21:04:32.021Z"
+        }
+      }
+    },
+    {
+      "slug": "cabin-crew",
+      "path": "/cabin-crew",
+      "title": "Cabin Crew | Emirates Group Careers",
+      "templateId": "cabin-crew",
+      "source": {
+        "migratedHtml": "stardust/migrated/cabin-crew/index.html",
+        "metaJson": "stardust/migrated/cabin-crew/_meta.json",
+        "sourceHash": "sha256:5d079921830882413534f7390707fa6c355ea25e42b630dd212029942f9b9303",
+        "sourceUrl": "https://www.emiratesgroupcareers.com/cabin-crew/"
+      },
+      "blocks": [
+        "joinus-cta-band",
+        "video-feature",
+        "faq-accordion",
+        "card-carousel",
+        "career-header",
+        "secondary-nav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e64d9d43--aemcoder.aem.page/cabin-crew/",
+        "deployedAt": "2026-12-22T20:57:33.815Z",
+        "verifiedAt": "2026-12-22T21:04:32.128Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.82,
+          "heightDelta": 2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-22T21:04:32.021Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Home | Emirates Group Careers",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:afb8bf961c4903755974a4010ea2e759eae25b8d8b9bdfb2bece35d4c622cb71",
+        "sourceUrl": "https://www.emiratesgroupcareers.com/"
+      },
+      "blocks": [
+        "joinus-cta-band",
+        "faq-accordion",
+        "card-carousel",
+        "intro-hero"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e64d9d43--aemcoder.aem.page/",
+        "deployedAt": "2026-12-22T18:49:02.183Z",
+        "verifiedAt": "2026-12-22T21:04:32.128Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.66,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-22T21:04:32.021Z"
+        }
+      }
+    },
+    {
+      "slug": "living-in-dubai",
+      "path": "/living-in-dubai",
+      "title": "Living In Dubai | Emirates Group Careers",
+      "templateId": "living-in-dubai",
+      "source": {
+        "migratedHtml": "stardust/migrated/living-in-dubai/index.html",
+        "metaJson": "stardust/migrated/living-in-dubai/_meta.json",
+        "sourceHash": "sha256:1e3bdea4756403418793e81601f8c931f8a6d21ca14a77cd070600eba65aaf8f",
+        "sourceUrl": "https://www.emiratesgroupcareers.com/living-in-dubai/"
+      },
+      "blocks": [
+        "joinus-cta-band",
+        "video-feature",
+        "card-carousel",
+        "gallery-carousel",
+        "intro-hero"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e64d9d43--aemcoder.aem.page/living-in-dubai/",
+        "deployedAt": "2026-12-22T20:57:33.654Z",
+        "verifiedAt": "2026-12-22T21:04:32.128Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.1,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-22T21:04:32.021Z"
+        }
+      }
+    },
+    {
+      "slug": "working-with-us",
+      "path": "/working-with-us",
+      "title": "Working With Us | Emirates Group Careers",
+      "templateId": "working-with-us",
+      "source": {
+        "migratedHtml": "stardust/migrated/working-with-us/index.html",
+        "metaJson": "stardust/migrated/working-with-us/_meta.json",
+        "sourceHash": "sha256:8fae1f568befb3a1f9850a01f615cbd40724fafe9719a62c80a7a83495126988",
+        "sourceUrl": "https://www.emiratesgroupcareers.com/working-with-us/"
+      },
+      "blocks": [
+        "joinus-cta-band",
+        "video-feature",
+        "faq-accordion",
+        "card-carousel",
+        "gallery-carousel"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e64d9d43--aemcoder.aem.page/working-with-us/",
+        "deployedAt": "2026-12-22T20:57:33.566Z",
+        "verifiedAt": "2026-12-22T21:04:32.128Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-22T21:04:32.021Z"
+        }
+      }
+    }
+  ]
+}

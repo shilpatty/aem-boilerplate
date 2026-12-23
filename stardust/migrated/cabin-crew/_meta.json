@@ -1,0 +1,172 @@
+{
+  "slug": "cabin-crew",
+  "type": "recruitment",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "joinus-cta-band",
+    "video-feature",
+    "faq-accordion",
+    "card-carousel",
+    "career-header",
+    "secondary-nav"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "subnav",
+    "section",
+    "section",
+    "cc-events",
+    "cc-modal",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "cc-video",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "48701e88aa1f",
+    "footer": "b70e2ad40d38",
+    "css": "50772d793bd1"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Cabin Crew | Emirates Group Careers",
+    "description": "As Emirates Cabin Crew your day starts on a plane and ends with you exploring a new city. Explore videos where you can hear from our crew and find out about the benefits Emirates offers, and what it&#x27;s like to live in the exciting city of Dubai.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cabin Crew | Emirates Group Careers",
+    "description": "As Emirates Cabin Crew your day starts on a plane and ends with you exploring a new city. Explore videos where you can hear from our crew and find out about the benefits Emirates offers, and what it&#x27;s like to live in the exciting city of Dubai.",
+    "url": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  "migratedAt": "2026-12-22T16:32:26Z",
+  "designSha": "7ce8ef8061a5",
+  "migrationJsonSha": "842b935bf475",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "41245afa41f2",
+  "sourceProposedSha": "082612295216",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "archetype source-fidelity gate content-diff 0 red / 0 yellow at 1440 and 360 (stardust/replica/gates/cabin-crew-*)",
+    "pixel-gate-1440": "aligned 0.02% (unaligned 0.02%), offsets 2px, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-1440/summary.md) [prototype regime]",
+    "pixel-gate-360": "0.01%, height delta 0px, clipped 0, content n/a (stardust/replica/gates/prototypes-360/summary.md) [prototype regime]",
+    "content-count": "content-diff: 48 (0 structural 🔴) — looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 75 (owner 0, auto 75) · advisory 48 (cc-g360-3.log)",
+    "media-reconcile": "n/a: no delivered content file yet (content/cabin-crew.html) — media-reconcile runs in the delivery chain (row C)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /cabin-crew)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 51,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/commercial/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/corporate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer-services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/engineering/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/information-technology/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pilots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/#all",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "google.com/maps?rlz=1C1GCEA_enAE1026AE1026&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzI4MmowajeoAgCwAgA&um=1&ie=UTF-8&fb=1&gl=ae&sa=X&geocode=KWEhKzLjhyUTMX1iqYS_yS61&daddr=Via+di+S.+Basilio,+15,+00187+Roma+RM,+Italy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/commercial/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/corporate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer-services/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/engineering/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/information-technology/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/pilots/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/uae-nationals/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/search-and-apply/#all",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/help-and-support/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/terms-and-conditions/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/cookie-policy/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/recruitment-fraud/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "cabin-crew/index.html",
+  "outputPathDefault": null,
+  "sidecar": "cabin-crew/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,776 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust replica Phase 3/4 (index)",
+    "writtenAt": "2026-12-22T14:38:59.353Z"
+  },
+  "types": {
+    "index": {
+      "pageType": "landing",
+      "archetype": "index",
+      "url": "https://www.emiratesgroupcareers.com/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/index.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/index.js"
+      ],
+      "approvedBy": "hands-off",
+      "breakpoints": {
+        "360": {
+          "iterations": 4,
+          "roundsDecision": "extend after iter3, accept-residual after iter4 (rounds.json)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 118,
+            "visualFlags": "0",
+            "pixelPct": 0.56,
+            "unalignedPct": 1.63,
+            "heightDelta": -1,
+            "offsetSteps": "5 steps, 5px",
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS",
+            "headerCrop": 0,
+            "footerCrop": 1.55,
+            "headerContract": "PASS",
+            "chromeParity": "at rest: 1 delta (aria-label Menu); vs frozen snapshot: header 3 deltas (snapshot asymmetry)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/index-360/verdict-iter4.json",
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot",
+              "why": "live snapshot frozen after the settle with the header in its .out state (live scripts.js 150 ms interval state machine); build probe measures at rest. At-rest parity: stardust/replica/gates/index-chrome-rest/chrome-parity-360.json",
+              "permanent": true
+            },
+            {
+              "probe": "chrome-parity",
+              "flag": "EXTRA aria-label \"Menu\" on hamburger button",
+              "why": "role parity: live hamburger is an unnamed div; build names its button (accessibility, look-neutral)",
+              "permanent": true
+            },
+            {
+              "probe": "pixel",
+              "flag": "mask 3452:76",
+              "why": "countries marquee (60 s CSS loop) varies between live captures — reference noise mask, authored-volatile",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 3452–3528",
+              "pct": null,
+              "cause": "nondeterministic: countries marquee position depends on time since in-view (same 60 s animation on both sides); masked by the reference noise floor",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "header band",
+              "pct": 0,
+              "cause": "capture-state: both stitched captures show the header band blank (live leaves .out after the settle; build clones the mechanism) — header verified by at-rest chrome-parity + header contract instead of pixels",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "Instagram strip is a static snapshot (15 posts, follower count frozen at 9,187,656 followers)",
+              "where": "Life at Emirates",
+              "restoreAtDelivery": "static snapshot by decision (dynamic-features.md); counts/posts refresh only by re-snapshot"
+            },
+            {
+              "what": "odometer counters captured at their settled values",
+              "where": "numbers",
+              "restoreAtDelivery": "roll 5 s ease-in-out on first in-view (implemented in index.js)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 4,
+          "roundsDecision": "extend after iter3, accept-residual after iter4 (rounds.json)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 115,
+            "visualFlags": "0",
+            "pixelPct": 0.49,
+            "unalignedPct": 0.49,
+            "heightDelta": 0,
+            "offsetSteps": "2 steps, 2px",
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS",
+            "headerCrop": 0,
+            "footerCrop": 0.39,
+            "headerContract": "PASS",
+            "chromeParity": "at rest: quiet; vs frozen snapshot: header 7 deltas (snapshot asymmetry)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/index-1440/verdict-iter4.json",
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot",
+              "why": "live snapshot frozen after the settle with the header in its .out state (live scripts.js 150 ms interval state machine); build probe measures at rest. At-rest parity: stardust/replica/gates/index-chrome-rest/chrome-parity-1440.json",
+              "permanent": true
+            },
+            {
+              "probe": "pixel",
+              "flag": "mask 3932:96",
+              "why": "countries marquee (60 s CSS loop) varies between live captures — reference noise mask, authored-volatile",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 3932–4028",
+              "pct": null,
+              "cause": "nondeterministic: countries marquee position depends on time since in-view (same 60 s animation on both sides); masked by the reference noise floor",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "header band",
+              "pct": 0,
+              "cause": "capture-state: both stitched captures show the header band blank (live leaves .out after the settle; build clones the mechanism) — header verified by at-rest chrome-parity + header contract instead of pixels",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "Instagram strip is a static snapshot (15 posts, follower count frozen at 9,187,656 followers)",
+              "where": "Life at Emirates",
+              "restoreAtDelivery": "static snapshot by decision (dynamic-features.md); counts/posts refresh only by re-snapshot"
+            },
+            {
+              "what": "odometer counters captured at their settled values",
+              "where": "numbers",
+              "restoreAtDelivery": "roll 5 s ease-in-out on first in-view (implemented in index.js)"
+            }
+          ]
+        }
+      },
+      "capProbe": {
+        "verdict": "PASS",
+        "width": 2560,
+        "rows": "0 of 10 failed",
+        "evidence": "stardust/replica/gates/index-2560/cap-iter.json"
+      },
+      "sourceSpec": {
+        "360": "0 section height deltas, total offset 6px (sub-pixel); odometer strips as above",
+        "1440": "0 section height deltas; residual nodes = marquee x (time) + odometer strips (pseudo-element by design)"
+      },
+      "portations": [
+        "header scroll state machine cloned from live /js/scripts.js (150 ms interval + rAF, threshold 300 px, classes sticky/out)"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/index-live.json: header scroll-morph (out/sticky), odometer roll 5 s on in-view, countries marquee start on in-view (.active, 60 s linear loop), Instagram arrows (track translate 0.5 s, dots/disabled), hovers: role tiles box-shadow .4s, country thumb scale 1.1 .4s, UAE \"Find out more\" colour .4s, join-us button shadow .2s, footer links colour",
+        "implemented": "all of the observed list (canon.js, index.js, index.css/canon.css); compare: stardust/replica/motion/index-compare.json (9 parity; country hover MISSING is a probe miss — first marquee unit off-screen, verified manually; odometer runs on a ::before, unsampled)",
+        "dead": [
+          "header nav link hover (no diff measured)",
+          "event card \"View events\" hover (no diff)",
+          "insta post hover (link colour only, nothing painted)",
+          "outline-width transitions (transition:all side effect, nothing painted)"
+        ]
+      }
+    },
+    "living-in-dubai": {
+      "pageType": "destination",
+      "archetype": "living-in-dubai",
+      "url": "https://www.emiratesgroupcareers.com/living-in-dubai/",
+      "prototype": "stardust/prototypes/living-in-dubai-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/living-in-dubai.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/living-in-dubai.js"
+      ],
+      "approvedBy": "hands-off",
+      "capProbe": {
+        "verdict": "PASS",
+        "width": 2560,
+        "rows": "0 of 7 failed",
+        "evidence": "stardust/replica/gates/living-in-dubai-2560/cap-iter.json"
+      },
+      "sourceSpec": {
+        "360": "0 section height deltas, total offset 0px; 3 nodes off (gallery desc span box +7px, sub-visual)",
+        "1440": "0 section height deltas, total offset 0px; hero nodes differ only by scrub-lag timing at measurement"
+      },
+      "portations": [
+        "hero pin + clip-path reveal re-implemented from live /js/top-banner bundle ScrollTrigger config (start top 0%, pin, scrub 1; x ±342.7%, clip inset(100px 34.27% 21% round 8px)→inset(0), content fade y75→0; intro fade + title scaleX 1.25)"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/living-in-dubai-live.json: header scroll-morph, tab switch (color/border .3s, fadeEffect 1s), exp carousel track .5s + current-slide opacity .3s/1s, gallery swiper .3s, platinum slick .5s, join-us button shadow .2s; hero GSAP scroll reveal (inline styles, from bundle)",
+        "implemented": "all of the observed list (living-in-dubai.js/.css); compare stardust/replica/motion/living-in-dubai-compare.json: 9 parity; missing = library class names only (slick/swiper/lazysizes), header restore threshold is canon",
+        "dead": [
+          "tab hover",
+          "exp item hover",
+          "find-out-more hover",
+          "outline-width transitions (transition:all side effect)"
+        ]
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "roundsDecision": "accept-residual after iter3 (rounds.json): every pass-bar row met; only chrome-parity vs frozen snapshot flagged (snapshot asymmetry)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 18,
+            "visualFlags": "1 advisory (content gap, justified)",
+            "pixelPct": 0.02,
+            "unalignedPct": 0.02,
+            "heightDelta": 0,
+            "offsetSteps": "none",
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS",
+            "chromeParity": "at rest: 1 delta (aria-label Menu); vs frozen snapshot: 3 (snapshot asymmetry)",
+            "postMotionPixelPct": 0.02,
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/living-in-dubai-360/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot",
+              "why": "live snapshot frozen with the header in its scrolled-away .out state (canon scroll state machine); at-rest parity 1440: 0 deltas, 360: 1 (aria-label Menu) — stardust/replica/gates/living-in-dubai-chrome-rest/chrome-parity-rest.log",
+              "permanent": true
+            },
+            {
+              "probe": "chrome-parity",
+              "flag": "EXTRA aria-label \"Menu\" on hamburger button",
+              "why": "role parity, as on index",
+              "permanent": true
+            },
+            {
+              "probe": "visual-diff",
+              "flag": "CONTENT GAP 33 vs 27 headings",
+              "why": "live has 6 empty <h3> captions inside the tab images (no text); not reproduced",
+              "permanent": true
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "hero collage captured in its scroll-driven states (rest at chunk 1, pinned full-bleed video band at chunk 2)",
+              "where": "intro hero",
+              "restoreAtDelivery": "GSAP-equivalent pin + clip-path reveal on scroll at >=992px, scrub 1 s expo.out (implemented in living-in-dubai.js)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "roundsDecision": "accept-residual after iter3 (rounds.json): every pass-bar row met; only chrome-parity vs frozen snapshot flagged (snapshot asymmetry)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 19,
+            "visualFlags": "1 advisory (content gap, justified)",
+            "pixelPct": 0.11,
+            "unalignedPct": 0.12,
+            "heightDelta": 0,
+            "offsetSteps": "2 steps, 2px",
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS",
+            "chromeParity": "at rest: 0 deltas; vs frozen snapshot: 7 (snapshot asymmetry)",
+            "postMotionPixelPct": 0.13,
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/living-in-dubai-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot",
+              "why": "live snapshot frozen with the header in its scrolled-away .out state (canon scroll state machine); at-rest parity 1440: 0 deltas, 360: 1 (aria-label Menu) — stardust/replica/gates/living-in-dubai-chrome-rest/chrome-parity-rest.log",
+              "permanent": true
+            },
+            {
+              "probe": "chrome-parity",
+              "flag": "EXTRA aria-label \"Menu\" on hamburger button",
+              "why": "role parity, as on index",
+              "permanent": true
+            },
+            {
+              "probe": "visual-diff",
+              "flag": "CONTENT GAP 33 vs 27 headings",
+              "why": "live has 6 empty <h3> captions inside the tab images (no text); not reproduced",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 1772-1808",
+              "pct": null,
+              "cause": "reference noise floor (live self-variance), masked",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "hero collage captured in its scroll-driven states (rest at chunk 1, pinned full-bleed video band at chunk 2)",
+              "where": "intro hero",
+              "restoreAtDelivery": "GSAP-equivalent pin + clip-path reveal on scroll at >=992px, scrub 1 s expo.out (implemented in living-in-dubai.js)"
+            }
+          ]
+        }
+      }
+    },
+    "working-with-us": {
+      "pageType": "static",
+      "archetype": "working-with-us",
+      "url": "https://www.emiratesgroupcareers.com/working-with-us/",
+      "prototype": "stardust/prototypes/working-with-us-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/working-with-us.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/working-with-us.js"
+      ],
+      "approvedBy": "hands-off",
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "roundsDecision": "none needed (pass at iter2, under cap 3)",
+          "evidence": "stardust/replica/gates/working-with-us-360/verdict-iter2.json",
+          "captureState": [],
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 31,
+            "visualFlags": "0",
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS",
+            "headerCrop": 0,
+            "headerContract": "canon header unchanged (index contract); chrome-parity at rest 1 delta (aria-label Menu)",
+            "chromeParity": "at rest: 1 delta (aria-label Menu); vs frozen snapshot: header 3 deltas (snapshot asymmetry)",
+            "pass": true,
+            "pixelPct": 0.02,
+            "unalignedPct": 0.02,
+            "offsetSteps": "alignment not used",
+            "footerCrop": 0
+          },
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA hidden logo text + aria-label Menu (3)",
+              "why": "live snapshot frozen with the header in its scrolled .out state (live scripts.js state machine); at-rest parity: stardust/replica/gates/working-with-us-chrome-rest/chrome-parity-360.txt (only delta: aria-label Menu, role parity as on index)",
+              "permanent": true
+            }
+          ],
+          "residuals": []
+        },
+        "1440": {
+          "iterations": 2,
+          "roundsDecision": "none needed (pass at iter2, under cap 3)",
+          "evidence": "stardust/replica/gates/working-with-us-1440/verdict-iter2.json",
+          "captureState": [],
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 31,
+            "visualFlags": "0",
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS",
+            "headerCrop": 0,
+            "headerContract": "canon header unchanged (index contract); chrome-parity at rest quiet",
+            "chromeParity": "at rest: quiet; vs frozen snapshot: header 7 deltas (snapshot asymmetry)",
+            "pass": true,
+            "pixelPct": 0.03,
+            "unalignedPct": 0.04,
+            "offsetSteps": "2 steps, 2px",
+            "footerCrop": 0.39
+          },
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot (7)",
+              "why": "live snapshot frozen with the header in its scrolled .out state (live scripts.js state machine); at-rest parity: stardust/replica/gates/working-with-us-chrome-rest/chrome-parity-1440.txt (quiet)",
+              "permanent": true
+            }
+          ],
+          "residuals": []
+        }
+      },
+      "capProbe": {
+        "verdict": "PASS",
+        "width": 2560,
+        "rows": "0 of 10 failed",
+        "evidence": "stardust/replica/gates/working-with-us-2560/cap-iter.json"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/working-with-us-live.json: header scroll-morph (out/sticky), benefits tab click (pill width+transform .75s, panel fadeIn .4s, active tab regular weight, tab-strip right arrow hides at scroll end), gallery arrows (track translate .3s), brand arrows (slick track translate .5s, progress), hovers: masthead/CTA button shadow .2s, initiatives Find out more colour .4s, gallery arrow bg #ebebeb, video play button shadow .15s",
+        "implemented": "all of the observed list (canon.js, working-with-us.js/.css); compare: stardust/replica/motion/working-with-us-compare.json (11 parity; MISSING = vendor slick/swiper/lazyload mechanism classes and outline-width side effects, nothing painted)",
+        "dead": [
+          "brand card link hover (no measured diff)",
+          "outline-width transitions (transition:all side effect)",
+          "widget pokes sampled no track change on live (instrument sees no slick/swiper track at those selectors); class mutations confirm the slide steps, implemented"
+        ]
+      },
+      "sourceSpec": {
+        "360": "0 section height deltas, 0 nodes off, 0 missing, 0 extra",
+        "1440": "0 section height deltas, 0 nodes off, 0 missing, 0 extra"
+      },
+      "portations": [],
+      "newModules": [
+        "wwu-mast (masthead 3-col image grid)",
+        "wwu-chair (reversed image+text)",
+        "wwu-focus/wwu-tiles (6 icon tiles; mobile 2-up slider)",
+        "wwu-benefits (tabs + pill + panels; mobile full-screen sheet)",
+        "wwu-video (video band, YouTube link + play overlay)",
+        "wwu-gallery (culture carousel)",
+        "wwu-init (two-card carousel)",
+        "wwu-brands (banner + brand card carousel)",
+        "wwu-joinus (button-only CTA band on canon .joinus)"
+      ],
+      "canonBackport": [
+        "none required: canon header/footer pass at rest and in crop (header 0.00%, footer 0.39%/0.00%)"
+      ]
+    },
+    "airline-airport-operations": {
+      "pageType": "program",
+      "archetype": "airline-airport-operations",
+      "url": "https://www.emiratesgroupcareers.com/airline-airport-operations/",
+      "prototype": "stardust/prototypes/airline-airport-operations-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/career.css",
+        "stardust/prototypes/airline-airport-operations.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/career.js",
+        "stardust/prototypes/airline-airport-operations.js"
+      ],
+      "approvedBy": "hands-off",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "roundsDecision": "accept-residual after iter3 (rounds.json): every pass-bar row met; only chrome-parity vs the frozen live snapshot fails (known header .out asymmetry)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 25,
+            "visualFlags": "advisory only (IMAGERY GAP: hidden live slick/panel images; STRETCHED IMAGE mirrors live fill 221x332 -> 175x217)",
+            "pixelPct": 0.45,
+            "unalignedPct": 0.45,
+            "heightDelta": 0,
+            "offsetSteps": "alignment not used",
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (aao-roles, stardust/replica/gates/airline-airport-operations-360/units-final.json)",
+            "headerCrop": 0,
+            "footerCrop": 0,
+            "chromeParity": "at rest: 1 delta (aria-label Menu); vs frozen snapshot: header 3 deltas (snapshot asymmetry)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/airline-airport-operations-360/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot",
+              "why": "live snapshot frozen with the header in its .out state (live scripts.js state machine); at-rest parity: stardust/replica/gates/airline-airport-operations-chrome-rest/chrome-parity-360.json",
+              "permanent": true
+            },
+            {
+              "probe": "content-diff",
+              "flag": "close-button text ï¿½ reproduced verbatim",
+              "why": "live mobile role modal's close glyph is mojibake (U+FFFD mis-decoded); kept verbatim (no register entry) — flagged for the owner to fix as × via the register",
+              "permanent": false
+            },
+            {
+              "probe": "chrome-parity",
+              "flag": "EXTRA aria-label \"Menu\" on hamburger button",
+              "why": "role parity (canon): live hamburger is an unnamed div",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header band",
+              "pct": 0,
+              "cause": "capture-state: both stitched captures show the header scrolled away after the settle; header verified by at-rest chrome-parity instead",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "secondary nav scroll-spy state after the settle scroll (live keeps the last marked link when back at the top)",
+              "where": "secondary nav",
+              "restoreAtDelivery": "implemented in career.js (throttled 150 ms trailing, same rule)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "roundsDecision": "accept-residual after iter3 (rounds.json): every pass-bar row met; only chrome-parity vs the frozen live snapshot fails (known header .out asymmetry)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 23,
+            "visualFlags": "advisory only (IMAGERY GAP: hidden live slick/panel images)",
+            "pixelPct": 0.2,
+            "unalignedPct": 0.21,
+            "heightDelta": 0,
+            "offsetSteps": "2 steps, 2px",
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (aao-roles, stardust/replica/gates/airline-airport-operations-1440/units-final.json)",
+            "headerCrop": 0,
+            "footerCrop": 0.39,
+            "chromeParity": "at rest: clean; vs frozen snapshot: header 7 deltas (snapshot asymmetry)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/airline-airport-operations-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot",
+              "why": "live snapshot frozen with the header in its .out state (live scripts.js state machine); at-rest parity: stardust/replica/gates/airline-airport-operations-chrome-rest/chrome-parity-1440.json",
+              "permanent": true
+            },
+            {
+              "probe": "content-diff",
+              "flag": "close-button text ï¿½ reproduced verbatim",
+              "why": "live mobile role modal's close glyph is mojibake (U+FFFD mis-decoded); kept verbatim (no register entry) — flagged for the owner to fix as × via the register",
+              "permanent": false
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header band",
+              "pct": 0,
+              "cause": "capture-state: both stitched captures show the header scrolled away after the settle; header verified by at-rest chrome-parity instead",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "secondary nav scroll-spy state after the settle scroll (live keeps the last marked link when back at the top)",
+              "where": "secondary nav",
+              "restoreAtDelivery": "implemented in career.js (throttled 150 ms trailing, same rule)"
+            }
+          ]
+        }
+      },
+      "capProbe": {
+        "verdict": "PASS",
+        "width": 2560,
+        "rows": "0 of 7 failed",
+        "evidence": "stardust/replica/gates/airline-airport-operations-2560/cap-iter.json"
+      },
+      "sourceSpec": {
+        "360": "0 section height deltas, 0 nodes off, 0 missing, 0 extra",
+        "1440": "0 section height deltas, 0 nodes off, 0 missing, 0 extra"
+      },
+      "portations": [
+        "secondary-nav sticky/scrollup/_active + scroll-spy logic lifted from live main.js / scripts.js (career.js)",
+        "role-exploration panel rebuilt native; chapter descriptions = static snapshot of /api/v1/alljobs JobChapterDescription (2026-12-22); job cards data-fed from the source-host API (interim per dynamic-features #3/#4, CORS-blocked off-origin -> 'See all vacancies' link)"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/airline-airport-operations-live.json: header scroll-morph (out/sticky) + secondary nav scrollup/_active, chip arrows (track transform .5s, dots), chip click -> list fade (opacity/z-index 1s), clicked chip hidden (visibility), panel height 0->300 (.5s), mobile sheet slideUp/fadeIn + body scroll lock, hovers: play button box-shadow .15s, Apply background .3s",
+        "implemented": "all observed (canon.js, career.js, airline-airport-operations.js/.css); compare: stardust/replica/motion/airline-airport-operations-compare.json (13 parity, 0 out of tolerance; MISSING lines are slick/lazyload class names and renamed equivalents _active->is-stuck/active)",
+        "dead": [
+          "fadeOut animation on .role-exploration.hide-role (element is display:none — invisible)",
+          "selected pill 1.5s flight (.noAni) — never fired as a transition on live",
+          "less-cards layout (job cards need the source-host API)"
+        ]
+      }
+    },
+    "cabin-crew": {
+      "pageType": "recruitment",
+      "archetype": "cabin-crew",
+      "url": "https://www.emiratesgroupcareers.com/cabin-crew/",
+      "prototype": "stardust/prototypes/cabin-crew-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/career.css",
+        "stardust/prototypes/cabin-crew.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/career.js",
+        "stardust/prototypes/cabin-crew.js"
+      ],
+      "approvedBy": "hands-off",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "roundsDecision": "accept-residual after iter3 (rounds.json): every pass-bar row met; only chrome-parity vs the frozen live snapshot fails (known header .out asymmetry)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 48,
+            "visualFlags": "advisory only (flush-left h2 mirrors live)",
+            "pixelPct": 0.01,
+            "unalignedPct": 0.01,
+            "heightDelta": 0,
+            "offsetSteps": "alignment not used",
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (21 units; cc-events/cc-training/cc-grow/cc-pay/cc-faq, stardust/replica/gates/cabin-crew-360/units-iter3.json)",
+            "headerCrop": 0,
+            "footerCrop": 0,
+            "chromeParity": "at rest: 1 delta (aria-label Menu); vs frozen snapshot: header 3 deltas (snapshot asymmetry)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/cabin-crew-360/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot",
+              "why": "live snapshot frozen with the header in its .out state (live scripts.js state machine); at-rest parity: stardust/replica/gates/cabin-crew-chrome-rest/chrome-parity-360.json",
+              "permanent": true
+            },
+            {
+              "probe": "content-diff",
+              "flag": "secondary-nav toggle label 'FAQ' (build) vs 'Cabin Crew' (live)",
+              "why": "capture-state: career.js scroll-spy (same rule as live) marks the last section after the settle scroll; live snapshot taken before its throttled update",
+              "permanent": true
+            },
+            {
+              "probe": "content-diff",
+              "flag": "icon / aria / editable-count advisories",
+              "why": "role parity (canon) and icon-font glyphs rebuilt as SVG, as in earlier archetypes",
+              "permanent": true
+            },
+            {
+              "probe": "chrome-parity",
+              "flag": "EXTRA aria-label \"Menu\" on hamburger button",
+              "why": "role parity (canon): live hamburger is an unnamed div",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header band",
+              "pct": 0,
+              "cause": "capture-state: both stitched captures show the header scrolled away after the settle; header verified by at-rest chrome-parity + crop-compare instead",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "secondary nav scroll-spy state after the settle scroll (toggle label shows the last marked section, 'FAQ')",
+              "where": "secondary nav",
+              "restoreAtDelivery": "implemented in career.js (throttled 150 ms trailing, same rule)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "roundsDecision": "accept-residual after iter3 (rounds.json): every pass-bar row met; only chrome-parity vs the frozen live snapshot fails (known header .out asymmetry)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 49,
+            "visualFlags": "0 flags",
+            "pixelPct": 0.02,
+            "unalignedPct": 0.02,
+            "heightDelta": 0,
+            "offsetSteps": "2 steps, 2px",
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (26 units; cc-events/cc-training/cc-grow/cc-pay/cc-faq, stardust/replica/gates/cabin-crew-1440/units-iter3.json)",
+            "headerCrop": 0,
+            "footerCrop": 0.39,
+            "chromeParity": "at rest: clean; vs frozen snapshot: header 7 deltas (snapshot asymmetry)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/cabin-crew-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "chrome-parity",
+              "flag": "header EXTRA texts/icon vs live snapshot",
+              "why": "live snapshot frozen with the header in its .out state (live scripts.js state machine); at-rest parity: stardust/replica/gates/cabin-crew-chrome-rest/chrome-parity-1440.json",
+              "permanent": true
+            },
+            {
+              "probe": "content-diff",
+              "flag": "secondary-nav toggle label 'FAQ' (build) vs 'Cabin Crew' (live)",
+              "why": "capture-state: career.js scroll-spy (same rule as live) marks the last section after the settle scroll; live snapshot taken before its throttled update",
+              "permanent": true
+            },
+            {
+              "probe": "content-diff",
+              "flag": "icon / aria / editable-count advisories",
+              "why": "role parity (canon) and icon-font glyphs rebuilt as SVG, as in earlier archetypes",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header band",
+              "pct": 0,
+              "cause": "capture-state: both stitched captures show the header scrolled away after the settle; header verified by at-rest chrome-parity + crop-compare instead",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "secondary nav scroll-spy state after the settle scroll (toggle label shows the last marked section, 'FAQ')",
+              "where": "secondary nav",
+              "restoreAtDelivery": "implemented in career.js (throttled 150 ms trailing, same rule)"
+            }
+          ]
+        }
+      },
+      "capProbe": {
+        "verdict": "PASS",
+        "width": 2560,
+        "rows": "0 of 13 failed",
+        "evidence": "stardust/replica/gates/cabin-crew-2560/cap-iter.json"
+      },
+      "sourceSpec": {
+        "360": "0 section height deltas, 0 nodes off, 0 missing, 0 extra",
+        "1440": "0 section height deltas, 0 nodes off, 0 missing, 0 extra"
+      },
+      "portations": [
+        "recruitment events list = static snapshot of the 109 live events (77 open day + 32 invite only, 2026-12-22, stardust/.work/cabin-crew/events.json); location filter (region/country optgroups) rebuilt natively in place of select2, same 'No results found' behaviour",
+        "recruitment-day 'Find out more' modal rebuilt native (dynamic-features row 2, rebuild-native)",
+        "pay & benefits icons lifted verbatim from live icons.svg into assets/cabin-crew/pay-icons.svg (6 symbols)",
+        "training/grow carousels rebuilt native (slick replaced: translate .5s, progress, swipe); pay + FAQ accordions and FAQ/dress tabs rebuilt native",
+        "secondary-nav sticky/scroll-spy reused unchanged from career.js"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/cabin-crew-live.json: header scroll-morph (out/sticky) + secondary nav scrollup/_active, event card hover box-shadow .3s, play .15s, apply .2s, joinus .2s, 'Learn more' color hover, carousel track transform .5s, accordion max-height .2s, tab color/border .3s, fadeEffect/fadeIn keyframes",
+        "implemented": "all observed (canon.js, career.js, cabin-crew.js/.css); compare: stardust/replica/motion/cabin-crew-compare.json (15 parity, 8 missing = focus outline-width, slick/lazyload class names, _active renamed is-stuck, hidden; 0 extra; 2 advisory is-active/is-stuck; 2 tolerance = position sampling artifact from differing max scroll)",
+        "dead": [
+          "secondary-nav Apply hover (no change on live)",
+          "grow item hover (no change on live)",
+          "widget samplers: no sampled change on live (transform transitions fired and are at parity)"
+        ]
+      }
+    }
+  },
+  "siblings": {},
+  "migrate": {
+    "at": "2026-12-22T16:32:43.377Z",
+    "pages": 5,
+    "archetypes": 5,
+    "siblings": 0,
+    "thin": 0,
+    "gates": {
+      "content-fidelity": 5,
+      "pixel-gate-1440": 5,
+      "pixel-gate-360": 5,
+      "content-count": 5,
+      "delivery-lint": 5
+    },
+    "missing": {}
+  }
+}

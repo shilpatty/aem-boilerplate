@@ -1,0 +1,246 @@
+/* video-feature — lifted from stardust/prototypes/airline-airport-operations.css (.ao-video*,
+   .btn-play-video), source video_comp__dlts (thumbless variant); variant `ring` from
+   stardust/prototypes/working-with-us.css (.wwu-video*) */
+
+.video-feature {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  height: 509px;
+  padding: 35px 0;
+  overflow: hidden;
+  color: #fff;
+}
+
+.video-feature-media {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  overflow: hidden;
+}
+
+.video-feature-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgb(0 0 0 / 40%);
+}
+
+.video-feature-media > div,
+.video-feature-media :is(p, picture),
+.video-feature-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.video-feature-media img {
+  max-width: none;
+  object-fit: cover;
+  object-position: center 10%;
+}
+
+.video-feature-media .media-desktop {
+  display: none;
+}
+
+.video-feature-inner {
+  display: flex;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 25px 0 15px;
+}
+
+.video-feature-thumb {
+  width: 25px;
+  height: 45px;
+}
+
+.video-feature-content {
+  max-width: 565px;
+  line-height: 1.5;
+}
+
+.video-feature-content :is(p, h2, h3, h4) {
+  margin: 0;
+  font: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+.video-feature-quote {
+  display: flex;
+  align-items: center;
+  font-family: var(--open-sans);
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.video-feature-name {
+  margin-top: 10px;
+  font-family: var(--open-sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.video-feature-play {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  right: 50%;
+}
+
+.video-feature-play p {
+  margin: 0;
+}
+
+.video-feature-play a:any-link {
+  position: absolute;
+  left: 50%;
+  top: calc(50% - 5px);
+  display: block;
+  width: 69px;
+  height: 69px;
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: 100px;
+  transform: translate(-50%, -50%);
+  background: transparent url("play-circle.svg") center / contain no-repeat;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  white-space: nowrap;
+  transition: 0.15s ease-in;
+}
+
+@media (width >= 768px) {
+  .video-feature {
+    align-items: center;
+    height: 772px;
+    padding: 70px 0;
+  }
+
+  .video-feature-media .media-desktop {
+    display: block;
+  }
+
+  .video-feature-media .media-mobile {
+    display: none;
+  }
+
+  .video-feature-inner {
+    width: 750px;
+  }
+
+  .video-feature-thumb {
+    height: 95px;
+  }
+
+  .video-feature-content {
+    position: relative;
+    min-width: 500px;
+    padding-right: 50px;
+  }
+
+  .video-feature-content :is(p, h2, h3, h4) {
+    margin-bottom: 10px;
+  }
+
+  .video-feature-quote {
+    font-size: 32px;
+  }
+
+  .video-feature-play {
+    right: 0;
+    transform: translate(0, -50%);
+  }
+}
+
+@media (width >= 992px) {
+  .video-feature-inner {
+    width: 970px;
+    padding-right: 40px;
+  }
+
+  .video-feature-content {
+    padding-right: 0;
+  }
+
+  .video-feature-play {
+    transform: translate(140px, -50%);
+  }
+
+  .video-feature-play a:any-link:hover {
+    box-shadow: 0 2px 32px 0 rgb(0 0 0 / 25%);
+  }
+}
+
+@media (width >= 1200px) {
+  .video-feature-inner {
+    width: 1130px;
+  }
+}
+
+/* variant: ring — working-with-us "Hear about some of our benefits": a hollow thumbnail ring
+   before the quote, an inset rounded band below 768px */
+.video-feature.ring {
+  margin: 0 15px;
+  border-radius: 8px;
+}
+
+.video-feature.ring .video-feature-media,
+.video-feature.ring .video-feature-media img {
+  border-radius: 8px;
+}
+
+.video-feature.ring .video-feature-thumb {
+  flex: 0 0 auto;
+}
+
+/* decorative ring (the live thumbnail is an empty image with a translucent border) */
+.video-feature.ring .video-feature-thumb::before {
+  content: "";
+  display: block;
+  width: 45px;
+  min-width: 45px;
+  height: 45px;
+  border: 3px solid rgb(249 249 249 / 35%);
+  border-radius: 100px;
+}
+
+.video-feature.ring .video-feature-content :is(p, h2, h3, h4) {
+  margin: 0;
+}
+
+.video-feature.ring .video-feature-quote {
+  margin-bottom: 10px;
+}
+
+@media (width >= 768px) {
+  .video-feature.ring,
+  .video-feature.ring .video-feature-media {
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .video-feature.ring .video-feature-thumb {
+    height: 45px;
+  }
+
+  .video-feature.ring .video-feature-content {
+    padding-right: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .video-feature.ring .video-feature-thumb::before {
+    border-width: 5px;
+  }
+}
